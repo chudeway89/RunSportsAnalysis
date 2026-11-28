@@ -1,0 +1,543 @@
+[
+ {
+  "eid": "sr:match:75124114",
+  "fx": "Caribes de Anzoategui v Aguilas Del Zulia",
+  "sport": "baseball",
+  "absences": "no news found",
+  "context": "LVBP regular season; Caribes 2nd in table, beat Magallanes 12-7 Fri; Zulia 1-3 away in sample. 6:00pm VET at Estadio Alfonso Carrasquel = 22:00 UTC, matches board.",
+  "news": "Kick-off/venue confirmed by two previews; starters not found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: no starter info; baseball ML needs confirmed starter mismatch at p>=0.65; -1.5/+1.5 run-lines banned.",
+  "confidence": 0.2,
+  "sources": [
+   "https://momentodeportivord.com/hoy-en-lvbp-juegos-28-de-noviembre-de-2026/",
+   "https://www.eluniversal.com/deportes/246298/lvbp-bravos-caribes-leones-y-tiburones-se-impusieron-este-viernes-este-sabado-continua-la-accion",
+   "https://curadas.com/2026/11/28/resultados-lvbp-27-noviembre-tabla-juegos-hoy/"
+  ]
+ },
+ {
+  "eid": "sr:match:75124116",
+  "fx": "Leones del Caracas v Cardenales de Lara",
+  "sport": "baseball",
+  "absences": "no news found; probable starters Abdiel Mendoza (Lara) v Kevin Valdez (Caracas, por confirmar)",
+  "context": "Leones 1st (20-14), Lara 17-17 and lost 15-2 to Bravos Friday. 6:00pm VET Monumental Simon Bolivar = 22:00 UTC.",
+  "news": "Leones host Lara; Caracas starter unconfirmed.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Leones ML p 0.55 too thin; Caracas starter not confirmed.",
+  "confidence": 0.2,
+  "sources": [
+   "https://momentodeportivord.com/hoy-en-lvbp-juegos-28-de-noviembre-de-2026/",
+   "https://www.eluniversal.com/deportes/246298/lvbp-bravos-caribes-leones-y-tiburones-se-impusieron-este-viernes-este-sabado-continua-la-accion",
+   "https://curadas.com/2026/11/28/resultados-lvbp-27-noviembre-tabla-juegos-hoy/"
+  ]
+ },
+ {
+  "eid": "sr:match:77117634",
+  "fx": "Campinas Basquete v Santo Andre/Apaba",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Women's: Paulista Divisao Especial FINAL series (Campinas beat SESI Araraquara 3-2 in SF; Santo Andre swept APAGEBASK). Knockout/final.",
+  "news": "Campinas v Santo Andre is the Paulista women's final; exact final dates were 'to be defined' in the Nov source; board date not contradicted.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's + knockout final: no picks.",
+  "confidence": 0.15,
+  "sources": [
+   "https://horacampinas.com.br/unimed-basquete-campinas-e-finalista-do-campeonato-paulista-feminino-2026/",
+   "https://www.dgabc.com.br/Noticia/4369315/santo-andre-faz-98-a-60-e-fica-a-uma-vitoria-da-final-do-paulista"
+  ]
+ },
+ {
+  "eid": "sr:match:73719768",
+  "fx": "Washington Wizards v Orlando Magic",
+  "sport": "basketball",
+  "absences": "ORL OUT: Paolo Banchero (high ankle sprain), Jonathan Isaac (knee), Noah Penda (hamstring), Izaiyah Nelson (ankle), Kevin Porter Jr (not injury); Anthony Black QUESTIONABLE (back). WAS OUT: Justin Champagnie (season), Jamir Watkins (ACL, season), Tristan Vukcevic (hip), Reece Beekman (shoulder).",
+  "context": "Magic 7-10, Wizards 7-12; 5:00pm ET = 22:00 UTC (official injury report/NBA preview). Wizards won the last meeting 116-96. Wizards home games last 5 averaged 253 total points (122.2-130.8).",
+  "news": "Magic without Banchero/Isaac; Wizards thin frontcourt; official report checked (Nov 28 2/3pm).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "225",
+    "spec": "total=206.5",
+    "desc": "Over 206.5",
+    "odds": 1.32,
+    "p": 0.740735,
+    "why": "Mechanism: Wizards' defense concedes 119.7 avg (130.8 at home); 5 of WAS last 6 totals >206 (247,212,256,266, 202,192) and ORL away games avg 223; both sides missing rotation bigs (Isaac, Vukcevic) -> pace/defense leak. Own p ~0.76."
+   }
+  ],
+  "avoid": "Magic ML (p 0.67 <0.75; lost 96-116 to WAS last meeting, Banchero out); Wizards +15.5 and wider (15+ catch for weak side); Magic -handicaps.",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.nba.com/magic/news/orlando-magic-washington-wizards-game-preview-injury-report-20261128",
+   "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_03_00PM.pdf",
+   "https://basketnews.com/news-260394-anthony-black-injury-report-will-magic-guard-play-against-wizards.html",
+   "https://www.espn.com/nba/game/_/gameId/401910046"
+  ]
+ },
+ {
+  "eid": "sr:match:76733700",
+  "fx": "Basquete de Tatui SP v Fluminense FC RJ",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Liga Ouro (Brazil 2nd tier) new campaign opener: Fluminense club site (28/11/2026) previews Saturday game in Tatui as start of its Liga Ouro campaign; Sportradar last-10 thin (4-5 games). Board 22:30 UTC = 19:30 BRT Saturday.",
+  "news": "Season opener / transition; sample from prior season (Tatui won 79-68 at home, Flu won 74-67 in Rio).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Opener (R1): no picks; ML p 0.66 below 0.75.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.fluminense.com.br/noticia/fluminense-enfrenta-o-tatui-pela-liga-ouro-de-basquete",
+   "https://lnb.com.br/noticias/liga-ouro-2026-grupo-bt-clube-de-campo-de-tatui-79-x-68-fluminense/"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114683805",
+  "fx": "Guyana v Jamaica",
+  "sport": "basketball",
+  "absences": "no news found (Guyana named 12-man squad)",
+  "context": "FIBA AmeriCup 2029 Pre-Qualifiers Group A in Managua (Nicaragua) Nov 27-29: Nicaragua, Jamaica, Costa Rica, Guyana (late replacement for Antigua). Guyana 3 games in 3 days; Jamaica beat Costa Rica 89-66 in opener. Top 2 advance.",
+  "news": "Jamaica heavy favourite (p 0.96); Guyana ranked lowest, fatigue of 3-in-3.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.02 below range; Jamaica -19.5 at p 0.57 is a coin-flip, no mechanism to size margin.",
+  "confidence": 0.2,
+  "sources": [
+   "https://kaieteurnewsonline.com/2026/11/11/gbf-names-12-man-squad-for-fiba-americup-2029-pre-qualifiers/",
+   "https://kaieteurnewsonline.com/2026/10/15/guyana-gets-fiba-americup-lifeline/",
+   "https://jamaicaobserver.com/2026/11/28/girlz-roar-history"
+  ]
+ },
+ {
+  "eid": "sr:match:72348108",
+  "fx": "Toros Del Este v Estrellas Orientales",
+  "sport": "baseball",
+  "absences": "no news found (starters not found)",
+  "context": "LIDOM: Toros (12-20, bottom) host Estrellas (19-13, co-leaders) 7:30pm AST at Estadio Francisco Micheli = 23:30 UTC. Toros won 12-4 Fri, ending Estrellas' 10-game streak; Toros lead season series 4-3.",
+  "news": "Minor source note: one older piece placed the series at Tetelo Vargas (that was Friday's game); Saturday sources agree on Micheli (Toros home) - consistent with board.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Estrellas away ML p 0.615 <0.75; run-line -1.5 banned.",
+  "confidence": 0.2,
+  "sources": [
+   "https://momentodeportivord.com/hoy-en-lidom-juegos-28-de-noviembre-de-2026",
+   "https://noticiasentreredes.com/lidom-estrellas-y-licey-comparten-la-cima-tres-partidos-marcaran-la-jornada-de-este-sabado/",
+   "https://momentodeportivord.com/triunfo-de-los-toros-12-4-sobre-las-estrellas-con-jonron-y-tres-impulsadas-de-ronny-simon/"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114683813",
+  "fx": "Venezuela v Cuba",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "FIBA AmeriCup 2029 Pre-Qualifiers Group B hosted in Venezuela: Venezuela beat Barbados 92-47 (Nov 27) and has already advanced/top of group; Cuba winless (lost 81-92 to Barbados).",
+  "news": "Venezuela already through: final game may be rotation/dead-ish rubber for hosts; Cuba weak.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.02 out of range; Venezuela -21.5 p 0.57 with possible rotation (already qualified) - skip.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www3.cnc3.co.tt/barbados-fall-to-venezuela-cuba-still-winless-at-fiba-2029-pre-qualifiers/",
+   "https://www.cbc.bb/main-stories/barbados-defeats-cuba-in-fiba-americup-2029-pre-qualifiers/"
+  ]
+ },
+ {
+  "eid": "sr:match:74009840",
+  "fx": "Charros de Jalisco v Venados de Mazatlan",
+  "sport": "baseball",
+  "absences": "no news found",
+  "context": "LMP second half (2nd series of segunda vuelta). Sources mixed: lmp.mx calendar table had team order scrambled and lists the game at 'Estadio Fernando Valenzuela' (Hermosillo) with starters Medrano/Nix assigned inconsistently; one article says the game 'se retraso' to Sat/Sun.",
+  "news": "Venue/date ambiguity across sources (calendar scrambled, 'delayed' note).",
+  "veto": true,
+  "veto_reason": "Date/venue conflict between sources (venue listed as Estadio Fernando Valenzuela, report the game was delayed; starters assigned inconsistently).",
+  "picks": [],
+  "avoid": "Everything.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.lmp.mx/calendario",
+   "https://losnoticieristas.com/deportes/2026/11/lmp-anuncia-los-cinco-enfrentamientos-de-la-segunda-serie-de-la-segunda-vuelta-1174407/",
+   "https://www.luznoticias.mx/2026-11-27/deportes/lmp-2026-randy-prende-la-remontada-de-los-caneros/317087",
+   "https://psn.si/lmp-juegos-posiciones-rm-117/2026/11/28/"
+  ]
+ },
+ {
+  "eid": "sr:match:75124112",
+  "fx": "Bravos de Margarita v Navegantes Del Magallanes",
+  "sport": "baseball",
+  "absences": "no news found",
+  "context": "LVBP: Magallanes at Bravos, 8:00pm VET Estadio Nueva Esparta = 00:00 UTC (two previews). Bravos beat Lara 15-2 Fri; Magallanes lost 7-12 to Caribes Fri. Official calendar snippet did not show this game but previews agree.",
+  "news": "Kick-off matches board per Momento Deportivo/El Universal.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Magallanes away ML p 0.56 <0.75; no starters.",
+  "confidence": 0.15,
+  "sources": [
+   "https://momentodeportivord.com/hoy-en-lvbp-juegos-28-de-noviembre-de-2026/",
+   "https://www.eluniversal.com/deportes/246298/lvbp-bravos-caribes-leones-y-tiburones-se-impusieron-este-viernes-este-sabado-continua-la-accion",
+   "https://curadas.com/2026/11/28/resultados-lvbp-27-noviembre-tabla-juegos-hoy/"
+  ]
+ },
+ {
+  "eid": "sr:match:74009844",
+  "fx": "Algodonerose Guasave v Tomateros de Culiacan",
+  "sport": "baseball",
+  "absences": "no news found (starters not found)",
+  "context": "LMP: Algodoneros (led standings late 1st half) v Tomateros; Algodoneros won 10-5 earlier in series per Nov 28 table.",
+  "news": "No starters found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML coin-flip p 0.54; no starter info.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.lmp.mx/calendario",
+   "https://losnoticieristas.com/deportes/2026/11/lmp-anuncia-los-cinco-enfrentamientos-de-la-segunda-serie-de-la-segunda-vuelta-1174407/",
+   "https://www.luznoticias.mx/2026-11-27/deportes/lmp-2026-randy-prende-la-remontada-de-los-caneros/317087",
+   "https://psn.si/lmp-juegos-posiciones-rm-117/2026/11/28/"
+  ]
+ },
+ {
+  "eid": "sr:match:74009846",
+  "fx": "Caneros De Los Mochis v Yaquis de Obregon",
+  "sport": "baseball",
+  "absences": "Probable starters Omar Araujo (Mochis, 2-1 3.93) v Felipe Gonzalez (Obregon, 3-2 4.66)",
+  "context": "LMP: Mochis came back to win 10-7 in game 1 of series; Saturday 6:00pm Sinaloa time (=01:00 UTC) at Chevron Park.",
+  "news": "Starters roughly even.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No starter mismatch; ML 50/50.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.luznoticias.mx/2026-11-27/deportes/lmp-2026-randy-prende-la-remontada-de-los-caneros/317087",
+   "https://www.lmp.mx/"
+  ]
+ },
+ {
+  "eid": "sr:match:74009842",
+  "fx": "Jaguares de Nayarit v Mayos de Navojoa",
+  "sport": "baseball",
+  "absences": "Probable starters (lmp.mx, team order scrambled): Daniel De La Fuente (Mayos) v Antonio 'Alemao' Hernandez (Jaguares)",
+  "context": "LMP: Navojoa 2-8 last 10 and 0-4 away in sample.",
+  "news": "Starters per official calendar, low reliability.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Jaguares ML p 0.61 below MLB-style 0.65 starter-mismatch rule.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.lmp.mx/calendario",
+   "https://losnoticieristas.com/deportes/2026/11/lmp-anuncia-los-cinco-enfrentamientos-de-la-segunda-serie-de-la-segunda-vuelta-1174407/",
+   "https://www.luznoticias.mx/2026-11-27/deportes/lmp-2026-randy-prende-la-remontada-de-los-caneros/317087",
+   "https://psn.si/lmp-juegos-posiciones-rm-117/2026/11/28/"
+  ]
+ },
+ {
+  "eid": "sr:match:74009848",
+  "fx": "Naranjeros de Hermosillo v Aguilas de Mexicali",
+  "sport": "baseball",
+  "absences": "Probable starters Sergio Garcia-Repper Torres (Hermosillo) v Nick Margevicius (Mexicali)",
+  "context": "LMP: Naranjeros 4-1 at home in sample; Mexicali 6-4 last 10.",
+  "news": "Starters listed on lmp.mx.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML coin-flip.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.lmp.mx/calendario",
+   "https://losnoticieristas.com/deportes/2026/11/lmp-anuncia-los-cinco-enfrentamientos-de-la-segunda-serie-de-la-segunda-vuelta-1174407/",
+   "https://www.luznoticias.mx/2026-11-27/deportes/lmp-2026-randy-prende-la-remontada-de-los-caneros/317087",
+   "https://psn.si/lmp-juegos-posiciones-rm-117/2026/11/28/"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114683806",
+  "fx": "Costa Rica v Nicaragua",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "FIBA AmeriCup Pre-Qualifiers Group A in Managua: hosts Nicaragua (board lists Costa Rica as nominal home) v Costa Rica, who lost 66-89 to Jamaica. Last day of group (Nov 29 local evening = 01:00 UTC).",
+  "news": "Nicaragua host advantage despite nominal away listing; possible qualification stakes on final day.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.05 out of range; Nicaragua -14.5 p 0.57 no edge.",
+  "confidence": 0.15,
+  "sources": [
+   "https://kaieteurnewsonline.com/2026/11/11/gbf-names-12-man-squad-for-fiba-americup-2029-pre-qualifiers/",
+   "https://kaieteurnewsonline.com/2026/10/15/guyana-gets-fiba-americup-lifeline/",
+   "https://jamaicaobserver.com/2026/11/28/girlz-roar-history"
+  ]
+ },
+ {
+  "eid": "sr:match:72703298",
+  "fx": "Tokushima Gambarous v Niigata Albirex BB",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Weekend back-to-back GAME 2 v same opponent (B.ONE round 12); GAME 1 played Nov 28: Tokushima won GAME 1 97-73 (16-4, West leaders); Niigata on 3-game losing streak (10-9).",
+  "news": "Tokushima dominated game 1 wire-to-wire.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Tokushima ML p 0.65 <0.75; game-2 reversals common.",
+  "confidence": 0.2,
+  "sources": [
+   "https://news.yahoo.co.jp/articles/9aff52246aad74bf07f6c3c600173ee1acfc4599",
+   "https://www.niigata-nippo.co.jp/articles/-/951535",
+   "https://www.albirex.com/news/detail/id=25164",
+   "https://www.bleague.jp/standings/?tab=2"
+  ]
+ },
+ {
+  "eid": "sr:match:72703300",
+  "fx": "Fukushima Firebonds v Yamagata Wyverns",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Weekend back-to-back GAME 2 v same opponent (B.ONE round 12); GAME 1 played Nov 28: Fukushima won GAME 1 95-80 in Koriyama (3rd straight win, 11-9); Yamagata 1-9 last 10.",
+  "news": "Fukushima in form.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.05 below range; no handicap line >=8.5 with good p.",
+  "confidence": 0.2,
+  "sources": [
+   "https://news.yahoo.co.jp/articles/9aff52246aad74bf07f6c3c600173ee1acfc4599",
+   "https://www.niigata-nippo.co.jp/articles/-/951535",
+   "https://www.albirex.com/news/detail/id=25164",
+   "https://www.bleague.jp/standings/?tab=2"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114416868",
+  "fx": "Fiji v Indonesia",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "FIBA Asia Cup 2029 Pre-Qualifiers 2nd round Group F in Ulaanbaatar (Nov 23-Dec 1): Indonesia lost 64-72 to Mongolia and must win remaining games; Fiji qualified via 69-57 win over Vietnam.",
+  "news": "Date conflict: RRI says Indonesia v Fiji on Sun Nov 29, FIBA match page lists 1 Dec 2026.",
+  "veto": true,
+  "veto_reason": "Date conflict between sources (RRI: Nov 29; FIBA game page: Dec 1).",
+  "picks": [],
+  "avoid": "Everything.",
+  "confidence": 0.1,
+  "sources": [
+   "https://rri.co.id/voice-of-indonesia/sport/2929946/indonesia-must-win-final-two-games-to-keep-fiba-asia-cup-2029-hopes-alive",
+   "https://www.fiba.basketball/en/events/fiba-asia-cup-2029-pre-qualifiers/games/132586-FIJ-INA",
+   "https://www.fbcnews.com.fj/sports/basketball/12-for-asia-cup-2029-pre-qualifiers-named/"
+  ]
+ },
+ {
+  "eid": "sr:match:75044468",
+  "fx": "Eneos Sunflowers v Denso Iris",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Women's W League Premier, weekend game 2 (Denso won game 1 61-54 away).",
+  "news": "Women's league: no picks.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's: no picks.",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:75044470",
+  "fx": "Fujitsu Red Wave v Aisin Aw Wings",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Women's W League Premier, game 2 (Fujitsu won game 1 80-69); Aisin 0-7 away in sample.",
+  "news": "Women's: no picks.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's: no picks (ML 1.01).",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:75044466",
+  "fx": "Toyota Boshoku Sunshine Rabbits v Chanson V-Magic",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Women's W League Premier, game 2 (Toyota Boshoku won game 1 73-62).",
+  "news": "Women's: no picks.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's: no picks.",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:72703302",
+  "fx": "Iwate Big Bulls v Aomori Wats",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Weekend back-to-back GAME 2 v same opponent (B.ONE round 12); GAME 1 played Nov 28: Iwate won GAME 1 90-81; Aomori 1-9 last 10, conceding 96.5.",
+  "news": "Iwate heavy favourite (p 0.89).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.08 below range.",
+  "confidence": 0.2,
+  "sources": [
+   "https://news.yahoo.co.jp/articles/9aff52246aad74bf07f6c3c600173ee1acfc4599",
+   "https://www.niigata-nippo.co.jp/articles/-/951535",
+   "https://www.albirex.com/news/detail/id=25164",
+   "https://www.bleague.jp/standings/?tab=2"
+  ]
+ },
+ {
+  "eid": "sr:match:72703310",
+  "fx": "Kagawa Five Arrows v Bambitious Nara",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Weekend back-to-back GAME 2 v same opponent (B.ONE round 12); GAME 1 played Nov 28: Kagawa won GAME 1 81-78 (narrow); Nara 0-4 away in sample.",
+  "news": "Close game 1.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Kagawa ML p 0.64 <0.75.",
+  "confidence": 0.2,
+  "sources": [
+   "https://news.yahoo.co.jp/articles/9aff52246aad74bf07f6c3c600173ee1acfc4599",
+   "https://www.niigata-nippo.co.jp/articles/-/951535",
+   "https://www.albirex.com/news/detail/id=25164",
+   "https://www.bleague.jp/standings/?tab=2"
+  ]
+ },
+ {
+  "eid": "sr:match:72703312",
+  "fx": "Kumamoto Volters v Ehime Orange Vikings",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Weekend back-to-back GAME 2 v same opponent (B.ONE round 12); GAME 1 played Nov 28: Kumamoto won GAME 1 89-75; Ehime 2-8 last 10.",
+  "news": "Kumamoto favourite p 0.87.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.11 below range.",
+  "confidence": 0.2,
+  "sources": [
+   "https://news.yahoo.co.jp/articles/9aff52246aad74bf07f6c3c600173ee1acfc4599",
+   "https://www.niigata-nippo.co.jp/articles/-/951535",
+   "https://www.albirex.com/news/detail/id=25164",
+   "https://www.bleague.jp/standings/?tab=2"
+  ]
+ },
+ {
+  "eid": "sr:match:72703304",
+  "fx": "Tachikawa Dice v Kagoshima Rebnise",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Weekend back-to-back GAME 2 v same opponent (B.ONE round 12); GAME 1 played Nov 28: Kagoshima won GAME 1 99-94 at Tachikawa. Tachikawa 12-6 (East 3rd, +90), Kagoshima 7-9 (South 2nd).",
+  "news": "Tachikawa to respond after game-1 loss.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Tachikawa ML p 0.62 <0.75.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.bleague.jp/standings/?tab=2",
+   "https://www.rebnise.jp/standings/"
+  ]
+ },
+ {
+  "eid": "sr:match:72703306",
+  "fx": "Tokyo Hachioji Trains v Earthfriends Tokyo Z",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Weekend back-to-back GAME 2 v same opponent (B.ONE round 12); GAME 1 played Nov 28: Tokyo Z won GAME 1 88-49 at Hachioji; Hachioji 1-9 last 10, 0-5 at home.",
+  "news": "Tokyo Z away favourite p 0.69.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Away ML p 0.69 <0.75.",
+  "confidence": 0.2,
+  "sources": [
+   "https://news.yahoo.co.jp/articles/9aff52246aad74bf07f6c3c600173ee1acfc4599",
+   "https://www.niigata-nippo.co.jp/articles/-/951535",
+   "https://www.albirex.com/news/detail/id=25164",
+   "https://www.bleague.jp/standings/?tab=2"
+  ]
+ },
+ {
+  "eid": "sr:match:72703308",
+  "fx": "Veltex Shizuoka v Fukui Blowwinds",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Weekend back-to-back GAME 2 v same opponent (B.ONE round 12); GAME 1 played Nov 28: Shizuoka won GAME 1 80-60.",
+  "news": "Shizuoka favourite p 0.68.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML p 0.68 <0.75.",
+  "confidence": 0.2,
+  "sources": [
+   "https://news.yahoo.co.jp/articles/9aff52246aad74bf07f6c3c600173ee1acfc4599",
+   "https://www.niigata-nippo.co.jp/articles/-/951535",
+   "https://www.albirex.com/news/detail/id=25164",
+   "https://www.bleague.jp/standings/?tab=2"
+  ]
+ },
+ {
+  "eid": "sr:match:75044472",
+  "fx": "Hitachi High-Tech Cougars v Toyota Antelopes",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Women's W League Premier, game 2 (Toyota Antelopes won game 1 65-53).",
+  "news": "Women's: no picks.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's: no picks.",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:72703314",
+  "fx": "Saitama Broncos v Tokyo United",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Weekend back-to-back GAME 2 v same opponent (B.ONE round 12); GAME 1 played Nov 28: Saitama won GAME 1 83-79; top-of-division clash (Saitama 8-2, Tokyo United 7-3 last 10).",
+  "news": "Close game 1 between top sides.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Saitama ML p 0.67 <0.75.",
+  "confidence": 0.2,
+  "sources": [
+   "https://news.yahoo.co.jp/articles/9aff52246aad74bf07f6c3c600173ee1acfc4599",
+   "https://www.niigata-nippo.co.jp/articles/-/951535",
+   "https://www.albirex.com/news/detail/id=25164",
+   "https://www.bleague.jp/standings/?tab=2"
+  ]
+ },
+ {
+  "eid": "sr:match:75388820",
+  "fx": "Busan BNK Sum v Yongin Life Blue Minx",
+  "sport": "basketball",
+  "absences": "BNK: Park Hye-jin out (not back before round 2 end); Kim So-ni-a back from injury (mask) with minutes increasing.",
+  "context": "WKBL women's; BNK played KB on Nov 28 -> back-to-back. Samsung Life co-leaders, BNK 3-3.",
+  "news": "Venue conflict: one report says game at Busan Sajik (BNK home, as board), Jumpball says BNK travel to Yongin to face Samsung Life on 29th.",
+  "veto": true,
+  "veto_reason": "Venue conflict between sources (Busan Sajik vs Yongin); women's league.",
+  "picks": [],
+  "avoid": "Everything.",
+  "confidence": 0.1,
+  "sources": [
+   "https://jumpball.co.kr/news/newsview.php?ncode=1065588306125529",
+   "https://starnewskorea.com/sports/2026/11/28/2026112812485999392",
+   "https://www.newspim.com/news/view/20261128000017"
+  ]
+ }
+]

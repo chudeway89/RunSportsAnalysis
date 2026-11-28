@@ -1,0 +1,588 @@
+[
+ {
+  "eid": "sr:match:74779166",
+  "fx": "Holy Cross Crusaders v Air Force Falcons",
+  "sport": "ice hockey",
+  "absences": "no named absences found",
+  "context": "Game 2 of Thanksgiving non-conference series; Holy Cross won game 1 4-1 on Nov 27. Air Force 3-7 last 10, 1-4 away, GF 1.6.",
+  "news": "Holy Cross beat Air Force 4-1 Friday; Saturday 5:00 ET on Flo (matches board 22:00 UTC).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "19",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.22,
+    "p": 0.782153,
+    "why": "Holy Cross scored 4 on Air Force in game 1; Air Force concede 3.1/gm (3.4 away); HC 2+ in 9/10 trend. Mine 0.80."
+   }
+  ],
+  "avoid": "Result sides (HC 4-6 last 10, coin-flip ML); Unders below 0.82.",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.collegehockeynews.com/schedules/",
+   "https://www.collegehockeynews.com/schedules/season/2026-27"
+  ]
+ },
+ {
+  "eid": "sr:match:74779168",
+  "fx": "Union Dutchmen v Ohio State Buckeyes",
+  "sport": "ice hockey",
+  "absences": "no named absences found",
+  "context": "Game 2; Ohio State (No.1 USA Hockey poll) won game 1 4-0 at Union. Non-conference.",
+  "news": "Ohio State shut out Union 4-0 Friday; Saturday puck drop listed 5:00 ET in some sources, 7:00 ET in others.",
+  "veto": true,
+  "veto_reason": "Kick-off conflict between sources (5:00 ET vs 7:00 ET); board 22:00 UTC = 5:00 ET.",
+  "picks": [],
+  "avoid": "Everything until kick-off time confirmed; OSU team Over 1.5 would otherwise be the leg (p 0.80, trend 0.95).",
+  "confidence": 0.2,
+  "sources": [
+   "https://unionathletics.com/news/2026/11/24/mens-hockey-hosts-ohio-state.aspx",
+   "https://www.collegehockeynews.com/schedules/"
+  ]
+ },
+ {
+  "eid": "sr:match:74779170",
+  "fx": "Boston University Terriers v Denver Pioneers",
+  "sport": "ice hockey",
+  "absences": "no named absences found",
+  "context": "Game 2 of Thanksgiving series at Agganis; No.7 Denver won game 1 5-3 over No.13 BU. Both high scoring (BU 4.0 GF/3.4 GA, DU 3.8 GF).",
+  "news": "Denver beat BU 5-3 on Friday; Saturday 6:00 ET ESPN+ (= 4 MT, consistent).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=5.5",
+    "desc": "Over 5.5",
+    "odds": 1.54,
+    "p": 0.616388,
+    "why": "Game 1 had 8 goals; BU home games avg 7.4 total, Denver 5.9; regulation total. Mine 0.63."
+   }
+  ],
+  "avoid": "BU +1.5 / result sides; integer totals.",
+  "confidence": 0.25,
+  "sources": [
+   "https://denverpioneers.com/news/2026/4/22/du-pioneers-hockey-announces-2026-27-season-schedule",
+   "https://www.collegehockeynews.com/schedules/"
+  ]
+ },
+ {
+  "eid": "sr:match:74780590",
+  "fx": "Arizona State Sun Devils v Alaska Anchorage Seawolves",
+  "sport": "ice hockey",
+  "absences": "no named absences found",
+  "context": "Game 2 at Mullett Arena; ASU won game 1 8-7. Alaska Anchorage 0-10 last 10 (0-9 away), GA 5.3.",
+  "news": "NCHC schedule confirms Nov 27 7pm and Nov 28 5pm MT in Tempe (one ticket site says rescheduled - outweighed by official schedule and the played game 1).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.22,
+    "p": 0.7863236345,
+    "why": "UAA winless in 10 (0-9 away, GA 5.44); ASU won game 1 despite conceding 7; incl OT. Mine 0.80."
+   },
+   {
+    "mid": "19",
+    "spec": "total=3.5",
+    "desc": "Over 3.5",
+    "odds": 1.46,
+    "p": 0.644067,
+    "why": "ASU scored 8 Friday; UAA concede 5.4 away. Regulation team total. Mine 0.67."
+   }
+  ],
+  "avoid": "UAA Under 3.5 (p 0.80 <0.82, and they scored 7 Friday); -2.5 handicap.",
+  "confidence": 0.3,
+  "sources": [
+   "https://nchchockey.com/schedule.aspx?schedule=430&path=mhockey",
+   "https://goseawolves.com/news/2026/7/22/mens-ice-hockey-hockey-announces-2026-27-season.aspx"
+  ]
+ },
+ {
+  "eid": "sr:match:74831848",
+  "fx": "Merrimack Warriors v Clarkson Golden Knights",
+  "sport": "ice hockey",
+  "absences": "no named absences found",
+  "context": "Adirondack Winter Invitational at Herb Brooks Arena, Lake Placid: NEUTRAL venue though board lists Merrimack as home. Merrimack (No.17) beat St. Lawrence 5-1, Clarkson beat RIT 6-3 (Van Steensel hat trick) on Friday.",
+  "news": "Neutral-site tournament game; ESPN lists 7:30 PM, Clarkson site 7:00 PM.",
+  "veto": true,
+  "veto_reason": "Venue is neutral (Lake Placid) not Merrimack home, plus 30-min kick-off discrepancy between ESPN and Clarkson.",
+  "picks": [],
+  "avoid": "All; home-ice form numbers do not apply at a neutral site.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.espn.com/watch/player/_/id/cfa61dc4-cfc2-458d-9c9b-542784ed4949",
+   "https://clarksonathletics.com/news/2026/11/27/mens-hockey-clarkson-faces-rit-to-open-adirondack-winter-invitational.aspx"
+  ]
+ },
+ {
+  "eid": "sr:match:74832354",
+  "fx": "Michigan Wolverines v Ferris State Bulldogs",
+  "sport": "ice hockey",
+  "absences": "no named absences found; freshman Landon DuPont scored first goal Friday",
+  "context": "Non-conference pause; No.2 Michigan won game 1 3-1 over Ferris State (1-9-3). Michigan 5-0 at home, 5.0 GF.",
+  "news": "Michigan beat Ferris 3-1 Friday at Yost; Saturday 7pm, B1G+.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Michigan -3.5 (game 1 only 3-1) and Michigan Over 4.5 (trend 0.25); Ferris Under 1.5 is an Under below 0.82.",
+  "confidence": 0.2,
+  "sources": [
+   "https://mgoblue.com/news/2026/11/27/ice-hockey-michigan-skates-past-ferris-state-in-series-opener",
+   "https://mgoblue.com/news/2026/11/25/ice-hockey-michigan-to-pause-conference-play-welcome-ferris-state-for-two-game-series"
+  ]
+ },
+ {
+  "eid": "sr:match:74780238",
+  "fx": "Nebraska Omaha Mavericks v Yale Bulldogs",
+  "sport": "ice hockey",
+  "absences": "no named absences found",
+  "context": "Game 2 at Baxter Arena; Omaha beat Yale 4-1 Friday. Omaha 4-1-0 at home last 5.",
+  "news": "Omaha won game 1 4-1; Saturday 6:00 CT (= 00:00 UTC, matches).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.3,
+    "p": 0.734288,
+    "why": "Omaha controlled game 1 4-1, unbeaten at home (4-1-0, GA 2.0); incl OT. Mine 0.74 - fill, not anchor."
+   }
+  ],
+  "avoid": "Regulation 1X2; Yale Over 1.5.",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.collegehockeynews.com/schedules/",
+   "https://www.uscho.com/scoreboard/omaha/mens-hockey"
+  ]
+ },
+ {
+  "eid": "sr:match:74779176",
+  "fx": "Robert Morris Colonials v Niagara Purple Eagles",
+  "sport": "ice hockey",
+  "absences": "no named absences found",
+  "context": "Game 2 at Clearview Arena; Niagara won game 1 4-3 (h2h; ESPN snapshot showed RMU 3-2 late in 3rd). Atlantic Hockey.",
+  "news": "Saturday rematch at Clearview Arena confirmed; no team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "20",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.24,
+    "p": 0.772157946,
+    "why": "Niagara scored 4 in game 1, 3.5 GF last 10, 2+ in 8/10; RMU GA 2.6. Mine 0.78."
+   }
+  ],
+  "avoid": "Result sides (even); Unders.",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.espn.com/mens-college-hockey/game/_/gameId/401904466",
+   "https://nightout.com/events/v/niagara-purple-eagles-at-robert-morris-colonials-mens-hockey-parking-clearview-arena-pittsburgh-2026-11-28/tickets"
+  ]
+ },
+ {
+  "eid": "sr:match:74780240",
+  "fx": "St Thomas Tommies v Bemidji State Beavers",
+  "sport": "ice hockey",
+  "absences": "no named absences found",
+  "context": "Home-and-home; St. Thomas won 4-2 at Bemidji Thursday Nov 26 (first ever win there, rallied from 2 down). Saturday at St. Thomas. Bemidji 1-3-6 last 10, 0-1-3 away.",
+  "news": "St. Thomas came back to win 4-2 at Bemidji; return game Saturday 6:00 CT.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.42,
+    "p": 0.671754,
+    "why": "Bemidji winless in 4 away (GA 4.5), St. Thomas won game 1 on the road; incl OT. Mine 0.68 - fill."
+   }
+  ],
+  "avoid": "Bemidji Under 3.5 (Under <0.82).",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.collegehockeynews.com/schedules/",
+   "https://www.si.com/college/bostoncollege/hockey-hub/dont-miss-college-hockey-thanksgiving-thrillers-how-to-watch-puck-drop"
+  ]
+ },
+ {
+  "eid": "sr:match:74779180",
+  "fx": "Stonehill Skyhawks v Miami Ohio Redhawks",
+  "sport": "ice hockey",
+  "absences": "no named absences found",
+  "context": "Game 2 at Warrior Ice Arena (Stonehill home); No.14 Miami (11-4-0) won game 1 3-1, outshooting Stonehill 34-19. Stonehill 5-7-0.",
+  "news": "Miami beat Stonehill 3-1 Friday, Yegorov 18 saves; Saturday 7pm same rink.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.27,
+    "p": 0.7538970266,
+    "why": "Miami dominated shots 34-19 in game 1, 4-1 away last 5; Stonehill 3-7 last 10. Incl OT, p 0.754 meets away >=0.75. Mine 0.77."
+   }
+  ],
+  "avoid": "Miami -1.5 (game 1 margin 2 only via empty net); Stonehill Under 2.5 (Under).",
+  "confidence": 0.3,
+  "sources": [
+   "https://miamiredhawks.com/news/2026/11/27/hockey-no-14-miami-shuts-down-stonehill-3-1",
+   "https://stonehillskyhawks.com/news/2026/11/27/mens-ice-hockey-skyhawks-battle-no-14-miami-in-friday-night-matchup.aspx"
+  ]
+ },
+ {
+  "eid": "sr:match:74779178",
+  "fx": "Vermont Catamounts v St. Cloud State Huskies",
+  "sport": "ice hockey",
+  "absences": "no named absences found",
+  "context": "Game 2 at Gutterson; No.19 Vermont (8-4-2) beat St. Cloud State (3-10-1) 3-2 in OT, holding SCSU to 10 shots (fewest in UVM Hockey East era).",
+  "news": "Vermont won 3-2 OT Friday (Garvey winner); Saturday 7pm Burlington.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.24,
+    "p": 0.710272957,
+    "why": "SCSU 3-10-1, managed 10 shots Friday, 1-1-4 away; regulation DC covers OT. Mine 0.74."
+   }
+  ],
+  "avoid": "SCSU Under 3.5 (Under <0.82); Vermont -1.5.",
+  "confidence": 0.25,
+  "sources": [
+   "https://uvmathletics.com/news/2026/11/27/mens-ice-hockey-garvey-overtime-winner-lifts-19-vermont-past-st-cloud-state-friday.aspx",
+   "https://scsuhuskies.com/news/2026/11/27/mens-hockey-vermont-upends-st-cloud-state-mens-hockey-in-ot"
+  ]
+ },
+ {
+  "eid": "sr:match:75208624",
+  "fx": "Velez v Club Son de Rosario",
+  "sport": "volleyball",
+  "absences": "no named absences found",
+  "context": "Superliga Tour 3 at Estadio Invencible Rosario (Nov 26-29): Sonder are local, newly promoted. Velez play 3 days running (River Fri 15:00, Sonder Sat 21:00 ART, Ferro Sun 18:00).",
+  "news": "Sat 21:00 ART = 00:00 UTC Nov 29, consistent; Sonder effectively at home in Rosario.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: Velez 4-6 and on a back-to-back, Sonder playing in home city; total-sets Under 4.5 is an Under below 0.82.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.conclusion.com.ar/deportes/rosario-recibe-el-tour-3-de-la-superliga-de-voleibol/11/2026/",
+   "https://agenciafe.com/nota/404456-Rosario-recibe-el-Tour-3-de-la-Superliga-Argentina-de-Voley"
+  ]
+ },
+ {
+  "eid": "sr:match:74780242",
+  "fx": "Minnesota State Mankato Mavericks v Minnesota Golden Gophers",
+  "sport": "ice hockey",
+  "absences": "no named absences found",
+  "context": "Home-and-home; Gophers won game 1 3-0 at Mariucci (Di Pasquo 28-save shutout). Game 2 in Mankato. In-state rivalry (derby).",
+  "news": "Minnesota shut out Minnesota State 3-0; Saturday at Mankato 6:00/6:07 pm CT (same slot).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Derby: no result sides; MSU low-scoring (1.9 GF) makes Gophers team Over risky; Unders below 0.82.",
+  "confidence": 0.2,
+  "sources": [
+   "https://gophersports.com/news/2026/11/27/mens-hockey-di-pasquo-gophers-shut-down-mavericks-3-0",
+   "https://msumavericks.com/news/2026/11/25/mens-hockey-mavericks-set-for-home-and-home-weekend-vs-gophers.aspx"
+  ]
+ },
+ {
+  "eid": "sr:match:74780244",
+  "fx": "North Dakota Fighting Hawks v Lindenwood Lions",
+  "sport": "ice hockey",
+  "absences": "no named absences found",
+  "context": "Game 2 at Ralph Engelstad; Lindenwood upset No.4 North Dakota 3-2 Friday with three unanswered 3rd-period goals. Lindenwood 2-1-7 last 10, GA 4.7.",
+  "news": "UND lost 3-2 to Lindenwood Friday; Saturday 6:07 CT NCHC.tv.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.22,
+    "p": 0.775727,
+    "why": "Bounce-back spot for No.4 UND at home (3-1-1, GA 1.8) v a side conceding 4.7/gm; regulation result. Mine 0.75 - one leg only."
+   }
+  ],
+  "avoid": "UND -2.5; Lindenwood Under 2.5 (Under).",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.uscho.com/team/north-dakota/mens-hockey",
+   "https://nchchockey.com/tv/"
+  ]
+ },
+ {
+  "eid": "sr:match:74780592",
+  "fx": "Colorado College Tigers v Alaska Fairbanks Nanooks",
+  "sport": "ice hockey",
+  "absences": "no named absences found; Alaska G Calvin Vachon 30 saves Friday",
+  "context": "Game 2 at Ed Robson; Alaska beat No.18 Colorado College 2-1 Friday (first-ever win at CC in Colorado Springs). CC 3-1-6 last 10.",
+  "news": "Nanooks won 2-1 Friday; Saturday rematch same venue.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "CC ML 1.27 (CC 3-1-6 last 10, trend 0.45, just lost to this side) - fragile favourite, skip.",
+  "confidence": 0.2,
+  "sources": [
+   "https://alaskananooks.com/news/2026/11/27/nanooks-knock-off-no-18-18-colorado-college-2-1.aspx",
+   "https://cctigers.com/news/2026/11/26/mens-ice-hockey-tigers-host-alaska-in-thanksgiving-weekend-series.aspx"
+  ]
+ },
+ {
+  "eid": "sr:match:72636532",
+  "fx": "Aleeza Aichi v Himeji Victorina",
+  "sport": "volleyball",
+  "absences": "not researched (women's)",
+  "context": "women's fixture: no picks by rule; checked only for date/venue conflicts. SV.League Women weekend double-header (Sat+Sun same pairing).",
+  "news": "no news found; Livesport lists the same pairings on Nov 28-29, no conflict.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All (women's).",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.livesport.com/volleyball/japan/sv-league-women/"
+  ]
+ },
+ {
+  "eid": "sr:match:72636526",
+  "fx": "Okayama Seagulls v Hisamitsu Springs",
+  "sport": "volleyball",
+  "absences": "not researched (women's)",
+  "context": "women's fixture: no picks by rule; checked only for date/venue conflicts. SV.League Women weekend double-header (Sat+Sun same pairing).",
+  "news": "no news found; Livesport lists the same pairings on Nov 28-29, no conflict.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All (women's).",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.livesport.com/volleyball/japan/sv-league-women/"
+  ]
+ },
+ {
+  "eid": "sr:match:72636528",
+  "fx": "Marvelous v Toray Arrows",
+  "sport": "volleyball",
+  "absences": "not researched (women's)",
+  "context": "women's fixture: no picks by rule; checked only for date/venue conflicts. SV.League Women weekend double-header (Sat+Sun same pairing).",
+  "news": "no news found; Livesport lists the same pairings on Nov 28-29, no conflict.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All (women's).",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.livesport.com/volleyball/japan/sv-league-women/"
+  ]
+ },
+ {
+  "eid": "sr:match:72636524",
+  "fx": "NEC Red Rockets v Blue Cats",
+  "sport": "volleyball",
+  "absences": "not researched (women's)",
+  "context": "women's fixture: no picks by rule; checked only for date/venue conflicts. SV.League Women weekend double-header (Sat+Sun same pairing).",
+  "news": "no news found; Livesport lists the same pairings on Nov 28-29, no conflict.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All (women's).",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.livesport.com/volleyball/japan/sv-league-women/"
+  ]
+ },
+ {
+  "eid": "sr:match:72636520",
+  "fx": "Saitama Ageo Medics v Gunma Bank",
+  "sport": "volleyball",
+  "absences": "not researched (women's)",
+  "context": "women's fixture: no picks by rule; checked only for date/venue conflicts. SV.League Women weekend double-header (Sat+Sun same pairing).",
+  "news": "no news found; Livesport lists the same pairings on Nov 28-29, no conflict.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All (women's).",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.livesport.com/volleyball/japan/sv-league-women/"
+  ]
+ },
+ {
+  "eid": "sr:match:72779802",
+  "fx": "Shinshu Matsumoto Tridents v Fragolad Kagoshima",
+  "sport": "volleyball",
+  "absences": "no named absences found",
+  "context": "SV.League men weekend double-header (second game of pair).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result sides near coin-flip or below 1.18.",
+  "confidence": 0.1,
+  "sources": [
+   "https://en.volleyballworld.com/volleyball/competitions/svleague-men"
+  ]
+ },
+ {
+  "eid": "sr:match:72779804",
+  "fx": "Suntory Sunbirds Osaka v Wolfdogs Nagoya",
+  "sport": "volleyball",
+  "absences": "no named absences found",
+  "context": "SV.League men round-robin match #471, Sunday 13:05 JST Osaka (=04:05 UTC, matches). Wolfdogs 9-1 last 10; Suntory 2-4 at home.",
+  "news": "Volleyball World confirms Nov 29 13:05 in Osaka.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Wolfdogs ML 1.49 (p 0.63, not extreme).",
+  "confidence": 0.15,
+  "sources": [
+   "https://en.volleyballworld.com/volleyball/competitions/svleague-men/schedule/30198/"
+  ]
+ },
+ {
+  "eid": "sr:match:72779808",
+  "fx": "Voreas Hokkaido v Osaka Bluteon",
+  "sport": "volleyball",
+  "absences": "no named absences found",
+  "context": "Bluteon (2025-26 champions) at Voreas, Asahikawa; game 1 Nov 28 20:05 per Volleyball World (Voreas won 3-0 per h2h).",
+  "news": "Weekend double-header in Asahikawa; no team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No in-band markets of note.",
+  "confidence": 0.1,
+  "sources": [
+   "https://en.volleyballworld.com/volleyball/competitions/svleague-men/teams/9604/schedule/#fromDate=2026-11-28"
+  ]
+ },
+ {
+  "eid": "sr:match:72636522",
+  "fx": "Kurobe Aqua Fairies v Hitachi Rivale",
+  "sport": "volleyball",
+  "absences": "not researched (women's)",
+  "context": "women's fixture: no picks by rule; checked only for date/venue conflicts. SV.League Women weekend double-header (Sat+Sun same pairing).",
+  "news": "no news found; Livesport lists the same pairings on Nov 28-29, no conflict.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All (women's).",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.livesport.com/volleyball/japan/sv-league-women/"
+  ]
+ },
+ {
+  "eid": "sr:match:72636530",
+  "fx": "Prestige International Aranmare v Airybees",
+  "sport": "volleyball",
+  "absences": "not researched (women's)",
+  "context": "women's fixture: no picks by rule; checked only for date/venue conflicts. SV.League Women weekend double-header (Sat+Sun same pairing).",
+  "news": "no news found; Livesport lists the same pairings on Nov 28-29, no conflict.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All (women's).",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.livesport.com/volleyball/japan/sv-league-women/"
+  ]
+ },
+ {
+  "eid": "sr:match:72779800",
+  "fx": "Stings v Hokkaido Yellow Stars",
+  "sport": "volleyball",
+  "absences": "no named absences found",
+  "context": "SV.League men weekend double-header (second game of pair).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result sides near coin-flip or below 1.18.",
+  "confidence": 0.1,
+  "sources": [
+   "https://en.volleyballworld.com/volleyball/competitions/svleague-men"
+  ]
+ },
+ {
+  "eid": "sr:match:72779806",
+  "fx": "Toray Arrows v Thunders Hiroshima",
+  "sport": "volleyball",
+  "absences": "no named absences found",
+  "context": "SV.League men weekend double-header (second game of pair).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result sides near coin-flip or below 1.18.",
+  "confidence": 0.1,
+  "sources": [
+   "https://en.volleyballworld.com/volleyball/competitions/svleague-men"
+  ]
+ },
+ {
+  "eid": "sr:match:77278852",
+  "fx": "France v Canada",
+  "sport": "rugby",
+  "absences": "not researched (women's)",
+  "context": "women's fixture: no picks by rule; checked only for date/venue conflicts. HSBC SVNS Dubai, 28-29 Nov 2026 (season opener).",
+  "news": "Dubai dates confirmed 28-29 Nov; pool draw not found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All (women's).",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.svns.com/en/events/dubai"
+  ]
+ },
+ {
+  "eid": "sr:match:76407528",
+  "fx": "Beijing v Tianjin",
+  "sport": "volleyball",
+  "absences": "no named absences found",
+  "context": "China men's Super League round 6-7: Beijing (2-4) v Tianjin (defending champions), Nov 29 15:00 CST (=07:00 UTC, matches).",
+  "news": "Sohu round-6 review lists Beijing v Tianjin 11-29 15:00; Beijing out of form.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Tianjin ML 1.36 (p 0.70 mid-band, Beijing beat Tianjin 3-1 in an earlier stage per Tianjin Daily).",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.sohu.com/a/1107477028_122356870",
+   "https://k.sina.cn/article_5952915705_162d248f906703u5xz.html"
+  ]
+ },
+ {
+  "eid": "sr:match:77279490",
+  "fx": "Fiji v Spain",
+  "sport": "rugby",
+  "absences": "not researched (women's)",
+  "context": "women's fixture: no picks by rule; checked only for date/venue conflicts. HSBC SVNS Dubai 28-29 Nov 2026.",
+  "news": "Dubai dates confirmed; Spain were not in the 2026 core women's field (may be promoted for 2026-27) - not verified.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All (women's); Spain participation unverified.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.svns.com/en/events/dubai",
+   "https://en.wikipedia.org/wiki/2026_SVNS_3_%E2%80%93_Women%27s_tour"
+  ]
+ }
+]

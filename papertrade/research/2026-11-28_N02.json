@@ -1,0 +1,576 @@
+[
+ {
+  "eid": "sr:match:74560238",
+  "fx": "Cal State Bakersfield v Northern Arizona Lumberjacks",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "NCAA D1 non-conf at Icardo Center, Native American Heritage Night; CSUB -6.5, total 146.5 (BetMGM, model 65%). NAU 0-8 away in SR data.",
+  "news": "CSUB hosts NAU, 2pm PT (=22:00 UTC) per school; ESPN/BetMGM 5pm ET consistent; On3 4pm outlier.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML p 0.727 < 0.75; NCAA catches banned in November; totals p < 0.74",
+  "confidence": 0.2,
+  "sources": [
+   "https://gorunners.com/news/2026/11/24/mens-basketball-this-week-in-csub-athletics-nov-24-30.aspx",
+   "https://sports.betmgm.com/en/blog/ncaab/northern-arizona-cal-state-bakersfield-prediction-odds-picks-nov-28-college-basketball-jaa/"
+  ]
+ },
+ {
+  "eid": "sr:match:74270588",
+  "fx": "Cal State Fullerton Titans v Weber State Wildcats",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "NCAA D1 non-conf at Titan Gym; Fullerton 6-4 last 10 (3-1 home), Weber State 1-5 away in SR data.",
+  "news": "Game confirmed 2pm PT Titan Gym (Fullerton + Weber State sites agree, = 22:00 UTC).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.19,
+    "p": 0.806537,
+    "why": "Mechanism: Weber State 1-5 away, Fullerton -10.5 at home; regulation 1X2 (tie->OT risk ~5%) est 0.81 = house; short-price fill only"
+   }
+  ],
+  "avoid": "Handicaps (November NCAA catches/lines), ML 1.14 below band",
+  "confidence": 0.25,
+  "sources": [
+   "https://fullertontitans.com/sports/mens-basketball/schedule/2026-27",
+   "https://weberstatesports.com/sports/mens-basketball/schedule"
+  ]
+ },
+ {
+  "eid": "sr:match:75917014",
+  "fx": "Cameron Aggies v Southeastern Oklahoma State Savage Storm",
+  "sport": "basketball",
+  "absences": "NCAA D2 (Cameron v SE Oklahoma State) - no team news",
+  "context": "D2 regional; SE Oklahoma State 1.06 ML",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Only 50/50 total available in band",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:75922480",
+  "fx": "Fresno Pacific Sunbirds v William Jessup Warriors",
+  "sport": "basketball",
+  "absences": "NCAA D2 (PacWest) - no team news",
+  "context": "Fresno Pacific 3-7 last 10, 2-5 home",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML p 0.642 < 0.75",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:75916948",
+  "fx": "Michigan Tech  Huskies v Winona State Warriors",
+  "sport": "basketball",
+  "absences": "NCAA D2 (NSIC) - no team news",
+  "context": "Michigan Tech 7-3 last 10; Winona 0-5 away; H2H 79-72",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML p 0.727 < 0.75",
+  "confidence": 0.15,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:75917016",
+  "fx": "Minnesota State Moorhead Dragons v Southwest Minnesota State Mustangs",
+  "sport": "basketball",
+  "absences": "NCAA D2 (NSIC) - no team news",
+  "context": "Coin-flip conference game",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML p < 0.75",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:76003718",
+  "fx": "Saint Leo Lions v North Georgia Nighthawks",
+  "sport": "basketball",
+  "absences": "NCAA D2 - no team news",
+  "context": "North Georgia 7-3 last 10 v Saint Leo 1-9",
+  "news": "Only schedule found (UNG 2025-26 page) lists a Nov 28 game at Lakeland, FL, not Saint Leo campus - venue unconfirmed.",
+  "veto": true,
+  "veto_reason": "Venue conflict: only source lists Lakeland FL (neutral) vs board home Saint Leo; stale-season page",
+  "picks": [],
+  "avoid": "North Georgia ML 1.26 (p 0.757) would qualify but vetoed",
+  "confidence": 0.1,
+  "sources": [
+   "https://ungathletics.com/sports/mens-basketball/schedule/2025-26"
+  ]
+ },
+ {
+  "eid": "sr:match:76077054",
+  "fx": "Seattle Pacific Falcons v Point Loma Nazarene Sea Lions",
+  "sport": "basketball",
+  "absences": "NCAA D2 - no team news",
+  "context": "Point Loma (#24) v Seattle Pacific",
+  "news": "SPU schedule shows game at Freed Center, Costa Mesa CA (neutral) 2pm Sat; a Yahoo WA schedule lists Point Loma game Nov 27 4pm.",
+  "veto": true,
+  "veto_reason": "Venue (Costa Mesa neutral, board lists SPU home) and date (Nov 27 vs Nov 28) conflict between sources",
+  "picks": [],
+  "avoid": "Point Loma ML 1.26 vetoed",
+  "confidence": 0.1,
+  "sources": [
+   "https://spufalcons.com/sports/mens-basketball/schedule/2026-27",
+   "https://sports.yahoo.com/college-sports/articles/wa-college-sports-schedule-nov-205200559.html",
+   "https://plnusealions.com/sports/mens-basketball/schedule"
+  ]
+ },
+ {
+  "eid": "sr:match:74148282",
+  "fx": "Seattle Redhawks v UC Irvine Anteaters",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Seattle U v UC Irvine, ESPN+ 5pm (ET); home side not stated in ESPN listing",
+  "news": "Only ESPN+ listing found; no previews.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML p 0.691; totals/handicaps below gates",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.espn.com/watch/schedule/_/type/upcoming/channel/ESPN_PLUS/startDate/20261128"
+  ]
+ },
+ {
+  "eid": "sr:match:75917020",
+  "fx": "Spring Hill Badgers v Delta State Statesmen",
+  "sport": "basketball",
+  "absences": "NCAA D2 - no team news",
+  "context": "Delta State 7-3 last 10, won H2H 116-93",
+  "news": "Delta State schedule lists Nov 28 at Spring Hill (Mobile, AL), time TBA.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Delta ML 1.14 below band; only 50/50 total",
+  "confidence": 0.1,
+  "sources": [
+   "https://gostatesmen.com/sports/mens-basketball/schedule"
+  ]
+ },
+ {
+  "eid": "sr:match:75917018",
+  "fx": "Texas Permian Basin Falcons v Metropolitan State Roadrunners",
+  "sport": "basketball",
+  "absences": "NCAA D2 - no team news",
+  "context": "UTPB 4-1 home",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML p 0.633",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:75916936",
+  "fx": "Lincoln PA Lions v Queens College Knights",
+  "sport": "basketball",
+  "absences": "NCAA D2 - no team news",
+  "context": "Lincoln (PA) 6-4, Queens 1-4 away",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML p 0.727",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:76003850",
+  "fx": "Tampa Spartans v Puerto Rico-Bayamon Vaqueros",
+  "sport": "basketball",
+  "absences": "NCAA D2 v non-D1/Puerto Rico side - mismatch",
+  "context": "Tampa ML 1.01; PR-Bayamon 0-10, avg 59 pts",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Only a 50/50 total on board; nothing in band",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:73719770",
+  "fx": "Charlotte Hornets v Brooklyn Nets",
+  "sport": "basketball",
+  "absences": "CHA: Dennis Schroder OUT, Kon Knueppel OUT (hamstrings), Grayson Allen Q, Kalkbrenner probable, Michael Ajayi OUT. BKN: Kevin Porter Jr. OUT per official 12:30 report; Cam Thomas / MPJ status unconfirmed.",
+  "context": "Both teams poor (CHA 1-9, BKN 2-8 last 10). BKN concede 124/g; combined last-10 totals ~216 (CHA) and ~237 (BKN). 6pm ET Spectrum Center.",
+  "news": "Hornets short of two guards/wings; Nets defence worst-tier; official report checked (partial).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "225",
+    "spec": "total=200.5",
+    "desc": "Over 200.5",
+    "odds": 1.29,
+    "p": 0.75524,
+    "why": "Mechanism: Nets allow 124 ppg last 10, line centre ~212; 11.5-pt cushion; Hornets absences lower ceiling but not floor. Est 0.78"
+   }
+  ],
+  "avoid": "Hornets ML (p 0.70, depleted); Nets +13.5 catch (weak side)",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.feedzop.com/en-in/news/sports/hornets-vs-nets-watch-info-injury-report-lineups",
+   "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_12_30PM.pdf"
+  ]
+ },
+ {
+  "eid": "sr:match:75917022",
+  "fx": "Arkansas Fort Smith Lions v Northwest Missouri State Bearcats",
+  "sport": "basketball",
+  "absences": "NCAA D2 - no team news",
+  "context": "UAFS 4-4 home; NW Missouri 3-1 away",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML p 0.62",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:74071610",
+  "fx": "Drake Bulldogs v North Dakota State Bison",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Neutral site (Mountain America Center, Idaho Falls) - board lists Drake as home. Drake -4.5.",
+  "news": "Drake calendar: 3pm CST (=21:00 UTC) in Idaho Falls; ESPN: 6pm ET (=23:00 UTC, matches board).",
+  "veto": true,
+  "veto_reason": "Kick-off conflict (21:00 vs 23:00 UTC) and neutral venue",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.1,
+  "sources": [
+   "https://calendar.drake.edu/department/godrakebulldogs/calendar",
+   "https://www.espn.com/mens-college-basketball/schedule"
+  ]
+ },
+ {
+  "eid": "sr:match:73665124",
+  "fx": "Penn Quakers v Bucknell Bison",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Cathedral Classic at the Palestra (Penn host); both teams also played Nov 27 (back-to-back). Bucknell 1-7, Penn 4-4; Penn -14.5/-15.5, total ~149.",
+  "news": "Penn heavy favourite; Bucknell on 4-game road losing streak.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Half markets on a back-to-back; ML 1.06 below band; handicaps banned (Nov NCAA)",
+  "confidence": 0.2,
+  "sources": [
+   "https://bucknellbison.com/news/2026/11/25/mens-basketball-set-for-two-games-at-cathedral-classic-at-the-palestra",
+   "https://pennathletics.com/news/2026/11/26/mens-basketball-quakers-ready-to-host-cathedral-classic.aspx",
+   "https://sports.betmgm.com/en/blog/ncaab/bucknell-penn-prediction-odds-picks-nov-28-college-basketball-jaa/"
+  ]
+ },
+ {
+  "eid": "sr:match:72714594",
+  "fx": "Richmond Spiders v VMI Keydets",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Robins Center. Both 5-3; VMI 5-0 home but 0-3 away. Richmond shoots 50%/40% vs VMI 42%/33%. Richmond -14.5/-15.5; model 89.8%.",
+  "news": "Richmond big home favourite; VMI winless on the road.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "60",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.19,
+    "p": 0.8033414553,
+    "why": "Mechanism: VMI 0-3 away, shooting gap 8pp FG; Richmond 4-1 home. 1H lead incl. tie risk est 0.80 (= house); fill only"
+   }
+  ],
+  "avoid": "Handicaps (Nov NCAA ban)",
+  "confidence": 0.2,
+  "sources": [
+   "https://sports.betmgm.com/en/blog/ncaab/vmi-vs-richmond-prediction-win-probability-model-nov-28-bm31/",
+   "https://ballexclusives.com/vmi-at-richmond-saturday-preview/"
+  ]
+ },
+ {
+  "eid": "sr:match:73807046",
+  "fx": "South Dakota State Jackrabbits v South Alabama Jaguars",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Neutral site, Convocation Center New Orleans (board lists SDSU home); SDSU -1.5",
+  "news": "ESPN lists neutral New Orleans 6pm.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Coin-flip; neutral site",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.espn.com/mens-college-basketball/schedule",
+   "https://bustingbrackets.com/college-basketball-schedule-for-november-28-louisville-and-creighton-headline-saturday-action-basketball"
+  ]
+ },
+ {
+  "eid": "sr:match:73117328",
+  "fx": "Army Black Knights v Rider Broncs",
+  "sport": "basketball",
+  "absences": "no news found (no injury reports in previews)",
+  "context": "Christl Arena, 7pm ET ESPN+. Army 3-5, Rider 2-6 and on a 5-game road losing streak (0-7 away in SR data), Rider 1-6 ATS. Army -8.5; BetMGM model 75.6%.",
+  "news": "Rider winless on the road, Army clear favourite.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "219",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.25,
+    "p": 0.7607067647,
+    "why": "Mechanism: Rider 0-7 away (avg 57.6 pts scored, -27 margin), 5-game road slide; Army 2-1 home. Est 0.78"
+   }
+  ],
+  "avoid": "Army -8.5 etc. (Nov NCAA handicap ban)",
+  "confidence": 0.3,
+  "sources": [
+   "https://sports.betmgm.com/en/blog/ncaab/rider-army-prediction-odds-picks-nov-28-college-basketball-jaa/",
+   "https://foxphlgambler.iheart.com/content/2026-11-28-rider-vs-army-predictions-nov-28/"
+  ]
+ },
+ {
+  "eid": "sr:match:73400682",
+  "fx": "Charleston Southern Buccaneers v Morehead St Eagles",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "CSU 3-5 v Morehead 3-4 (4 straight road losses). CSU -1.5, total 150.5.",
+  "news": "BetMGM preview names Freedom Hall Civic Center (Johnson City) as venue, other sources CSU home court.",
+  "veto": true,
+  "veto_reason": "Venue conflict between sources",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.1,
+  "sources": [
+   "https://sports.betmgm.com/en/blog/ncaab/morehead-state-charleston-southern-prediction-odds-picks-nov-28-college-basketball-jaa/",
+   "https://1049foxsports.iheart.com/content/2026-11-28-morehead-state-vs-charleston-southern-time-tv-stream-nov-28/"
+  ]
+ },
+ {
+  "eid": "sr:match:74703856",
+  "fx": "Monmouth Hawks v Saint Josephs Hawks",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Monmouth 1-5; St Josephs coming off 104-48 v Penn State Abington. SJU -2.5/-3.5. Tip moved to 7pm ET because Monmouth hosts Harvard in FCS playoffs.",
+  "news": "Time moved to 7pm ET (matches board 00:00 UTC); venue listed as OceanFirst Bank Center (SJU) vs Hackensack Meridian Athletic Center (CBS).",
+  "veto": true,
+  "veto_reason": "Venue conflict / late schedule change",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.1,
+  "sources": [
+   "https://sjuhawks.com/news/2026/11/27/mens-basketball-heads-to-new-jersey-for-post-thanksgiving-matchup.aspx",
+   "https://www.cbssports.com/college-basketball/teams/MNMTH/monmouth-hawks/schedule/"
+  ]
+ },
+ {
+  "eid": "sr:match:74525082",
+  "fx": "San Francisco Dons v Bethune Cookman Wildcats",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Sobrato Center 7pm ET. Bethune-Cookman 0-6 (0-5 road), on a brief West Coast swing after 86-79 loss at Richmond; USF 4-1 home, 5th in WCC scoring defence.",
+  "news": "B-CU winless; USF solid at home.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.22,
+    "p": 0.784194,
+    "why": "Mechanism: B-CU 0-5 on road, cross-country trip; USF 4-1 home, strong defence. Regulation win est 0.80"
+   }
+  ],
+  "avoid": "Handicaps (Nov NCAA ban)",
+  "confidence": 0.25,
+  "sources": [
+   "https://sports.yahoo.com/mens-college-basketball/articles/bethune-cookman-visits-san-francisco-092500222.html",
+   "https://bcuathletics.com/news/2026/11/28/mens-basketball-wildcats-make-brief-west-coast-swing.aspx"
+  ]
+ },
+ {
+  "eid": "sr:match:73936274",
+  "fx": "Santa Clara Broncos v Utah Tech Trailblazers",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Santa Clara 6-2 (4-1 home) v Utah Tech 2-5 (0-4 road). 7pm ET (SCU 4pm PT, UT 5pm MT - consistent).",
+  "news": "Owen Mackay 27 pts in UT win over NAIA Bethesda.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.03; 2H market fill not needed",
+  "confidence": 0.2,
+  "sources": [
+   "https://sports.yahoo.com/mens-college-basketball/articles/utah-tech-visits-santa-clara-092504165.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73210174",
+  "fx": "Southern Illinois Salukis v Portland State Vikings",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Banterra Center 7pm ET ESPN+; SIU -6.5",
+  "news": "no news found beyond line",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML p 0.719",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.espn.com/mens-college-basketball/schedule"
+  ]
+ },
+ {
+  "eid": "sr:match:74939698",
+  "fx": "Duquesne Dukes v South Carolina State Bulldogs",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "UPMC Cooper Fieldhouse 7:30pm ET (board 00:30 UTC matches). Duquesne 5-2 (5-0 home) v SC State 3-4 on 3-game road slide; Duquesne -20.5, total 142.5.",
+  "news": "Duquesne heavy favourite.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.03; 2H 1X2 unnecessary; handicaps banned",
+  "confidence": 0.2,
+  "sources": [
+   "https://sports.yahoo.com/mens-college-basketball/articles/south-carolina-state-plays-duquesne-092453588.html",
+   "https://goduquesne.com/"
+  ]
+ },
+ {
+  "eid": "sr:match:73719772",
+  "fx": "Chicago Bulls v Indiana Pacers",
+  "sport": "basketball",
+  "absences": "CHI: Norman Powell OUT (hamstring), Caleb Wilson OUT (hand), Josh Giddey Q (ankle), Jalen Smith & Noa Essengue probable. IND: Tyrese Haliburton OUT, Johnny Furphy OUT, Ben Sheppard OUT, McConnell Q, Oubre Jr Q, Nance probable.",
+  "context": "United Center 8pm ET; CHI 6-12, IND 6-13. CHI last-10 totals avg 237, IND 228. Near pick-em.",
+  "news": "Both sides depleted; Giddey questionable.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "225",
+    "spec": "total=219.5",
+    "desc": "Over 219.5",
+    "odds": 1.27,
+    "p": 0.763926,
+    "why": "Mechanism: Bulls games avg 237 combined last 10, Pacers 228; two weak defences; 6+ pt cushion under line centre ~231. Est 0.78"
+   },
+   {
+    "mid": "223",
+    "spec": "hcp=-8.5",
+    "desc": "Away (+8.5)",
+    "odds": 1.32,
+    "p": 0.74024,
+    "why": "Mechanism: credible receiver in a pick-em (house ML 0.52 IND); Bulls missing Powell and maybe Giddey. Est 0.76"
+   }
+  ],
+  "avoid": "Either ML (coin flip)",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.nba.com/pacers/news/preview-pacers-bulls-261128",
+   "https://clutchpoints.com/nba/chicago-bulls/are-jalen-smith-noa-essengue-playing-tonight-bulls-vs-pacers-injury-report",
+   "https://sports.yahoo.com/nba/articles/josh-giddey-added-bulls-injury-193411890.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73719774",
+  "fx": "Milwaukee Bucks v Oklahoma City Thunder",
+  "sport": "basketball",
+  "absences": "OKC: Jalen Williams, Cason Wallace, Chet Holmgren, Jaylin Williams, Aday Mara, Nikola Topic, Thomas Sorber OUT (7). SGA not listed. MIL: report unclear (one name; Jakucionis watch); Giannis status unconfirmed; MIL possibly on 2nd night of back-to-back.",
+  "context": "Fiserv Forum 8pm ET; OKC -11.5; \"tumbling Thunder\" (3-7 SR last 10); Bucks 1-9 last 10, 0-4 home.",
+  "news": "Shorthanded OKC v struggling Bucks; Bucks report not posted at time of previews.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "225",
+    "spec": "total=211.5",
+    "desc": "Over 211.5",
+    "odds": 1.28,
+    "p": 0.75579,
+    "why": "Mechanism: Bucks last-10 combined avg 227, OKC 227; OKC missing 3 rotation defenders (Holmgren, Wallace, J.Williams) lowers defence; 11+ pt cushion. Est 0.77"
+   }
+  ],
+  "avoid": "OKC 1X2/-handicaps: 7 out, Bucks rest status unknown, house 0.82 vs OKC 3-7 form = data conflict",
+  "confidence": 0.2,
+  "sources": [
+   "https://particle.news/story/thunder-visit-bucks-with-shorthanded-roster",
+   "https://heavy.com/sports/nba/oklahoma-city-thunder/injury-report-vs-bucks-november-28/",
+   "https://www.yardbarker.com/nba/articles/tumbling_thunder_strive_to_get_back_on_track_vs_bucks/s1_17045_44631469"
+  ]
+ },
+ {
+  "eid": "sr:match:74149108",
+  "fx": "Minnesota Golden Gophers v California Golden Bears",
+  "sport": "basketball",
+  "absences": "no news found (no injuries reported)",
+  "context": "Neutral site: Sanford Pentagon, Sioux Falls SD (board lists Minnesota home). Minnesota 7-0, last non-conf game before Big Ten opener at Michigan State; Cal 5-2, 3 straight wins. 8pm ET (=01:00 UTC).",
+  "news": "Minnesota unbeaten; neutral-site.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Minnesota ML p 0.717 < 0.75; neutral site",
+  "confidence": 0.15,
+  "sources": [
+   "https://gophersports.com/news/2026/11/25/mens-basketball-gophers-set-to-play-cal-saturday-in-pentagon-match-up",
+   "https://www.foxsports.com/stories/mens-college-basketball/how-watch-california-vs-minnesota-tv-channel-live-stream-time-nov-28-2026"
+  ]
+ },
+ {
+  "eid": "sr:match:73719776",
+  "fx": "Houston Rockets v Philadelphia 76ers",
+  "sport": "basketball",
+  "absences": "PHI: LeBron James OUT, Joel Embiid OUT (foot mgmt / illness - sources differ on reason), Jaylen Brown OUT; 2nd night of back-to-back. HOU: Durant no injury news.",
+  "context": "Toyota Center; Rockets 5-0 home in SR data; PHI 8-2 last 10 but three stars out on a B2B.",
+  "news": "Three 76ers stars out; schedule edge Houston.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "219",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.18,
+    "p": 0.8309260225,
+    "why": "Mechanism: PHI without LeBron, Embiid, Brown on 2nd of B2B; HOU 5-0 home. Est 0.87"
+   },
+   {
+    "mid": "223",
+    "spec": "hcp=-4.5",
+    "desc": "Home (-4.5)",
+    "odds": 1.29,
+    "p": 0.7566620874,
+    "why": "Mechanism: same absences; line may not fully price three stars out. Est 0.79"
+   }
+  ],
+  "avoid": "PHI catches (+21.5 etc.)",
+  "confidence": 0.3,
+  "sources": [
+   "https://basketnews.com/news-260369-massive-76ers-injury-update-lebron-james-two-more-stars-out-vs-rockets.html",
+   "https://basketnews.com/news-260393-76ers-injury-update-three-stars-out-for-rockets-game-on-saturday.html",
+   "https://sports.yahoo.com/nba/articles/november-28th-injury-report-houston-030534500.html"
+  ]
+ }
+]
