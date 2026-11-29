@@ -1,0 +1,523 @@
+[
+ {
+  "eid": "sr:match:73525698",
+  "fx": "Cb Toledo v Cb Ciudad de Ponferrada",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Segunda FEB regular season. Toledo 3-5 (9th) after 65-88 loss at Melilla Nov 22; Ponferrada 4-4 (6th) after 78-98 loss at UEMC Valladolid Nov 21. Mid-table, no knockout.",
+  "news": "Toledo lost 88-65 at Melilla, Ponferrada lost 98-78 at Valladolid; Eurobasket standings disagree with FEB on Toledo record (data quality, not a date conflict).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No SportyBet markets on the board file (0 markets) - nothing to pick.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.feb.es/competiciones/resultados/segundafeb/2/2026",
+   "https://www.eurobasket.com/Spain/basketball-Liga-Segunda-FEB-Standings.aspx"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114435003",
+  "fx": "Club Melilla Baloncesto v Cb Getafe",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Segunda FEB matchday 9, Sun 29 Nov 12:00 local (11:00 UTC) at Pabellon Javier Imbroda - matches board. Melilla 8-0 unbeaten leader of Group A; Getafe 2-5, 12th, 524 scored/548 conceded.",
+  "news": "Unbeaten leader Melilla hosts struggling Getafe; kick-off and venue confirmed by MelillaHoy/El Faro.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No SportyBet markets on the board file (0 markets) - nothing to pick. Mismatch would favour Melilla but no price exists.",
+  "confidence": 0.2,
+  "sources": [
+   "https://melillahoy.es/los-azulones-quieren-prolongar-su-condicion-de-invictos-ante-el-getafe/",
+   "https://elfarodemelilla.es/el-melilla-bc-quiere-seguir-como-invicto-dentro-de-la-segunda-feb/",
+   "https://baloncestoenvivo.feb.es/resultados/segundafeb/2/2026"
+  ]
+ },
+ {
+  "eid": "sr:match:72966696",
+  "fx": "Cde Francisco Franco v Sporting Cp",
+  "sport": "basketball",
+  "absences": "none found (women's league - not researched in depth)",
+  "context": "WOMEN'S fixture (Liga Betclic Feminina). Francisco Franco (Madeira) weak start (zerozero shows poor record); Sporting lost opening derby 63-75 to Benfica.",
+  "news": "Women's league; no date/venue conflict found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's fixture: no result-side or handicap picks by rule. Only Away ML p 0.647 / handicaps ~0.62 on the board - none qualify.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.zerozero.pt/jogo/2026-11-21-francisco-franco-ad-sanjoanense/12313040",
+   "https://www.noticiasaominuto.com/desporto/3061478/benfica-amplia-dominio-sobre-o-sporting-com-vitoria-a-abrir-a-epoca"
+  ]
+ },
+ {
+  "eid": "sr:match:73525700",
+  "fx": "Cb Estudiantes II v CB Algeciras",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "RESERVE side: Estudiantes II (Movistar Estudiantes filial) v Algeciras. Algeciras 0-5 away, conceding 97.4 away; Estudiantes II 2-6.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Reserve side: no picks except goals in clear mismatch; not a mismatch. Totals top p 0.666 < 0.74.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.flashscore.com.mx/basquetbol/espana/segunda-feb/partidos/"
+  ]
+ },
+ {
+  "eid": "sr:match:75287400",
+  "fx": "Ilker Sehri Usak v Manisa Bbsk",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "TB2L week 8. Usak 2-5; Manisa BBSK 1st (11 pts), won 87-78 v Karatay last time. Manisa 3-0 away.",
+  "news": "Kick-off conflict: Usak press says 15:00 local (12:00 UTC, matches board) at Usak Merkez Spor Salonu, TBF site lists 15:30.",
+  "veto": true,
+  "veto_reason": "Kick-off time conflict between sources (15:00 vs 15:30 local per TBF).",
+  "picks": [],
+  "avoid": "Vetoed. Away -10.5 (p 0.607) would be a thin catch in any case.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.usakhabergazetesi.com.tr/ilkler-sehri-usak-basketbol-manisa-bbskyi-agirlayacak",
+   "https://www.usakolay.com/spor/ilkler-sehri-usak-galibiyeti-evinde-arayacak-73835h",
+   "https://www.tbf.org.tr/"
+  ]
+ },
+ {
+  "eid": "sr:match:73841468",
+  "fx": "BC Baren Kleinbasel v Vrb/Ulrb Riviera 1952",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Swiss NLB. Union Lavaux Riviera 0-10 (lost by 23, 36, 60, 53, 38, 13); Baren won 73-72 at Meyrin Nov 22 (Sofascore and Eurobasket disagree on score order). Sofascore confirms 29 Nov 15:00 UTC.",
+  "news": "Fixture/date confirmed (Sofascore); Riviera winless; previous Baren score reported inconsistently.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Line Home -26.5 is a coin flip given Riviera's 13-60 loss range; totals top p 0.68 < 0.74. No pick.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.sofascore.com/basketball/team/bc-baren-kleibasel/493046",
+   "https://www.sofascore.com/basketball/match/meyrin-basket-bc-baren-kleinbasel/WkXdsRPQg",
+   "https://basketball.eurobasket.com/team/BC-Baeren-Kleinbasel/20513"
+  ]
+ },
+ {
+  "eid": "sr:match:74496944",
+  "fx": "Rusichi Kursk v Kupol-Rodniki Izhevsk",
+  "sport": "basketball",
+  "absences": "none reported; Rusichi signed guard Egor Sytnikov (Nov 21)",
+  "context": "Russian Super League (2nd tier), bottom-table clash: Rusichi 2-8, Kupol-Rodniki 3-7. Kupol-Rodniki appointed coach Nikolai Shmanov on Nov 24 (new-coach bounce/uncertainty).",
+  "news": "New coach Shmanov at Kupol-Rodniki 5 days ago; Rusichi add Sytnikov. Kick-off 16:30 confirmed.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Coach change adds variance; ML 0.56/0.44 and team totals 0.61 don't qualify.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.eurobasket.com/Russia/news/1043508/Kupol-Rodniki-inks-coach-Nikolai-Shmanov",
+   "https://www.eurobasket.com/Russia/news/1042862/Rusichi-Kursk-inks-Egor-Sytnikov",
+   "https://scores24.live/en/basketball/m-29-11-2026-rusichi-kursk-kupol-rodniki-izhevsk-prediction"
+  ]
+ },
+ {
+  "eid": "sr:match:73525340",
+  "fx": "Lbc Cocinas v Cb Prat",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Segunda FEB. Logrono (Lbc Cocinas) 3-7 last 10, 1-4 at home; Prat 5-5. Flashscore lists Logrono v Prat on 29/11.",
+  "news": "no news found (fixture listed on Flashscore 29/11)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Coin-flip ML; totals top p 0.67 < 0.74.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.flashscore.com.mx/basquetbol/espana/segunda-feb/partidos/"
+  ]
+ },
+ {
+  "eid": "sr:match:73440426",
+  "fx": "Mens Sana 1871 v Herons Basket Montecatini",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Serie B Nazionale round 11 (Sun 18:00 local = 17:00 UTC). Mens Sana Siena v Montecatini Herons - Tuscan derby.",
+  "news": "Mens Sana Siena v Montecatini Herons - Tuscan derby.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No SportyBet markets on the board file (0 markets) - nothing to pick.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.legapallacanestro.com/"
+  ]
+ },
+ {
+  "eid": "sr:match:73439782",
+  "fx": "Orzibasket v Virtus Lumezzane",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Serie B Nazionale round 11. Orzinuovi beat Desio 79-54 in round 10; Lumezzane beat Piacenza 68-57 in round 10 (both in form).",
+  "news": "Orzinuovi beat Desio 79-54 in round 10; Lumezzane beat Piacenza 68-57 in round 10 (both in form).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No SportyBet markets on the board file (0 markets) - nothing to pick.",
+  "confidence": 0.15,
+  "sources": [
+   "https://sportando.basketball/serie-b-i-risultati-degli-anticipi-della-10-giornata/",
+   "https://www.citynow.it/basket-serie-b-nazionale-classifica-risultati-10a-giornata-girone-a/"
+  ]
+ },
+ {
+  "eid": "sr:match:73439774",
+  "fx": "Pallacanestro Fiorenzuola v Rucker Sanve San Vendemiano",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Serie B Nazionale round 11. Fiorenzuola lost 91-80 at Treviglio in round 10 (3-7, 1-4 home); San Vendemiano lost 80-79 to Agrigento (3-7).",
+  "news": "Both teams lost in round 10; no injury news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Away ML 0.66 < 0.75 for away result-side; totals 0.67 < 0.74.",
+  "confidence": 0.15,
+  "sources": [
+   "https://sportando.basketball/serie-b-i-risultati-degli-anticipi-della-10-giornata/",
+   "https://www.citynow.it/basket-serie-b-nazionale-classifica-risultati-10a-giornata-girone-a/"
+  ]
+ },
+ {
+  "eid": "sr:match:73440416",
+  "fx": "Pelle Livorno v Virtus Gvm Roma 1960",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Serie B Nazionale round 11. Pielle Livorno lost to Latina last round; Virtus Roma 1960.",
+  "news": "Pielle Livorno lost to Latina last round; Virtus Roma 1960.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No SportyBet markets on the board file (0 markets) - nothing to pick.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.pianetabasket.com/serie-b/serie-b-la-tema-sinergie-faenza-ospita-il-bc-lucca",
+   "https://www.legapallacanestro.com/"
+  ]
+ },
+ {
+  "eid": "sr:match:73440418",
+  "fx": "Psa Napoli Est v Pallacanestro Roseto",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Serie B Nazionale round 11. Napoli Est beat Ravenna 93-85 earlier in November; Roseto no news.",
+  "news": "Napoli Est beat Ravenna 93-85 earlier in November; Roseto no news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No SportyBet markets on the board file (0 markets) - nothing to pick.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.romagnasport.com/tuttobasket/classifica.php?gir=558&anno=2025",
+   "https://www.legapallacanestro.com/"
+  ]
+ },
+ {
+  "eid": "sr:match:73440414",
+  "fx": "Raggisolaris Faenza v Basketball Club Lucca",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Serie B Nazionale round 11, Sun 18:00 at PalaCattani. BC Lucca newly promoted with a high-quality roster.",
+  "news": "BC Lucca newly promoted with a high-quality roster.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No SportyBet markets on the board file (0 markets) - nothing to pick.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.pianetabasket.com/serie-b/serie-b-la-tema-sinergie-faenza-ospita-il-bc-lucca",
+   "https://www.legapallacanestro.com/"
+  ]
+ },
+ {
+  "eid": "sr:match:73440412",
+  "fx": "San Giobbe Chiusi v ASD Latina Basket",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Serie B Nazionale round 11, Sun 18:00 at PalaPania Chiusi (matches board 17:00 UTC). Latina comes off a win over Pielle Livorno. Chiusi 4-1 home.",
+  "news": "Kick-off/venue confirmed; Latina in form after beating Livorno.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home ML 0.687 < 0.75; totals 0.68 < 0.74.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.pianetabasket.com/serie-b/serie-b-la-tema-sinergie-faenza-ospita-il-bc-lucca",
+   "https://www.legapallacanestro.com/"
+  ]
+ },
+ {
+  "eid": "sr:match:73440410",
+  "fx": "SS Felice Scandone v Cestistica Citta Di San Severo",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Serie B Nazionale round 11. Scandone Avellino lost a close game to BCL recently; Avellino 4-1 home; San Severo 1-4 away.",
+  "news": "Avellino lost narrowly last time; no injury news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Coin-flip; no qualifying line.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.playbasket.it/serie-b",
+   "https://www.legapallacanestro.com/"
+  ]
+ },
+ {
+  "eid": "sr:match:73439784",
+  "fx": "UCC Piacenza v Reggio Calabria",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Serie B Nazionale round 11. Piacenza lost 57-68 at Lumezzane in round 10; Reggio Calabria (Viola) lost 65-68 to Brescia. Reggio 4-1 away, low-scoring (69 pts avg).",
+  "news": "Both lost in round 10; no injury news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home ML 0.60; totals 0.67 - nothing qualifies.",
+  "confidence": 0.15,
+  "sources": [
+   "https://sportando.basketball/serie-b-i-risultati-degli-anticipi-della-10-giornata/",
+   "https://www.citynow.it/basket-serie-b-nazionale-classifica-risultati-10a-giornata-girone-a/"
+  ]
+ },
+ {
+  "eid": "sr:match:73525342",
+  "fx": "Iraurgi Saski Baloia v Cb Penas Huesca",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Segunda FEB. Penas Huesca survived a summer financial crisis (SD Huesca injected 100k EUR) with a heavily rebuilt roster; Iraurgi 3-2 home. H2H 83-80. Flashscore lists 29/11.",
+  "news": "Huesca rebuilt squad after financial rescue; no injury news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Coin-flip ML; totals top 0.67.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.aragondigital.es/articulo/deportes/penas-huesca-logra-inscribirse-segunda-feb-ayuda-economica-s-d-huesca/20260718181750996491.html",
+   "https://www.flashscore.com.mx/basquetbol/espana/segunda-feb/partidos/"
+  ]
+ },
+ {
+  "eid": "sr:match:73525704",
+  "fx": "Spanish Basketball Academy v Baloncesto Ciudad de Badajoz",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Segunda FEB. Spanish Basketball Academy (young development side) v Badajoz (1-9 last 10, 0-4 away). Flashscore lists 29/11; SBA plays Getafe 09/12.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "SBA is a youth academy team - no result-side picks by rule; Home ML 0.684 below 0.75 anyway.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.flashscore.com.mx/basquetbol/espana/segunda-feb/partidos/",
+   "https://www.feb.es/competiciones/resultados/segundafeb/2/2026"
+  ]
+ },
+ {
+  "eid": "sr:match:75192300",
+  "fx": "Etoile Sportive Rades v JS Menazah",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Tunisian Pro A. ES Rades record 13-time champions and 2026 Cup holders; JS Menazah. Fixture not confirmed in search results.",
+  "news": "no news found (fixture not confirmed online)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No SportyBet markets on the board file (0 markets) - nothing to pick.",
+  "confidence": 0.1,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Championnat_Pro_A",
+   "https://en.wikipedia.org/wiki/JS_Menazah"
+  ]
+ },
+ {
+  "eid": "sr:match:74299370",
+  "fx": "Colgate Raiders v Merrimack Warriors",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "NCAA non-conference, Sun 29 Nov 12:00 ET (17:00 UTC). NOTE: Colgate calendar and Merrimack schedule list the game as \"Merrimack at Colgate\" but located in Hempstead NY (Mack Sports Complex = Hofstra) - likely a neutral-site event; board lists Colgate as home.",
+  "news": "Neutral-site venue (Hempstead NY) vs board home designation; no injury news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No SportyBet markets on the board file (0 markets) - nothing to pick. Neutral venue would matter for any home-side price.",
+  "confidence": 0.1,
+  "sources": [
+   "https://calendar.colgate.edu/group/basketball_-_men/calendar",
+   "https://merrimackathletics.com/sports/mens-basketball/schedule"
+  ]
+ },
+ {
+  "eid": "sr:match:73270918",
+  "fx": "Niagara Purple Eagles v Maine Black Bears",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "NCAA non-conference, Sun 12:00 ET (17:00 UTC) per ESPN; CBS lists Kirby Sports Center (Lafayette) as venue - unconfirmed, possibly neutral. Niagara 2-8 last 10; Maine 4-6 and lost 44-76 at UMass on Nov 27/28.",
+  "news": "Maine lost by 32 at UMass days ago; venue unclear (Kirby Sports Center per CBS).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "NCAA November: no catches (Home +5.5); away ML 0.56 < 0.75; totals 0.68.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.espn.com/watch/player/_/id/83eaa2a2-8047-4cb6-801d-77049a40b7d1",
+   "https://www.cbssports.com/college-basketball/teams/NIAGARA/niagara-purple-eagles/schedule/"
+  ]
+ },
+ {
+  "eid": "sr:match:74126772",
+  "fx": "Appalachian State Mountaineers v Dartmouth Big Green",
+  "sport": "basketball",
+  "absences": "App State managing the availability of Banks (named in BVM preview); Dartmouth no injuries reported",
+  "context": "NCAA non-conference, Sun 1pm ET in Boone (return leg of home-and-home; App State won 85-77 at Dartmouth Nov 16 2025). App State 5-3, 2-0 in Boone; Dartmouth 4-3, lost 65-67 to Holy Cross Wednesday, on a two-game North Carolina road trip (App State then Davidson). Dimers: App State 83.5%, projected 75-65.",
+  "news": "App State home favourite; Banks questionable; Dartmouth on road trip after narrow loss.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.22,
+    "p": 0.781727,
+    "why": "Regulation 1X2 (draw = loss, ~5.8%). Mechanism: home-and-home return in Boone, App State 2-0 at home, Dartmouth on a road swing after a close loss; Dimers 83.5% incl. OT implies ~0.79 in regulation. Banks availability is the risk. My p 0.78 = house; fill-grade, no edge."
+   }
+  ],
+  "avoid": "Away +11.5 catch banned (NCAA November); ML 219 at 1.17 below price floor.",
+  "confidence": 0.25,
+  "sources": [
+   "https://bvmsports.com/2026/11/27/app-state-basketball-hosts-dartmouth-sunday-in-boone-at-1-p-m/",
+   "https://dartmouthsports.com/news/2026/11/27/mens-basketball-mens-basketball-heads-to-north-carolina-for-games-at-app-state-davidson",
+   "https://www.dimers.com/cbb/news/dartmouth-vs-appalachian-state-prediction-11-29-2026-ac"
+  ]
+ },
+ {
+  "eid": "sr:match:73611826",
+  "fx": "Dayton Flyers v Memphis Tigers",
+  "sport": "basketball",
+  "absences": "Dayton G Landen Joseph (ankle, hurt v Utah Nov 20) status unknown - sources conflict; Zaide Lowery back in Dayton starting lineup; Memphis Nemanja Popovic available after suspension",
+  "context": "NEUTRAL SITE: Nationwide Arena, Columbus OH (board lists Dayton as home). No. 24 Memphis (6-1, Jayden Reid 23.1 ppg) v Dayton (3-4, Aiden Derkack 15.6 ppg), Dayton well rested. Memphis -6.5.",
+  "news": "Neutral-site game in Columbus; Joseph doubtful for Dayton; Popovic back for Memphis.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Memphis ML p 0.727 / DNB 0.735 below the 0.75 away threshold; injury reports conflict. Totals 0.67.",
+  "confidence": 0.2,
+  "sources": [
+   "https://fieldlevelmedia.com/preview/no-24-memphis-set-to-tangle-with-well-rested-dayton/",
+   "https://bvmsports.com/2026/11/28/dayton-vs-no-24-memphis-game-time-tv-and-preview/",
+   "https://www.beatlinesports.com/2026/11/29/beatline-cbb-mem-game-2026-11-29/"
+  ]
+ },
+ {
+  "eid": "sr:match:74241564",
+  "fx": "Massachusetts Minutemen v Loyola Chicago Ramblers",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "NCAA non-conference, Sun 1pm ET at Mullins Center. UMass 3-2, beat Maine 76-44; Loyola 4-3, lost 63-76 to Seattle U. Loyola leads series 3-0. UMass 48 rpg v Loyola 34; Loyola 8.4 spg. Models split (Dimers Loyola 74-72).",
+  "news": "UMass off a 32-point win; models split.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Coin-flip; Home +4.5 is a catch (NCAA November ban).",
+  "confidence": 0.15,
+  "sources": [
+   "https://umassathletics.com/news/2026/11/27/mens-basketball-umass-hosts-loyola-chicago-in-mullins-center-sunday",
+   "https://bvmsports.com/2026/11/27/umass-hosts-loyola-chicago-sunday-after-32-point-maine-win/",
+   "https://www.dimers.com/cbb/news/loyola-chicago-vs-massachusetts-prediction-11-29-2026-ac"
+  ]
+ },
+ {
+  "eid": "sr:match:73835578",
+  "fx": "Radford Highlanders v UMass Lowell River Hawks",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "NCAA - Capital Thanksgiving Classic in Washington DC (American University host) - neutral site; Radford listed as home on board. Listed 1:00pm ET (18:00 UTC) matches board.",
+  "news": "Neutral-site tournament game in DC.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No SportyBet markets on the board file (0 markets) - nothing to pick.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.sportsmediawatch.com/tv-schedules/college-sports/college-basketball-tv-schedule-men/"
+  ]
+ },
+ {
+  "eid": "sr:match:74803110",
+  "fx": "Illinois Chicago Flames v Canisius Golden Griffins",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "NCAA non-conference. ESPN+ lists Canisius vs UIC tip 1:30 PM ET (18:30 UTC, matches board); one TV listing shows a second 3:00pm slot, apparently an error. UIC 5-2 at home; Canisius 1-2 away.",
+  "news": "Minor TV-listing time discrepancy (1:30 ESPN vs 3:00 one listing, likely error); ESPN matches board.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Totals top 0.68 < 0.74; no ML market in range.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.espn.com/watch/player/_/id/97637170-879f-4c6d-8757-cb565c790ded",
+   "https://www.sportsmediawatch.com/tv-schedules/college-sports/college-basketball-tv-schedule-men/"
+  ]
+ },
+ {
+  "eid": "sr:match:73935802",
+  "fx": "Arkansas State Red Wolves v Rice Owls",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "NCAA non-conference, 1pm CT (19:00 UTC, matches board) in Jonesboro. Both 6-2; Rice concludes a road trip here; third straight year of the series.",
+  "news": "Rice ends road trip at 6-2 v 6-2 Arkansas State.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No SportyBet markets on the board file (0 markets) - nothing to pick.",
+  "confidence": 0.1,
+  "sources": [
+   "https://riceowls.com/news/2026/11/28/mens-basketball-mens-basketball-concludes-road-trip-at-arkansas-state"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114444922",
+  "fx": "Sl Benfica B v SC Lusitania",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "RESERVE side: Benfica B in Proliga (Portuguese 2nd tier). No Sportradar data.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Reserve side; no markets on board.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.fpb.pt/calendario/10907/"
+  ]
+ },
+ {
+  "eid": "sr:match:72703318",
+  "fx": "Tryhoop Okayama v Fighting Eagles Nagoya",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "B.League One (2nd division from 2026-27 per Wikipedia; Sportytrader/Scores24 still label it B2 - naming only). Listings give tip 16:35 local (UTC+8 per aiscore) on Nov 29 = 08:35 UTC Nov 29, Kalshi 3:35 AM EST Nov 29 (also 08:35 UTC); board says 11-30 03:35 UTC. Okayama 14-5, 10-0 last 10, beat Ehime 84-71 Nov 20; Nagoya 10-8.",
+  "news": "Okayama on a 10-game win run; possible kick-off ambiguity (Kalshi lists 3:35 AM EST, aiscore 16:35 UTC+8 = 08:35 UTC) vs board 03:35 UTC.",
+  "veto": true,
+  "veto_reason": "Date/kick-off conflict: aiscore and Kalshi both put tip at 08:35 UTC on Nov 29, board says 03:35 UTC on Nov 30; Kalshi also lists Fighting Eagles Nagoya as home.",
+  "picks": [],
+  "avoid": "Vetoed; no markets on board anyway.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.aiscore.com/basketball/team-tryhoop-okayama/oj7x6swy64ir7g3",
+   "https://probsee.com/predictions/event/kalshi/kxbleagueonegame-26nov290335fenoka",
+   "https://en.wikipedia.org/wiki/Tryhoop_Okayama"
+  ]
+ }
+]
