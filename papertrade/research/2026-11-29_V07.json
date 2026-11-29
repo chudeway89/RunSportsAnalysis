@@ -1,0 +1,579 @@
+[
+ {
+  "eid": "sr:match:72304372",
+  "fx": "FK Arsenal Tivat v OFK Petrovac",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Montenegro 1. CFL; Arsenal Tivat 10th (9 pts, 1W 6D 9L in 16), last game 0-6 at Mladost DG; Petrovac 7th ~20 pts.",
+  "news": "Arsenal in freefall (0-6 twice in last 6); kick-off 12:00 UTC per FotMob (telefootball regional pages show other local times only).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Petrovac 1X2 at p 0.66 (away needs >=0.75); Home +1.5 banned (fav p>=0.55); Unders below 0.82.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.fotmob.com/teams/324771/overview/fk-arsenal-tivat",
+   "https://www.telefootball.net/US/Arsenal-Tivat-Petrovac-2026-11-29-684462.html"
+  ]
+ },
+ {
+  "eid": "sr:match:72304590",
+  "fx": "FK Jedinstvo Bijelo Polje v FK Berane",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Montenegro 2. CFL; Berane lost all 4 away (ga 4.5).",
+  "news": "No fixture-specific news; FSCG 2. CFL page puts the round in a 27.11 block for other ties, round date uncertain.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Round date uncertain (FSCG 27.11 block vs board 29.11); thin second tier, no picks.",
+  "confidence": 0.15,
+  "sources": [
+   "https://fscg.me/takmicenja/druga-liga/",
+   "https://rtnk.me/sport/druga-liga-lider-u-pljevljima-zeta-docekuje-berane-jedinstvo-gostuje-grblju/"
+  ]
+ },
+ {
+  "eid": "sr:match:72304594",
+  "fx": "FK Kom Podgorica v FK Budva",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Montenegro 2. CFL.",
+  "news": "FSCG fixture page lists Kom-Budva in a 27.11.2026 block; board says 29.11 12:00.",
+  "veto": true,
+  "veto_reason": "Date conflict: FSCG lists the tie on 27.11.2026 vs board 29.11.2026. No markets on the board for this event.",
+  "picks": [],
+  "avoid": "All markets.",
+  "confidence": 0.1,
+  "sources": [
+   "https://fscg.me/takmicenja/druga-liga/"
+  ]
+ },
+ {
+  "eid": "sr:match:72304598",
+  "fx": "FK Rudar Pljevlja v FK Iskra Danilovgrad",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Montenegro 2. CFL.",
+  "news": "FSCG fixture page lists Rudar-Iskra in a 27.11.2026 block; board says 29.11 12:00.",
+  "veto": true,
+  "veto_reason": "Date conflict: FSCG lists the tie on 27.11.2026 vs board 29.11.2026. No markets on the board for this event.",
+  "picks": [],
+  "avoid": "All markets.",
+  "confidence": 0.1,
+  "sources": [
+   "https://fscg.me/takmicenja/druga-liga/"
+  ]
+ },
+ {
+  "eid": "sr:match:72304596",
+  "fx": "OFK Grbalj v FK Zeta Golubovci",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Montenegro 2. CFL.",
+  "news": "FSCG fixture page lists Grbalj-Zeta in a 27.11.2026 block; board says 29.11 12:00.",
+  "veto": true,
+  "veto_reason": "Date conflict: FSCG lists the tie on 27.11.2026 vs board 29.11.2026. No markets on the board for this event.",
+  "picks": [],
+  "avoid": "All markets.",
+  "confidence": 0.1,
+  "sources": [
+   "https://fscg.me/takmicenja/druga-liga/"
+  ]
+ },
+ {
+  "eid": "sr:match:70381764",
+  "fx": "Kamuzu Barracks FC v Dedza Dynamos FC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Malawi top flight (now FDH Bank Premiership per 2026 sponsorship change); both sides very low scoring (0.8/0.7 gf).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Low-scoring league; no anchor.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.flashscore.com/team/big-bullets/dIWyw0ik/fixtures/",
+   "https://en.wikipedia.org/wiki/2026_in_Malawi"
+  ]
+ },
+ {
+  "eid": "sr:match:70381760",
+  "fx": "Moyale Barracks v Big Bullets",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Big Bullets 8W 1D 1L last 10, ga 0.3.",
+  "news": "Flashscore snapshots conflict: one lists Big Bullets v Mighty Wanderers on 29.11, another Moyale Barracks v Big Bullets on 29.11 (no year shown).",
+  "veto": true,
+  "veto_reason": "Fixture/date conflict between Flashscore snapshots for Big Bullets on 29.11.",
+  "picks": [],
+  "avoid": "All markets.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.flashscore.com/team/big-bullets/dIWyw0ik/fixtures/",
+   "https://en.wikipedia.org/wiki/2026_in_Malawi"
+  ]
+ },
+ {
+  "eid": "sr:match:76640400",
+  "fx": "Samail SC v Al Nahda",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Sultan Qaboos Cup Round of 16, single-leg knockout (90-min settlement); Al Nahda are holders (2025-26).",
+  "news": "Kick-off 12:40 UTC per 365Scores; Soccerway 18:10 is the same time in IST (+5:30), so no conflict.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Knockout: no result-sides; Gulf thin-scoring, no O1.5. Al Nahda DNB 1.22 only stats-based.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.365scores.com/en-uk/football/league/sultan-cup-5836",
+   "https://www.soccerway.com/oman/sultan-cup/#/v5J1WIc5/draw/",
+   "https://en.wikipedia.org/wiki/Sultan_Qaboos_Cup"
+  ]
+ },
+ {
+  "eid": "sr:match:70381754",
+  "fx": "Malawi Armed Forces College FC v Silver Strikers",
+  "sport": "football",
+  "absences": "none found",
+  "context": "MAFCO 2W 1D 7L, gf 0.5; Silver Strikers 5W 3D 2L.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Silver Strikers 1X2 p 0.56 (<0.75 away); DNB 1.21 is stats-only.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.flashscore.com/team/big-bullets/dIWyw0ik/fixtures/",
+   "https://en.wikipedia.org/wiki/2026_in_Malawi"
+  ]
+ },
+ {
+  "eid": "sr:match:70381750",
+  "fx": "Masters FC v Ekhaya FC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Ekhaya 0W in 5 away.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Coin-flip low-scoring match.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.flashscore.com/team/big-bullets/dIWyw0ik/fixtures/",
+   "https://en.wikipedia.org/wiki/2026_in_Malawi"
+  ]
+ },
+ {
+  "eid": "sr:match:70381762",
+  "fx": "Mighty Wanderers FC v Chitipa United",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Malawi top flight.",
+  "news": "no news found; Flashscore snapshot even lists Big Bullets v Mighty Wanderers on 29.11, conflicting with this fixture.",
+  "veto": true,
+  "veto_reason": "Fixture conflict (Flashscore lists Mighty Wanderers v Big Bullets on 29.11). No markets on the board for this event.",
+  "picks": [],
+  "avoid": "All markets.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.flashscore.com/team/big-bullets/dIWyw0ik/fixtures/",
+   "https://en.wikipedia.org/wiki/2026_in_Malawi"
+  ]
+ },
+ {
+  "eid": "sr:match:73062444",
+  "fx": "Star City FC v Kuala Lumpur City FC",
+  "sport": "football",
+  "absences": "KL City: captain Paulo Josue suspended (straight red) plus two others out",
+  "context": "Malaysia Super League, Tuanku Syed Putra Stadium, Kangar, 21:00 MYT (13:00 UTC); both on 6 pts after 7; KL City lost 3 in a row; Star City coach Mehmet Durakovic.",
+  "news": "Depleted KL City without suspended skipper Paulo Josue and on 3 straight defeats; Star City call it a must-take 3 points.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.37,
+    "p": 0.6713,
+    "why": "Named absence: KL City without suspended captain Paulo Josue + 2 others, 3 straight losses; Star City home. Own p 0.70."
+   },
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.21,
+    "p": 0.7875,
+    "why": "Star City games avg 4.1 goals last 10 (5-2, 3-2, 1-4, 2-2); KL City defence depleted. Own p 0.81."
+   }
+  ],
+  "avoid": "Star City win at 2.25 (mid-band).",
+  "confidence": 0.3,
+  "sources": [
+   "https://luminews.my/news/4909102",
+   "https://luminews.my/news/4909604",
+   "https://www.sofascore.com/football/match/star-city-fc-kuala-lumpur-city-fc/zqbsfVKd"
+  ]
+ },
+ {
+  "eid": "sr:match:73866652",
+  "fx": "Petrocub Hincesti v FC Politehnica Chisinau",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Moldova Super Liga; Petrocub reigning champions, 3rd on 33 pts (18 games), unbeaten last 10 (incl. 8-2, 6-0); Politehnica 6th on 19, away 1W in 5, ga 2.0.",
+  "news": "Fixture confirmed 29 Nov 13:00 UTC at Hincesti.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.18,
+    "p": 0.8041,
+    "why": "Politehnica games avg 3.4 goals, Petrocub 3.2; 10 of last 12 combined games 2+ goals. Own p 0.82."
+   }
+  ],
+  "avoid": "Home -1.5 (2.05); Unders.",
+  "confidence": 0.25,
+  "sources": [
+   "https://onefootball.com/en/match/2729820",
+   "https://en.wikipedia.org/wiki/Moldovan_Liga"
+  ]
+ },
+ {
+  "eid": "sr:match:77278954",
+  "fx": "Liga Desportiva De Sofala v Ferroviario Da Beira",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Mocambola Beira derby; first meeting 0-0 (3 May); Ferroviario won 4-2 in Taca. Season was scheduled to end 8 Nov, so late/rescheduled round.",
+  "news": "No current news; derby.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Derby: no result-sides; low-scoring (Sofala gf 0.5).",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.sofascore.com/pt/football/match/liga-desportiva-de-sofala-ferroviario-da-beira/QLYbsUZtj",
+   "https://www.tvm.co.mz/index.php/desporto/futebol/item/15312-taca-de-mocambique-ferroviario-da-beira-vence-liga-desportiva-de-sofala",
+   "https://pt.wikipedia.org/wiki/Campeonato_Mo%C3%A7ambicano_de_Futebol"
+  ]
+ },
+ {
+  "eid": "sr:match:72596270",
+  "fx": "EVV Echt v Blauw Geel 38",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Derde Divisie (amateur tier 4); EVV bottom with 3 pts (mid-Nov).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Away 1X2 p 0.55; amateur, stats-only.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.rtvutrecht.nl/sport/4123288/op-een-derde-van-het-seizoen-weinig-utrechtse-titelkandidaten-in-de-top-van-het-amateurvoetbal",
+   "https://www.livesoccertv.com/competitions/netherlands/topklasse/"
+  ]
+ },
+ {
+  "eid": "sr:match:72596272",
+  "fx": "RBC Roosendaal v VV Una",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Derde Divisie (amateur); RBC 13th 11 pts, Una near bottom; RBC games avg 4.8 goals (3-4, 3-3, 3-3, 2-4).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.28,
+    "p": 0.7362,
+    "why": "Both defences leak (RBC ga 2.9, Una ga 2.3); 5/6 RBC and 4/6 Una last games had 3+. Amateur tier: fill only. Own p 0.76."
+   }
+  ],
+  "avoid": "Result-sides; Unders (amateur).",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.rtvutrecht.nl/sport/4123288/op-een-derde-van-het-seizoen-weinig-utrechtse-titelkandidaten-in-de-top-van-het-amateurvoetbal",
+   "https://www.livesoccertv.com/competitions/netherlands/topklasse/"
+  ]
+ },
+ {
+  "eid": "sr:match:72595594",
+  "fx": "USV Hercules v Hzvv Hoogeveen",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Derde Divisie (amateur); Hercules 11th 16 pts, lost twice in a row; Hoogeveen 3 places higher per RTV Utrecht.",
+  "news": "Confirmed Sunday 29 Nov 14:00 CET (13:00 UTC).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.29,
+    "p": 0.7334,
+    "why": "Hoogeveen games avg 4.3 goals (5/6 last had 3+); amateur tier, fill only. Own p 0.75."
+   }
+  ],
+  "avoid": "Result-sides.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.rtvutrecht.nl/sport/4123288/op-een-derde-van-het-seizoen-weinig-utrechtse-titelkandidaten-in-de-top-van-het-amateurvoetbal",
+   "https://www.livesoccertv.com/competitions/netherlands/topklasse/"
+  ]
+ },
+ {
+  "eid": "sr:match:76640402",
+  "fx": "Ibri v Al Shabab",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Sultan Qaboos Cup R16 single-leg knockout; Al Shabab 6W in 10.",
+  "news": "Kick-off 13:55 UTC per 365Scores (matches board).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Knockout: no result-sides; Gulf: no O1.5.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.365scores.com/en-uk/football/league/sultan-cup-5836",
+   "https://www.soccerway.com/oman/sultan-cup/#/v5J1WIc5/draw/",
+   "https://en.wikipedia.org/wiki/Sultan_Qaboos_Cup",
+   "https://www.365scores.com/football/match/sultan-cup-5836/al-shabab-ibri-12185-22722-5836"
+  ]
+ },
+ {
+  "eid": "sr:match:72963876",
+  "fx": "FC Una Strassen v Swift Hesperange",
+  "sport": "football",
+  "absences": "Swift Hesperange: club in financial crisis (unpaid tax and wages)",
+  "context": "Luxembourg BGL Ligue; Swift Hesperange started 2026-27 on -12 pts (10 for arrears to tax/players, 2 for negative equity), 16th, 0W 0D 12L, 0 goals scored in last 10, conceded 3+ in each of last 6.",
+  "news": "Swift Hesperange -12 pts, 0/12, crisis club; Una Strassen 8W in 10.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.18,
+    "p": 0.8115,
+    "why": "Mechanism: Swift unpaid-wage crisis side conceding 3,3,5,3,3,4 last 6 (0 scored in 10); needs Una Strassen (gf 1.8) to score 3. Own p 0.84."
+   }
+  ],
+  "avoid": "Over 4.5/5.5 lines (Una Strassen only 1.8 gf).",
+  "confidence": 0.3,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Swift_Hesperange",
+   "https://www.fotmob.com/en-GB/teams/2113/table/swift-hesperange",
+   "https://www.futbol24.com/team/Luxemburg/Swift-Hesperange"
+  ]
+ },
+ {
+  "eid": "sr:match:77146778",
+  "fx": "Jeunesse Sportive Soualem v Chabab Mohammedia",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Botola Pro D2 round 10 (28-29 Nov).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No markets on the board for this event.",
+  "confidence": 0.1,
+  "sources": [
+   "https://ihata.ma/sport/%D9%82%D9%85%D8%A9-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%8A%D8%B9%D9%82%D9%88%D8%A8-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B2%D9%85/",
+   "https://www.almountakhab.com/league-table-statistics/botola2"
+  ]
+ },
+ {
+  "eid": "sr:match:77146776",
+  "fx": "JS Massira v Chabab Ben Guerir",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Botola Pro D2 round 10 (28-29 Nov).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No markets on the board for this event.",
+  "confidence": 0.1,
+  "sources": [
+   "https://ihata.ma/sport/%D9%82%D9%85%D8%A9-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%8A%D8%B9%D9%82%D9%88%D8%A8-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B2%D9%85/",
+   "https://www.almountakhab.com/league-table-statistics/botola2"
+  ]
+ },
+ {
+  "eid": "sr:match:77146780",
+  "fx": "US Yacoub Mansour v Ittihad Khemisset",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Botola Pro D2 round 10 top clash: leader-group Yacoub El Mansour v Ittihad Zemmouri Khemisset (both early-season leaders).",
+  "news": "Billed as the round-10 summit (ihata.ma). Standings conflict between sources (14 pts after R6 vs 17 pts 4th).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Top-of-table clash: no result-side; Unders below 0.82.",
+  "confidence": 0.15,
+  "sources": [
+   "https://ihata.ma/sport/%D9%82%D9%85%D8%A9-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%8A%D8%B9%D9%82%D9%88%D8%A8-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B2%D9%85/",
+   "https://www.almountakhab.com/league-table-statistics/botola2"
+  ]
+ },
+ {
+  "eid": "sr:match:76640404",
+  "fx": "Al-Seeb v Saham",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Sultan Qaboos Cup R16 single-leg knockout at Al-Seeb Stadium.",
+  "news": "Kick-off 15:40 UTC per 365Scores.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Knockout result-sides; Gulf low scoring.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.365scores.com/en-uk/football/league/sultan-cup-5836",
+   "https://www.soccerway.com/oman/sultan-cup/#/v5J1WIc5/draw/",
+   "https://en.wikipedia.org/wiki/Sultan_Qaboos_Cup"
+  ]
+ },
+ {
+  "eid": "sr:match:72304370",
+  "fx": "FK Decic Tuzi v FK Sutjeska Niksic",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Montenegro 1. CFL at Stadion Tusko Polje, 16:00 per scores24 (telefootball 11:00 is a time-zone variant).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Close match, no anchor.",
+  "confidence": 0.1,
+  "sources": [
+   "https://scores24.live/en/soccer/m-29-11-2026-decic-tuzi-sutjeska-niksic-prediction",
+   "https://www.telefootball.net/US/Decic-Sutjeska-2026-11-29-684465.html"
+  ]
+ },
+ {
+  "eid": "sr:match:75019734",
+  "fx": "Jwaaya FC v Safa SC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Lebanese PL; Jwaya promoted, 6W 1D at home.",
+  "news": "365Scores lists Jwaya v Safa on Saturday 28 Nov 15:00 at Mohammed Saeed Saad Stadium; board says 29 Nov 18:00 UTC.",
+  "veto": true,
+  "veto_reason": "Date/kick-off conflict: 365Scores 28 Nov 15:00 vs board 29 Nov 18:00 UTC.",
+  "picks": [],
+  "avoid": "All markets.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.365scores.com/en-us/football/match/premier-league-566/jwaya-safa-8290-90323-566",
+   "https://www.betexplorer.com/football/lebanon/premier-league/"
+  ]
+ },
+ {
+  "eid": "sr:match:77146782",
+  "fx": "Mouloudia Club of Oujda v Olympique Club de Safi",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Botola Pro D2 round 10; Oujda 8th, Safi 7th-8th.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Coin-flip, low-scoring.",
+  "confidence": 0.1,
+  "sources": [
+   "https://ihata.ma/sport/%D9%82%D9%85%D8%A9-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%8A%D8%B9%D9%82%D9%88%D8%A8-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B2%D9%85/",
+   "https://www.almountakhab.com/league-table-statistics/botola2"
+  ]
+ },
+ {
+  "eid": "sr:match:75019738",
+  "fx": "AL Ansar SC v Tripoli AC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Lebanese PL; Ansar reigning champions.",
+  "news": "Betexplorer lists 29 Nov 16:00 CET (15:00 UTC) vs board 19:00 UTC.",
+  "veto": true,
+  "veto_reason": "Kick-off conflict (15:00 vs 19:00 UTC). No markets on the board for this event.",
+  "picks": [],
+  "avoid": "All markets.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.365scores.com/en-us/football/match/premier-league-566/jwaya-safa-8290-90323-566",
+   "https://www.betexplorer.com/football/lebanon/premier-league/"
+  ]
+ },
+ {
+  "eid": "sr:match:77114598",
+  "fx": "Union Touarga v Kawkab Athletic Club of Marrakech",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Botola Pro MD8: Touarga 13th 8 pts v leaders KAC Marrakech 16 pts; 21:00 local / 20:00 UTC confirmed; last meetings 0-0 and 2-1.",
+  "news": "Preview sees 0-0 as likeliest score.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No Botola away picks; Unders p <0.82; integer lines.",
+  "confidence": 0.15,
+  "sources": [
+   "https://m.dongqiudi.com/en/news/272380",
+   "https://footballtunisien.com/2026/11/moroccan-botola-pro-programmes-du-29-novembre-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:77108996",
+  "fx": "CD Guadalajara v CF Pachuca",
+  "sport": "football",
+  "absences": "Pachuca: Idrissi suspended (sent off in first leg)",
+  "context": "Liga MX Apertura 2026 QF second leg (knockout, 90-min settlement); Pachuca won 2-1 first leg; Chivas (regular-season leaders) must win; Pachuca advance on a draw.",
+  "news": "Sun 29 Nov 19:07 CST at Estadio Akron (an earlier note said Estadio Jalisco/28 Nov but later notes corrected it).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No markets on the board for this event. Knockout: no result-side.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.mediotiempo.com/futbol/liga-mx/quien-transmite-chivas-vs-pachuca-horario-y-canal-partido-cuartos-vuelta-apertura-2026",
+   "https://www.informador.mx/deportes/chivas-vs-pachuca-en-vivo-donde-ver-el-partido-horario-canales-apertura-2026-cuartos-de-final-vuelta-liga-mx-20261128-0053.html"
+  ]
+ },
+ {
+  "eid": "sr:match:77108998",
+  "fx": "CF Cruz Azul v Club Leon",
+  "sport": "football",
+  "absences": "Cruz Azul: Amaury Morales, Cristian Jimenez, Mateo Levy (long-term); Amaury Garcia, Jesus Orozco doubtful. Leon: Valentin Gauthier out, Angel Estrada doubtful",
+  "context": "Liga MX QF second leg; Cruz Azul won first leg 4-0 at Leon (Paradela 2, Ibanez, Toro Fernandez); tie effectively over -> possible Cruz Azul rotation; Leon must attack.",
+  "news": "Cruz Azul 4-0 up, Estadio Banorte, 21:00 CST (03:00 UTC).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.18,
+    "p": 0.8211,
+    "why": "Leon need 4+ and must open up; Cruz Azul avg 2.5 gf (3.33 at home); 2+ goals in 5/6 Cruz Azul games. 90-min settlement. Own p 0.83."
+   }
+  ],
+  "avoid": "Result-sides (knockout, 4-0 cushion invites rotation); Under lines.",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.clarosports.com/futbol/liga-mx/cruz-azul-vs-leon-liguilla-del-apertura-2026-horario-alineaciones-y-donde-ver-los-cuartos-de-final-de-la-liga-mx/",
+   "https://unanimodeportes.com/deportes/futbol/liga-mx/cruz-azul-golea-leon-cuartos-final/",
+   "https://www.365scores.com/es/news/leon-vs-cruz-azul-posibles-alineaciones/"
+  ]
+ }
+]
