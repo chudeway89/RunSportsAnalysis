@@ -1,6 +1,6 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-11-29 08:41 UTC. Totals: 17 won · 256 dead · 2 alive · 0 expired before settling · 97 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-11-29 02:55 UTC. Totals: 17 won · 256 dead · 2 alive · 0 expired before settling · 97 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
@@ -376,8 +376,8 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-11-28 | R7W09Q | N9QVAD trim rm-5 (33 legs, 34,656x, 1 in 142,771; trims have never won) | 33 | 14W/3L/2V/14P | DEAD | Hamburger SV v Bayern Munich — Over/Under Over 3 (0:0); Excelsior Rotterdam v SC Telstar — Over/Under Over 2 (1:0); Sabah Masazir v Araz Nakhchivan PFK — Over/Under Over 2.5 (2:0) |
 | 2026-11-28 | TU6V82 | N9QVAD trim rm-10 (28 legs, 3,596x, 1 in 11,807; trims have never won) | 28 | 11W/2L/2V/13P | DEAD | Excelsior Rotterdam v SC Telstar — Over/Under Over 2 (1:0); Sabah Masazir v Araz Nakhchivan PFK — Over/Under Over 2.5 (2:0) |
 | 2026-11-28 | SN7L7Z | N9QVAD trim rm-15 (23 legs, 645x, 1 in 1,673; trims have never won) | 23 | 8W/2L/2V/11P | DEAD | Excelsior Rotterdam v SC Telstar — Over/Under Over 2 (1:0); Sabah Masazir v Araz Nakhchivan PFK — Over/Under Over 2.5 (2:0) |
-| 2026-11-28 | SBU8LB | Overnight 50 50x (18 legs, 1 in 123) | 18 | 14W/2L/1V/1P | DEAD | CD Choloma v Real CD Espana San Pedro Sula — Asian Handicap -0.5 Away (+0.5) (3:2); Sportivo Trinidense v Recoleta FC — Draw No Bet Home (1:2) |
-| 2026-11-28 | TNH0M4 | Overnight 500 (short) 500x (22 legs, 1 in 626) | 22 | 17W/3L/1V/1P | DEAD | CD Choloma v Real CD Espana San Pedro Sula — Draw No Bet Away (3:2); Sportivo Trinidense v Recoleta FC — Draw No Bet Home (1:2); Cashmere Technical v Auckland United FC — Draw No Bet Home (2:4) |
+| 2026-11-28 | SBU8LB | Overnight 50 50x (18 legs, 1 in 123) | 18 | 5W/1L/0V/12P | DEAD | Sportivo Trinidense v Recoleta FC — Draw No Bet Home (1:2) |
+| 2026-11-28 | TNH0M4 | Overnight 500 (short) 500x (22 legs, 1 in 626) | 22 | 6W/1L/0V/15P | DEAD | Sportivo Trinidense v Recoleta FC — Draw No Bet Home (1:2) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
