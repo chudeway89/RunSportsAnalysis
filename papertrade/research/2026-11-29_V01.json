@@ -1,0 +1,538 @@
+[
+ {
+  "eid": "sr:match:72807500",
+  "fx": "USC Paloma Hamburg v Ht 16 Hamburg",
+  "sport": "football",
+  "absences": "none found",
+  "context": "German Oberliga Hamburg (amateur tier 5). Both sides top-half on Sportradar form (Paloma 8-1-1, HT16 7-2-1); goal-heavy: Paloma games avg 4.2, HT16 avg 4.5; 5/6 and 6/6 of last-6 games had 3+ goals.",
+  "news": "no news found (amateur; no date/venue conflict found)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.19,
+    "p": 0.7958,
+    "why": "Both sides' last 10 average 4.2-4.5 total goals, 11/12 of last-6 games had 3+; own p ~0.82 vs house 0.80. Statistics-only (amateur) -> fill grade, small stake"
+   }
+  ],
+  "avoid": "1X2/AH (two in-form sides, no news)",
+  "confidence": 0.2,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:73349722",
+  "fx": "Angkor Tiger FC v Nagaworld FC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Cambodian Premier League. Angkor Tiger beat leaders Visakha 3-1 on 8 Nov and were 4th; Nagaworld lost 3-1 to Svay Rieng that weekend.",
+  "news": "Angkor Tiger in form (beat leaders Visakha 3-1 on 8 Nov); no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: near coin-flip prices, no mechanism",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.the-afc.com/en/more/content/3204394"
+  ]
+ },
+ {
+  "eid": "sr:match:73349828",
+  "fx": "Life FC v Visakha FC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Cambodian Premier League. Visakha top on 16 pts after 7 at 8 Nov (lost 3-1 at Angkor Tiger with 10 men); Life FC drew 2-2 with Dangkor. Visakha 8-1-1 last 10.",
+  "news": "Visakha league leaders; fixture not independently confirmed in searches (not a conflict)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Away 1X2 p 0.67 < 0.75; away -1.5 p 0.46; DC/DNB below 1.18",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.the-afc.com/en/more/content/3204394"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114375774",
+  "fx": "Taichung Rock FC v FC Kaohsiung",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Taiwan Football Premier League 2026-27. Kaohsiung Attackers won the reverse fixture 5-2 on 13 Sep; Taichung Rock promoted club (coach Martino Sofia). No Sportradar data.",
+  "news": "TheSportsDB lists Taichung Rock v Kaohsiung on 29 Nov; Kaohsiung won first meeting 5-2",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Away 1.06 too short; Over 3.5 p 0.60 / 1H Away p 0.72 statistics-only with no form data",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.thesportsdb.com/season/5210-taiwan-football-premier-league/2026-2027",
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_Taiwan_Football_Premier_League"
+  ]
+ },
+ {
+  "eid": "sr:match:77156320",
+  "fx": "Adama City FC v Hawassa Kenema SC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Ethiopian Premier League; very low-scoring sides (Adama 0.8 gf, Hawassa 1.0 gf per game). Adama lost 1-0 at Negelle Arsi on 26 Oct.",
+  "news": "Fixture pairing disputed between sources",
+  "veto": true,
+  "veto_reason": "Fixture-list conflict: TheSportsDB lists this pairing for 29 Nov, Forebet lists different pairings for the same date (Adama v Gamo Chencha, Mebrat Hayl v Welayta Dicha, Negele Arsi v Awassa Kenema); unresolved",
+  "picks": [],
+  "avoid": "All",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.thesportsdb.com/season/4959-ethiopian-premier-league/2026-2027",
+   "https://www.forebet.com/en/predictions-ethiopia/premier-league/fixtures",
+   "https://www.aiscore.com/tournament-ethiopia-premier-league/1edq09i5x1byqxg"
+  ]
+ },
+ {
+  "eid": "sr:match:73070244",
+  "fx": "NK Croatia Zmijavci v NK Jadran LP",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Croatian Prva NL round 14. Jadran LP beat Cibalia 2-1 (comeback) on 22 Nov, 19 pts; Sportnet confirms next match away at Croatia Zmijavci. Zmijavci drew 1-1 at Karlovac 1919.",
+  "news": "Jadran LP in form after 2-1 comeback win v Cibalia; fixture confirmed by Sportnet",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: balanced 1X2, mid-line totals, no mechanism",
+  "confidence": 0.15,
+  "sources": [
+   "https://sportnet.hr/vijesti/nogomet-supersport-prva-nl/supersport-prva-nl-jadran-lp-nakon-preokreta-do-pobjede-protiv-cibalije/635872/",
+   "https://sportnet.hr/statistika/862/rezultati/"
+  ]
+ },
+ {
+  "eid": "sr:match:77156322",
+  "fx": "Saint George SC v Wolaita Dicha SC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Ethiopian Premier League. Saint George (Kidus Giorgis) drew 2-2 v Sheger Ketema, won 1-0 at Ethio Electric (1 Nov); Wolaita Dicha beat Halaba 6-0 on 26 Oct.",
+  "news": "Fixture pairing disputed between sources (Forebet has Mebrat Hayl v Welayta Dicha on 29 Nov)",
+  "veto": true,
+  "veto_reason": "Fixture-list conflict: TheSportsDB lists this pairing for 29 Nov, Forebet lists different pairings for the same date (Adama v Gamo Chencha, Mebrat Hayl v Welayta Dicha, Negele Arsi v Awassa Kenema); unresolved",
+  "picks": [],
+  "avoid": "All",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.thesportsdb.com/season/4959-ethiopian-premier-league/2026-2027",
+   "https://www.forebet.com/en/predictions-ethiopia/premier-league/fixtures",
+   "https://www.aiscore.com/tournament-ethiopia-premier-league/1edq09i5x1byqxg"
+  ]
+ },
+ {
+  "eid": "sr:match:76735440",
+  "fx": "Saint-Die Kellermann v Sochaux-Montbeliard",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Coupe de France 8th round, single-leg knockout (90-min settlement). Saint-Die Kellermann (Regional 1) knocked out Metz 1-0 in round 7; Sochaux (National) needed pens after 2-2 v Boulay. Sochaux 2-3-5 last 10, conceding 2.0/game.",
+  "news": "Giant-killers Saint-Die (beat Metz 1-0) host Sochaux, who scraped past Boulay on penalties",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result-sides (knockout); Over 1.5 p 0.79 contradicted by Saint-Die's low-block 1-0 cup run; +2.5 catch banned (fav p 0.69)",
+  "confidence": 0.2,
+  "sources": [
+   "https://radiosports.fr/coupe-de-france-football-calendrier-et-resultats.html",
+   "https://www.ici.fr/sports/football/coupe-de-france-resultats-et-programme-des-affiches-du-8e-tour-9563575"
+  ]
+ },
+ {
+  "eid": "sr:match:72727362",
+  "fx": "Bayern Munich II v Wacker Burghausen",
+  "sport": "football",
+  "absences": "Burghausen: captain Felix Bachschmid out, Jannis Turtschan suspended",
+  "context": "Regionalliga Bayern matchday 21, 14:00 CET (13:00 UTC, matches board). Burghausen on 3 straight defeats; Bayern II ~11th (24 pts), Burghausen ~13th (23). Bayern II is a RESERVE side.",
+  "news": "Burghausen without captain Bachschmid and suspended Turtschan after three straight losses",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Reserve side: no result-sides; goals not a clear mismatch, so no picks",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.beloud.com/news/149816268",
+   "https://footystats.org/germany/sv-wacker-burghausen-vs-fc-bayern-munchen-ii-h2h-stats"
+  ]
+ },
+ {
+  "eid": "sr:match:72674474",
+  "fx": "1. FC Phonix Lubeck v Kickers Emden",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Regionalliga Nord, Sunday 14:00 CET (13:00 UTC, matches board); reported as the only Nord fixture this weekend (others called off). Lubeck ~5th, Emden ~8th (24 pts/19). Reverse fixture 2-2 after Lubeck led 2-0. Lubeck home 3.4 gf/1.2 ga; H2H Lubeck 4W-1D-1L.",
+  "news": "Lubeck v Emden only Regionalliga Nord match after weekend call-offs; no named absences",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.33,
+    "p": 0.7052,
+    "why": "Lubeck home record 3-1-1 scoring 3.4/game, H2H 4-1-1; DNB covers the 2-2 draw type seen in reverse fixture. Own p ~0.72 vs 0.705; statistics-led -> fill"
+   }
+  ],
+  "avoid": "Over 3.5 / GG at mid prices; pitch call-offs elsewhere in the league -> check the match goes ahead",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.archynewsy.com/kickers-emden-face-phonix-lubeck-in-only-regionalliga-nord-fixture/",
+   "https://hlsports.de/fussball/ein-besonderes-match-vor-der-brust-und-rueckendeckung-fuer-coach-406189",
+   "https://diebewertung.de/alle-fuenf-regionalligen-erfurt-baut-seine-fuehrung-aus-offenbach-dreht-ein-02-und-der-norden-meldet-spielabsagen"
+  ]
+ },
+ {
+  "eid": "sr:match:73959850",
+  "fx": "Gaborone United v Mochudi Centre Chiefs",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Botswana Premier League; Gaborone United reigning champions (2025-26), Centre Chiefs 7-1-2 last 10. LiveSoccerTV lists 29 Nov 9:00am ET = 14:00 UTC, matches board.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No markets on board",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.livesoccertv.com/teams/botswana/centre-chiefs/"
+  ]
+ },
+ {
+  "eid": "sr:match:76735510",
+  "fx": "FC Limonest Dardilly Saint-Didier v FC Hauts Lyonnais",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Coupe de France 8th round, amateur v amateur single-leg knockout (90-min settlement).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: knockout, amateur, no info",
+  "confidence": 0.1,
+  "sources": [
+   "https://radiosports.fr/coupe-de-france-football-calendrier-et-resultats.html",
+   "https://www.ici.fr/sports/football/coupe-de-france-resultats-et-programme-des-affiches-du-8e-tour-9563575"
+  ]
+ },
+ {
+  "eid": "sr:match:77156326",
+  "fx": "Negelle Arsi v Sidama Bunna SC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Ethiopian Premier League, low-scoring (Sidama 0.7 gf/0.8 ga). Negelle Arsi beat Adama 1-0, drew 1-1 with Saint George.",
+  "news": "Fixture pairing disputed (Forebet: Negele Arsi v Awassa Kenema on 29 Nov)",
+  "veto": true,
+  "veto_reason": "Fixture-list conflict: TheSportsDB lists this pairing for 29 Nov, Forebet lists different pairings for the same date (Adama v Gamo Chencha, Mebrat Hayl v Welayta Dicha, Negele Arsi v Awassa Kenema); unresolved",
+  "picks": [],
+  "avoid": "All",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.thesportsdb.com/season/4959-ethiopian-premier-league/2026-2027",
+   "https://www.forebet.com/en/predictions-ethiopia/premier-league/fixtures",
+   "https://www.aiscore.com/tournament-ethiopia-premier-league/1edq09i5x1byqxg"
+  ]
+ },
+ {
+  "eid": "sr:match:77246022",
+  "fx": "Nantes v F C Nueillaubiers",
+  "sport": "football",
+  "absences": "none found (rotation likely for Nantes)",
+  "context": "Coupe de France 8th round single-leg knockout, Ligue 1 Nantes v amateur Nueillaubiers (regional level). Huge mismatch; 90-min settlement. Nantes 4-2-4 last 10 but won 9-1 away in a recent cup round.",
+  "news": "no specific news found; Ligue 1 side v regional amateurs",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.2,
+    "p": 0.8071,
+    "why": "Pro v regional amateur mismatch: even a rotated Nantes XI is several tiers above; Nantes' last cup game v lower-tier side ended 9-1. Own p ~0.82 vs 0.81"
+   }
+  ],
+  "avoid": "AH/1X2 result-sides (knockout rule); integer Over 3; lines 3.5+ (rotation)",
+  "confidence": 0.3,
+  "sources": [
+   "https://radiosports.fr/coupe-de-france-football-calendrier-et-resultats.html",
+   "https://www.ici.fr/sports/football/coupe-de-france-resultats-et-programme-des-affiches-du-8e-tour-9563575"
+  ]
+ },
+ {
+  "eid": "sr:match:75619124",
+  "fx": "Colombe Sportive Du Dja Et Lobo v Canon Sportif Yaounde",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Cameroon Elite One. Colombe du Dja et Lobo top (55 pts/26 at 21 Nov), Canon Yaounde 5th (39). Colombe won 1-0 at Canon in June; earlier 1-1.",
+  "news": "Leaders Colombe host 5th-placed Canon; no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No markets on board",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.footballdatabase.eu/fr/club/equipe/682-canon_de_yaounde/2026"
+  ]
+ },
+ {
+  "eid": "sr:match:77151782",
+  "fx": "Adr Jicaral v Pitbulls Santa Barbara FC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Costa Rica Liga de Ascenso Apertura semifinal 2nd leg (knockout); first leg Pitbulls 0-0 Jicaral, last H2H also 0-0. Jicaral regular-season leaders and title favourites. Kick-off 12:00pm ET = 17:00 UTC (matches board).",
+  "news": "Semi 2nd leg level at 0-0 aggregate; Jicaral favourites",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result-sides (knockout, no 2+ cushion); Overs (0-0 first leg, tense second leg); DNB/DC below 1.18",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.sensaciondeportiva.com/2026/11/15/sarchi-grecia-y-jicaral-ya-estan-en-semifinales-de-la-liga-de-ascenso/",
+   "https://www.nacion.com/puro-deporte/viejo-conocido-de-la-primera-division-de-costa/AAOK5NLQSNB3ZCIBC7LNU533XI/story/",
+   "https://www.livesoccertv.com/competitions/costa-rica/liga-de-ascenso/",
+   "https://www.365scores.com/es/football/league/liga-de-ascenso-7514/standings"
+  ]
+ },
+ {
+  "eid": "sr:match:76845398",
+  "fx": "Serra Macaense FC RJ v SE Belford Roxo RJ",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Carioca Serie B2 FINAL 2nd leg at Moacyrzao, Macae, 29 Nov 15:00 BRT (18:00 UTC, matches board). Serra Macaense won 1st leg 1-0 away (Marcos Paulo); champion with a draw; Belford Roxo need to win by 2, one-goal win -> pens. Both already promoted to B1.",
+  "news": "Serra Macaense lead the B2 final 1-0 and are champions with a draw at home",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No markets on board; knockout",
+  "confidence": 0.15,
+  "sources": [
+   "https://agendadopoder.com.br/serra-macaense-belford-roxo-final-b2/",
+   "https://worldofsports.io/a/o-outro-rj-fc/serra-macaense-vence-belford-roxo-e-larga-na-frente-na-final-da-serie-b2-1795426729035"
+  ]
+ },
+ {
+  "eid": "sr:match:76894694",
+  "fx": "Joinville EC SC v CN Marcilio Dias SC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Copa Santa Catarina FINAL 2nd leg, Joinville v Marcilio Dias, 29 Nov 15:00 BRT (18:00 UTC, matches board). First leg 22 Nov at Marcilio Dias (score not found). Champion picks Copa do Brasil or Serie D 2027 slot.",
+  "news": "Cup final second leg; first-leg score unknown",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: two-legged final, aggregate state unknown",
+  "confidence": 0.15,
+  "sources": [
+   "https://fcf.com.br/definida-a-tabela-da-final-da-copa-santa-catarina-2026/",
+   "https://www.metropoles.com/esportes/marcilio-dias-e-joinville-farao-a-final-da-copa-santa-catarina-2026"
+  ]
+ },
+ {
+  "eid": "sr:match:77112244",
+  "fx": "AD Frei Paulistano SE v CS Maruinense SE",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Sergipano Serie A2 (Brazilian state 2nd tier), regional.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No markets on board",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:76883430",
+  "fx": "Ibis PE v America PE",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Pernambucano (A2-level second-half tournament). Both qualified for the final quadrangular; Ibis reportedly host America at Estadio dos Aflitos 16:00 BRT (19:00 UTC, matches board) needing a win. Earlier meeting 1-1 (20 Oct).",
+  "news": "Ibis host America at Aflitos, Ibis needing a win; prior meeting 1-1",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Over 1.5 in thin Brazilian state tier; result-sides near coin-flip",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.diariodepernambuco.com.br/esportes-dp/interior/2026/11/11729961-pernambucano-petrolina-garante-classificacao-para-o-turno-frevo-america-vence-o-central.html",
+   "https://www.futebolinterior.com.br/pernambucano-america-pe-e-ibis-vencem-e-garantem-vaga-no-quadrangular-final/"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114669214",
+  "fx": "Salcedo FC v Moca FC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Dominican Liga Mayor; no data.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No markets on board",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:77239200",
+  "fx": "Icasa CE v Ceara SC CE",
+  "sport": "football",
+  "absences": "Ceara field their U20 squad (Serie B U20 champions)",
+  "context": "Taca Fares Lopes SEMI-FINAL, single match at Romeirao 17:00 BRT (20:00 UTC, matches board); draw -> penalties (90-min settlement). Icasa topped phase 1 with 12 scored, 1 conceded in 4. Ceara's U20 = youth side; if Ceara reach the final the Copa do Brasil slot goes to the runner-up.",
+  "news": "Icasa (12-1 goals in group) host Ceara's U20 side in a one-off semi",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result-sides (knockout + youth opponent); Over 1.5 p 0.73 in thin state tier",
+  "confidence": 0.2,
+  "sources": [
+   "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/vladimir-marques/semifinais-da-fares-lopes-estao-definidas-veja-analise-dos-confrontos-1.3808431",
+   "https://meuvozao.com/noticias-do-ceara/ceara-semifinal-fares-lopes/"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114202332",
+  "fx": "Deportes Rengo v CD Provincial Ovalle FC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Chile Segunda Division relegation group round 14 (Soccerway). Rengo ahead of Ovalle (11 v 8 pts at an earlier snapshot); Rengo won 5-1 at Ovalle on 3 Oct.",
+  "news": "Relegation-group game; Rengo beat Ovalle 5-1 in October",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No markets on board",
+  "confidence": 0.1,
+  "sources": [
+   "https://us.soccerway.com/game/deportes-rengo-jotL4KLJ/provincial-ovalle-U93Xvyym/",
+   "https://www.t13.cl/noticia/deportes13/liga-segunda-division-2026-calendario-partidos-liguilla-resultados-2a"
+  ]
+ },
+ {
+  "eid": "sr:match:77151784",
+  "fx": "Municipal Grecia v AD Sarchi",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Costa Rica Liga de Ascenso semifinal 2nd leg (knockout). Grecia won 1st leg 2-1 at Sarchi (Andrey Ugalde, Kevin Blandon; Luis Gonzalez for Sarchi). Kick-off 5:00pm ET = 22:00 UTC (matches board). Grecia has a one-goal cushion only.",
+  "news": "Grecia lead semi 2-1 on aggregate going home",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "To Qualify/result-sides (1-goal cushion < 2); Over 1.5 thin league",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.sensaciondeportiva.com/2026/11/15/sarchi-grecia-y-jicaral-ya-estan-en-semifinales-de-la-liga-de-ascenso/",
+   "https://www.nacion.com/puro-deporte/viejo-conocido-de-la-primera-division-de-costa/AAOK5NLQSNB3ZCIBC7LNU533XI/story/",
+   "https://www.livesoccertv.com/competitions/costa-rica/liga-de-ascenso/",
+   "https://www.365scores.com/es/football/league/liga-de-ascenso-7514/standings"
+  ]
+ },
+ {
+  "eid": "sr:match:75449120",
+  "fx": "Blooming Santa Cruz v San Antonio Bulo Bulo",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Bolivian Division Profesional (season ends 13 Dec). Blooming in poor form (1-2-7 last 10, 0.6 gf). Bulo Bulo won 2-0 in August meeting. FotMob lists 29 Nov 23:30 UTC (matches board).",
+  "news": "no team news; Blooming 1 win in 10",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No markets on board",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.fotmob.com/matches/blooming-vs-san-antonio-bulo-bulo/bklogyfd",
+   "https://www.espn.com/soccer/match/_/gameId/401873322/blooming-san-antonio-bulo-bulo"
+  ]
+ },
+ {
+  "eid": "sr:match:67682132",
+  "fx": "Audax Italiano v CD Palestino",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Chile Liga de Primera round 29 (penultimate), 20:30 local (23:30 UTC, matches board). Both low-scoring (Audax 0.7 gf, Palestino 1.0 gf last 10).",
+  "news": "no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No markets on board",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/estadisticas-la-tabla-de-posiciones-de-la-liga-de-primera-en-la-fecha-29/2026-11-28/144730.html",
+   "https://www.encancha.cl/futbol-chileno/primera/2026/11/28/tabla-de-posiciones-liga-de-primera-fecha-29-partidos-y-horarios-327000.html",
+   "https://www.espn.com.mx/futbol/resultados/_/liga/chi.1/fecha/20261129"
+  ]
+ },
+ {
+  "eid": "sr:match:67682130",
+  "fx": "CD Everton Vina del Mar v CD O'Higgins",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Chile Liga de Primera round 29 at Estadio Sausalito, 20:30 local (23:30 UTC). Everton 1-0-3 at home last 4, O'Higgins 2-0-3 away.",
+  "news": "no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 1X2 p 0.49; Overs statistics-only",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/estadisticas-la-tabla-de-posiciones-de-la-liga-de-primera-en-la-fecha-29/2026-11-28/144730.html",
+   "https://www.encancha.cl/futbol-chileno/primera/2026/11/28/tabla-de-posiciones-liga-de-primera-fecha-29-partidos-y-horarios-327000.html",
+   "https://www.espn.com.mx/futbol/resultados/_/liga/chi.1/fecha/20261129"
+  ]
+ },
+ {
+  "eid": "sr:match:67682128",
+  "fx": "Deportes Union La Calera v Universidad de Concepcion",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Chile Liga de Primera round 29 at Estadio Nicolas Chahuan, 20:30 local. Relegation six-pointer: La Calera (27 pts) and U. de Concepcion (26) were the bottom two after round 28. UdeC 0-1-4 away, conceding 2.6.",
+  "news": "Bottom-two relegation six-pointer, La Calera 27 pts v UdeC 26",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Overs (high-stakes relegation game, typically cagey); La Calera DNB p 0.70 fragile in a six-pointer",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/estadisticas-la-tabla-de-posiciones-de-la-liga-de-primera-en-la-fecha-29/2026-11-28/144730.html",
+   "https://www.encancha.cl/futbol-chileno/primera/2026/11/28/tabla-de-posiciones-liga-de-primera-fecha-29-partidos-y-horarios-327000.html",
+   "https://www.espn.com.mx/futbol/resultados/_/liga/chi.1/fecha/20261129"
+  ]
+ },
+ {
+  "eid": "sr:match:67682134",
+  "fx": "Nublense v Cobresal",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Chile Liga de Primera round 29 in Chillan, 20:30 local. Nublense 3-0-7 last 10 conceding 2.2; Cobresal 0-2-2 away.",
+  "news": "no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 1X2 p 0.56 on a side with 7 losses in 10",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/estadisticas-la-tabla-de-posiciones-de-la-liga-de-primera-en-la-fecha-29/2026-11-28/144730.html",
+   "https://www.encancha.cl/futbol-chileno/primera/2026/11/28/tabla-de-posiciones-liga-de-primera-fecha-29-partidos-y-horarios-327000.html",
+   "https://www.espn.com.mx/futbol/resultados/_/liga/chi.1/fecha/20261129"
+  ]
+ },
+ {
+  "eid": "sr:match:76990486",
+  "fx": "Independiente Medellin v CD Once Caldas",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Liga BetPlay II-2026 semifinal quadrangular Group A, round 3, Atanasio Girardot 18:30 COT (23:30 UTC, matches board); referee Diego Ulloa. Medellin 3rd (3 pts) after 3-1 derby loss to Nacional; Once Caldas 4th (1 pt, -3) after 0-3 at Santa Fe. Both must win.",
+  "news": "Both need a win in the quadrangular; Medellin lost 3-1 to Nacional, Once Caldas lost 3-0 to Santa Fe",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No markets on board",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.infobae.com/colombia/deportes/2026/11/28/medellin-vs-once-caldas-hora-y-donde-ver-el-partido-de-cierre-de-la-tercera-fecha-de-los-cuadrangulares-de-la-liga-betplay/",
+   "https://www.futbolred.com/futbol-colombiano/liga-betplay/independiente-medellin-vs-once-caldas-alineaciones-cuentas-hora-y-donde-ver-partido-en-grupo-a-275868"
+  ]
+ }
+]
