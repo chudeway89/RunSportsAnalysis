@@ -1,0 +1,633 @@
+[
+ {
+  "eid": "sr:match:72676196",
+  "fx": "Vienna Amateure v TWL Elektra",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Wiener Stadtliga R15 (amateur). First Vienna Amateure (8th, 17 pts) v TWL Elektra (title race, ~28 pts). Vienna Amateure is a reserve side.",
+  "news": "First Vienna confirms home game v TWL Elektra Sun 29 Nov 14:00 local at Vienna Campus; matches board.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no markets on board; reserve side, amateur",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.firstviennafc.at/news/2026-11-27/heimspiel-gegen-twl-elektra.html"
+  ]
+ },
+ {
+  "eid": "sr:match:72595238",
+  "fx": "Sporting Charleroi B v Royale Union Tubize-Braine",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Division 1 ACFF (3rd tier). Charleroi B is a reserve (U23) side; Tubize-Braine ~4th (21 pts/12) v Charleroi 9th per Walfoot. Jan 2026: Tubize 2-3 Charleroi B.",
+  "news": "Walfoot lists Charleroi v Tubize-Braine 29/11; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "reserve side: no result-sides; not a clear goals mismatch",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.walfoot.be/belgique/division-1-acff",
+   "https://www.lavenir.net/sports/football/d1-d2-d3-acff/2026/01/24/d1-d2-d3-acff-suivez-notre-multilive-en-direct-des-19h30-ECZULAFGCVCOHIVYDOI6R5LYRE/"
+  ]
+ },
+ {
+  "eid": "sr:match:72533368",
+  "fx": "Cercle Brugge v Belisia Bilzen SV",
+  "sport": "football",
+  "absences": "none found",
+  "context": "1e Nationale VV speeldag ~14. Cercle Brugge B is a reserve side.",
+  "news": "Fixture confirmed for 29 Nov by Voetbalexpress/Voetbalkrant (Voetbalkrant 15:00 local = 14:00 UTC).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no markets on board; reserve side",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.voetbalkrant.com/belgie/1e-nationale-vv/kalender",
+   "https://www.voetbalexpress.be/seizoen2026-2027/herenamateurs1.html"
+  ]
+ },
+ {
+  "eid": "sr:match:72533372",
+  "fx": "KRC Harelbeke v KVC Houtvenne",
+  "sport": "football",
+  "absences": "none found",
+  "context": "1e Nationale VV. Both sides out of form and low-scoring (Harelbeke 0.9 gf, Houtvenne 0.8 gf in last 10).",
+  "news": "Fixture confirmed 29 Nov (RC Harelbeke v KFC Houtvenne); no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Under 3.5 p 0.61 < 0.82 gate; away result-side p < 0.75",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.voetbalkrant.com/belgie/1e-nationale-vv/kalender",
+   "https://www.voetbalexpress.be/seizoen2026-2027/herenamateurs1.html"
+  ]
+ },
+ {
+  "eid": "sr:match:72533376",
+  "fx": "KVV Zelzate v KFC Dessel Sport",
+  "sport": "football",
+  "absences": "none found",
+  "context": "1e Nationale VV. Zelzate 0W in 5 at home.",
+  "news": "Fixture confirmed 29 Nov; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no markets on board",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.voetbalkrant.com/belgie/1e-nationale-vv/kalender"
+  ]
+ },
+ {
+  "eid": "sr:match:72533374",
+  "fx": "Oud-Heverlee Leuven v KFC Mandel United",
+  "sport": "football",
+  "absences": "none found",
+  "context": "1e Nationale VV. OH Leuven is the B/reserve side (OHL B).",
+  "news": "Fixture confirmed 29 Nov (OH Leuven B v FC Mandel United); no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "reserve side: no result-sides; no clear goals mismatch",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.voetbalkrant.com/belgie/1e-nationale-vv/kalender"
+  ]
+ },
+ {
+  "eid": "sr:match:72533370",
+  "fx": "Royal Knokke FC v Hoogstraten VV",
+  "sport": "football",
+  "absences": "none found",
+  "context": "1e Nationale VV. Knokke 2W/7L in the last 10.",
+  "news": "Fixture confirmed 29 Nov; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no markets on board",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.voetbalkrant.com/belgie/1e-nationale-vv/kalender"
+  ]
+ },
+ {
+  "eid": "sr:match:74436840",
+  "fx": "FC Luanda v CD Lunda Sul",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Girabola 2026/27, low-scoring league; FC Luanda ~14th.",
+  "news": "DATE CONFLICT: Soccerway/Zerozero list FC Luanda v CD Lunda Sul as Jornada 12 on 05 Dec 14:30, not 29 Nov.",
+  "veto": true,
+  "veto_reason": "date conflict: sources list the fixture on 5 Dec, board says 29 Nov",
+  "picks": [],
+  "avoid": "all markets (date conflict)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.zerozero.pt/competicao/liga-angolana",
+   "https://sg.soccerway.com/angola/girabola/"
+  ]
+ },
+ {
+  "eid": "sr:match:72676182",
+  "fx": "Union Mauer v SV Post Vienna",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Wiener Stadtliga R15. Mauer top (30 pts) v Post SV near bottom (11 pts).",
+  "news": "DATE CONFLICT: Ligaportal R15 preview lists Mauer v Post SV for Sat 28.11.2026 14:00, so it may already have been played; board says 29 Nov 15:00 UTC.",
+  "veto": true,
+  "veto_reason": "date conflict: Ligaportal lists Sat 28 Nov 14:00",
+  "picks": [],
+  "avoid": "all markets (date conflict / possibly already played); amateur",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.ligaportal.at/wien/wiener-liga/vorschau/44951-wiener-stadtliga-2026-2027-interwetten-vorschau-runde-15",
+   "https://www.ligaportal.at/wien/wiener-liga/expertentipp/44968-wiener-stadtliga-2026-2027-expertentipp-runde-15"
+  ]
+ },
+ {
+  "eid": "sr:match:75946868",
+  "fx": "Al Hidd v AL-Khaldiya SC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Bahrain PL R8. Khaldiya title chasers; H2H: Hidd 0 wins in 6+, lost 1-2 twice in 2025-26. Hidd scores 0.4 per home game (1W in 5).",
+  "news": "Ysscores lists the game for 29 Nov (time shown as 07:00, probably pm local, close to the board's 15:00 UTC); no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.22,
+    "p": 0.779076,
+    "why": "Khaldiya DNB: title-chasing side v Hidd, who have no H2H win in 6+ meetings and score 0.4 per home game; a draw voids. Own p ~0.78 (house 0.78)."
+   }
+  ],
+  "avoid": "Over 1.5 (Gulf thin-scoring); away 1X2 at p 0.60",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.ysscores.com/en/match/6505069/Hidd-SC-vs-Al-Khaldiya-SC",
+   "https://www.newsofbahrain.com/en/article/ten-man-khaldiya-strike-late-to-boost-title-charge-wk_post-131532",
+   "https://www.worldfootball.net/match-report/co1395/bahrain-premier-league/ma11622758/al-hidd_al-khalidiya/head-to-head/"
+  ]
+ },
+ {
+  "eid": "sr:match:76914652",
+  "fx": "Club Cipolletti v CA Sarmiento de la Banda",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Federal A Rev\u00e1lida semi-final, second leg (KNOCKOUT). First leg 0-0 in Santiago del Estero; Cipolletti has the sporting advantage (a draw is enough). Kick-off 17:00 local = 20:00 UTC matches the board. Promotion at stake.",
+  "news": "La Nueva/La Br\u00fajula: Cipolletti hosts Sarmiento LB, 17:00, with a draw enough to advance.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no markets on board; knockout",
+  "confidence": 0.15,
+  "sources": [
+   "http://www.lanueva.com/nota/2026-11-15-19-6-0-revalida-cipolletti-sarmiento-de-la-banda-y-douglas-estan-en-semis-y-la-buena-noticia-para-olimpo",
+   "https://www.labrujula24.com/notas/2026/11/26/olimpo-ya-tiene-horario-y-arbitro-para-la-revancha-ante-douglas-haig-por-el-federal-a-n532692/"
+  ]
+ },
+ {
+  "eid": "sr:match:73719784",
+  "fx": "Cleveland Cavaliers v Miami Heat",
+  "sport": "basketball",
+  "absences": "CLE: Evan Mobley OUT (toe), Nae'Qwan Tomlin OUT (back). MIA: no injuries; Giannis Antetokounmpo available despite a groin issue.",
+  "context": "Afternoon game 3:30pm ET (20:30 UTC matches the board). Rematch; Miami won the last meeting 133-121; Miami 8-2 in the last 10.",
+  "news": "Cavs without Mobley; Heat at full strength.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=-9.5",
+    "desc": "Away (+9.5)",
+    "odds": 1.31,
+    "p": 0.7455144933,
+    "why": "Miami +9.5: credible full-strength receiver (8-2 last 10, won the H2H 133-121) v a Cavs team without its defensive anchor Mobley. Own p ~0.78 (house 0.746)."
+   },
+   {
+    "mid": "225",
+    "spec": "total=227.5",
+    "desc": "Over 227.5",
+    "odds": 1.31,
+    "p": 0.740406,
+    "why": "Centre ~238; Mobley out weakens CLE rim defence; Miami's last 6 home totals 218-267. Own p ~0.76 (house 0.74)."
+   }
+  ],
+  "avoid": "Cavs ML/handicap (Mobley out)",
+  "confidence": 0.3,
+  "sources": [
+   "https://cavaliersnation.com/2026/11/28/cavs-heat-injury-report-evan-mobley-out-giannis-available/",
+   "https://www.fearthesword.com/cavs-injury-report/54885/cavs-vs-heat-how-to-watch-odds-and-injury-report",
+   "https://www.talkbasket.net/230806-nba-injury-report-morant-cunningham-listed-on-sunday-november-29"
+  ]
+ },
+ {
+  "eid": "sr:match:73719778",
+  "fx": "Memphis Grizzlies v Los Angeles Lakers",
+  "sport": "basketball",
+  "absences": "MEM: Cameron Boozer, Jerami Grant, GG Jackson, Scotty Pippen Jr (conflict: out/GTD), Richie Saunders OUT; Zach Edey doubtful; Isaiah Stewart questionable. LAL: no injuries (Reaves cleared).",
+  "context": "Lakers 15-4; Memphis has up to 8 players out.",
+  "news": "Grizzlies heavily depleted; Lakers healthy.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no markets on board",
+  "confidence": 0.2,
+  "sources": [
+   "https://lakersdaily.com/lakers-release-full-injury-report-as-grizzlies-could-be-without-8-players/",
+   "https://bvmsports.com/2026/11/28/lakers-injury-report-reaves-cleared-grizzlies-have-8-out/",
+   "https://www.talkbasket.net/230806-nba-injury-report-morant-cunningham-listed-on-sunday-november-29"
+  ]
+ },
+ {
+  "eid": "sr:match:73719780",
+  "fx": "San Antonio Spurs v Boston Celtics",
+  "sport": "basketball",
+  "absences": "SAS: Tobias Harris OUT (calf), Dylan Harper OUT (hip, ~Dec 13), Jayden Quaintance OUT; Wembanyama off the report (back tightness cleared). BOS: Mitchell Robinson OUT (illness, one preview); Tatum status unconfirmed (stale GTD-rest tag).",
+  "context": "Spurs 8-2 in the last 10 with an elite defence (102.9 allowed); Boston's recent games are low totals (86-87, 87-88, 96-97).",
+  "news": "Wembanyama cleared; Spurs without Harper and Harris.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "225",
+    "spec": "total=225.5",
+    "desc": "Under 225.5",
+    "odds": 1.3,
+    "p": 0.743307,
+    "why": "Spurs allow 97.8 at home; Boston's last 6 totals 173-247, mostly <210; centre ~214, so 11.5 points of cushion. Own p ~0.77 (house 0.743)."
+   },
+   {
+    "mid": "223",
+    "spec": "hcp=-12.5",
+    "desc": "Away (+12.5)",
+    "odds": 1.3,
+    "p": 0.747828,
+    "why": "Celtics are a credible receiver (5-5, 99.3 allowed) and the Spurs are without Harper and Harris; low-possession game. Own p ~0.77 (house 0.748)."
+   }
+  ],
+  "avoid": "Spurs ML at p 0.64",
+  "confidence": 0.3,
+  "sources": [
+   "https://parlae.io/news/nba/2026/11/victor-wembanyama-off-injury-report",
+   "https://www.sportsmole.co.uk/basketball/boston-celtics/preview/boston-celtics-vs-san-antonio-spurs-player-props-injury-report-and-prediction--nba_610085.html",
+   "https://bleacherreport.com/articles/25504672-victor-wembanyama-injury-update-latest-spurs-stars-status-and-earliest-return-date-possible"
+  ]
+ },
+ {
+  "eid": "sr:match:73717356",
+  "fx": "New Orleans Privateers v Florida Gulf Coast Eagles",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NCAA November, mid-major; both 4-6 in the last 10.",
+  "news": "No news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no markets on board; no NCAA catches in November",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:74713972",
+  "fx": "Texas State Bobcats v Nicholls State Colonels",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Texas State 9-0 (per CBS) v Nicholls 2-5, 0-6 away.",
+  "news": "Fixture confirmed 29 Nov at Texas State.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.02 below the band; -18.5 to -22.5 spreads are coin flips; no NCAA catches in November",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.cbssports.com/college-basketball/rankings/net/"
+  ]
+ },
+ {
+  "eid": "sr:match:73719782",
+  "fx": "Utah Jazz v Phoenix Suns",
+  "sport": "basketball",
+  "absences": "UTA: Lauri Markkanen OUT (hand/wrist), Jaren Jackson Jr OUT (knee/MCL); Mo Bamba and Svi Mykhailiuk questionable. PHX: Mark Williams OUT (shoulder surgery).",
+  "context": "Utah 0-6 at home and 2-8 in the last 10; Phoenix 4-1 on the road.",
+  "news": "Jazz without their two best players.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=-4.5",
+    "desc": "Away (+4.5)",
+    "odds": 1.31,
+    "p": 0.742801,
+    "why": "Suns +4.5: the favourite receiving points v a Jazz side 0-6 at home and missing Markkanen and Jackson Jr. Own p ~0.78 (house 0.743)."
+   }
+  ],
+  "avoid": "Jazz handicaps; totals (lost scorers make the Under tempting but p < 0.82)",
+  "confidence": 0.3,
+  "sources": [
+   "https://nba.com/suns/news/11-29-2026-suns-at-jazz-game-preview",
+   "https://foxsportsabq.iheart.com/content/2026-11-29-suns-vs-jazz-injury-report-nov-29/",
+   "https://www.talkbasket.net/230806-nba-injury-report-morant-cunningham-listed-on-sunday-november-29"
+  ]
+ },
+ {
+  "eid": "sr:match:73867938",
+  "fx": "Ohio State Buckeyes v Lipscomb Bisons",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Ohio State 4-3 v Lipscomb (1-5 away).",
+  "news": "Fixture listed 29 Nov, 5:30pm ET.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.01 below the band; no NCAA catches",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.cbssports.com/college-basketball/rankings/net/"
+  ]
+ },
+ {
+  "eid": "sr:match:73807058",
+  "fx": "Fresno St Bulldogs v South Dakota State Jackrabbits",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "SDSU 5-3 on a 3-game losing run; Fresno 5-2. VENUE: neutral site, XULA Convocation Center, New Orleans (tournament game), not a Fresno home game.",
+  "news": "Neutral-site game in New Orleans per SDSU/Bleacher Nation; board home/away is nominal only.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML p 0.54; home-form stats irrelevant (neutral site)",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.bleachernation.com/how-to-watch/2026/11/29/fresno-state-vs-south-dakota-state-free-live-stream-tv-channel-how-to-watch/",
+   "https://www.rotowire.com/betting/college-basketball/game/fresno-state-vs-south-dakota-state-odds-2026-11-29-3029966"
+  ]
+ },
+ {
+  "eid": "sr:match:73719786",
+  "fx": "Detroit Pistons v Orlando Magic",
+  "sport": "basketball",
+  "absences": "DET: Cade Cunningham OUT/GTD (knee, sources conflict), Jalen Duren OUT (hamstring), Duncan Robinson OUT, Taurean Prince OUT, Ebuka Okorie OUT. ORL: Paolo Banchero OUT (ankle), Jonathan Isaac, Noah Penda, Izaiyah Nelson OUT; Anthony Black, KPJ day-to-day.",
+  "context": "Both sides depleted; Detroit 104-86 in the H2H.",
+  "news": "Cade's status is uncertain; Duren and Banchero are out.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=-12.5",
+    "desc": "Away (+12.5)",
+    "odds": 1.3,
+    "p": 0.752286,
+    "why": "Magic +12.5: credible receiver (5-5, 4-3 away) and Detroit may lack Cunningham and Duren, which caps the home blowout ceiling. Own p ~0.78 (house 0.752)."
+   }
+  ],
+  "avoid": "Pistons ML (Cade uncertain); totals",
+  "confidence": 0.25,
+  "sources": [
+   "https://957wdae.iheart.com/content/2026-11-29-magic-vs-pistons-injury-report-nov-29/",
+   "https://bangthebook.com/orlando-magic-vs-detroit-pistons-prediction-2026-11-29",
+   "https://www.talkbasket.net/230806-nba-injury-report-morant-cunningham-listed-on-sunday-november-29"
+  ]
+ },
+ {
+  "eid": "sr:match:73719788",
+  "fx": "New York Knicks v Atlanta Hawks",
+  "sport": "basketball",
+  "absences": "NYK: OG Anunoby, Josh Hart, Jordan Clarkson, Miles McBride questionable; Andre Drummond OUT. ATL: CJ McCollum, Jock Landale, Mouhamed Gueye, Henri Veesaar, Asa Newell OUT.",
+  "context": "Hawks 8-2 in the last 10.",
+  "news": "Both depleted.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no markets on board",
+  "confidence": 0.15,
+  "sources": [
+   "https://clutchpoints.com/nba/new-york-knicks/knicks-news-josh-hart-og-anunoby-among-players-injury-report-hawks-game",
+   "https://dknetwork.draftkings.com/2026/11/29/og-anunoby-headlines-todays-nba-injury-report-sunday-11-29-26/"
+  ]
+ },
+ {
+  "eid": "sr:match:73719792",
+  "fx": "Portland Trail Blazers v New Orleans Pelicans",
+  "sport": "basketball",
+  "absences": "POR: Damian Lillard, Shaedon Sharpe, Vit Krejci, Hansen Yang, Chris Youngblood OUT. NOP: Dejounte Murray OUT; Ja Morant questionable (hamstring); Bennedict Mathurin questionable.",
+  "context": "Portland 4-0 at home; Pelicans 2-8 and allow 122.4 per game.",
+  "news": "Blazers without Lillard and Sharpe; Pelicans may lack Morant.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "219",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.21,
+    "p": 0.8038643672,
+    "why": "Portland ML: 4-0 at home, +8.7 net over the last 10 v a 2-8 Pelicans side without Murray and possibly Morant. Own p ~0.80 (house 0.804)."
+   },
+   {
+    "mid": "225",
+    "spec": "total=218.5",
+    "desc": "Over 218.5",
+    "odds": 1.29,
+    "p": 0.750906,
+    "why": "Pelicans allow 122.4; Portland scores 118 at home; centre ~230. Own p ~0.76 (house 0.751)."
+   }
+  ],
+  "avoid": "Pelicans catches 17.5+ (weak receiver, L26)",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.nba.com/pelicans/news/pelicans-vs-trail-blazers-injury-report-game-preview-11-29-2026",
+   "https://si.com/nba/trailblazers/onsi/ja-morant-injury-update-gives-blazers-big-decision",
+   "https://www.talkbasket.net/230806-nba-injury-report-morant-cunningham-listed-on-sunday-november-29"
+  ]
+ },
+ {
+  "eid": "sr:match:73719790",
+  "fx": "Toronto Raptors v Denver Nuggets",
+  "sport": "basketball",
+  "absences": "TOR: Kawhi Leonard OUT (knee management), RJ Barrett OUT (hamstring); Quickley, Murray-Boyles, Walter questionable. DEN: only G-League/two-way players out.",
+  "context": "Toronto 1-6 at home; Denver 5-1 away, 120.7 points per game on the road.",
+  "news": "Raptors short of two starters; Nuggets healthy.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=-5.5",
+    "desc": "Away (+5.5)",
+    "odds": 1.32,
+    "p": 0.735548,
+    "why": "Nuggets +5.5: a healthy favourite receiving points v a Raptors side 1-6 at home and without Leonard and Barrett. Own p ~0.78 (house 0.736)."
+   },
+   {
+    "mid": "225",
+    "spec": "total=211.5",
+    "desc": "Over 211.5",
+    "odds": 1.28,
+    "p": 0.757076,
+    "why": "Denver's road games average 235.7 total (120.7+115.0); centre ~223. Own p ~0.77 (house 0.757)."
+   }
+  ],
+  "avoid": "Raptors handicaps",
+  "confidence": 0.3,
+  "sources": [
+   "https://dknetwork.draftkings.com/2026/11/29/og-anunoby-headlines-todays-nba-injury-report-sunday-11-29-26/",
+   "https://www.talkbasket.net/230806-nba-injury-report-morant-cunningham-listed-on-sunday-november-29"
+  ]
+ },
+ {
+  "eid": "sr:match:76914654",
+  "fx": "Club Olimpo v Douglas Haig",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Federal A Rev\u00e1lida semi-final, second leg (KNOCKOUT) at the Roberto Carminatti. Olimpo has the sporting advantage: a draw is enough; Douglas Haig must win. DATA NOTE: one source summary says the first leg was 1-1, while the SR data shows 2-2; either way the aggregate is level, so the qualification logic is unchanged. Kick-off 20:00 local = 23:00 UTC matches the board.",
+  "news": "La Br\u00fajula: Olimpo v Douglas, Sun 20:00, referee Billone Carpio; a draw takes Olimpo to the final.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.36,
+    "p": 0.698713,
+    "why": "Olimpo DNB (allowed in knockouts): a draw is enough, Olimpo are unbeaten at home in 4 (2W 2D), and Douglas must chase. Draw voids. Own p ~0.70 (house 0.699)."
+   }
+  ],
+  "avoid": "1X2 result-sides (knockout); DC Home/Draw (result-side in a knockout)",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.labrujula24.com/notas/2026/11/26/olimpo-ya-tiene-horario-y-arbitro-para-la-revancha-ante-douglas-haig-por-el-federal-a-n532692/",
+   "http://www.lanueva.com/nota/2026-11-15-19-6-0-revalida-cipolletti-sarmiento-de-la-banda-y-douglas-estan-en-semis-y-la-buena-noticia-para-olimpo"
+  ]
+ },
+ {
+  "eid": "sr:match:74071588",
+  "fx": "North Texas Mean Green v Drake Bulldogs",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "North Texas (5-1 at home) v Drake; records conflict across sources (4-3 v 4-2).",
+  "news": "Fixture confirmed 29 Nov at UNT.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no markets on board",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.bleachernation.com/how-to-watch/2026/11/29/north-texas-vs-drake-free-live-stream-tv-channel-how-to-watch/"
+  ]
+ },
+ {
+  "eid": "sr:match:77198902",
+  "fx": "Boca Juniors v Gimnasia y Esgrima La Plata",
+  "sport": "football",
+  "absences": "BOCA: Milton Delgado OUT (not fit), Williams Alarc\u00f3n OUT (adductor tear). GIMNASIA: GK Harlen Castillo suspended (red card v Newell's), so Nelson Insfr\u00e1n starts.",
+  "context": "Torneo Clausura 2026 QUARTER-FINAL, a single-leg KNOCKOUT at La Bombonera, 20:30 local (23:30 UTC, matches the board). Boca play the Copa Argentina final v Platense on Wed 2 Dec (rotation risk). Big club.",
+  "news": "Boca v Gimnasia QF; Boca congested with the cup final in 3 days; Gimnasia without their first-choice keeper.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no markets on board; result-sides banned (knockout, big club)",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.lanacion.com.ar/deportes/futbol/cuando-juega-boca-vs-gimnasia-por-los-cuartos-de-final-del-torneo-clausura-2026-nid28112026/",
+   "https://lanumero12.com.ar/boca-gimnasia-baja-confirmada-posible-formacion/",
+   "https://www.vavel.com/ar/futbol-argentino/2026/11/28/bocajuniors/1281270-boca-buscara-meterse-en-semifinales-ante-gimnasia-en-la-bombonera.html"
+  ]
+ },
+ {
+  "eid": "sr:match:74097946",
+  "fx": "Washington Huskies v Norfolk State Spartans",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Washington (5-1 at home) v Norfolk State (0-4 away); first meeting; BTN.",
+  "news": "Fixture confirmed 29 Nov at Alaska Airlines Arena.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no markets on board",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.fox.com/sports/basketball/mens-college-basketball/watch-norfolk-state-spartans-vs-washington-huskies-cbb-nov-29-2026"
+  ]
+ },
+ {
+  "eid": "sr:match:73692738",
+  "fx": "Grand Canyon Lopes v Incarnate Word Cardinals",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Grand Canyon 6-0 v Incarnate Word 1-6 (0-6 away).",
+  "news": "School sites confirm 29 Nov at Global Credit Union Arena.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.01 below the band; no NCAA catches",
+  "confidence": 0.1,
+  "sources": [
+   "https://gculopes.com/sports/mens-basketball/schedule",
+   "https://uiwcardinals.com/sports/mens-basketball/schedule/2026-27"
+  ]
+ },
+ {
+  "eid": "sr:match:73719794",
+  "fx": "Golden State Warriors v LA Clippers",
+  "sport": "basketball",
+  "absences": "GSW: Stephen Curry OUT (oblique), Jimmy Butler OUT (ACL), Moses Moody OUT, Kristaps Porzingis OUT (not with team); Gui Santos questionable/out. LAC: Bradley Beal OUT, Jordan Miller OUT; Yanic Konan Niederhauser questionable.",
+  "context": "Clippers have lost six straight (0-5 away); Warriors 4-0 at home but scoring 94-98 in recent road games.",
+  "news": "Short-handed Warriors (no Curry) host a slumping Clippers side.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "225",
+    "spec": "total=228.5",
+    "desc": "Under 228.5",
+    "odds": 1.28,
+    "p": 0.757745,
+    "why": "Without Curry, Butler and Porzingis, Golden State's offence is thin (94, 94, 98 recently); centre ~216, so 12.5 points of cushion. Own p ~0.78 (house 0.758)."
+   }
+  ],
+  "avoid": "sides (both depleted, low-information)",
+  "confidence": 0.25,
+  "sources": [
+   "https://athlonsports.com/nba/golden-state-warriors/final-injury-report-for-clippers-warriors-will-stephen-curry-draymond-green-play",
+   "https://hoopsnightly.com/games/2026-11-29-lac-at-gsw",
+   "https://sportssd.iheart.com/content/2026-11-29-clippers-vs-warriors-injury-report-nov-29/"
+  ]
+ },
+ {
+  "eid": "sr:match:73719796",
+  "fx": "Sacramento Kings v Minnesota Timberwolves",
+  "sport": "basketball",
+  "absences": "MIN: Anthony Edwards OUT (knee), Donte DiVincenzo OUT (Achilles), Jaylen Clark OUT; LaMelo Ball conflict (out/questionable); Gobert day-to-day. SAC: Zach LaVine questionable (knee), Maxime Raynaud OUT, Ben Simmons OUT (season).",
+  "context": "Kings 1-9 in the last 10 and 1-7 at home.",
+  "news": "Wolves without Edwards; Kings in a nightmare season.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=-1.5",
+    "desc": "Away (+1.5)",
+    "odds": 1.29,
+    "p": 0.7545532327,
+    "why": "Wolves +1.5 (essentially ML plus a point): 7-3 in the last 10 v a Kings side 1-9, LaVine doubtful. Edwards' absence is priced in (ML only 1.33). Own p ~0.75 (house 0.755)."
+   }
+  ],
+  "avoid": "Wolves ML at p 0.73 (< 0.75, Edwards out); Kings handicaps",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.1075thegame.com/2026/11/29/timberwolves-without-injured-lamelo-ball-face-struggling-kings/",
+   "https://statz.ai/nba/news/kings-timberwolves-short-handed-lavine-day-to-day",
+   "https://www.si.com/nba/kings/onsi/sacramento-kings-news/kings-announce-unfavorable-injury-report-vs-timberwolves"
+  ]
+ }
+]
