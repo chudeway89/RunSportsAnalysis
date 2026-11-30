@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-11-30 03:10 UTC. Totals: 18 won · 261 dead · 0 alive · 0 expired before settling · 97 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-11-30 19:47 UTC. Totals: 18 won · 264 dead · 0 alive · 0 expired before settling · 97 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 44 | 8 | 44 | 17.0 | -61% |
-| 8-12 legs | 31 | 3 | 31 | 25.7 | -17% |
-| 13+ legs | 197 | 0 | 197 | 0.0 | -100% |
+| 1-7 legs | 45 | 8 | 45 | 17.0 | -62% |
+| 8-12 legs | 32 | 3 | 32 | 25.7 | -20% |
+| 13+ legs | 198 | 0 | 198 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -382,6 +382,9 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-11-29 | MXAGDG | Sunday panel max (27 legs, 296x, 1 in 982; 500/5000/50000 not reachable from approved pool) | 27 | 15W/3L/4V/5P | DEAD | SK Brann v Kristiansund BK — Over/Under Over 2.5 (2:0); Brighton v Newcastle — Asian Handicap 0 Home (0) (0:1); PFC Sogdiana v Navbahor — Draw No Bet Away (2:1) |
 | 2026-11-29 | PSY68E | QV1MZQ core (5 legs, 2.6x, 1 in 3) | 5 | 2W/2L/0V/1P | DEAD | Pafos FC v Aris Limassol — Over/Under Over 1.5 (0:1); Crystal Palace v Hull City — Over/Under Under 4.5 (2:3) |
 | 2026-11-29 | SALV37 | QV1MZQ edit (converted) (36 legs, 10,121x, 1 in 40,212) | 36 | 14W/11L/1V/10P | DEAD | Brighton v Newcastle — Over/Under Over 1.5 (0:1); SV Ried v TSV Hartberg — Over/Under Over 1.5 (0:0); Pafos FC v Aris Limassol — Over/Under Over 1.5 (0:1); FC Zbrojovka Brno v Viktoria Plzen — Away or Over 2.5 Yes (0:0); Copenhagen v FC Midtjylland — Over/Under Over 1.5 (0:0); Karpaty Lviv v FC Polissya Zhytomyr — Away or Over 2.5 Yes (1:1); FC Sion v Young Boys Bern — Over/Under Over 2.5 (0:1); Vasteraas SK v Hammarby IF — Double Chance & Over/Under 1.5 Draw/Away & Over 1.5 (1:0); SK Brann v Kristiansund BK — Over/Under Over 2.5 (2:0); SV Wehen Wiesbaden v SV Meppen 1912 — Over/Under Over 2.5 (1:1); Salzburg v LASK Linz — Over/Under Over 2.5 (1:1) |
+| 2026-11-30 | KWSW17 | U83D7Q edit (converted) (15 legs, 18.7x, 1 in 35) | 15 | 10W/2L/0V/3P | DEAD | Goztepe Izmir v Trabzonspor — Over/Under Over 1.5 (0:1); Northeast United FC v Punjab FC — Asian Handicap -1.5 Away (+1.5) (3:0) |
+| 2026-11-30 | MYJJRW | U83D7Q core (6 legs, 3.2x, 1 in 4) | 6 | 4W/1L/0V/1P | DEAD | Goztepe Izmir v Trabzonspor — Over/Under Over 1.5 (0:1) |
+| 2026-11-30 | RXSE6S | Monday panel max (9 legs, 5.9x, 1 in 8; 500/5000 not reachable from approved pool) | 9 | 2W/2L/1V/4P | DEAD | Finland v Estonia — Over/Under (incl. overtime) 155.5 Over 155.5 (63:88); CSKA Moscow v Shanghai Dragons — Winner (incl. overtime and penalties) Home (4:5) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
