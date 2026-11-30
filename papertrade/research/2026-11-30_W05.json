@@ -1,0 +1,348 @@
+[
+ {
+  "eid": "sr:match:72764994",
+  "fx": "Resovia Rzeszow v GKS Katowice",
+  "sport": "volleyball",
+  "absences": "none reported",
+  "context": "PlusLiga late Nov: GKS Katowice 4th-5th (14 pts) ABOVE Resovia 6th (13 pts); GKS beat Projekt Warszawa on Nov 26. Board prices Resovia as heavy favourite (set winners p~0.75) despite GKS form 6-4 last 10.",
+  "news": "No team news found; standings show GKS level with/above Resovia, which conflicts with the house pricing of Resovia as a heavy favourite",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All Resovia set/point handicaps and Winner: the table and GKS form argue against a lopsided price. Total sets Under 4.5 p 0.811 is below the 0.82 Under gate.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.plusliga.pl/table/tour/47.html",
+   "https://eurosport.tvn24.pl/siatkowka/plusliga/2026-2027/kalendarz-wyniki.shtml"
+  ]
+ },
+ {
+  "eid": "sr:match:72774908",
+  "fx": "MKS Bedzin v Sedziszow Malopolski",
+  "sport": "volleyball",
+  "absences": "none reported",
+  "context": "TAURON 1. Liga. Confirmed by the Nowak-Mosty MKS Bedzin official site: Mon 30.11 18:00 local (17:00 UTC) at Bedzin Arena, Bedzin at home (one league news page listed the fixture reversed, but the club site and mecze24 agree on Bedzin home). AVIA Sedziszow is a promoted side, 9th, and 0-4 away in last-10 data. Bedzin: 5-2 at home; recent 2-3 loss at KPS Siedlce (Nov 20); beat Jaworzno 3-0 on Nov 6.",
+  "news": "Promoted Sedziszow visit Bedzin; date/time/venue confirmed by the club site",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "186",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.24,
+    "p": 0.770275,
+    "why": "Mechanism: promoted Sedziszow 0-4 away, Bedzin 5-2 at home and its first home meeting with the newcomer. Own p 0.79 (house 0.77)."
+   }
+  ],
+  "avoid": "Point handicaps; Sedziszow to win a set (p 0.68, too close to call)",
+  "confidence": 0.25,
+  "sources": [
+   "https://mksbedzin.pl/",
+   "https://tylkoslask.pl/mks-bedzin-beniaminek-z-podkarpacia-przyjedzie-po-historyczny-mecz",
+   "https://www.mecze24.pl/siatkowka/avia-sedziszow-malopolski-mks-banimex-bedzin",
+   "https://radio.lublin.pl/2026/11/siatkarski-mecz-na-szczycie-avia-gra-w-bedzinie/"
+  ]
+ },
+ {
+  "eid": "sr:match:72774896",
+  "fx": "McKis Energetyk Jaworzno v SMS PZPS Spala",
+  "sport": "volleyball",
+  "absences": "none reported",
+  "context": "TAURON 1. Liga. SMS PZPS Spala is the Polish federation youth (school) team, so this is a YOUTH side: no result picks. Spala 1-9 last 10 and 0-4 away; lost 0-3 at KPS Siedlce on Nov 17. MCKiS Jaworzno beat Sparta Grodzisk 3-1 on Nov 16 but lost 0-3 at Bedzin. No source confirms this exact date, but none conflicts with it either.",
+  "news": "No fixture-specific news found; Spala is the federation youth team",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Youth side: no result or handicap picks; the totals are a coin flip",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.tauron1liga.pl/games.html",
+   "https://www.tauron1liga.pl/games/id/1103862/nocookies/1.html"
+  ]
+ },
+ {
+  "eid": "sr:match:72119632",
+  "fx": "MODO Hockey v SDE Hockey",
+  "sport": "ice hockey",
+  "absences": "unknown",
+  "context": "Women's SDHL. Sofascore lists MODO v SDE as Round 12 on Nov 28 2026 17:00 UTC; the board says Nov 30 18:00 UTC. That is a DATE CONFLICT. H2H on the board: SDE won 2-0 twice.",
+  "news": "Date conflict: Sofascore has this fixture on Nov 28, not Nov 30",
+  "veto": true,
+  "veto_reason": "Date conflict between sources (Sofascore Nov 28 vs board Nov 30); women's league",
+  "picks": [],
+  "avoid": "Everything",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.sofascore.com/ice-hockey/match/sde-hockey-modo-hockey/tVtbsxVtb"
+  ]
+ },
+ {
+  "eid": "sr:match:72909712",
+  "fx": "Nashville Predators v Ottawa Senators",
+  "sport": "ice hockey",
+  "absences": "OTT: William Eklund (ankle, out to early Jan), Warren Foegele (knee, out to ~Dec 27), Hayden Hodgson (conflicting status). NSH: none (William Trudeau sent to AHL Milwaukee).",
+  "context": "Monday 1pm ET (18:00 UTC) at Bridgestone Arena, confirmed. Ottawa are road favourites (-139). Batherson has 12G-10A for Ottawa; Forsberg leads Nashville. Both teams score 3.3-3.4 a game and allow 2.7-2.8 over the last 10. Nashville have an elite penalty kill (RX preview).",
+  "news": "Ottawa without Eklund and Foegele; Nashville healthy; Ottawa favoured on the road",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "20",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.2,
+    "p": 0.808334,
+    "why": "Ottawa average 3.4 goals over the last 10 (3.4 away) and Batherson is in form. Even without Eklund and Foegele, 2+ goals is the base case. Own p 0.82."
+   }
+  ],
+  "avoid": "Away ML (p 0.56 is below the away gate); Over 5.5. Don't stack this with several other NHL Overs on one slip.",
+  "confidence": 0.25,
+  "sources": [
+   "https://insidetherink.com/nhl-game-preview-ottawa-senators-at-nashville-predators-with-line-combinations-11-30-2026/",
+   "https://www.espn.com/nhl/preview/_/gameId/401892825",
+   "https://www.bleachernation.com/picks/2026/11/30/senators-vs-predators-prediction-live-odds-stats-history-and-picks-monday-november-30-2026/",
+   "https://og.com/learn/senators-vs-predators-prediction-lineups-2026-11-30"
+  ]
+ },
+ {
+  "eid": "sr:match:72775308",
+  "fx": "Bks Bielsko-Biala v Chemik Police",
+  "sport": "volleyball",
+  "absences": "unknown",
+  "context": "Women's Tauron Liga. Mecze24 says Mon 30.11 19:00 local (=18:00 UTC, matches the board). Sofascore lists the match on Nov 28 17:00 UTC: DATE CONFLICT.",
+  "news": "Date conflict between mecze24 (Nov 30) and Sofascore (Nov 28)",
+  "veto": true,
+  "veto_reason": "Date conflict between sources; women's league",
+  "picks": [],
+  "avoid": "Everything",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.mecze24.pl/transmisje/bks-bielsko-biala-chemik-police-gdzie-transmisja-30-11-2026",
+   "https://www.sofascore.com/volleyball/match/chemik-police-bks-stal-bielsko-biala/uCpsoBW",
+   "https://bbosir.bielsko.pl/wydarzenia/tauron-liga-bks-bostik-zgo-bielsko-biala-vs-chemik-police"
+  ]
+ },
+ {
+  "eid": "sr:match:76905550",
+  "fx": "EV Zug v HC Ambri-Piotta",
+  "sport": "ice hockey",
+  "absences": "unknown",
+  "context": "National League. nau.ch match-centre: \"EV Zug gegen HC Ambri-Piotta wurde abgesagt\" (a Zug-Ambri game was CANCELLED, listed as Nov 11). The Blick 30.11.2026 page mentions a \"L\u00f6cher im Eis\" (holes in the ice) dispute and play resuming on Friday. This board eid is new, which suggests a rescheduled or replayed game. The status cannot be confirmed.",
+  "news": "Previous Zug-Ambri game cancelled (ice damage); the Nov 30 date and status are unverified",
+  "veto": true,
+  "veto_reason": "Date/status conflict: cancelled/rescheduled fixture, ice-condition issue, Nov 30 not confirmed",
+  "picks": [],
+  "avoid": "Everything",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.nau.ch/sport/matchcenter/national-league-ev-zug-gegen-hc-ambri-piotta-ab-1945-live-67200817",
+   "https://www.blick.ch/sport/eishockey/nl/national-league-ev-zug-hc-ambri-piotta-30112026/d7cblxl"
+  ]
+ },
+ {
+  "eid": "sr:match:73399812",
+  "fx": "Futura Volley Giovani Busto Arsizio v Imola Volley",
+  "sport": "volleyball",
+  "absences": "unknown",
+  "context": "Women's Serie A2. No source confirms the Nov 30 fixture (no conflict found either). Busto 8-2 last 10 (5-1 at home); Imola 3-7 (1-4 away). Busto beat Imola in both 2025-26 meetings.",
+  "news": "No news found for this fixture",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's: no picks; the totals are a coin flip",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.legavolleyfemminile.it/futura-volley-6-bellissima-anche-imola-si-inchina-alle-bustocche/",
+   "https://it.wikipedia.org/wiki/Futura_Volley_Giovani"
+  ]
+ },
+ {
+  "eid": "sr:match:72765006",
+  "fx": "Projekt Warsaw v Trefl Gdansk",
+  "sport": "volleyball",
+  "absences": "none reported",
+  "context": "PlusLiga. Late-Nov table: Projekt 3rd (18 pts), Trefl 8th (12 pts). Projekt lost to GKS Katowice on Nov 26 (4 days rest, no congestion found). H2H: Projekt won both 2025-26 meetings 3-0 (Nov 16 2025, Feb 1 2026).",
+  "news": "No injury news; table gap and H2H favour Projekt",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "186",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.22,
+    "p": 0.78751,
+    "why": "Mechanism: H2H, Projekt won both meetings last season 3-0; 6-point table gap; home side. Own p 0.80 (house 0.79). Fixture-specific H2H only, so this is fill-grade."
+   }
+  ],
+  "avoid": "Point handicaps, set totals",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.polsatsport.pl/wiadomosc/2026-02-01/trefl-gdansk-projekt-warszawa-siatkowka-plusliga-wynik-kto-wygral-mecz/",
+   "https://www.polsatsport.pl/wiadomosc/2025-11-16/projekt-warszawa-trefl-gdansk-siatkowka-plusliga-wynik-kto-wygral-mecz/",
+   "https://www.plusliga.pl/table/tour/47.html"
+  ]
+ },
+ {
+  "eid": "sr:match:75360762",
+  "fx": "Fluminense RJ v EC Pinheiros",
+  "sport": "volleyball",
+  "absences": "unknown",
+  "context": "Women's Superliga. Confirmed Mon 30/11 18:30 BRT (21:30 UTC, matches the board) at Tijuca Tenis Clube, a postponed round-2 game. Fluminense 9th (4 pts from 6), lost 2-3 to Praia; Pinheiros 7th (7 pts, 3-3), came from behind to beat Brasilia 3-1. The board makes Fluminense a 0.75 favourite despite being below Pinheiros in the table: pricing tension.",
+  "news": "Postponed game confirmed for tonight; Pinheiros above Fluminense in the table",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's: no picks. Avoid the Fluminense Winner/handicaps: the table contradicts the house favourite.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.otempo.com.br/sports/volei/2026/11/30/superliga-feminina-hoje-30-11-jogo-e-onde-assistir-ao-vivo",
+   "https://www.netflu.com.br/fluminense-x-pinheiros-saiba-onde-assistir-ao-duelo-pela-superliga-feminina/",
+   "https://webvolei.com.br/pinheiros-vira-sobre-brasilia-em-confronto-direto-da-superliga-feminina/"
+  ]
+ },
+ {
+  "eid": "sr:match:72909702",
+  "fx": "New York Rangers v Carolina Hurricanes",
+  "sport": "ice hockey",
+  "absences": "NYR: Igor Shesterkin OUT (lower body/knee, long-term), 8 players on IR including Gabe Perreault; Pavel Dorofeyev may return. CAR: Nikolaj Ehlers out (lower body).",
+  "context": "Carolina are the first team to 20 wins, on a 4-game win streak, scoring 4.3 a game over the last 10. NYR start Dylan Garand (Korpisalo backup) behind a depleted lineup. Carolina likely start Kochetkov (3rd in GAA). Previews favour Carolina, including -1.5.",
+  "news": "Shesterkin out, Garand in goal for a depleted NYR; Carolina on a 4-game streak",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "20",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.43,
+    "p": 0.673975,
+    "why": "Named mechanism: Shesterkin out, so the backup Garand starts behind a Rangers side with 8 on IR; Carolina average 4.3 goals over the last 10. Own p 0.72 (house 0.67)."
+   }
+  ],
+  "avoid": "Carolina ML/DC (away result-side below p 0.75); Under 2.5 NYR team total",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.cbssports.com/nhl/news/hurricanes-seek-fifth-straight-win-in-visit-to-depleted-rangers/",
+   "https://insidetherink.com/nhl-game-preview-carolina-hurricanes-at-new-york-rangers-with-line-combinations-11-30-2026/",
+   "https://www.si.com/nhl/rangers/onsi/injuries/ny-rangers-could-get-much-needed-reinforcement-against-hurricanes",
+   "https://bettorsinsider.com/nhl/2026/11/30/hurricanes-vs-rangers-prediction-carolina-rolls-at-msg/"
+  ]
+ },
+ {
+  "eid": "sr:match:72909704",
+  "fx": "Pittsburgh Penguins v Columbus Blue Jackets",
+  "sport": "ice hockey",
+  "absences": "PIT: Rakell (LB, GTD/conflicting), Rust, Chinakhov, Robertson, Graves, Soderblom out. CBJ: G Sam Montembeault IR, D Simon Edvinsson IR, Olivier and Garland IR, Mateychuk DTD; head coach Bowness absent (Don Granato behind the bench).",
+  "context": "PIT 9-15-2, CBJ 9-14-1: two bottom sides. CBJ won the earlier meeting 3-2 in a shootout. Line O/U 6.5. Over the last 10, both sides allow 3.4 a game; PIT allow 4.25 at home.",
+  "news": "Heavy injuries both sides; CBJ missing goalie Montembeault, Edvinsson and head coach Bowness",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=4.5",
+    "desc": "Over 4.5",
+    "odds": 1.33,
+    "p": 0.7273687196,
+    "why": "Mechanism: Columbus without starter Montembeault and top D Edvinsson, with an interim bench boss; PIT allow 4.25 at home over the last 10. Both teams GA 3.4. Own p 0.75 (house 0.727)."
+   }
+  ],
+  "avoid": "Result sides (two weak teams, coin flip); Columbus +2.5 catch",
+  "confidence": 0.25,
+  "sources": [
+   "https://insidetherink.com/nhl-game-preview-columbus-blue-jackets-at-pittsburgh-penguins-with-line-combinations-11-30-2026/",
+   "https://sports.yahoo.com/nhl/articles/penguins-host-blue-jackets-overtime-090017824.html",
+   "https://www.canucksworld.com/2026/11/30/game-preview-columbus-blue-jackets-pittsburgh-penguins-11-30-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:72909706",
+  "fx": "Toronto Maple Leafs v Philadelphia Flyers",
+  "sport": "ice hockey",
+  "absences": "TOR: 8 out incl. D Chris Tanev (IR), Cole McWard, Marshall Rifai; Max Domi, Miles Wood, G Merzlikins; Dakota Joshua (illness) may return. PHI: Matvei Michkov (illness, GTD, team-high 11 G), Owen Tippett (LB, GTD), Nikita Grebenkin out.",
+  "context": "Toronto 10-14-4, lost 8 of the last 10 at home and 0-6 at home in the last-10 data (allowing 4.0 at home); thin blue line. Philly 6-4 last 10, 4-2 away, scoring 3.67 and allowing 3.67 away. Beatline lists the date as Dec 1 (UTC rollover, not a real conflict).",
+  "news": "Leafs thin on D and slumping at home; Michkov and Tippett game-time decisions",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=4.5",
+    "desc": "Over 4.5",
+    "odds": 1.38,
+    "p": 0.701723,
+    "why": "Mechanism: Toronto's depleted defence (Tanev, McWard and Rifai out) allows 4.0 at home; Philly's away games average 7.3 total goals. Risk: Michkov is a GTD. Own p 0.72 (house 0.70)."
+   }
+  ],
+  "avoid": "Toronto ML (house fav at p 0.55 v 0-6 home form: fragile favourite); Flyers +1.5 (catch rule borderline at fav p 0.55)",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.espn.com/nhl/preview/_/gameId/401892828",
+   "https://www.cbssports.com/nhl/news/slumping-maple-leafs-seek-offensive-reset-against-flyers/",
+   "https://www.beatlinesports.com/2026/11/30/beatline-nhl-phi-at-tor-2026-12-01/"
+  ]
+ },
+ {
+  "eid": "sr:match:72909708",
+  "fx": "Winnipeg Jets v Chicago Blackhawks",
+  "sport": "ice hockey",
+  "absences": "WPG: Mantha, Kovacevic, Casey, DeMelo, Rosen, Namestnikov, Bjugstad on IR, plus an unnamed lower-body injury from the Nov 28 loss at NJ. Hellebuyck traded to New Jersey (not a Jets goalie). CHI: no current list found.",
+  "context": "Chicago (10-14) at Winnipeg (14-10); board kick-off 00:30 UTC Dec 1 matches Beatline's Dec 1. The Jets lost 2-1 at NJ on Nov 28 (back home after a road trip). Without Hellebuyck and with 7+ on IR, Winnipeg are not the defensive side of past seasons. Last 10: WPG GF 3.8 / GA 2.6; CHI GF 3.5 / GA 3.3 (4.0 GA away).",
+  "news": "Jets missing 7+ to IR and no Hellebuyck; Chicago concede 4.0 away",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=4.5",
+    "desc": "Over 4.5",
+    "odds": 1.33,
+    "p": 0.726332,
+    "why": "Mechanism: no Hellebuyck (traded) and a Jets D missing DeMelo and Kovacevic; Chicago allow 4.0 a game away over the last 10. Own p 0.75 (house 0.726)."
+   }
+  ],
+  "avoid": "Jets ML at 1.37 (heavy injury list, fragile); Jets -1.5",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.beatlinesports.com/2026/11/29/beatline-nhl-chi-at-wpg-2026-12-01/",
+   "https://www.nhl.com/news/winnipeg-jets-new-jersey-devils-game-recap-november-28-2026"
+  ]
+ },
+ {
+  "eid": "sr:match:72909710",
+  "fx": "Utah Mammoth v Montreal Canadiens",
+  "sport": "ice hockey",
+  "absences": "MTL: Chris Kreider, Josh Anderson, Mike Matheson, Ivan Demidov on IR; Kaiden Guhle DTD (upper body); Zachary Bolduc treatment. UTA: Mikhail Sergachev DTD (LB, left the Dallas game); John Marino, Nate Schmidt IR; Nick Schmaltz back Dec 5; Carcone and Lamoureux out.",
+  "context": "Montreal have lost 4 straight (allowed 6 twice recently); Utah lost 7-4 in Dallas. Sebastian Cossa projected in the Utah net. Both bluelines are depleted (MTL without Matheson and maybe Guhle; UTA without Marino, Schmidt and maybe Sergachev). Last 10: UTA GA 3.7, MTL GA 3.2. Some sources list Dec 1: UTC rollover, not a conflict.",
+  "news": "Both defences depleted; Montreal on a 4-game skid",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "19",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.19,
+    "p": 0.81707,
+    "why": "Mechanism: Montreal without Matheson (and Guhle DTD) have conceded 6 twice in the last 6. Utah average 3.3 goals over the last 10. Own p 0.83 (house 0.817)."
+   },
+   {
+    "mid": "18",
+    "spec": "total=4.5",
+    "desc": "Over 4.5",
+    "odds": 1.29,
+    "p": 0.7532246729,
+    "why": "Both bluelines depleted (Marino, Schmidt, Sergachev DTD / Matheson, Guhle DTD); Utah GA 3.7 over the last 10. Own p 0.77 (house 0.753). Correlated with the pick above: use one per slip."
+   }
+  ],
+  "avoid": "Result sides (p ~0.50)",
+  "confidence": 0.25,
+  "sources": [
+   "https://insidetherink.com/nhl-game-preview-montreal-canadiens-at-utah-mammoth-with-line-combinations-11-30-2026/",
+   "https://www.beatlinesports.com/2026/11/29/beatline-nhl-mtl-at-utah-2026-12-01/",
+   "https://og.com/learn/canadiens-vs-mammoth-prediction-lineups-2026-11-30"
+  ]
+ }
+]

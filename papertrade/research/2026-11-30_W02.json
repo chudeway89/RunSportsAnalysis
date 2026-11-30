@@ -1,0 +1,608 @@
+[
+ {
+  "eid": "sr:match:74581796",
+  "fx": "Fenerbahce Gelisim v Burhaniye Belediyespor",
+  "sport": "basketball",
+  "absences": "n/a (women)",
+  "context": "Women TKBL; both sides poor form (home 1-4 at home, away 1-5 away).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's fixture: no picks (only totals in clear mismatches; this is not one).",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:74323166",
+  "fx": "Turk Telekom Gelisim v Ibb Spor",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "TB2L Group A: Telekom Gelisim (5-1) v IBB Spor (winless, 11th). 19:00 local = 16:00 UTC, matches board.",
+  "news": "Telekom Gelisim 5-1 v winless IBB Spor; kick-off consistent.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.06 too short; -16.5 is a big line for a youth-development side that just lost to Akhisar; no clean leg.",
+  "confidence": 0.2,
+  "sources": [
+   "https://basketfaul.com.tr/turkiye-basketbol-2-ligi-tb2l/",
+   "https://www.mackolik.com/basketbol/puan-durumu/t%C3%BCrkiye-erkekler-basketbol-2ligi/2026-2027/eexm5zvy5gon1mf0ji40rb0iy"
+  ]
+ },
+ {
+  "eid": "sr:match:72644084",
+  "fx": "Finland v Estonia",
+  "sport": "basketball",
+  "absences": "Finland without Lauri Markkanen (NBA). Estonia: Drell, Kullamae, Tass, Post, Raieste all listed.",
+  "context": "WCQ Europe 2nd round, Nov window game 2. Finland won the August meeting in Tallinn 96-67.",
+  "news": "Rosters confirmed: Finland (Valtonen, Nkamhoua, Maxhuni, Kantonen) w/o Markkanen; Estonia full-strength domestic/Euro core.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "219",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.26,
+    "p": 0.7761,
+    "why": "Finland ML: home 3-1 in window games, beat Estonia by 29 in August; Markkanen absence already priced (he missed Aug too? not confirmed). My p ~0.78."
+   },
+   {
+    "mid": "225",
+    "spec": "total=155.5",
+    "desc": "Over 155.5",
+    "odds": 1.23,
+    "p": 0.7947,
+    "why": "Over 155.5: last meeting 163 pts, both teams average ~163-166 combined over last 10; line is 13 below main 168.5. My p ~0.81."
+   }
+  ],
+  "avoid": "Estonia +16.5/+17.5 catches: lost by 29 last time.",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.fiba.basketball/en/news/european-qualifiers-rosters-confirmed-for-november-30-games-wcq",
+   "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-european-qualifiers/games/127085-EST-FIN"
+  ]
+ },
+ {
+  "eid": "sr:match:72644082",
+  "fx": "Hungary v Slovenia",
+  "sport": "basketball",
+  "absences": "Slovenia without Luka Doncic (family reasons) and Jaxson Hayes.",
+  "context": "Group L: Hungary and Slovenia level in the qualification race; top 3 go to Qatar 2027. Slovenia won the first meeting 92-77 in Ljubljana. Both motivated.",
+  "news": "Doncic out; Slovenia beat Hungary by 15 in August; must-win-ish for both.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=-10.5",
+    "desc": "Away (+10.5)",
+    "odds": 1.27,
+    "p": 0.7705,
+    "why": "Slovenia +10.5: credible receiver who won the August meeting by 15 also without Doncic; Hungary only 4-6 over last 10. My p ~0.80."
+   },
+   {
+    "mid": "225",
+    "spec": "total=156.5",
+    "desc": "Over 156.5",
+    "odds": 1.23,
+    "p": 0.7933,
+    "why": "Over 156.5: H2H 169, Slovenia games average ~168, Hungary ~163; line 13 below main 169.5. My p ~0.80."
+   }
+  ],
+  "avoid": "Result-side on Hungary (house 0.59).",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.eurohoops.net/en/fibawc/1997605/slovenia-names-world-cup-qualifying-squad-without-luka-doncic/",
+   "https://www.eurobasket.com/World-Cup/news/1026307/FIBA-Basketball-World-Cup-2027-European-Qualifiers-Slovenia-Deliver-Dominant-Win-Over-Hungary-From-Start-to-Finish-92-77"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114474714",
+  "fx": "Bnot Petah Tikva v Maccabi Haifa",
+  "sport": "basketball",
+  "absences": "n/a (women)",
+  "context": "Israel WBL women. No Sportradar data.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's fixture, no data: no picks.",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:74980620",
+  "fx": "Elitzur Holon v Maccabi Karmiel Beit Hakerem",
+  "sport": "basketball",
+  "absences": "n/a (women)",
+  "context": "Israel WBL women. DUPLICATE: same fixture also listed as sr:match:111111114474716 (Elitzur Holon Women v Maccabi Karmiel Women) at the same time.",
+  "news": "no news found; duplicate board listing",
+  "veto": true,
+  "veto_reason": "Duplicate event listing for the same fixture (data conflict); women's league.",
+  "picks": [],
+  "avoid": "All markets.",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:111111114474716",
+  "fx": "Elitzur Holon Women v Maccabi Karmiel Women",
+  "sport": "basketball",
+  "absences": "n/a (women)",
+  "context": "Duplicate of sr:match:74980620.",
+  "news": "no news found; duplicate board listing",
+  "veto": true,
+  "veto_reason": "Duplicate event listing for the same fixture (data conflict); women's league.",
+  "picks": [],
+  "avoid": "All markets.",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:111111114474715",
+  "fx": "Maccabi Urban Ramat Gan v Maccabi Ashdod",
+  "sport": "basketball",
+  "absences": "n/a (women)",
+  "context": "Israel WBL women. No Sportradar data.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's fixture: no picks.",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:72644042",
+  "fx": "Israel v Latvia",
+  "sport": "basketball",
+  "absences": "none reported",
+  "context": "Group K. Officially Israel home, but played at Xiaomi Arena, Riga (Latvia effectively at home). BOTH teams already eliminated after Latvia lost 76-78 to Germany: dead rubber. Latvia won August meeting 85-70.",
+  "news": "Dead rubber in Riga; Israel nominal home, Latvia home crowd.",
+  "veto": true,
+  "veto_reason": "Dead rubber (both eliminated) plus venue mismatch: board home side Israel plays away in Riga.",
+  "picks": [],
+  "avoid": "Everything; result-sides especially.",
+  "confidence": 0.2,
+  "sources": [
+   "https://rigatalk.com/2026/11/latvia-vs-israel-basketball-riga-world-cup-qualifier/",
+   "https://sportsrabbi.com/en/israel-falls-to-latvia-officially-eliminated-from-world-cup-qualifying-contention/"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114416871",
+  "fx": "Palestine v Bahrain",
+  "sport": "basketball",
+  "absences": "unknown",
+  "context": "FIBA Asia Cup 2029 pre-qualifiers 2nd round Group E at neutral venue (Nouhad Nawfal, Zouk Mikael, Lebanon); board shows Palestine as home. Bahrain 6-0, Palestine 5-1; top 4 advance.",
+  "news": "Neutral venue in Lebanon; top-of-group clash; kick-off 18:00 UTC matches.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Bahrain ML 1.34 (p 0.70 < 0.75); no data for totals.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.fiba.basketball/en/events/fiba-asia-cup-2029-pre-qualifiers/games/132582-PLE-BRN",
+   "https://www.newsofbahrain.com/en/article/bahrain-basketball-team-close-in-on-fiba-asia-cup-2029-qualifying-berth"
+  ]
+ },
+ {
+  "eid": "sr:match:73113346",
+  "fx": "AGE CHALKIDAS v Panionios BC Athens",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Elite League R10. Panionios unbeaten 9-0 leaders (beat Psychikou 82-63); Chalkida 9th after loss to Lavrio. Moved to 20:30 local (=18:30 UTC, matches board) at ERT request; Sofascore shows 18:00 UTC (minor).",
+  "news": "Panionios 9-0 leaders; time moved to 20:30 local, consistent with board.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Panionios away ML p 0.67 < 0.75; no handicap leg in band.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.eurobasket.com/Greece/news/1043278/Elite-League-Round-9-Regular-Season-Psychikou-is-defeated-by-Panionios-in-a-derby-game",
+   "https://www.kalimera-ellada.gr/elite-league-age-chalkidas-panionios-30-noemvriou-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:72644044",
+  "fx": "Germany v Poland",
+  "sport": "basketball",
+  "absences": "Germany without Dennis Schroder, Daniel Theis, Johannes Thiemann (vs August roster); squad: Obst, da Silva, Sengfelder, Mattisseck, Kessens, Lukosius. Poland: Ponitka, Pluta, Olejniczak, Sokolowski.",
+  "context": "Group K. Germany beat Poland 96-94 in Gdansk in August; Germany beat Latvia 78-76 Friday.",
+  "news": "Depleted Germany (no Schroder/Theis); last meeting decided by 2.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=-14.5",
+    "desc": "Away (+14.5)",
+    "odds": 1.28,
+    "p": 0.7597,
+    "why": "Poland +14.5: credible receiver lost by 2 in August; Germany missing Schroder/Theis/Thiemann. My p ~0.82."
+   },
+   {
+    "mid": "225",
+    "spec": "total=157.5",
+    "desc": "Over 157.5",
+    "odds": 1.23,
+    "p": 0.7919,
+    "why": "Over 157.5: H2H 190, Germany games avg ~178 total, Poland ~170; line ~13 under main. My p ~0.80."
+   }
+  ],
+  "avoid": "Germany ML 1.34 (p 0.73 < 0.75, and depleted).",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.fiba.basketball/en/news/european-qualifiers-rosters-confirmed-for-november-30-games-wcq",
+   "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-european-qualifiers/games/127120-POL-GER"
+  ]
+ },
+ {
+  "eid": "sr:match:72644040",
+  "fx": "Croatia v Netherlands",
+  "sport": "basketball",
+  "absences": "none found for Croatia/Netherlands",
+  "context": "Group K, Zagreb (Drazen Petrovic hall). Croatia ALREADY QUALIFIED for Qatar 2027 (beat Poland 80-69) - reduced motivation. Netherlands lost only 99-101 at home in August.",
+  "news": "Croatia already qualified; Netherlands ran them to 2 points in August.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=-21.5",
+    "desc": "Away (+21.5)",
+    "odds": 1.29,
+    "p": 0.7544,
+    "why": "Netherlands +21.5: lost by 2 in August; Croatia already qualified so less incentive to run up score. My p ~0.82."
+   },
+   {
+    "mid": "225",
+    "spec": "total=160.5",
+    "desc": "Over 160.5",
+    "odds": 1.24,
+    "p": 0.7801,
+    "why": "Over 160.5: H2H 200, Croatia avg 97.7 scored; line ~12 under main 172.5. My p ~0.80."
+   }
+  ],
+  "avoid": "Croatia ML 1.11 too short.",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.fiba.basketball/en/news/the-wait-is-over-croatia-return-to-the-world-cup",
+   "https://www.sofascore.com/basketball/match/netherlands-croatia/TZcsTLw"
+  ]
+ },
+ {
+  "eid": "sr:match:72644080",
+  "fx": "France v Sweden",
+  "sport": "basketball",
+  "absences": "France roster for this window not confirmed in sources (Wembanyama played in August; NBA in season now, expected absent).",
+  "context": "Group L: France 7-1 leaders; Sweden 4-4 in race for top 3. France won August meeting 84-69 in Stockholm (trailed 65-64 late).",
+  "news": "France lead group; Sweden competitive for 36 minutes in August.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=-28.5",
+    "desc": "Away (+28.5)",
+    "odds": 1.3,
+    "p": 0.7525,
+    "why": "Sweden +28.5: credible receiver, lost by 15 with Wembanyama on court; France unlikely to have NBA players in November. My p ~0.84."
+   },
+   {
+    "mid": "225",
+    "spec": "total=151.5",
+    "desc": "Over 151.5",
+    "odds": 1.21,
+    "p": 0.7997,
+    "why": "Over 151.5: H2H 153, team averages imply ~162-165; line 13 below main 164.5. My p ~0.80."
+   }
+  ],
+  "avoid": "France -20.5 and ML 1.03.",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.be-basketball.com/2027-world-cup-wembanyama-leads-france-to-84-69-win-over-sweden-in-qualifiers",
+   "https://www.sofascore.com/basketball/match/sweden-france/YzcsrLw"
+  ]
+ },
+ {
+  "eid": "sr:match:73311904",
+  "fx": "Chile v Dominican Republic",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "Americas Group E: Dominican Republic 6-2 chasing; Chile 2-6. DR won earlier meeting 101-66.",
+  "news": "No preview found; DR huge favourite.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.01; -22.5 line; quarter markets.",
+  "confidence": 0.15,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:73311902",
+  "fx": "Brazil v Mexico",
+  "sport": "basketball",
+  "absences": "no news found on rosters",
+  "context": "Americas Group E, Ginasio do Ibirapuera Sao Paulo, 20:10 local (=23:10 UTC, matches). Mexico beat Brazil 79-74 in August; Mexico chasing top 3.",
+  "news": "Mexico beat Brazil in August; fixture confirmed in Sao Paulo.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Brazil -14.5 / ML 1.06 look rich given Mexico beat them; no Mexico catch in band.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-americas-qualifiers/news/mexico-stun-brazil-to-enter-group-e-qualification-race",
+   "https://en.wikipedia.org/wiki/2027_FIBA_Basketball_World_Cup_qualification_(Americas)"
+  ]
+ },
+ {
+  "eid": "sr:match:76190830",
+  "fx": "Ferro Carril Oeste v Deportivo Berazategui",
+  "sport": "basketball",
+  "absences": "n/a (women)",
+  "context": "Argentina Liga Femenina.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's fixture: no picks.",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:74321012",
+  "fx": "Connecticut Huskies v Rider Broncs",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "No. 10 UConn at Gampel v Rider (2-6/2-7, six-game road slide). KenPom 87-53. Tip 6:30pm ET (=23:30 UTC).",
+  "news": "UConn -44; Rider on 6-game road slide.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "NCAA November: no catches; ML not offered; totals not in band.",
+  "confidence": 0.2,
+  "sources": [
+   "https://sports.yahoo.com/mens-college-basketball/articles/preview-no-10-uconn-men-134724524.html",
+   "https://bleacherreport.com/game/rider-basketball-vs-uconn-basketball-2026-11-30-18-30"
+  ]
+ },
+ {
+  "eid": "sr:match:75756008",
+  "fx": "Union de Santa Fe v Villa San Martin",
+  "sport": "basketball",
+  "absences": "Villa San Martin lost Mauro Araujo; added Cristian Scaramuzzino (34, big) and Nate Jones III.",
+  "context": "Conferencia Norte at Angel Malvicino, 21:00 local (=00:00 UTC, matches). Villa SM opening 3-games-in-5-days road trip (Union, Santa Paula Dec 2, Suardi Dec 4). Union 6-7.",
+  "news": "Villa SM roster churn and start of long road trip; 0-5 away in last 10.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "219",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.21,
+    "p": 0.7835,
+    "why": "Union ML: Villa SM 0-5 away scoring 60.8, roster churn (Araujo out, new signings) on road trip; Union 85 ppg. My p ~0.80."
+   }
+  ],
+  "avoid": "Handicap -8.5 (Union only 3-3 at home).",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.diarionorte.com/337525-union-el-primer-desafio-de-villa-en-su-exigente-gira-por-santa-fe",
+   "https://www.unosantafe.com.ar/ovacion/la-liga-argentina-pone-union-un-nuevo-desafio-el-angel-malvicino-n10294956.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73869872",
+  "fx": "Fairleigh Dickinson Knights v Binghamton Bearcats",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Both 5-3. Dimers projects FDU 69-67 (59%). Venue Bogota Savings Bank Center, Hackensack (consistent).",
+  "news": "Coin-flip, both 5-3; Quigley 22 pts last game for Binghamton.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Everything: near coin-flip, NCAA November.",
+  "confidence": 0.15,
+  "sources": [
+   "https://sports.yahoo.com/mens-college-basketball/articles/fairleigh-dickinson-hosts-binghamton-following-092453875.html",
+   "https://dimers.com/cbb/news/binghamton-vs-fairleigh-dickinson-prediction-11-30-2026-ac"
+  ]
+ },
+ {
+  "eid": "sr:match:74713456",
+  "fx": "Kennesaw State Owls v Florida A&M Rattlers",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "KSU 5-3 v FAMU 0-7 at VyStar Arena, 7pm ET. KSU won last three v FAMU.",
+  "news": "FAMU 0-7; KSU won last 3 H2H.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.01; -25.5 line; no NCAA catches in November.",
+  "confidence": 0.2,
+  "sources": [
+   "https://ksuowls.com/news/2026/11/29/mens-basketball-owls-back-home-monday-to-host-florida-am.aspx",
+   "https://bvmsports.com/2026/11/29/florida-am-basketball-visits-kennesaw-state-in-monday-matchup/"
+  ]
+ },
+ {
+  "eid": "sr:match:75756148",
+  "fx": "Provincial de Rosario v Villa Mitre de Bahia Blanca",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Conferencia Sur, 21:30 local (=00:30 UTC, matches). Villa Mitre 4-2, 2nd game of 3-in-4-days road trip (lost 79-81 OT at Centenario Saturday; plays Deportivo Norte Tue Dec 1 = back-to-back). Provincial 3-5, 8 days rest.",
+  "news": "Villa Mitre fatigue (OT game Sat, back-to-back Tue); Provincial well rested.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Provincial ML 1.44 (p 0.65 < 0.75); fatigue favours home but not enough for a leg.",
+  "confidence": 0.2,
+  "sources": [
+   "http://www.lanueva.com/nota/2026-11-30-5-0-32-villa-mitre-recargo-combustible-y-en-el-cruce-con-la-ruta-provincial-hace-la-segunda-parada",
+   "https://www.labrujula24.com/notas/2026/11/30/villa-mitre-visita-a-provincial-de-rosario-y-busca-recuperarse-en-la-liga-argentina-n533342/"
+  ]
+ },
+ {
+  "eid": "sr:match:74324292",
+  "fx": "Wichita State Shockers v Southeast Missouri State Redhawks",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Wichita State 7-1, five-game home win streak, v SEMO 3-5 (0-5 away). 7:30pm ET.",
+  "news": "Wichita 7-1 at home streak; SEMO 0-5 away.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.01, -20.5; no NCAA catches.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.bleachernation.com/how-to-watch/2026/11/30/wichita-state-vs-southeast-missouri-state-start-time-streaming-live-tv-channel-how-to-watch/"
+  ]
+ },
+ {
+  "eid": "sr:match:72714598",
+  "fx": "Evansville Purple Aces v Chicago State Cougars",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Evansville v Chicago State at Ford Center, 7pm CT (=01:00 UTC). Chicago State has played 9 of last 10 away, lost by 44/37/20 recently.",
+  "news": "No team news; Chicago State weak road side.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "219",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.22,
+    "p": 0.7819,
+    "why": "Evansville ML: Chicago State 63.5 ppg on the road, 3-6 away incl. heavy losses; Evansville 3-2 at home. My p ~0.78 (no edge, only fill)."
+   }
+  ],
+  "avoid": "Handicap -8.5.",
+  "confidence": 0.25,
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_Evansville_Purple_Aces_men%27s_basketball_team"
+  ]
+ },
+ {
+  "eid": "sr:match:73528250",
+  "fx": "Houston Christian Huskies v Western Illinois Leathernecks",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "HCU 5-1 v WIU 2-7 at Sharp Gym, 8pm ET. HCU won first meeting 74-67 on Nov 8 (only 7). Lines 13.5-14.5.",
+  "news": "HCU 5-1, beat WIU by only 7 three weeks ago.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.07 too short; -13.5 too big given 7-pt H2H; no NCAA catches.",
+  "confidence": 0.2,
+  "sources": [
+   "https://sports.yahoo.com/mens-college-basketball/articles/alexander-leads-houston-christian-against-092652588.html",
+   "https://www.bleachernation.com/picks/2026/11/30/houston-christian-vs-western-illinois-prediction-picks-and-betting-odds-monday-november-30-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:74149000",
+  "fx": "Missouri State Bears v Lindenwood Lions",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Missouri State 5-1 (5-1 at home in last 6) v Lindenwood 2-6 closing a SIX-game road trip (0-6 away). 7pm CT Springfield. Line -7.5.",
+  "news": "Lindenwood end of 6-game road trip, 0-6 away.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "219",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.24,
+    "p": 0.7672,
+    "why": "Missouri State ML: Lindenwood fatigued at end of a six-game road trip, 0-6 away scoring 63; MSU 5-1 home allowing 64.7. My p ~0.80."
+   }
+  ],
+  "avoid": "Handicap -7.5.",
+  "confidence": 0.3,
+  "sources": [
+   "https://lindenwoodlions.com/news/2026/11/29/lindenwood-mens-basketball-wraps-up-six-game-road-trip-at-missouri-state-on-monday.aspx",
+   "https://missouristatebears.com/news/2026/11/29/mens-basketball-mens-hoops-back-home-monday-for-beach-night-game"
+  ]
+ },
+ {
+  "eid": "sr:match:73529624",
+  "fx": "Murray State Racers v Washington State Cougars",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Murray State 6-1 (Roman Domon 23.0 ppg) v Washington State 4-4 (0-4 away). Murray -10.5, O/U 156.5. 8pm ET.",
+  "news": "Murray 6-1, Domon 23 ppg; WSU 0-4 on road.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.2,
+    "p": 0.8002,
+    "why": "Murray State 1X2 (regulation): 5-1 at home by avg +19; WSU 0-4 away. Draw risk ~5% priced. My p ~0.80."
+   }
+  ],
+  "avoid": "ML 1.15 below band; Power-conference visitor could keep it close.",
+  "confidence": 0.25,
+  "sources": [
+   "https://sports.yahoo.com/mens-college-basketball/articles/domon-murray-state-host-washington-092433572.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73311900",
+  "fx": "Colombia v USA",
+  "sport": "basketball",
+  "absences": "USA: G-League/overseas squad (Dickinson, Crutcher, Swider, Highsmith, Frazier; coach Terry Stotts). Colombia 14-15 man home squad (Atencia, Jackson).",
+  "context": "Group E: USA 7-1 leaders, Colombia 3-5. USA beat Colombia 104-80 earlier.",
+  "news": "USA closing on qualification; road game after Brazil Nov 27.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Colombia catches 15+ (weak side); ML 1.01; totals not in band.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.usab.com/news/2026/11/usa-basketball-announces-november-2026-mens-world-cup-qualifying-team",
+   "https://www.nba.com/news/2027-fiba-world-cup-november-qualfiers-what-to-know"
+  ]
+ },
+ {
+  "eid": "sr:match:71516082",
+  "fx": "Tampa Bay Buccaneers v Carolina Panthers",
+  "sport": "american football",
+  "absences": "Panthers OUT: OLB Pat Jones II (ankle), ILB Bobby Okereke (foot). Tetairoa McMillan expected to play. Bucs OUT: S Antoine Winfield Jr., CB Josh Hayes, CB Benjamin Morrison (hamstring); Jalen McMillan, Tez Johnson questionable.",
+  "context": "MNF divisional game (NFC South), Tampa. Bucs 1-4 at home in last 5; Panthers 3-2 away.",
+  "news": "Both secondaries/LB corps depleted; Bucs DB injuries.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result-side (divisional, Bucs ML p 0.63); no line in band with edge.",
+  "confidence": 0.2,
+  "sources": [
+   "https://thebayareabrief.com/articles/panthers-buccaneers-week-12-injury-report-okereke-jones-out-mcmillan-cleared-nov-28-2026",
+   "https://www.yardbarker.com/nfl/articles/bucs_rule_out_2_players_for_monday_night_football/s1_17102_44632759"
+  ]
+ },
+ {
+  "eid": "sr:match:72704708",
+  "fx": "Geelong Supercats v Townsville Fire",
+  "sport": "basketball",
+  "absences": "n/a (women); Townsville missed Emma Clarke (knee) last game, status unknown.",
+  "context": "WNBL women, Microkeeper Arena Geelong, Tue Dec 1 7pm AEDT (=08:00 UTC, matches).",
+  "news": "Townsville bounce-back game; Clarke status unknown.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's fixture: no picks.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.wnbl.com.au/news/how-townsville-plans-to-bounce-back-tonight"
+  ]
+ }
+]

@@ -1,0 +1,600 @@
+[
+ {
+  "eid": "sr:match:73206616",
+  "fx": "Al-Wehda FC v Al-Najma",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Saudi FDL MD13; Al-Wehda 4th (21 pts) v Al-Najma 5th/6th (20 pts)",
+  "news": "SofaScore match page marks the game POSTPONED (30/11 15:15) while Fotmob/Footaz still list it as scheduled",
+  "veto": true,
+  "veto_reason": "status conflict: postponed per SofaScore vs scheduled elsewhere",
+  "picks": [],
+  "avoid": "all markets",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.sofascore.com/football/match/al-najma-sc-al-wehda/UjnsGqid",
+   "https://www.footaz.net/match/al-wehda-club-vs-al-najma/"
+  ]
+ },
+ {
+  "eid": "sr:match:73708658",
+  "fx": "HC Tambov v Ska-Vmf",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "VHL; SKA-VMF (SKA farm) won 5-2 at Tambov in March 2026; KO 18:30 MSK confirmed by club site",
+  "news": "no team news found; time confirmed 18:30 MSK (=15:30 UTC)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Over 3.5: trend only 0.50; away ML p 0.63 < 0.75; +2.5 catch banned (fav p>=0.60)",
+  "confidence": 0.15,
+  "sources": [
+   "https://vmf.ska.ru/championship/games/47744/",
+   "https://allhockey.ru/news/show/618028-VHL_raspisanie_matchej_30_noyabrya_2026_goda"
+  ]
+ },
+ {
+  "eid": "sr:match:72723348",
+  "fx": "Goztepe Izmir v Trabzonspor",
+  "sport": "football",
+  "absences": "Goztepe: GK Luka Gugeshashvili (susp), WB Arda Kurtulan (susp), Furkan Bayir (inj), Andre Henrique doubtful, Ibrahim Sabra doubtful. Trabzonspor: Okay Yokuslu, Aral Simsir, Arseniy Batagov, Franculino Dju out; Ernest Muci, Jabol-Folcarelli doubtful; Malinovskyi conflicting reports",
+  "context": "Trabzonspor (Thomas Reis) on 7 straight league wins, 5/5 away wins in sample; KO 16:00 UTC confirmed",
+  "news": "Goztepe lose first-choice GK and a wing-back to suspension; Trabzonspor seeking 8th straight league win despite injuries",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.54,
+    "p": 0.626609,
+    "why": "Mechanism: Goztepe without suspended No.1 GK Gugeshashvili + Kurtulan, Bayir; Trabzonspor 7 straight league wins, 5-0 away. DNB used since away p<0.75. Own p 0.66"
+   },
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.21,
+    "p": 0.808961,
+    "why": "Backup GK for Goztepe, Trabzonspor away avg 3.0 GF+1.2 GA; trend 0.85. Own p 0.82"
+   }
+  ],
+  "avoid": "Away 1X2 (p 0.47 < 0.75); Unders",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.sportsmole.co.uk/football/goztepe-sk/preview/goztepe-sk-vs-trabzonspor-prediction-team-news-lineups_610081.html",
+   "https://m.dongqiudi.com/en/news/291678",
+   "https://onefootball.com/en/news/goeztepe-v-trabzonspor-title-push-meets-top-half-charge-43864959"
+  ]
+ },
+ {
+  "eid": "sr:match:72409818",
+  "fx": "Shakhtar D v FSC Bukovyna Chernivtsi",
+  "sport": "football",
+  "absences": "Shakhtar: Shynkarenko (broken leg) per one prediction site; no other news",
+  "context": "UPL R14 at Arena Lviv; Shakhtar 1st/2nd (sources conflict), Bukovyna 8th unbeaten in 4; Shakhtar 3W1D v Bukovyna all-time",
+  "news": "Kick-off listed 16:00/17:00/18:00 local across sources (timezone spread, not a date conflict); Shakhtar home form weak in Sportradar sample (1.22 GF, recent 0-1,1-1,0-0,0-1)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 1X2 1.30: house 0.74 but trend 0.35 and poor home scoring; +2.5 catch banned (fav p>=0.60); totals - Shakhtar home low scoring",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.newsminimalist.com/articles/shakhtar-vs-bukovina-upl-round-14-preview-in-lviv-e181afb4",
+   "https://www.forebet.com/en/football/matches/shakhtar-donetsk-bukovyna-2482332",
+   "https://dailysports.net/predictions/shakhtar-donetsk-vs-bukovyna-the-donetsk-club-will-look-to-pull-away-from-the-chasing-pack/"
+  ]
+ },
+ {
+  "eid": "sr:match:72119120",
+  "fx": "HC Frydek Mistek v SC Kolin",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Czech Chance liga (2nd tier); could not confirm the 30 Nov fixture in sources",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: coin-flip 1X2, no info",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.hokej.cz/klub/132"
+  ]
+ },
+ {
+  "eid": "sr:match:73708660",
+  "fx": "Dizel Penza v HK Dinamo St. Petersburg",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "VHL; both sides 2-8 in last 10; Dizel concede 4.17/home game; KO 19:00 MSK confirmed (=16:00 UTC)",
+  "news": "no team news; schedule confirmed",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=3.5",
+    "desc": "Over 3.5",
+    "odds": 1.33,
+    "p": 0.7275437544,
+    "why": "Dizel home games avg 6.8 goals, Dinamo SPb away 4.8; both defences leaking (2-8 each); trend 0.75. Own p 0.75"
+   }
+  ],
+  "avoid": "result sides (both poor, coin flip)",
+  "confidence": 0.2,
+  "sources": [
+   "https://allhockey.ru/news/show/618028-VHL_raspisanie_matchej_30_noyabrya_2026_goda",
+   "https://sportmaps.ru/2026/11/30/raspisanie-matchej-vxl-na-30-noyabrya-2026-goda/"
+  ]
+ },
+ {
+  "eid": "sr:match:73687058",
+  "fx": "AKM-Junior Novomoskovsk v Kuznetskie Medvedi",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "MHL = junior (U20) league -> youth; KO 19:00 MSK confirmed by MHL site (one betting site says 16:00)",
+  "news": "schedule confirmed by mhl.khl.ru; no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "youth: no result sides; not a clear mismatch for goals",
+  "confidence": 0.1,
+  "sources": [
+   "https://mhl.khl.ru/media/video/3572/1176723/",
+   "https://www.championat.com/hockey/news-6719462-raspisanie-matchej-mhl-na-30-noyabrya-2026-goda.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73687060",
+  "fx": "Krylya Sovetov Moscow v JHC Spartak Mah",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "MHL = junior (U20) league -> youth; KO 19:00 MSK confirmed",
+  "news": "schedule confirmed; no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "youth: no picks",
+  "confidence": 0.1,
+  "sources": [
+   "https://mhl.khl.ru/media/video/3572/1176717/",
+   "https://mhl.khl.ru/news/20025/1176774/"
+  ]
+ },
+ {
+  "eid": "sr:match:72334456",
+  "fx": "FC Fakel Voronezh v FK Spartak Moscow",
+  "sport": "football",
+  "absences": "Fakel: Koksharov (broken leg), Alshin out; Zorin (Achilles), Dmitriev (muscle) out; Bardachev, Magkeev doubtful. Spartak: Ezequiel Barco not travelling (injury), a second attacking absence reported",
+  "context": "RPL R16; Fakel in relegation fight (survival match); Fakel home 2-0-3, 1.0 GF",
+  "news": "Fakel short of 4 players + 2 doubts; Spartak without Barco",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.2,
+    "p": 0.808007,
+    "why": "Fakel missing Koksharov, Alshin, Zorin, Dmitriev; Fakel home 1.0 GF/1.8 GA. DNB since away p 0.63<0.75 and Barco absent. Own p 0.82"
+   }
+  ],
+  "avoid": "Away 1X2 (p<0.75); Under 3.5 p 0.73 < 0.82",
+  "confidence": 0.3,
+  "sources": [
+   "https://futbolpressa.ru/news/fakel-vs-spartak-moscow-match-preview",
+   "https://fanat1k.ru/news-425192-barko-ne-otpravitsya-so-spartakom-na-match-s-fakelom-v-voronezhe.php",
+   "https://www.forebet.com/en/football/matches/fakel-voronezh-spartak-moscow-2474159"
+  ]
+ },
+ {
+  "eid": "sr:match:72166738",
+  "fx": "CSKA Moscow v Shanghai Dragons",
+  "sport": "ice hockey",
+  "absences": "CSKA: GK Dmitry Gamzin injured on 20 Nov (status unconfirmed). Shanghai: Li Zhen/Jason Wong earlier injury mentions, status unclear",
+  "context": "KHL; CSKA lead the West (46 pts/30 GP); Shanghai lost two straight 2-3; Shanghai away 0-4 in sample, 4.25 GA",
+  "news": "CSKA clear favourite; Samonov expected in goal",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.23,
+    "p": 0.7944493045,
+    "why": "CSKA West leaders, Shanghai 0-4 away conceding 4.25/game; ML incl OT removes draw. Own p 0.81"
+   },
+   {
+    "mid": "412",
+    "spec": "total=4.5",
+    "desc": "Over 4.5",
+    "odds": 1.42,
+    "p": 0.6786875528,
+    "why": "CSKA games avg 5.3 goals, Shanghai 5.2 (4.25 GA away); incl OT; trend 0.80. Own p 0.70"
+   }
+  ],
+  "avoid": "Away +2.5 catch",
+  "confidence": 0.3,
+  "sources": [
+   "https://stavka.tv/matches/ice-hockey/30-11-2026-cska-moscow-shanghai-dragons",
+   "https://legalbet.ru/hockey/cska-kunlun-30-11-2026/",
+   "https://www.championat.com/hockey/news-6719434-raspisanie-matchej-khl-na-30-noyabrya-2026-goda.html"
+  ]
+ },
+ {
+  "eid": "sr:match:72166732",
+  "fx": "HC Dynamo Moscow v Torpedo N. Novgorod",
+  "sport": "ice hockey",
+  "absences": "Dynamo: Merkley, Tertyshny injured",
+  "context": "KHL; 4th and final meeting; Torpedo won all 3 (3-1, 5-4, 4-3); Dynamo on 5-game win streak ending 3-game homestand; Torpedo on 2 wins",
+  "news": "H2H games had 4, 9 and 7 goals",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=3.5",
+    "desc": "Over 3.5",
+    "odds": 1.37,
+    "p": 0.706304417,
+    "why": "Season H2H totals 4, 9, 7; Dynamo games avg 4.7, Torpedo 4.8; trend 0.80. Own p 0.73"
+   }
+  ],
+  "avoid": "result sides: Torpedo 3-0 H2H vs Dynamo form, no edge",
+  "confidence": 0.25,
+  "sources": [
+   "https://metaratings.ru/prognozy/hokkey/dinamo-torpedo-prognoz-na-match-khl-30-noyabrya-2026-goda/",
+   "https://stavka.tv/matches/ice-hockey/30-11-2026-dynamo-moscow-torpedo-n-novgorod"
+  ]
+ },
+ {
+  "eid": "sr:match:72166734",
+  "fx": "HC Sochi v Admiral Vladivostok",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "KHL; Admiral last in East; Sochi 2-8 in last 10",
+  "news": "Admiral GK Nikita Boyarkin noted (could record 10th KHL shutout)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=3.5",
+    "desc": "Over 3.5",
+    "odds": 1.22,
+    "p": 0.7935068279,
+    "why": "Sochi games avg 5.2 goals (3.3 GA), Admiral 6.9 (3.9 GA, away 7.4); two weakest defences; trend 0.80. Own p 0.81"
+   }
+  ],
+  "avoid": "result sides (both bad)",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.championat.com/hockey/news-6719434-raspisanie-matchej-khl-na-30-noyabrya-2026-goda.html",
+   "https://www.eliteprospects.com/league/khl/schedule"
+  ]
+ },
+ {
+  "eid": "sr:match:72888116",
+  "fx": "Tyreso Handboll v IFK Ystad",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "Swedish Allsvenskan (2nd tier handball); fixture not confirmed in any source",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: no confirmation",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.sofascore.com/handball/match/tyreso-if-ifk-ystads-hk/YGbsOmM"
+  ]
+ },
+ {
+  "eid": "sr:match:73326558",
+  "fx": "AL Hazem U21 v AL Ettifaq U21",
+  "sport": "football",
+  "absences": "not researched (youth)",
+  "context": "Saudi U21 Elite League = youth; no mismatch",
+  "news": "youth fixture; no news searched beyond date",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "youth: no picks",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:73267022",
+  "fx": "Debreceni Egyetemi AC v Aramis SE",
+  "sport": "futsal",
+  "absences": "none found",
+  "context": "Hungarian futsal NB I; DEAC top side; fixture date not confirmed in MLSZ snippets",
+  "news": "no news found for 30 Nov",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 1.12 below odds floor; only 1X2 offered",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.mlsz.hu/hir/futsal-nb-i-az-ellovas-debrecenbe-a-cimvedo-nyirbatorba-latogat"
+  ]
+ },
+ {
+  "eid": "sr:match:73267028",
+  "fx": "Magyar Futsal Akademia v TFSE Budapest",
+  "sport": "futsal",
+  "absences": "none found",
+  "context": "Hungarian futsal NB I",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no info, coin flip",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.mlsz.hu/hir/futsal-nb-i-az-ellovas-debrecenbe-a-cimvedo-nyirbatorba-latogat"
+  ]
+ },
+ {
+  "eid": "sr:match:73267030",
+  "fx": "Nyirbatori SC v Ujpest FC",
+  "sport": "futsal",
+  "absences": "none found",
+  "context": "Hungarian futsal NB I; Ujpest defending champion",
+  "news": "no news found for 30 Nov",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no info",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.mlsz.hu/hir/futsal-nb-i-az-ellovas-debrecenbe-a-cimvedo-nyirbatorba-latogat",
+   "https://ujpestfutsal.hu/?q=tabella"
+  ]
+ },
+ {
+  "eid": "sr:match:72674870",
+  "fx": "RK Crvena Zvezda v RK Dinamo Pancevo",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "Serbian handball Superliga; Dinamo Pancevo won 8 straight, Zvezda lost 4 straight (scores24)",
+  "news": "DATE CONFLICT: scores24 lists 30 Nov, rezultati.com lists next meeting 05.12",
+  "veto": true,
+  "veto_reason": "date conflict 30.11 vs 05.12",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.1,
+  "sources": [
+   "https://scores24.live/en/handball/m-28-11-2026-rk-crvena-zvezda-dinamo-pancevo-prediction",
+   "https://www.rezultati.com/tim/crvena-zvezda/WY1uf8J2/"
+  ]
+ },
+ {
+  "eid": "sr:match:72723354",
+  "fx": "Besiktas Istanbul v Galatasaray Istanbul",
+  "sport": "football",
+  "absences": "Galatasaray: Victor Osimhen (knee, not risked), Rafael Leao (inj) out; Roland Sallai doubtful; Okan Buruk banned from bench; D. Sanchez on yellow threshold. Besiktas: Agbadou doubtful (knee); Kokcu back from suspension; Emirhan Topcu fit",
+  "context": "Istanbul derby at Tupras Stadium; KO 18:00 UTC (21:00 local)",
+  "news": "Galatasaray without Osimhen and Leao and coach Buruk on bench",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "derby: no result sides; big-club totals need p>=0.82 (O1.5 p 0.80)",
+  "confidence": 0.15,
+  "sources": [
+   "https://m.dongqiudi.com/en/news/292895",
+   "https://kantan.news/news/victor-osimhen-decision-at-galatasaray-no-risks-to-be-taken-in-derby",
+   "https://www.sportsmole.co.uk/football/besiktas/preview/besiktas-vs-galatasaray-prediction-team-news-lineups_610079.html"
+  ]
+ },
+ {
+  "eid": "sr:match:72473294",
+  "fx": "Fuchse Berlin v TSV Hannover-Burgdorf",
+  "sport": "handball",
+  "absences": "Berlin: playmaker Nils Lichtlein (shoulder) out. Hannover: RW Sigvaldi Gudjonsson (thigh) out",
+  "context": "HBL; Berlin playing between two Champions League games (rotation risk); Hannover rested 10 days",
+  "news": "single betting preview source",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.21,
+    "p": 0.790793,
+    "why": "Berlin 4-0 at home (+5 avg margin), Hannover 1-1-3 away; handball draw ~6%. Lichtlein absence and CL congestion keep it modest. Own p 0.80"
+   }
+  ],
+  "avoid": "Home -3.5/-4.5 handicaps (CL rotation, Lichtlein out)",
+  "confidence": 0.25,
+  "sources": [
+   "https://tipsterio.de/sportwetten-tipps/fuechse-berlin-vs-tsv-hannover-burgdorf-wett-tipp-prognose-30-11-2026"
+  ]
+ },
+ {
+  "eid": "sr:match:73756170",
+  "fx": "Steaua Bucuresti v CSU Suceava",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "Romanian Liga Nationala; Steaua 2-8 in last 10; no 2026 coverage found",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: no info",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.prosport.ro/alte-sporturi/handbal/steaua-a-castigat-din-nou-in-campionat-dupa-53-de-zile-de-seceta-3487646"
+  ]
+ },
+ {
+  "eid": "sr:match:73873316",
+  "fx": "United Hradec Kralove v Engineers Prague",
+  "sport": "ice hockey",
+  "absences": "not researched",
+  "context": "Czech University League = amateur",
+  "news": "amateur; no news searched",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "amateur: no picks",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:72473902",
+  "fx": "Dessau-Rosslauer HV 06 v TuSEM Essen",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "2. HBL; Dessau won all 4 of their wins at home; teams 1 pt apart; Essen lost West derby v Hagen; KO 19:30 local Anhalt-Arena confirmed",
+  "news": "date/venue confirmed",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home or Draw 1.27: trend only 0.45; no named mechanism",
+  "confidence": 0.15,
+  "sources": [
+   "https://handballpapst.de/2-bundesliga-maenner/fuenf-spiele-bis-zum-jahresende-tusem-in-dessau-rosslau-gefordert/",
+   "https://www.handball-world.news/artikel/handball-am-montag-mit-erster-und-zweiter-hbl-1276424"
+  ]
+ },
+ {
+  "eid": "sr:match:73873318",
+  "fx": "Black Dogs Budweis v HC North Wings",
+  "sport": "ice hockey",
+  "absences": "not researched",
+  "context": "Czech University League = amateur",
+  "news": "amateur",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "amateur: no picks",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:73873320",
+  "fx": "Riders Univerzita Pardubice v Vut Brno",
+  "sport": "ice hockey",
+  "absences": "not researched",
+  "context": "Czech University League = amateur",
+  "news": "amateur",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "amateur: no picks",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:76736546",
+  "fx": "Calcio A 5 Giovinazzo v L84",
+  "sport": "futsal",
+  "absences": "none found",
+  "context": "Italian futsal Serie A recovery game (MD9); Giovinazzo last (5 pts, 3 straight losses); L84 between UCL last-16 legs (trails HIT Kyiv 0-1, travelling to Moldova)",
+  "news": "KICK-OFF CONFLICT: 19:00 local per one source, 20:00 local per FutsalNow",
+  "veto": true,
+  "veto_reason": "kick-off time conflict between sources",
+  "picks": [],
+  "avoid": "all; Away 1.10 below floor anyway",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.futsalnow.it/2026/11/30/serie-a-kinto-un-recupero-importante-defender-giovinazzo-l84-torino-segui-live-e-diretta-streaming/",
+   "https://www.futsalnews24.com/l84-torino-recuperi-giovinazzo-meta-catania/"
+  ]
+ },
+ {
+  "eid": "sr:match:73873322",
+  "fx": "UK Hockey Prague v Academy Plzen",
+  "sport": "ice hockey",
+  "absences": "not researched",
+  "context": "Czech University League = amateur",
+  "news": "amateur",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "amateur: no picks",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:72477644",
+  "fx": "Real Oviedo v RC Celta Fortuna",
+  "sport": "football",
+  "absences": "Oviedo: Pablo Saenz (calf), Dani Calvo (knee), Chris Ramos (ACL) out; Carlos Fernandez, Aldasoro minor knocks; Juan Cruz personal. Celta Fortuna: Pablo Gavian, Bernard Somuah, Stefan Bajcetic, Anthony Khayat injured; coach Fredi Alvarez had only 12 players available in training",
+  "context": "LaLiga Hypermotion MD16 at Tartiere 20:30 local; new Oviedo coach Raul Gonzalez seeking first win; both on bad runs; Celta B 0-5 away in sample (0.8 GF, 2.6 GA)",
+  "news": "Celta Fortuna (reserve side) in a squad crisis with ~12 fit players",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.22,
+    "p": 0.786716,
+    "why": "Celta B squad crisis (12 fit players, Bajcetic/Somuah/Gavian/Khayat out), 0-5 away; DNB protects against draw. Own p 0.82"
+   },
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.57,
+    "p": 0.611889,
+    "why": "Same mechanism; Oviedo home 2-0-2, new-coach bounce. Own p 0.64 (alternative to DNB, do not stack)"
+   }
+  ],
+  "avoid": "Overs (Segunda <2.7 goals avg); Away",
+  "confidence": 0.3,
+  "sources": [
+   "https://onefootball.com/es/noticias/previa-oviedo-celta-fortuna-duelo-de-malas-rachas-en-el-tartiere-43869751",
+   "https://www.vavel.com/es/futbol/2026/11/30/real-oviedo/1281538-el-real-oviedo-quiere-los-primeros-3-puntos-de-raul-gonzalez.html",
+   "https://rccelta.es/fundacion/actualidad/convocatoria-del-celta-fortuna-para-el-partido-ante-el-real-oviedo/"
+  ]
+ },
+ {
+  "eid": "sr:match:72478734",
+  "fx": "Espanyol v Getafe",
+  "sport": "football",
+  "absences": "Espanyol: Clemens Riedel (susp), Urko Gonzalez (inj, doubtful), Kike Garcia (hamstring), Alex Calatrava (ACL, season) out. Getafe: Djene (red-card susp), Juanmi, Daniel Carvajal, Christantus Uche out; Abqar and Boselli doubtful/injured; Gudelj back",
+  "context": "LaLiga MD14; Espanyol 11th (15 pts); Getafe two straight home defeats, defensive fragility and lack of goals",
+  "news": "Getafe without suspended Djene and possibly both Abqar/Boselli at centre-back",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.27,
+    "p": 0.7560846515,
+    "why": "Getafe centre-back crisis (Djene suspended, Abqar/Boselli doubtful) and 2 straight losses; Getafe away 1-1-3, 0.8 GF; trend 0.65. Own p 0.77"
+   }
+  ],
+  "avoid": "Unders (U3.5 p 0.80 < 0.82); Over lines in a low-scoring fixture",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.sportsgambler.com/betting-tips/football/espanyol-vs-getafe-prediction-lineups-odds-2026-11-30/",
+   "https://tips.gg/article/rcd-espanyol-de-barcelona-vs-getafe-2026-11-30-lineups/",
+   "https://www.comuniate.com/en/noticias/39358/espanyol-getafe-preview-probable-line-ups-and-fantasy-tips-laliga-matchday-14"
+  ]
+ },
+ {
+  "eid": "sr:match:76447544",
+  "fx": "Rio Ave v AD Fundao",
+  "sport": "futsal",
+  "absences": "none found",
+  "context": "Portuguese futsal 1a Divisao; Rio Ave 1-5-4 in last 10",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "coin-flip 1X2 only",
+  "confidence": 0.1,
+  "sources": []
+ }
+]

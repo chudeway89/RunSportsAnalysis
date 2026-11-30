@@ -1,0 +1,657 @@
+[
+ {
+  "eid": "sr:match:72962396",
+  "fx": "SL Benfica v FC Famalicao",
+  "sport": "football",
+  "absences": "unknown",
+  "context": "U23 Liga Revelacao (youth/reserve). Benfica and Famalicao seniors meet the same night at 20:15.",
+  "news": "365Scores lists Benfica U23 v Famalicao U23 as Jornada 13 on Tue 1 Dec, not 30 Nov: date conflict.",
+  "veto": true,
+  "veto_reason": "Date conflict: 365Scores has it on 1 Dec; board has 30 Nov 15:30. Youth fixture too.",
+  "picks": [],
+  "avoid": "all markets (youth + date conflict)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.365scores.com/pt/football/match/liga-revelacao-u23-7260/benfica-u23-famalicao-u23-56995-57001-7260"
+  ]
+ },
+ {
+  "eid": "sr:match:72578468",
+  "fx": "PFK Arsenal Tula v FK Sochi",
+  "sport": "football",
+  "absences": "Sochi reportedly missing two players (unnamed, Russian betting preview).",
+  "context": "Russia FNL round 20. Tula 12th (21 pts), winless in 5. Sochi strong on the road and won the last 4 H2H meetings.",
+  "news": "Tula winless in 5; Sochi has won the last 4 meetings; models lean Sochi.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.55,
+    "p": 0.6058058191,
+    "why": "Sochi DNB: Tula winless in 5, Sochi won the last 4 H2H and 3/5 away. Draw refunded. Own p 0.63."
+   }
+  ],
+  "avoid": "Over 2.5 (coin flip); Tula result-sides",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.forebet.com/en/football/matches/arsenal-tula-pfc-sochi-2470912",
+   "https://futbolpressa.ru/news/match-arsenal-tula-fc-sochi-november-30-2026",
+   "https://www.windrawwin.com/tips/russia-fnl/arsenal-tula-v-sochi/884997/"
+  ]
+ },
+ {
+  "eid": "sr:match:72230892",
+  "fx": "Miedz Legnica v Polonia Bytom",
+  "sport": "football",
+  "absences": "none reported",
+  "context": "Betclic 1 Liga round 16, Miedz last home game of 2026 (coach Dawid Kroczek). Miedz 1 win in last 9 league games (draw-prone). Polonia Bytom unbeaten in 10.",
+  "news": "Miedz favoured by books, but has 1 win in 9 and Polonia is unbeaten in 10. KO 17:15 local = 16:15 UTC, matches board.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Draw or Away",
+    "odds": 1.58,
+    "p": 0.571442278,
+    "why": "Polonia unbeaten in 10 v Miedz with 1 win in 9 (5 draws in last 10). Own p 0.63 v house 0.57."
+   }
+  ],
+  "avoid": "Miedz 1X2/-0.5; Over 1.5 at 1.17 (padding)",
+  "confidence": 0.25,
+  "sources": [
+   "https://miedzlegnica.eu/aktualnosci/zapowiedz-miedz-polonia-bytom-17325",
+   "https://www.mecze24.pl/aktualnosci/miedz-legnica-polonia-bytom-typy-kursy-na-mecz-30-11-2026"
+  ]
+ },
+ {
+  "eid": "sr:match:74289552",
+  "fx": "Etihad AL Gharafa v AL Waab",
+  "sport": "football",
+  "absences": "unknown",
+  "context": "Qatar 2nd Division. Etihad Al Gharafa looks like a feeder/second side: 0 wins in 7, scoring 0.29 per game.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Al Waab 1X2 at 1.14 (padding); thin Gulf second tier, no goals picks",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:75953956",
+  "fx": "Kazma SC v Al-Fahaheel",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Kuwait Premier League round 9. Kazma 3rd, Fahaheel 7th. Kazma 8 wins, Fahaheel 4 in 18 H2H.",
+  "news": "Sofascore/Betpawa give 30 Nov 16:35 UTC, but YS Scores and Forebet text give 20 Nov: date conflict.",
+  "veto": true,
+  "veto_reason": "Date conflict between sources (20 Nov v 30 Nov).",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.sofascore.com/football/match/al-fahaheel-sc-kazma-sc/enqsjdx",
+   "https://www.forebet.com/en/football/matches/kazma-sc-fahaheel-sc-2563737",
+   "https://www.ysscores.com/en/match/6018634/Al-Fahaheel-SC-vs-Kazma-SC"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114743764",
+  "fx": "Hapoel Beer Sheva v Maccabi Tel Aviv",
+  "sport": "football",
+  "absences": "unknown",
+  "context": "Israel U19 Premier League (youth). Maccabi Tel Aviv heavy favourite (p 0.79).",
+  "news": "no news found (youth; not researched beyond the date)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: youth, and no clear goals edge (Over 3.5 p 0.56)",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:75661184",
+  "fx": "Hapoel Afula FC v Bnei Yehuda Tel Aviv FC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Liga Leumit round 14. Bnei Yehuda 2nd (30 pts), Afula 5th (24); the table conflicts between sources. Afula unbeaten in 10 of their last 11 home league games. H2H 4-4-8 to Bnei Yehuda.",
+  "news": "Afula unbeaten in 10 of 11 at home; KO 17:00 UTC at Afula Illit, matches board.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Bnei Yehuda DC/DNB: Afula home record contradicts it. Israel L2 Overs are thin.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.fotmob.com/matches/bnei-yehuda-tel-aviv-vs-hapoel-afula/167hzo9q",
+   "https://www.forebet.com/en/football/matches/hapoel-afula-bnei-yehuda-2510069"
+  ]
+ },
+ {
+  "eid": "sr:match:75661186",
+  "fx": "Hapoel Ra`anana FC v FC Ashdod",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Liga Leumit round 14. Ashdod 2nd (31 pts from 13), Raanana 4th (25). Ashdod win 71% of away games.",
+  "news": "Sources conflict: KO 17:00 UTC (FotMob) v 18:00 GMT (Forebet); venue Levita v Miriam Stadium; AiScore lists 1 Dec, telefootball also 27 Nov.",
+  "veto": true,
+  "veto_reason": "Date, kick-off and venue conflict between sources.",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.fotmob.com/matches/hapoel-raanana-vs-fc-ashdod/kibil",
+   "https://www.forebet.com/en/football/matches/hapoel-raanana-fc-ashdod-2510067",
+   "https://www.aiscore.com/match-hapoel-raanana-ashdod-ms/vmqy9iv9x3gigk9/h2h"
+  ]
+ },
+ {
+  "eid": "sr:match:75661188",
+  "fx": "Hapoel Rishon Lezion FC v Ironi Modiin",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Liga Leumit round 14. Modiin concede 2.5 per game (lost 0-6 recently); Rishon 3/5 at home.",
+  "news": "no news found (search returned nothing for this fixture)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.21,
+    "p": 0.7910853917,
+    "why": "Rishon DNB: Modiin leaky (2.5 conceded per game, a 0-6 recently). Statistics only, no named mechanism, so fill at best. Own p 0.79."
+   }
+  ],
+  "avoid": "Overs (Israel L2 thin-league class)",
+  "confidence": 0.15,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:77158186",
+  "fx": "Germany v USA",
+  "sport": "football",
+  "absences": "unknown",
+  "context": "Women U23 friendly.",
+  "news": "Pairing not confirmed: worldfootball lists Germany and USA in the 30 Nov block, but the pairings were garbled.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: women/youth, no clear mismatch",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.worldfootball.net/competition/co5617/fifa-women-u23-friendlies/all-matches/"
+  ]
+ },
+ {
+  "eid": "sr:match:71945434",
+  "fx": "Lecce v Atalanta",
+  "sport": "football",
+  "absences": "Lecce: Ivan Ilic (thigh), Mohamed Kaba (thigh), Santiago Pierotti (ankle). Atalanta: Isak Hien, Odilon Kossounou, Thomas Pompei, Marco Carnesecchi (GK, Sportiello starts); Raspadori possibly out. No suspensions.",
+  "context": "Serie A. Atalanta (Sarri) 12th on 15 pts, inconsistent; Lecce (Di Francesco) 15th, 1 win in 4 at home, conceding 2.1 per game.",
+  "news": "Lecce lose three midfielders; Atalanta lose two centre-backs and their first-choice keeper. Previews lean 1-2.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.42,
+    "p": 0.67863,
+    "why": "Atalanta DNB: Lecce without three midfielders (Ilic, Kaba, Pierotti) and 2 wins in 10. The draw refund covers Atalanta inconsistency. Own p 0.69."
+   }
+  ],
+  "avoid": "Unders: Atalanta back line and GK depleted. Lecce +goals.",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.tufutbolero.com/en/news/lecce-atalanta-preview-lecce-arrive-with-three-absences-feb442",
+   "https://www.sportsgambler.com/betting-tips/football/lecce-vs-atalanta-prediction-lineups-odds-2026-11-30/",
+   "https://footballpredictions.com/footballpredictions/serieapredictions/lecce-vs-atalanta-prediction-30-11-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:72962398",
+  "fx": "Sporting CP v Portimonense",
+  "sport": "football",
+  "absences": "unknown",
+  "context": "U23 Liga Revelacao (youth).",
+  "news": "Sportytrader lists Sporting U23 v Portimonense U23 on 30 Nov, but at 10:00 / 15:00, while the board says 17:30 UTC: kick-off conflict.",
+  "veto": true,
+  "veto_reason": "Kick-off time conflict, youth fixture.",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.sportytrader.com/en/results-live/football/portugal/u23-championship-86835/"
+  ]
+ },
+ {
+  "eid": "sr:match:76842560",
+  "fx": "Netherlands v Sweden",
+  "sport": "football",
+  "absences": "unknown",
+  "context": "Women U23 friendly. H2H 3-0.",
+  "news": "Pairing not cleanly confirmed (worldfootball 30 Nov block lists Netherlands and Sweden).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: women/youth",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.worldfootball.net/competition/co5617/fifa-women-u23-friendlies/all-matches/"
+  ]
+ },
+ {
+  "eid": "sr:match:72225434",
+  "fx": "Maccabi Netanya FC v Hapoel Be`er Sheva FC",
+  "sport": "football",
+  "absences": "Netanya: Naftali Balay (knee). Beer Sheva: Ofir Marciano (GK, calf, back mid-Dec), Lucas Ventura (hamstring), Dan Biton (heart problem); Eliel Peretz (groin) and Matan Baltaxa (foot) doubtful per the Besiktas preview.",
+  "context": "Ligat HaAl round 11. Beer Sheva played Besiktas in the Europa League on Thu 26 Nov (4 days, L66 downgrade). Beer Sheva away games are high-scoring (2.33 scored, 2.0 conceded).",
+  "news": "Beer Sheva tired after the Europa trip and missing their first-choice GK and Biton. Models lean HBS but expect 1-1. One FotMob page names the venue Miriam Stadium (naming quirk; date and time consistent).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.18,
+    "p": 0.8222955071,
+    "why": "HBS backup GK plus Europa fatigue; HBS away games average 4.3 goals. Own p 0.84."
+   },
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.45,
+    "p": 0.6400015157,
+    "why": "HBS 4 days after Besiktas, without Marciano, Biton and Ventura; Netanya lost 2 of 10. Own p 0.67."
+   }
+  ],
+  "avoid": "HBS result-sides; Unders",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.fotmob.com/matches/maccabi-netanya-vs-hapoel-beer-sheva/13ywcd",
+   "https://www.forebet.com/en/football/matches/maccabi-netanya-hapoel-beer-sheva-2517441",
+   "https://sportsmole.co.uk/football/besiktas/europa-league/preview/besiktas-vs-h-beer-sheva-prediction-team-news-lineups_609772.html"
+  ]
+ },
+ {
+  "eid": "sr:match:67015488",
+  "fx": "Lillestroem SK v HamKam",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Eliteserien round 28 (regular round, NOT a qualification playoff). Lillestrom 4th on 48 pts, chasing a Conference League place; HamKam 10th on 31, safe mid-table. KO 19:00 local = 18:00 UTC, matches.",
+  "news": "Lillestrom need points for Europe; HamKam have little to play for. Lillestrom home games average 4.0 goals; HamKam away 4.0.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.18,
+    "p": 0.828329,
+    "why": "Norwegian top flight; Lillestrom home games 1.6-2.4 and HamKam away games 2.4-1.6. Own p 0.85."
+   },
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.36,
+    "p": 0.7120938471,
+    "why": "Lillestrom DNB: motivation edge (Europe race v safe 10th). Own p 0.73."
+   }
+  ],
+  "avoid": "Unders (high-scoring profile)",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.fotmob.com/matches/hamarkameratene-vs-lillestrom/2d9vaq",
+   "https://no.wikipedia.org/wiki/Eliteserien_i_fotball_for_menn_2026"
+  ]
+ },
+ {
+  "eid": "sr:match:72043344",
+  "fx": "Korona Kielce v KS Cracovia Krakow",
+  "sport": "football",
+  "absences": "Korona: Ondrej Lingr (head injury). Cracovia: Mateusz Klich (suspended, red card), Filip Marchwinski (cruciate ligament, long-term).",
+  "context": "Ekstraklasa. Cracovia lost all 5 away (3.2 conceded per game) and lose their midfield engine Klich. Korona 3W 7L in last 10.",
+  "news": "Klich suspended and Marchwinski out for Cracovia; Lingr out for Korona. Lineup projections conflict between sources.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.66,
+    "p": 0.566604,
+    "why": "Korona DNB: Cracovia 0/5 away and without Klich (suspended) and Marchwinski. Own p 0.62 v house 0.57."
+   }
+  ],
+  "avoid": "Unders (p < 0.82); Cracovia sides",
+  "confidence": 0.25,
+  "sources": [
+   "https://weszlo.com/bukmacherzy/typy/korona-kielce-cracovia-zapowiedz-i-typy-na-pko-bp-ekstraklase-30-11-2026",
+   "https://sport.co.pl/korona-kielce-cracovia-zapowiedz-i-typy-na-pko-bp-ekstraklase-30-11-2026-44188987.html"
+  ]
+ },
+ {
+  "eid": "sr:match:72531682",
+  "fx": "Academica de Coimbra v SCU Torreense",
+  "sport": "football",
+  "absences": "Academica: none reported. Torreense: none named.",
+  "context": "Liga Portugal 2. Academica without a league win since 24 Oct but beat Sanjoanense 2-1 in the cup. Torreense have lost 3 straight (all at home, incl. 1-2 v Celtic in the Europa League) and play their 3rd game in 8 days.",
+  "news": "Torreense fatigued (3rd game in 8 days, after Europa) and on a 3-game losing run. KO 18:00 Lisbon = 18:00 UTC (one predictor says 19:00 GMT; the official listing matches the board).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.43,
+    "p": 0.646352077,
+    "why": "Torreense 3rd game in 8 days, after a Europa League tie, and 3 straight losses. Own p 0.68."
+   }
+  ],
+  "avoid": "Overs (Liga 2 low-scoring)",
+  "confidence": 0.25,
+  "sources": [
+   "https://diadejogo.pt/noticias/antevisao-academica-torreense-2026-11-27",
+   "https://diadejogo.pt/noticias/academica-torreense-a-que-horas-onde-ver-2026-11-30"
+  ]
+ },
+ {
+  "eid": "sr:match:72388124",
+  "fx": "CS Universitatea Craiova v FC Dinamo Bucuresti 1948",
+  "sport": "football",
+  "absences": "Dinamo: Matthias Verreth (unavailable, per coach Nuno Campos), George Puscas (has not played this season). Craiova: none reported.",
+  "context": "Superliga round 17 top-of-table clash: Craiova 1st, Dinamo 3rd. Both have the league's best defence (12 conceded each). Big-club clash.",
+  "news": "Verreth out for Dinamo. Best-defence matchup; KO 20:00 local = 18:00 UTC.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result-sides (big-club clash rule); Under 3.5 p 0.74 < 0.82",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.prosport.ro/fotbal-intern/superliga/dinamo-lovitura-derby-universitatea-craiova-nuno-campos-anunt-20579327",
+   "https://www.sport.ro/fotbal-intern/universitatea-craiova-dinamo-de-la-20-00-echipe-probabile-duelul-tehnicienilor-portughezi-pronosticul-lui-dan-chilom.html"
+  ]
+ },
+ {
+  "eid": "sr:match:77158238",
+  "fx": "England v Belgium",
+  "sport": "football",
+  "absences": "unknown",
+  "context": "Women U23 friendly; confirmed by England Football for 30 Nov at 19:00 GMT.",
+  "news": "Confirmed fixture; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: women/youth (England p 0.72 is not an overwhelming mismatch for goals)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.englandfootball.com/england/youth/womens-u23"
+  ]
+ },
+ {
+  "eid": "sr:match:77158334",
+  "fx": "Scotland v France",
+  "sport": "football",
+  "absences": "unknown",
+  "context": "Women U23 friendly.",
+  "news": "Pairing not cleanly confirmed (worldfootball 30 Nov block lists Scotland and France).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: women/youth",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.worldfootball.net/competition/co5617/fifa-women-u23-friendlies/all-matches/"
+  ]
+ },
+ {
+  "eid": "sr:match:73093166",
+  "fx": "US Catanzaro v US Avellino",
+  "sport": "football",
+  "absences": "Avellino: Iannarilli (GK), Simic, Di Maggio, Favilli, Fila out; Cheddira and Venturi return. Catanzaro: Pafundi out, Iemmello doubtful.",
+  "context": "Serie B round 14. Catanzaro chasing a 3rd straight win at the Ceravolo. Monday night closer.",
+  "news": "Avellino without five players, including their first-choice GK and striker Favilli; Catanzaro in form.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.42,
+    "p": 0.6571743769,
+    "why": "Avellino lose five players, including GK Iannarilli and Favilli; Catanzaro have won 2 straight. Own p 0.69."
+   }
+  ],
+  "avoid": "Overs (Serie B tight); Avellino sides",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.calciocatanzaro.it/2026/11/30/catanzaro-avellino-a-caccia-della-terza-vittoria-di-fila-le-probabili-formazioni/",
+   "https://www.orticalab.it/catanzaro-avellino-probabili-formazioni-curiosita-juary-palanca"
+  ]
+ },
+ {
+  "eid": "sr:match:73294124",
+  "fx": "Latina Calcio v US Grosseto",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Serie C Girone B round 16. Playoff race: Grosseto 23 pts, Latina 21. Latina unbeaten at home in the last 5 (3W 2D, 0.4 conceded); Grosseto away games average 5.2 goals.",
+  "news": "KO 20:30 local = 19:30 UTC, matches board; on RaiSport.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.39,
+    "p": 0.679599,
+    "why": "Latina DNB: unbeaten at home in the last 5 (0.4 conceded), and a win lifts them above Grosseto. Own p 0.70."
+   }
+  ],
+  "avoid": "Unders",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.tuttoc.com/altre-news/serie-c-16a-giornata-programma-gare-lunedi-30-novembre-450119",
+   "https://www.tuttocampo.it/Italia/News/1885021/serie-c-girone-b-al-via-la-16a-giornata-segui-live"
+  ]
+ },
+ {
+  "eid": "sr:match:71945426",
+  "fx": "Cagliari v AC Milan",
+  "sport": "football",
+  "absences": "Milan: Saelemaekers, Gabbia, Chukwueze, Loftus-Cheek, Modric, Bartesaghi, Terracciano, Pavlovic out; Goncalo Ramos doubtful. Cagliari: Felici, Liteta out; Winks (back) doubtful.",
+  "context": "Serie A Monday night. Milan 4/5 away wins but have a long injury list (Modric, Pavlovic, Gabbia).",
+  "news": "Milan without eight players including Modric and Pavlovic; Cagliari almost at full strength.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Milan DNB/1X2: eight absences make the 0.72 house p look rich. Under 3.5 p 0.72 < 0.82.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.sportsmole.co.uk/football/cagliari/preview/cagliari-vs-ac-milan-prediction-team-news-lineups_610075.html",
+   "https://thehardtackle.com/round-up/2026/11/29/cagliari-vs-ac-milan-preview-prediction-probable-lineups-tactics-team-news-key-stats/"
+  ]
+ },
+ {
+  "eid": "sr:match:73294132",
+  "fx": "Reggiana 1919 v AS Ostiamare",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Serie C Girone B round 16. Reggiana 22 pts (3W1D1L at home, 0.2 conceded); Ostiamare near the bottom on 11 pts with 1 win in 10, scoring 0.7 per game.",
+  "news": "KO 20:45 local = 19:45 UTC (moved from 20:30 by RaiSport), matches board.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.21,
+    "p": 0.7870057521,
+    "why": "Reggiana DNB: concede 0.2 per home game; Ostiamare 1 win in 10, 0.7 scored per game. Own p 0.80."
+   }
+  ],
+  "avoid": "Ostiamare sides",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.tuttoc.com/altre-news/serie-c-16a-giornata-programma-gare-lunedi-30-novembre-450119",
+   "https://www.ciociarianews.it/match/reggiana-ostiamare-2026-11-30/"
+  ]
+ },
+ {
+  "eid": "sr:match:77114600",
+  "fx": "Ittihad Tanger v Hassania Union Sport Agadir",
+  "sport": "football",
+  "absences": "Tanger: Saad Ait Khorsa unavailable. HUSA: none.",
+  "context": "Botola round 8. 7th v 8th, one point apart. Tanger unbeaten in the last 11 home league games; H2H 9-9-4 to Tanger.",
+  "news": "Tanger unbeaten in 11 at home. Venue named as the Tangier Grand Stadium / Ibn Batouta (same ground). KO 20:00 GMT matches board.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.66,
+    "p": 0.5645205958,
+    "why": "Tanger DNB: unbeaten in the last 11 home league games, H2H 9W v 4L. Own p 0.62 v house 0.565."
+   }
+  ],
+  "avoid": "Under 3.5 p 0.79 < 0.82; HUSA away (Botola away rule)",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.forebet.com/en/football/matches/ittihad-tanger-hassania-agadir-2566155",
+   "https://www.fotmob.com/matches/hassania-agadir-vs-ittihad-tanger/149m8ypy"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114730814",
+  "fx": "Sportivo San Lorenzo v Sportivo Ameliano",
+  "sport": "football",
+  "absences": "unknown",
+  "context": "Paraguay reserve league (Clausura). Ameliano reserves heavy favourite (p 0.83).",
+  "news": "no news found (reserve league)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.19,
+    "p": 0.794,
+    "why": "Reserve fixture; a goals market in a clear mismatch (Ameliano p 0.83) is allowed. No form data, so low confidence. Own p 0.78."
+   }
+  ],
+  "avoid": "All result-sides (reserve)",
+  "confidence": 0.15,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:72531032",
+  "fx": "Benfica v FC Famalicao",
+  "sport": "football",
+  "absences": "Benfica: Leandro Barreiro out; Aursnes doubtful/out (sources conflict); Prestianni probably fit (adductor fatigue). Famalicao: only Matheus Mattara out.",
+  "context": "Liga Portugal. Benfica 5/5 home wins (2.8 scored per game) but were thrashed in Europe on Thu 26 Nov (4 days, L66 downgrade). Famalicao away games average 4.0 goals.",
+  "news": "Benfica respond at home after a European thrashing; Famalicao near full strength.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.19,
+    "p": 0.827494,
+    "why": "Benfica 5/5 home wins and 9/10 overall; downgraded for the Thursday European game. Own p 0.81."
+   },
+   {
+    "mid": "19",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.26,
+    "p": 0.77152,
+    "why": "Benfica team 2+: 2.8 home goals per game, and Famalicao concede 1.5 away. Own p 0.77."
+   }
+  ],
+  "avoid": "Unders; Famalicao catches",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-famalicao-prediction-team-news-lineups_610090.html",
+   "https://dailysports.net/predictions/benfica-are-ready-to-respond-after-their-european-thrashing-benfica-vs-famalicao-prediction/"
+  ]
+ },
+ {
+  "eid": "sr:match:72531022",
+  "fx": "Casa Pia Lisbon v Braga",
+  "sport": "football",
+  "absences": "Casa Pia: GK Andre Gomes (adductor), Sequeira starts. Braga: Vitor Carvalho, Sikou Niakate, possibly Bright Arrey-Mbi.",
+  "context": "Liga Portugal. Casa Pia lost all 4 at home, scoring 0.25 per game. Braga away games are low-scoring (0.6 scored, 0.8 conceded).",
+  "news": "Casa Pia have a disastrous home run; Braga missing two defensive players.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Braga DNB/AH0 at 1.17 (below the 1.18 floor); Braga 1X2 p 0.65 < 0.75 (away rule); Overs",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.sportsmole.co.uk/football/braga/preview/casa-pia-vs-braga-prediction-team-news-lineups_610091.html",
+   "https://dailysports.net/predictions/can-braga-extend-casa-pias-disastrous-home-run-casa-pia-vs-braga-prediction-30112026"
+  ]
+ },
+ {
+  "eid": "sr:match:74695564",
+  "fx": "Arnett Gardens FC v Chapelton Maroons FC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Jamaica Premier League. Arnett unbeaten in 5 at home (0.6 conceded); Chapelton winless away (0W 3D 3L in 6, 0.33 scored).",
+  "news": "Gleaner confirms Monday 8pm (01:00 UTC on 1 Dec) at Anthony Spaulding.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.21,
+    "p": 0.788424,
+    "why": "Arnett DNB: unbeaten in 5 at home; Chapelton 0 wins in 6 away, 0.33 goals per game. Own p 0.80."
+   }
+  ],
+  "avoid": "Over 1.5 (Chapelton blunt); Chapelton sides",
+  "confidence": 0.25,
+  "sources": [
+   "https://jamaica-gleaner.com/article/sports/20261129/tru-juice-confident-quality-will-maintain-rise"
+  ]
+ },
+ {
+  "eid": "sr:match:76915640",
+  "fx": "Thailand v Malawi",
+  "sport": "football",
+  "absences": "unknown",
+  "context": "Women friendly tournament in Chongqing. Malawi were Women's AFCON runners-up, ranked 104th; Thailand, coached by Netipong Srithong-in, have lost heavily recently (0-8, 0-3). First meeting.",
+  "news": "Confirmed: 1 Dec, 15:00 UTC+8 = 07:00 UTC at Yongchuan Sports Center, matches board.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: women's, and only a 1X2 market exists",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.aseanfootball.org/v3/thailand-womens-team-starts-cfa-international-friendly-tournament-tomorrow/",
+   "https://inside.fifa.com/data-centre/head-to-head/women/thailand-vs-malawi"
+  ]
+ }
+]
