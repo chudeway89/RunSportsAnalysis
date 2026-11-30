@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-11-29 02:55 UTC. Totals: 17 won · 256 dead · 2 alive · 0 expired before settling · 97 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-11-30 03:10 UTC. Totals: 18 won · 261 dead · 0 alive · 0 expired before settling · 97 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 42 | 7 | 42 | 14.5 | -65% |
-| 8-12 legs | 30 | 3 | 30 | 25.7 | -14% |
-| 13+ legs | 194 | 0 | 194 | 0.0 | -100% |
+| 1-7 legs | 44 | 8 | 44 | 17.0 | -61% |
+| 8-12 legs | 31 | 3 | 31 | 25.7 | -17% |
+| 13+ legs | 197 | 0 | 197 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -337,8 +337,8 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-11-23 | ZZUCLJ | Monday night basketball max clean (9 legs, 10.8x, 1 in 14.4) | 9 | 6W/3L/0V/0P | DEAD | Chicago Bulls v Cleveland Cavaliers — Winner (incl. overtime) Away (122:108); Philadelphia 76ers v Portland Trail Blazers — Handicap (incl. overtime) 8.5 Home (+8.5) (111:128); Iona Gaels v Fairleigh Dickinson Knights — Winner (incl. overtime) Home (46:49) |
 | 2026-11-23 | RYAGDM | NCAA handicap 5000x LOTTERY (14 legs, 6,380x, 1 in 18,943) | 14 | 5W/8L/0V/1P | DEAD | Santa Clara Broncos v Illinois State Redbirds — Handicap (incl. overtime) -2.5 Away (+2.5) (102:99); Providence Friars v VCU Rams — Handicap (incl. overtime) -1.5 Away (+1.5) (72:66); Pepperdine Waves v North Carolina Greensboro Spartans — Handicap (incl. overtime) -10.5 Away (+10.5) (89:62); UNLV Rebels v Eastern Washington Eagles — Handicap (incl. overtime) -8.5 Away (+8.5) (82:61); Wichita State Shockers v Texas A&M-Corpus Christi Islanders — Handicap (incl. overtime) -19.5 Home (-19.5) (91:73); North Florida Ospreys v Central Arkansas Bears — Handicap (incl. overtime) 8.5 Home (+8.5) (66:80); South Carolina State Bulldogs v North Carolina A&T Aggies — Handicap (incl. overtime) 1.5 Home (+1.5) (60:62); Loyola Chicago Ramblers v Seattle Redhawks — Handicap (incl. overtime) 1.5 Home (+1.5) (63:76) |
 | 2026-11-23 | M7CUU0 | NCAA handicap 50000x LOTTERY (18 legs, 75,467x, 1 in 306,521) | 18 | 7W/9L/0V/2P | DEAD | Santa Clara Broncos v Illinois State Redbirds — Handicap (incl. overtime) -2.5 Away (+2.5) (102:99); Providence Friars v VCU Rams — Handicap (incl. overtime) -1.5 Away (+1.5) (72:66); Pepperdine Waves v North Carolina Greensboro Spartans — Handicap (incl. overtime) -10.5 Away (+10.5) (89:62); UNLV Rebels v Eastern Washington Eagles — Handicap (incl. overtime) -8.5 Away (+8.5) (82:61); Wichita State Shockers v Texas A&M-Corpus Christi Islanders — Handicap (incl. overtime) -19.5 Home (-19.5) (91:73); North Florida Ospreys v Central Arkansas Bears — Handicap (incl. overtime) 8.5 Home (+8.5) (66:80); South Carolina State Bulldogs v North Carolina A&T Aggies — Handicap (incl. overtime) 1.5 Home (+1.5) (60:62); Loyola Chicago Ramblers v Seattle Redhawks — Handicap (incl. overtime) 1.5 Home (+1.5) (63:76); Kansas Jayhawks v Denver Pioneers — Handicap (incl. overtime) -31.5 Home (-31.5) (84:67) |
-| 2026-11-24 | XKEPZR | YR0046 EDIT (2H O0.5 + team O0.5) (10 legs, 6.8x, 1 in 8.8) pre-research | 10 | 7W/0L/0V/3P | ALIVE |  |
-| 2026-11-24 | LC0AH8 | YR0046 CORE (5 legs, 2.4x, 1 in 2.8) pre-research | 5 | 4W/0L/0V/1P | ALIVE |  |
+| 2026-11-24 | XKEPZR | YR0046 EDIT (2H O0.5 + team O0.5) (10 legs, 6.8x, 1 in 8.8) pre-research | 10 | 9W/1L/0V/0P | DEAD | Udinese v Fiorentina — 2nd Half - Over/Under Over 0.5 (1:0) |
+| 2026-11-24 | LC0AH8 | YR0046 CORE (5 legs, 2.4x, 1 in 2.8) pre-research | 5 | 5W/0L/0V/0P | **WON** |  |
 | 2026-11-24 | P7X0LW | YR0046 rm-3 TRIM (36 legs, 3,376x, 1 in 11,653) | 36 | 7W/3L/4V/22P | DEAD | Angers v Lens — 1st Half Away Team Corners Over 1.5 (2:5); Lincoln City v Wolves — 1st Half Away Team Corners Over 1.5 (0:0); Birmingham City v Bolton Wanderers — 1st Half Home Team Corners Over 1.5 (2:4) |
 | 2026-11-24 | YHNDR3 | YR0046 rm-6 TRIM (33 legs, 1,503x, 1 in 4,476) | 33 | 6W/1L/4V/22P | DEAD | Birmingham City v Bolton Wanderers — 1st Half Home Team Corners Over 1.5 (2:4) |
 | 2026-11-24 | XQQZ4U | YR0046 rm-9 TRIM (30 legs, 701x, 1 in 1,860) | 30 | 5W/1L/2V/22P | DEAD | Birmingham City v Bolton Wanderers — 1st Half Home Team Corners Over 1.5 (2:4) |
@@ -378,6 +378,10 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-11-28 | SN7L7Z | N9QVAD trim rm-15 (23 legs, 645x, 1 in 1,673; trims have never won) | 23 | 8W/2L/2V/11P | DEAD | Excelsior Rotterdam v SC Telstar — Over/Under Over 2 (1:0); Sabah Masazir v Araz Nakhchivan PFK — Over/Under Over 2.5 (2:0) |
 | 2026-11-28 | SBU8LB | Overnight 50 50x (18 legs, 1 in 123) | 18 | 5W/1L/0V/12P | DEAD | Sportivo Trinidense v Recoleta FC — Draw No Bet Home (1:2) |
 | 2026-11-28 | TNH0M4 | Overnight 500 (short) 500x (22 legs, 1 in 626) | 22 | 6W/1L/0V/15P | DEAD | Sportivo Trinidense v Recoleta FC — Draw No Bet Home (1:2) |
+| 2026-11-29 | VS3CEK | Basketball Unders 5000 LOTTERY (29 legs, 5,408x, 1 in 19,382) | 29 | 8W/1L/0V/20P | DEAD | Saudi Arabia v Republic of Korea — Over/Under (incl. overtime) 163.5 Under 163.5 (85:84) |
+| 2026-11-29 | MXAGDG | Sunday panel max (27 legs, 296x, 1 in 982; 500/5000/50000 not reachable from approved pool) | 27 | 15W/3L/4V/5P | DEAD | SK Brann v Kristiansund BK — Over/Under Over 2.5 (2:0); Brighton v Newcastle — Asian Handicap 0 Home (0) (0:1); PFC Sogdiana v Navbahor — Draw No Bet Away (2:1) |
+| 2026-11-29 | PSY68E | QV1MZQ core (5 legs, 2.6x, 1 in 3) | 5 | 2W/2L/0V/1P | DEAD | Pafos FC v Aris Limassol — Over/Under Over 1.5 (0:1); Crystal Palace v Hull City — Over/Under Under 4.5 (2:3) |
+| 2026-11-29 | SALV37 | QV1MZQ edit (converted) (36 legs, 10,121x, 1 in 40,212) | 36 | 14W/11L/1V/10P | DEAD | Brighton v Newcastle — Over/Under Over 1.5 (0:1); SV Ried v TSV Hartberg — Over/Under Over 1.5 (0:0); Pafos FC v Aris Limassol — Over/Under Over 1.5 (0:1); FC Zbrojovka Brno v Viktoria Plzen — Away or Over 2.5 Yes (0:0); Copenhagen v FC Midtjylland — Over/Under Over 1.5 (0:0); Karpaty Lviv v FC Polissya Zhytomyr — Away or Over 2.5 Yes (1:1); FC Sion v Young Boys Bern — Over/Under Over 2.5 (0:1); Vasteraas SK v Hammarby IF — Double Chance & Over/Under 1.5 Draw/Away & Over 1.5 (1:0); SK Brann v Kristiansund BK — Over/Under Over 2.5 (2:0); SV Wehen Wiesbaden v SV Meppen 1912 — Over/Under Over 2.5 (1:1); Salzburg v LASK Linz — Over/Under Over 2.5 (1:1) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
