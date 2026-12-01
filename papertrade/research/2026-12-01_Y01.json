@@ -1,0 +1,501 @@
+[
+ {
+  "eid": "sr:match:75019262",
+  "fx": "Hapoel Hevel Modiin v Maccabi Petah Tikva Elitzur",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Israel Liga Leumit (2nd tier). Fixture lists disagree: Livesport has Hevel Modiin v Otef Darom and Raanana v Petah Tikva on 01.12 and Netanya v Nahariya (reversed venue) on 02.12; Flashscore has Raanana v Ramat Hasharon on 02.12 / 08.12 / 09.12 and Ashkelon's next game v Shomron on 09.12.",
+  "news": "Schedule conflict: Livesport lists Hevel Modiin v Otef Darom (not Petah Tikva) on Dec 1.",
+  "veto": true,
+  "veto_reason": "date/opponent conflict between sources",
+  "picks": [],
+  "avoid": "all markets",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.livesport.com/basketball/israel/liga-leumit/",
+   "https://www.flashscore.ph/en/basketball/israel/liga-leumit/",
+   "https://www.flashscore.com/team/maccabi-raanana/U7cqsv48/"
+  ]
+ },
+ {
+  "eid": "sr:match:75019264",
+  "fx": "Elizur Ashkelon v Maccabi Kiryat Motzkin",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Israel Liga Leumit (2nd tier). Fixture lists disagree: Livesport has Hevel Modiin v Otef Darom and Raanana v Petah Tikva on 01.12 and Netanya v Nahariya (reversed venue) on 02.12; Flashscore has Raanana v Ramat Hasharon on 02.12 / 08.12 / 09.12 and Ashkelon's next game v Shomron on 09.12.",
+  "news": "Schedule conflict: Flashscore puts Ashkelon's next game v Elitzur Shomron on Dec 9; Ashkelon last played Nov 25 (won 117-107 at Ramat Hasharon). Kiryat Motzkin 1-9 L10, 0-5 away.",
+  "veto": true,
+  "veto_reason": "date conflict between sources (Ashkelon ML 1.25 p0.76 would otherwise be the candidate)",
+  "picks": [],
+  "avoid": "all markets",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.livesport.com/basketball/israel/liga-leumit/",
+   "https://www.flashscore.ph/en/basketball/israel/liga-leumit/",
+   "https://www.flashscore.com/team/maccabi-raanana/U7cqsv48/"
+  ]
+ },
+ {
+  "eid": "sr:match:75019268",
+  "fx": "Maccabi Raanana v AS Ramat Hasharon",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Israel Liga Leumit (2nd tier). Fixture lists disagree: Livesport has Hevel Modiin v Otef Darom and Raanana v Petah Tikva on 01.12 and Netanya v Nahariya (reversed venue) on 02.12; Flashscore has Raanana v Ramat Hasharon on 02.12 / 08.12 / 09.12 and Ashkelon's next game v Shomron on 09.12.",
+  "news": "Schedule conflict: Flashscore lists Raanana v Ramat Hasharon on Dec 8/9 (or Dec 2); Livesport has Raanana v Petah Tikva on Dec 1.",
+  "veto": true,
+  "veto_reason": "date/opponent conflict between sources",
+  "picks": [],
+  "avoid": "all markets",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.livesport.com/basketball/israel/liga-leumit/",
+   "https://www.flashscore.ph/en/basketball/israel/liga-leumit/",
+   "https://www.flashscore.com/team/maccabi-raanana/U7cqsv48/"
+  ]
+ },
+ {
+  "eid": "sr:match:75214746",
+  "fx": "Montana 2003 v SBS Ostrava",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Women's EuroCup regular season; return fixture. Montana won the first meeting 79-49 in Ostrava (Oct 28/29; Ndioma Kane 20 pts, 18 reb). Ostrava 3-7 L10.",
+  "news": "Women's fixture; Dec 1 date listed by scores24, no conflict found. Clear mismatch, but no total reaches p 0.74.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "women's: no result sides; totals top out at p ~0.69",
+  "confidence": 0.2,
+  "sources": [
+   "https://wiwsport.com/2026/10/29/basket-eurocup-women-ndioma-kane-etincelante-lors-du-succes-retentissant-du-bc-montana-2003/",
+   "https://scores24.live/en/basketball/m-01-12-2026-montana-2003-sbs-ostrava-w--prediction"
+  ]
+ },
+ {
+  "eid": "sr:match:72966716",
+  "fx": "Quinta Dos Lombos v Gdrar Remax Evora",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Portuguese women's league; Quinta dos Lombos 6-4, Evora 2-7.",
+  "news": "no news found (women's; no date conflict seen)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "women's: no result sides; totals near 50/50",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:75019266",
+  "fx": "Ironi Nahariya v Elitzur Netanya",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Israel Liga Leumit (2nd tier). Fixture lists disagree: Livesport has Hevel Modiin v Otef Darom and Raanana v Petah Tikva on 01.12 and Netanya v Nahariya (reversed venue) on 02.12; Flashscore has Raanana v Ramat Hasharon on 02.12 / 08.12 / 09.12 and Ashkelon's next game v Shomron on 09.12.",
+  "news": "Venue conflict: Livesport lists Elitzur Maccabi Netanya v Ironi Nahariya on 02.12 (Netanya home); Flashscore has Nahariya v Elitzur Shomron.",
+  "veto": true,
+  "veto_reason": "date and venue conflict between sources",
+  "picks": [],
+  "avoid": "all markets",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.livesport.com/basketball/israel/liga-leumit/",
+   "https://www.flashscore.ph/en/basketball/israel/liga-leumit/",
+   "https://www.flashscore.com/team/maccabi-raanana/U7cqsv48/"
+  ]
+ },
+ {
+  "eid": "sr:match:72629128",
+  "fx": "Basketbal Olomouc v BK Pardubice II",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Czech 1. liga. Pardubice II is a B/reserve side. Search found Olomouc v (first-team) Pardubice on Nov 1 2026 and Jan 15 2027; no source confirmed this Dec 1 fixture v Pardubice II. Olomouc 1-9 L10.",
+  "news": "Dec 1 fixture not confirmed by any source; reserve side",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "reserve side: no picks; Away ML 1.33 p0.71 below gate anyway",
+  "confidence": 0.1,
+  "sources": [
+   "https://cz.basketball/soutez/5404?t=9490&r=&m=&p=10223",
+   "https://www.sofascore.com/team/basketball/basketbal-olomouc/122216"
+  ]
+ },
+ {
+  "eid": "sr:match:72467316",
+  "fx": "Armann v Keflavik",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Icelandic women's top flight, round 8, Dec 1 19:15 confirmed. Armann 0 pts (9th), Keflavik 2 pts (8th): bottom clash.",
+  "news": "Date confirmed (Karfan). Bottom-of-table meeting.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "women's: no result sides (Keflavik ML 1.21 p0.78 excluded)",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.karfan.is/leikir-dagsins-i-bonus-deild-kvenna-toppslagur-i-njardvik-og-botnlidin-a-ferdinni/",
+   "https://www.leikirdagsins.is/korfubolti/deildir/bonus-deild-kvenna"
+  ]
+ },
+ {
+  "eid": "sr:match:74932488",
+  "fx": "KR Reykjavik v Fjolnir Reykjavik",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Women's round 8, Dec 1 19:15 confirmed. KR 3rd (10 pts) host pointless bottom side Fjolnir (0-10 L10, conceding 98/g).",
+  "news": "Date confirmed. Clear mismatch, but totals max p ~0.59.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "women's; handicap -29.5 at p0.61 not a gate pass",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.karfan.is/leikir-dagsins-i-bonus-deild-kvenna-toppslagur-i-njardvik-og-botnlidin-a-ferdinni/",
+   "https://www.leikirdagsins.is/korfubolti/deildir/bonus-deild-kvenna"
+  ]
+ },
+ {
+  "eid": "sr:match:72467310",
+  "fx": "UMF Njardvik v Stjarnan FC",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Women's round 8, billed as the top-of-table clash (Toppslagur) in Njardvik.",
+  "news": "Date confirmed; close contest.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "women's; coin-flip lines",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.karfan.is/leikir-dagsins-i-bonus-deild-kvenna-toppslagur-i-njardvik-og-botnlidin-a-ferdinni/",
+   "https://www.leikirdagsins.is/korfubolti/deildir/bonus-deild-kvenna"
+  ]
+ },
+ {
+  "eid": "sr:match:73528464",
+  "fx": "Georgia Bulldogs v Boston College Eagles",
+  "sport": "basketball",
+  "absences": "Georgia G Marcus Millender questionable (ankle; missed UCF loss). BC leading scorer Money Williams (22.6 ppg) back from a foot injury.",
+  "context": "SEC/ACC Challenge opener, Stegeman Coliseum, 5pm ET. Georgia 6-2, but lost its last two (Cincinnati, UCF); BC 7-1 and allows only 62.6/g over L10.",
+  "news": "Line Georgia -8.5 to -10.5, total 148.5-149.5. Fox Sports shows a 10pm tip v 5pm elsewhere (5pm ET = 22:00 UTC matches the board).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Georgia ML 1.21 p0.787: two-game skid, Millender doubt and trend 0.4. Own p ~0.76, below house, so skip.",
+  "confidence": 0.25,
+  "sources": [
+   "https://sports.yahoo.com/mens-college-basketball/articles/preview-boston-college-men-basketball-234335527.html",
+   "https://www.covers.com/sport/basketball/ncaab/matchup/385229",
+   "https://www.cbssports.com/betting/news/georgia-boston-college-prediction-odds-time-2026-sec-acc-challenge-college-basketball-picks/"
+  ]
+ },
+ {
+  "eid": "sr:match:76190824",
+  "fx": "Union Florida v Regatas San Nicolas",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Argentine women's league. Union Florida beat Regatas 70-36 earlier; Regatas 1-9 L10.",
+  "news": "no news found (women's)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "women's; handicap -30.5 is a coin flip",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:73659976",
+  "fx": "VMI Keydets v North Carolina Greensboro Spartans",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Non-conference / SoCon-type mid-major; both 5-5 L10. H2H 70-84 (UNCG won).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "close game, no gate pass",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:74703604",
+  "fx": "St. Johns Red Storm v Columbia Lions",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "No. 15 St. John's at Carnesecca Arena, 6:30pm ET. Columbia 6-2, 3-0 on the road. Line -27.5, total 156.5; Torvik gap about 21-22 pts.",
+  "news": "No injury news found. Model gap 21-22 is below the 27.5 line.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.01 untradeable; -27.5 handicaps are coin flips",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.predictem.com/college-basketball/columbia-vs-st-johns-prediction-college-hoops-odds-for-dec-1/"
+  ]
+ },
+ {
+  "eid": "sr:match:75000382",
+  "fx": "Temple Owls v Villanova Wildcats",
+  "sport": "basketball",
+  "absences": "Temple PG Jordan Marsh questionable/day-to-day (wrist; missed the last two). Villanova: M. Hodge questionable (knee) per Covers; another preview says no injuries.",
+  "context": "Philadelphia Big 5 city rivalry at Temple's Liacouras Center; a Big 5 Classic final berth is at stake. Villanova 5-3 but poor on the road (43% FG). ESPN BPI 78% Villanova.",
+  "news": "Villanova -8.5. Injury reports conflict.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "DERBY: no result side (Villanova ML 1.19 p0.80 excluded by rule)",
+  "confidence": 0.2,
+  "sources": [
+   "https://sports.yahoo.com/mens-college-basketball/articles/villanova-temple-game-preview-154721781.html",
+   "https://www.covers.com/sport/basketball/ncaab/matchup/394430",
+   "https://phlsportsnow.com/villanova-versus-temple-preview-searching-for-consistency/"
+  ]
+ },
+ {
+  "eid": "sr:match:76867038",
+  "fx": "Deportivo Norte de Amrmstrong v Villa Mitre de Bahia Blanca",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Liga Argentina. Villa Mitre is ending a 3-games-in-4-days southern road trip (lost at Provincial de Rosario) and arrives fatigued; Villa Mitre beat Norte 90-55 in November. Tip 21:00 local = 00:00 UTC.",
+  "news": "Date confirmed for Tue Dec 1 (earlier fixture list said Dec 2; the latest local press says Dec 1). Villa Mitre fatigue fits the house making Norte a 0.65 home favourite.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Norte ML 1.44 p0.65 below gate",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.labrujula24.com/notas/2026/12/01/villa-mitre-vuelve-a-jugar-y-busca-cortar-la-racha-de-derrotas-en-la-liga-argentina-n533551/"
+  ]
+ },
+ {
+  "eid": "sr:match:77224858",
+  "fx": "Pollitas de Isabela v Criollos de Caguas",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Puerto Rico BSNF women; both 7-3.",
+  "news": "no news found (women's)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "women's",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:73400696",
+  "fx": "Charleston Southern Buccaneers v Citadel Bulldogs",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Big South v SoCon non-conference; Citadel 6-4 L10, Charleston Southern 4-6.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no gate pass",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:74523026",
+  "fx": "Chattanooga Mocs v Alabama AM Bulldogs",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "McKenzie Arena, 7pm ET. Chattanooga has won 5 of its last 6; Alabama A&M winless on the road. Line -11.5, total 144.5-145.5; models 80-84% Chattanooga, 79-69.",
+  "news": "One SWAC piece lists the game on Dec 2; most sources say Dec 1 (minor listing discrepancy, not a venue conflict).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.11 too short; -9.5 at p0.60 no edge",
+  "confidence": 0.15,
+  "sources": [
+   "https://sports.betmgm.com/en/blog/ncaab/alabama-am-chattanooga-prediction-odds-picks-dec-1-college-basketball-jaa/",
+   "https://www.dimers.com/cbb/predictions/2026_31_chat_aamu"
+  ]
+ },
+ {
+  "eid": "sr:match:74148974",
+  "fx": "Clemson Tigers v Auburn Tigers",
+  "sport": "basketball",
+  "absences": "Clemson starters Zac Foster and Carter Welling out injured; Liutauras Lelevicius and Harris Reynolds hurt in Maui (status unknown).",
+  "context": "SEC/ACC Challenge at Clemson. Clemson 4-4, lost 4 of 5, down to No. 90 KenPom. Auburn -3.5 (ML -160).",
+  "news": "Clemson depleted, but Auburn is an away side at p0.60.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "away ML needs p>=0.75; no catch",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.actionnetwork.com/ncaab/auburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1",
+   "https://www.auburnobserver.com/p/auburn-basketball-clemson-sec-acc-challenge-preview-steven-pearl",
+   "https://www.cbssports.com/college-basketball/news/2026-sec-acc-challenge-picks-schedule-predictions-duke-florida-arkansas-unc-tuesday/"
+  ]
+ },
+ {
+  "eid": "sr:match:73409174",
+  "fx": "East Carolina Pirates v Richmond Spiders",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "7pm ET on ESPN+. Sources list the game as Richmond at East Carolina, so ECU hosts (consistent with the board).",
+  "news": "no team news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no gate pass",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.espn.com/watch/catalog/cd70a58e-a830-330c-93ed-52360b51b632/basketball"
+  ]
+ },
+ {
+  "eid": "sr:match:75924588",
+  "fx": "East Stroudsburg Warriors v Salem Tigers",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NCAA D2 (PSAC). Salem 1-9 L10. Dec 1 7pm at East Stroudsburg per the PSAC and Salem schedules (one stale Salem page shows 12pm).",
+  "news": "Date/venue confirmed.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.09 too short; only 4 markets",
+  "confidence": 0.1,
+  "sources": [
+   "https://psacsports.org/schedule.aspx?schedule=5964",
+   "https://salemtigers.com/sports/mens-basketball/schedule"
+  ]
+ },
+ {
+  "eid": "sr:match:73611722",
+  "fx": "Fordham Rams v Boston University Terriers",
+  "sport": "basketball",
+  "absences": "none reported for either side; BU's Kyrone Alexander (21.0 ppg) healthy",
+  "context": "Rose Hill Gym, 7pm ET. Fordham 7-2, 4-0 at home (L10 home results 104-56, 80-58); KenPom #114 v BU #233, projection 78-69. Line Fordham -9.5, total 143.5.",
+  "news": "Fordham -9.5 home favourite, no injuries either side.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "219",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.2,
+    "p": 0.797749,
+    "why": "Mechanism: a 120-place KenPom gap at home (Fordham 4-0 at Rose Hill), the projected 9-pt margin and full squads. A -9.5 line implies ~0.80-0.82. Own p 0.81."
+   }
+  ],
+  "avoid": "Fordham -11.5 (p0.41); BU's 21-ppg guard keeps a cover uncertain",
+  "confidence": 0.3,
+  "sources": [
+   "https://sports.betmgm.com/en/blog/ncaab/boston-university-fordham-prediction-odds-picks-dec-1-college-basketball-jaa/",
+   "https://bangthebook.com/boston-university-terriers-vs-fordham-rams-prediction-2026-12-01/",
+   "https://fordhamhoopsfan.substack.com/p/lateef-patrick-jr-shines-in-homecoming"
+  ]
+ },
+ {
+  "eid": "sr:match:73528290",
+  "fx": "George Washington Revolutionaries v SE Louisiana Lions",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Smith Center, 7pm ET. GW 6-0 home, 6-2, allows 60.3/g (10th nationally); SELA 3-4 but has won 2 straight (Tyler Robinson 17.4 ppg). Line -19.5; one Bleacher Nation preview says Dec 2 (outlier).",
+  "news": "Heavy GW favourite; date outlier is a single source.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.02 untradeable; -21.5 at p0.42",
+  "confidence": 0.15,
+  "sources": [
+   "https://gwsports.com/news/2026/11/30/mens-basketball-mens-basketball-aims-for-7-0-home-start-vs-southeastern-louisiana",
+   "https://www.dimers.com/cbb/predictions/2026_31_gw_sela"
+  ]
+ },
+ {
+  "eid": "sr:match:74774090",
+  "fx": "Georgia State Panthers v Mercer Bears",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "GSU Convocation Center, 7pm ET; Georgia State -2.5.",
+  "news": "no team news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "near pick'em",
+  "confidence": 0.1,
+  "sources": [
+   "https://sports.betmgm.com/en/blog/ncaab/mercer-georgia-state-prediction-odds-picks-dec-1-college-basketball-jaa/"
+  ]
+ },
+ {
+  "eid": "sr:match:74350466",
+  "fx": "Jacksonville State Gamecocks v Little Rock Trojans",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Non-conference; both mid-table form.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no gate pass",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:75000404",
+  "fx": "La Salle Explorers v Wofford Terriers",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "La Salle 4-6 L10 but strong at home recently; Wofford 5-5.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no gate pass",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:74300774",
+  "fx": "Michigan Wolverines v Mississippi Valley State Delta Devils",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Crisler Center, 7pm ET, BTN (one source says 8pm). Michigan 4-4 (ended a 3-game skid), 3-0 home averaging 97 pts and winning by 24.7; MVSU 0-6, allows 13.8 3PM/g at 39%.",
+  "news": "Huge mismatch; -42.5 line. Tip-time discrepancy of one hour between sources (minor, same date).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML untradeable; Over 153.5 1.40 p0.68 below the 0.74 totals gate; handicap coin flips",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.clickondetroit.com/sports/2026/12/01/michigan-basketball-welcomes-mississippi-valley-state-to-crisler-center-after-ending-3-game-skid/",
+   "https://mgoblue.com/news/2026/11/28/mens-basketball-wolverines-to-return-to-crisler-center-to-host-mississippi-valley-state"
+  ]
+ },
+ {
+  "eid": "sr:match:73214236",
+  "fx": "Missouri Tigers v Pittsburgh Panthers",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "SEC/ACC Challenge at Mizzou Arena, 7pm ET (SEC Network). No. 25 Pitt is 8-0 (best start since 2013-14); Missouri 7-1. Missouri -7.5, total 150.5. Crowe Jr 21.0 ppg; Pitt's Baye Ndongo 19.5/11.3.",
+  "news": "Unbeaten ranked visitor; no injuries reported.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Missouri ML 1.28 p0.743 below the 0.75 gate and v an unbeaten ranked side (big-club clash)",
+  "confidence": 0.2,
+  "sources": [
+   "https://pittsburghpanthers.com/news/2026/11/29/mens-basketball-undefeated-pitt-to-head-to-missouri-for-acc-sec-challenge",
+   "https://www.fanduel.com/research/missouri-vs-pittsburgh-college-basketball-predictions-odds-picks-best-bets-for-12-1-2026"
+  ]
+ },
+ {
+  "eid": "sr:match:76866412",
+  "fx": "Barrio Jardin de Tucuman v Barrio Parque",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Liga Argentina; near pick'em, only 4 markets.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "coin flip",
+  "confidence": 0.1,
+  "sources": []
+ }
+]

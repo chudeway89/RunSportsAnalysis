@@ -1,0 +1,617 @@
+[
+ {
+  "eid": "sr:match:72116598",
+  "fx": "Jukurit Mikkeli v HPK Hameenlinna",
+  "sport": "ice hockey",
+  "absences": "No current 1.12 lineup news found; HPK's 27.11 preview listed Heikki Huttunen out (~1 week).",
+  "context": "Liiga regular season; both 4-6 in last 10, evenly matched.",
+  "news": "no news found for this fixture beyond HPK's injury list from the previous game",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 406 @1.62 (p0.60) is mid-band; no mechanism.",
+  "confidence": 0.15,
+  "sources": [
+   "https://hpk.fi/biorex-otteluennakko-27-11-viikon-ainoa-ottelu-kouvolassa/",
+   "https://www.ksml.fi/urheilu/10001579"
+  ]
+ },
+ {
+  "eid": "sr:match:72709992",
+  "fx": "HC Kosice v HK Poprad",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Extraliga round 26 at Steel Arena Kosice 17:30 CET (=16:30 UTC, matches board). Both 7-3/8-2 in last 10: coin flip.",
+  "news": "Both club sites confirm the date and time; no team news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Sides are coin-flips; totals mid-band.",
+  "confidence": 0.15,
+  "sources": [
+   "https://hkpoprad.sk/",
+   "https://www.hckosice.sk/"
+  ]
+ },
+ {
+  "eid": "sr:match:73705590",
+  "fx": "HK Martin v HK Gladiators Trnava",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Slovak second tier (Tipos SHL). Martin 7-3 last 10 (4.4 GF), Trnava 4-6 (3.6 GA, 1 away win in 4); won 6-1 at home in the earlier H2H (30.09).",
+  "news": "no news found; sources unclear on whether Trnava's schedule is listed under 1. liga or SHL (name change, not a date conflict)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.2,
+    "p": 0.7886,
+    "why": "Martin dominant at home in H2H (6-1) and on form; Trnava weak defensively away. Own p ~0.80, close to the house."
+   }
+  ],
+  "avoid": "Over 6.5 integer-free but mid-band.",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.hokejspravy.sk/rubriky/1-liga/rytieri-martin-hk-gladiators-trnava-tipos-shl-live-2026-09-30_3384.html",
+   "https://www.eliteprospects.com/team/1514/hk-gladiators-trnava"
+  ]
+ },
+ {
+  "eid": "sr:match:74117404",
+  "fx": "HK Prizma v HS Riga",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Latvian league; both poor defensively (GA 5.1/5.3), H2H 3-7 to Riga.",
+  "news": "no news found; one source suggests HS Riga's league run ended in 2026, but the Sportradar data shows current games, so this is treated as stale",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 406 @1.35: Prizma 1-4 at home in last 5 and lost the H2H 3-7, so no pick.",
+  "confidence": 0.1,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Latvian_Hockey_Higher_League"
+  ]
+ },
+ {
+  "eid": "sr:match:73739548",
+  "fx": "Gorniczy Klub Sportowy Tychy v TKH Torun",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Top-of-table clash: Tychy 1st (57 pts in 23) v Torun 2nd (51 pts).",
+  "news": "no news found beyond standings",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Big-club and top-2 clash: no result-side.",
+  "confidence": 0.15,
+  "sources": [
+   "https://hokej.gkskatowice.eu/tabela/i-zespol",
+   "https://hokej.net/",
+   "https://sport.tvp.pl/hokej/tauron-hokej-liga"
+  ]
+ },
+ {
+  "eid": "sr:match:73739552",
+  "fx": "KH Zaglebie Sosnowiec v Aksam Unia Oswiecim",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Sosnowiec in the top 3, strong at home (6-1); Unia lost 1-3 to Katowice on 28.11.",
+  "news": "no team news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 406 @1.48, p0.64: mid-band.",
+  "confidence": 0.15,
+  "sources": [
+   "https://hokej.gkskatowice.eu/tabela/i-zespol",
+   "https://hokej.net/",
+   "https://sport.tvp.pl/hokej/tauron-hokej-liga"
+  ]
+ },
+ {
+  "eid": "sr:match:73739544",
+  "fx": "Podhale Nowy Targ v Cracovia Krakow",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Podhale bottom: 0 points from 23 games per hokej.net, 0-10 in last 10, GA 7.8.",
+  "news": "TVP lists Podhale v Cracovia at 09:40 on 1.12, but the board has 17:00 UTC: a kick-off conflict",
+  "veto": true,
+  "veto_reason": "Kick-off time conflict between TVP (09:40) and the board (17:00 UTC).",
+  "picks": [],
+  "avoid": "All",
+  "confidence": 0.1,
+  "sources": [
+   "https://hokej.gkskatowice.eu/tabela/i-zespol",
+   "https://hokej.net/",
+   "https://sport.tvp.pl/hokej/tauron-hokej-liga"
+  ]
+ },
+ {
+  "eid": "sr:match:73739546",
+  "fx": "STS Sanok v TMH Polonia Bytom",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Sanok near the bottom (9 pts in 23) v Bytom 7-3 in last 10.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "-3.5 handicap at 1.87 is a coin-flip.",
+  "confidence": 0.1,
+  "sources": [
+   "https://hokej.gkskatowice.eu/tabela/i-zespol",
+   "https://hokej.net/",
+   "https://sport.tvp.pl/hokej/tauron-hokej-liga"
+  ]
+ },
+ {
+  "eid": "sr:match:76997490",
+  "fx": "Frolunda HC v Kolner Haie",
+  "sport": "ice hockey",
+  "absences": "Frolunda: D Henrik Tommernes and Filip Hasa out injured; Bosse Meijer left his last game (improving); D Christian Folin back and set to play.",
+  "context": "CHL quarter-final FIRST leg (2-legged; return in Cologne 15 Dec). Reigning CHL champions Frolunda; Köln topped their group and beat Liberec home and away.",
+  "news": "Frolunda's blue line is depleted (Tommernes and Hasa out) and Folin returns",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=3.5",
+    "desc": "Over 3.5",
+    "odds": 1.2,
+    "p": 0.81,
+    "why": "Regulation O3.5: Frolunda's defence is missing 2 regulars; Köln's last 6 games all had 4+ goals except one; first legs of an aggregate tie are not shut-down games. Own p ~0.82."
+   }
+  ],
+  "avoid": "No result-side: two-legged knockout.",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.tvmatchen.nu/sport/ishockey/frolunda-koln-chl-tv-odds-2026/",
+   "https://rakapuckar.com/nu-ser-det-battre-ut-pa-frolundas-skadefront-veteranen-tillbaka/",
+   "https://www.flashscore.com/match/hockey/frolunda-pAG4OqEE/kolner-haie-va2irFDJ/",
+   "https://www.chl.hockey/en/news/game-day-previews-2026-27/quarter-finals-start-now-26-27"
+  ]
+ },
+ {
+  "eid": "sr:match:73739550",
+  "fx": "JKH GKS Jastrzebie v KH GKS Katowice",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Katowice won 3-1 at Unia on 28.11; Jastrzebie mid-table. Away favourite.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Away 406 p0.65 < 0.75.",
+  "confidence": 0.15,
+  "sources": [
+   "https://hokej.gkskatowice.eu/tabela/i-zespol",
+   "https://hokej.net/",
+   "https://sport.tvp.pl/hokej/tauron-hokej-liga"
+  ]
+ },
+ {
+  "eid": "sr:match:73738154",
+  "fx": "HC Mont Blanc v CS Villard-De-Lans",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "D1 J12. The Hockeyfrance calendar places Mont-Blanc v Villard-de-Lans in Megeve on 30 November, while Flashscore and the board have 1 December.",
+  "news": "Date conflict between the federation calendar (30.11) and the board (01.12)",
+  "veto": true,
+  "veto_reason": "Date conflict: the Hockeyfrance calendar says 30 Nov.",
+  "picks": [],
+  "avoid": "All",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.hockeyfrance.com/competitions/2026/12/01/d1-j12-un-podium-fragile/",
+   "https://www.flashscore.fr/hockey/france/d1/",
+   "https://www.hockeyfrance.com/competitions/championnats-seniors/d1/calendrier-resultats-pm-d1/"
+  ]
+ },
+ {
+  "eid": "sr:match:73738160",
+  "fx": "HG Dunkerque v Lyon HC",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "D1 J12: leaders Dunkerque (4 straight wins, best form) host Lyon, also top-3.",
+  "news": "Hockeyfrance J12 preview 'Un podium fragile': Dunkerque on 4 straight wins",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Top-3 clash; sides mid-band.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.hockeyfrance.com/competitions/2026/12/01/d1-j12-un-podium-fragile/",
+   "https://www.flashscore.fr/hockey/france/d1/",
+   "https://www.hockeyfrance.com/competitions/championnats-seniors/d1/calendrier-resultats-pm-d1/"
+  ]
+ },
+ {
+  "eid": "sr:match:72677702",
+  "fx": "Dusseldorfer EG v EV Landshut",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "DEL2 regular season; Landshut knocked DEG out of the pre-playoffs in March 2026 (7-3). Landshut 0-4 away in its last games.",
+  "news": "no news found for 1.12",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 406 @1.39 (p0.68) is mid-band.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.sportschau.de/regional/wdr/wdr-deg-beendet-erfolglose-saison-nach-niederlage-gegen-landshut-100.html",
+   "https://en.wikipedia.org/wiki/DEL2"
+  ]
+ },
+ {
+  "eid": "sr:match:76997492",
+  "fx": "Adler Mannheim v HC Davos",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "CHL quarter-final FIRST leg, Mannheim v Davos (first-ever meeting); return in Davos 15 Dec. Mannheim's first CHL QF. Davos struggling in the National League (0-5 away recently).",
+  "news": "Previews confirm 19:30 CET; Davos in a domestic slump",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=3.5",
+    "desc": "Over 3.5",
+    "odds": 1.19,
+    "p": 0.8137,
+    "why": "Regulation O3.5: both sides average 5.5-5.6 total goals in their last 10, and Davos are leaking goals away. Own p ~0.82."
+   }
+  ],
+  "avoid": "No result-side (knockout first leg).",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.chl.hockey/en/news/game-day-previews-2026-27/quarter-finals-start-now-26-27",
+   "https://www.swisshabs.ch/de/artikel/champions-hockey-league-das-viertelfinal-programm-fur-fribourg-gotteron-und-den-hc-davos-steht-fest",
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_Champions_Hockey_League",
+   "https://radiocentral.ch/news/schweiz/krisenbewaeltigung-im-europacup-166159285"
+  ]
+ },
+ {
+  "eid": "sr:match:73579904",
+  "fx": "EC Die Adler Kitzbuhel v HC Gherdeina",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Kitzbuhel 4-6 v reigning champions Gherdeina, who are 2-8 in their last 10 and 0-6 away.",
+  "news": "confirmed 19:30 CET; no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 406 @1.46 p0.65 is mid-band.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.hockey-news.info/alpshl-preview-im-topduell-geht-es-auch-um-die-tabellenfuehrung/",
+   "https://www.eliteprospects.com/league/alpshl",
+   "https://italien.news/sport/eishockey/heimspiele-rittner-buam-skyalps-dezember-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:73579906",
+  "fx": "EK Zeller Eisbaren v HC Asiago",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Top game: 3rd-placed Zell am See v co-leaders Asiago (46 pts); Asiago take the lead with a point.",
+  "news": "Preview: top duel for first place",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Top-of-table clash: no result-side.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.hockey-news.info/alpshl-preview-im-topduell-geht-es-auch-um-die-tabellenfuehrung/",
+   "https://www.eliteprospects.com/league/alpshl",
+   "https://italien.news/sport/eishockey/heimspiele-rittner-buam-skyalps-dezember-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:73579908",
+  "fx": "Khl Sisak v Hockey Unterland Cavaliers",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Sisak 6-4 in their last 10 and 4-2 in their last 6 home games (GF 4.1); Unterland 4-6, 2-5 away.",
+  "news": "confirmed 19:30 CET; no news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.28,
+    "p": 0.745,
+    "why": "Sisak are strong at home and Unterland weak away. Own p ~0.75, at the house level; this is fill, not an anchor."
+   }
+  ],
+  "avoid": "",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.hockey-news.info/alpshl-preview-im-topduell-geht-es-auch-um-die-tabellenfuehrung/",
+   "https://www.eliteprospects.com/league/alpshl",
+   "https://italien.news/sport/eishockey/heimspiele-rittner-buam-skyalps-dezember-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:72710546",
+  "fx": "EHC Arosa v HC Sierre",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Arosa last in the Swiss League (3 W in 21, GD -71, 0-10 last 10); Sierre 2nd (44 pts) won 8-2 at Arosa on 27.09.",
+  "news": "Eliteprospects lists Arosa v Sierre on 12/01/2026; no news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Only integer O7/O8 and the -4.5 handicap at a coin-flip; no clean market.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.nau.ch/sport/matchcenter/swiss-league-ehc-arosa-gegen-sierre-ab-1800-live-67181848",
+   "https://www.sport.de/eishockey/schweiz-swiss-league/ergebnisse-und-tabelle/",
+   "https://www.eliteprospects.com/league/sl"
+  ]
+ },
+ {
+  "eid": "sr:match:76997494",
+  "fx": "HC Fribourg-Gotteron v Skelleftea AIK",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "CHL quarter-final FIRST leg: Fribourg v Skelleftea (both reigning national champions); return in Skelleftea 15 Dec. Fribourg struggling domestically (2-7 in last 10, GF 2.3).",
+  "news": "CHL preview confirms 19:45 CET",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=7.5",
+    "desc": "Under 7.5",
+    "odds": 1.18,
+    "p": 0.8209,
+    "why": "Regulation U7.5 at house p0.82 (meets the Under gate): Fribourg score 2.3 per game and are cautious in a first leg. Own p ~0.84."
+   }
+  ],
+  "avoid": "No result-side (knockout).",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.chl.hockey/en/news/game-day-previews-2026-27/quarter-finals-start-now-26-27",
+   "https://www.swisshabs.ch/de/artikel/champions-hockey-league-das-viertelfinal-programm-fur-fribourg-gotteron-und-den-hc-davos-steht-fest",
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_Champions_Hockey_League"
+  ]
+ },
+ {
+  "eid": "sr:match:73738146",
+  "fx": "CSG Strasbourg v Valence Lynx",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "D1: Valence 7-3 in their last 10 at Strasbourg (4-6).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Away 406 p0.59 < 0.75.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.hockeyfrance.com/competitions/2026/12/01/d1-j12-un-podium-fragile/",
+   "https://www.flashscore.fr/hockey/france/d1/",
+   "https://www.hockeyfrance.com/competitions/championnats-seniors/d1/calendrier-resultats-pm-d1/"
+  ]
+ },
+ {
+  "eid": "sr:match:72178204",
+  "fx": "Les Aigles de Nice v Cergy-Pontoise",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Ligue Magnus: Cergy just entered the top 8; Nice mid-table.",
+  "news": "no team news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 406 p0.65 is mid-band.",
+  "confidence": 0.15,
+  "sources": [
+   "https://planetehockey.com/ligue-magnus-le-calendrier-complet-de-la-saison-reguliere-2026-27/",
+   "https://hockeyfactory.fr/ligue-magnus/",
+   "https://www.ski-nordique.net/hockey-sur-glace-ligue-magnus-20262027-classement-apres-j18-grenoble-atteint-50-points-marseille-grimpe-sur-le-podium.6754328-72348.html"
+  ]
+ },
+ {
+  "eid": "sr:match:72178212",
+  "fx": "Rouen Dragons v Spartiates de Marseille",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Rouen 2nd (45 pts), 10-0 in their last 10 (GF 4.9); Marseille 3rd (33 pts), 1-3 away in their last 4.",
+  "news": "Rouen club calendar confirms 20:00 local",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.23,
+    "p": 0.7824,
+    "why": "Rouen won their last 10 straight and score 4.9 per game; Marseille are weak away. Own p ~0.81."
+   }
+  ],
+  "avoid": "Integer totals.",
+  "confidence": 0.3,
+  "sources": [
+   "https://planetehockey.com/ligue-magnus-le-calendrier-complet-de-la-saison-reguliere-2026-27/",
+   "https://hockeyfactory.fr/ligue-magnus/",
+   "https://www.ski-nordique.net/hockey-sur-glace-ligue-magnus-20262027-classement-apres-j18-grenoble-atteint-50-points-marseille-grimpe-sur-le-podium.6754328-72348.html",
+   "https://rouenhockeyelite76.com/calendar/calendrier/"
+  ]
+ },
+ {
+  "eid": "sr:match:73579910",
+  "fx": "Ritten Sport v SG Cortina",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Ritten 4th (40 pts) on a winning run v Cortina; Cortina 12th.",
+  "news": "Preview: Ritten want to extend their winning run against Cortina; 20:00 CET",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.3,
+    "p": 0.7274,
+    "why": "Regulation 1X2 (406 is below 1.18): Ritten have been winning against 12th-placed Cortina. Own p ~0.74, at the house level."
+   }
+  ],
+  "avoid": "406 @1.17 is too short.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.hockey-news.info/alpshl-preview-im-topduell-geht-es-auch-um-die-tabellenfuehrung/",
+   "https://www.eliteprospects.com/league/alpshl",
+   "https://italien.news/sport/eishockey/heimspiele-rittner-buam-skyalps-dezember-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:72124502",
+  "fx": "Kongsvinger IL v Lorenskog IK",
+  "sport": "ice hockey",
+  "absences": "youth (U20)",
+  "context": "Norway U20 Elite; Lorenskog conceding 6.3 per game.",
+  "news": "youth fixture: only date/venue checked; no conflict found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Youth: no picks.",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:72178210",
+  "fx": "Chamonix Mont-Blanc Pionieers v Anglet Hormadi Elite",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Ligue Magnus: Chamonix 4-6 v Anglet 3-7; both leak 4.2 goals per game.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Mid-band sides.",
+  "confidence": 0.1,
+  "sources": [
+   "https://planetehockey.com/ligue-magnus-le-calendrier-complet-de-la-saison-reguliere-2026-27/",
+   "https://hockeyfactory.fr/ligue-magnus/",
+   "https://www.ski-nordique.net/hockey-sur-glace-ligue-magnus-20262027-classement-apres-j18-grenoble-atteint-50-points-marseille-grimpe-sur-le-podium.6754328-72348.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73738158",
+  "fx": "IC Epinal v HC Caen",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "D1: Epinal 7-3 (GA 1.5) v Caen 4-6.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 406 @1.46 p0.65 is mid-band.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.hockeyfrance.com/competitions/2026/12/01/d1-j12-un-podium-fragile/",
+   "https://www.flashscore.fr/hockey/france/d1/",
+   "https://www.hockeyfrance.com/competitions/championnats-seniors/d1/calendrier-resultats-pm-d1/"
+  ]
+ },
+ {
+  "eid": "sr:match:72178206",
+  "fx": "Bordeaux GHC v HC Briancon",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Bordeaux ~5th (30 pts) v Briancon 3-7, GF 1.7, 1-5 away.",
+  "news": "Hockeyfactory lists it at 20:15 local (=19:15 UTC, matches the board)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.22,
+    "p": 0.7853,
+    "why": "Briancon's attack is broken (1.7 per game, 1 away win in 6); Bordeaux 4-1 in their last home games. Own p ~0.80."
+   }
+  ],
+  "avoid": "",
+  "confidence": 0.25,
+  "sources": [
+   "https://planetehockey.com/ligue-magnus-le-calendrier-complet-de-la-saison-reguliere-2026-27/",
+   "https://hockeyfactory.fr/ligue-magnus/",
+   "https://www.ski-nordique.net/hockey-sur-glace-ligue-magnus-20262027-classement-apres-j18-grenoble-atteint-50-points-marseille-grimpe-sur-le-podium.6754328-72348.html"
+  ]
+ },
+ {
+  "eid": "sr:match:72178202",
+  "fx": "Grenoble Bruleurs de Loups v Rapaces de Gap",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Leaders Grenoble (50 pts, 9-1, GA 1.4) v Gap 6-4.",
+  "news": "no injury news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Only the -3.5 handicap and integer totals; no clean market.",
+  "confidence": 0.15,
+  "sources": [
+   "https://planetehockey.com/ligue-magnus-le-calendrier-complet-de-la-saison-reguliere-2026-27/",
+   "https://hockeyfactory.fr/ligue-magnus/",
+   "https://www.ski-nordique.net/hockey-sur-glace-ligue-magnus-20262027-classement-apres-j18-grenoble-atteint-50-points-marseille-grimpe-sur-le-podium.6754328-72348.html",
+   "https://metro-sports.fr/bruleurs-de-loups-le-calendrier-de-ligue-magnus-devoile-pour-la-saison-2026-2027/"
+  ]
+ },
+ {
+  "eid": "sr:match:72178208",
+  "fx": "Angers Ducs v HC Amiens Somme",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Angers 4th (32 pts) v Amiens 5-5, GA 4.7 (8 conceded twice recently); Angers won the H2H 8-2.",
+  "news": "Hockeyfactory: 20:30 local",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.26,
+    "p": 0.7616,
+    "why": "Amiens' defence is leaking (4.7 against) and Angers won the H2H 8-2. Own p ~0.77."
+   }
+  ],
+  "avoid": "",
+  "confidence": 0.2,
+  "sources": [
+   "https://planetehockey.com/ligue-magnus-le-calendrier-complet-de-la-saison-reguliere-2026-27/",
+   "https://hockeyfactory.fr/ligue-magnus/",
+   "https://www.ski-nordique.net/hockey-sur-glace-ligue-magnus-20262027-classement-apres-j18-grenoble-atteint-50-points-marseille-grimpe-sur-le-podium.6754328-72348.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73579912",
+  "fx": "HC Merano v WSV Broncos",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Merano (27 pts) v Wipptal Broncos (26): a direct duel for 7th. One schedule names 'Sterzing', which is the same club (Broncos).",
+  "news": "no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Even duel.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.hockey-news.info/alpshl-preview-im-topduell-geht-es-auch-um-die-tabellenfuehrung/",
+   "https://www.eliteprospects.com/league/alpshl",
+   "https://italien.news/sport/eishockey/heimspiele-rittner-buam-skyalps-dezember-2026/"
+  ]
+ }
+]

@@ -1,0 +1,582 @@
+[
+ {
+  "eid": "sr:match:73704070",
+  "fx": "EIF v HIFK Handball",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "Finnish Aktialiiga (SM-liiga) handball; HIFK 8-1-1 last 10, EIF 0-4 at home. Mismatch priced at HIFK 0.96.",
+  "news": "Date conflict: Aktialiiga site (updated 30.11) lists 1.12.2026 19:00 Karjaa; IFK club site lists 4.12.2026 18:30 same hall.",
+  "veto": true,
+  "veto_reason": "date/kick-off conflict between sources (1.12 19:00 vs 4.12 18:30)",
+  "picks": [],
+  "avoid": "all markets",
+  "confidence": 0.1,
+  "sources": [
+   "https://aktialiiga.fi/miehet/",
+   "https://hifk.fi/kauden-avausottelu-nordiksella-runkosarjan-otteluohjelma-julki/"
+  ]
+ },
+ {
+  "eid": "sr:match:77057284",
+  "fx": "HC Bili Tygri Liberec v Rytiri Kladno",
+  "sport": "ice hockey",
+  "absences": "no news found (youth U20)",
+  "context": "Czech U20 Extraliga juniors - youth fixture; no date/venue conflict found. Liberec 4-6, Kladno 3-7 last 10; not a clear mismatch.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all result-sides (youth); goals markets not a clear mismatch",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:76636384",
+  "fx": "Hapoel Rishon Letzion v HC Yuvalim Holon",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "Israel Division 1 handball. Holon 5/5 away wins, Rishon 3-1 at home; Rishon beat MK Holon 41-35 in Jan 2026. No current fixture confirmation found.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "1X2 (Holon away form contradicts house 0.61 home)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.sofascore.com/handball/match/mk-holon-hapoel-rishon-le-zion/QctsJMW#id:14244138"
+  ]
+ },
+ {
+  "eid": "sr:match:73890016",
+  "fx": "FC Gaia v Almada AC",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "Portuguese Divisao de Honra (2nd tier) 1st phase; fixture confirmed Tue 1 Dec 17:30 at FC Gaia (AA Lisboa listing). Gaia 5-2-3 last 10 (3-1-1 home), Almada 1-1-8 (lost 4 of 5 away, conceding 32/game).",
+  "news": "Fixture confirmed 1 Dec 17:30 at Gaia; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.29,
+    "p": 0.726338,
+    "why": "Mechanism: Almada 1W in last 10, 4 of 5 away defeats by avg ~6 goals; Gaia unbeaten in 3 of last 4 home games. Own p 0.76 (house 0.73). Stats-led, low confidence."
+   }
+  ],
+  "avoid": "Almada result-sides",
+  "confidence": 0.2,
+  "sources": [
+   "https://aalisboa.pt/jogos/2578402",
+   "https://www.zerozero.pt/equipa/fc-gaia/209995"
+  ]
+ },
+ {
+  "eid": "sr:match:73709878",
+  "fx": "BM Granollers v SG Flensburg-Handewitt",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "EHF EL Group E round 6: Granollers and Flensburg BOTH already qualified; match decides group placing only (Flensburg unbeaten in group). Rotation risk both sides.",
+  "news": "Both qualified; one source lists 18:45 CET, a Flensburg schedule lists 20:45 for the Granollers game.",
+  "veto": true,
+  "veto_reason": "kick-off conflict between sources (18:45 vs 20:45 CET) + placing-only match with rotation risk",
+  "picks": [],
+  "avoid": "all markets",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.eurohandball.com/en/news/en/eight-play-off-berths-to-be-decided-in-last-group-phase-round",
+   "https://www.sg-flensburg-handewitt.de/en/news/article/zwei-mal-neuland-einmal-bekanntes-terrain"
+  ]
+ },
+ {
+  "eid": "sr:match:73709926",
+  "fx": "BM Logrono La Rioja v RK Pelister",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "EHF EL Group G round 6, 18:45 CET: Logrono already eliminated (only side with no chance). Pelister must win to have a route (progress if Gdansk-Gummersbach draw and Pelister win). Pelister drew 31-31 at Gdansk.",
+  "news": "Logrono out, Pelister needs a win - motivation asymmetry.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Draw or Away",
+    "odds": 1.23,
+    "p": 0.7351996092,
+    "why": "Mechanism: motivation asymmetry - Logrono eliminated/dead rubber, Pelister must win for play-off chance. Handball draws ~9%. Own p 0.77 (house 0.735). Risk: Logrono 3-0-1 at home."
+   }
+  ],
+  "avoid": "Away -2.5 (Logrono home form 35 gf/game)",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.eurohandball.com/en/news/en/eight-play-off-berths-to-be-decided-in-last-group-phase-round",
+   "https://ticker.ehf.eu/"
+  ]
+ },
+ {
+  "eid": "sr:match:73709828",
+  "fx": "Chambery Savoie v RK Izvidac Ljubuski",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "EHF EL Group C round 6: Izvidac already qualified with perfect record and beat Chambery 34-33 in R1; Chambery appear eliminated. House prices Chambery 1.09 despite Chambery 1-2-7 last 10 - implies heavy Izvidac rotation expected.",
+  "news": "Izvidac qualified (perfect record); Chambery out. Form/price divergence.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all markets: house vs form divergence >15pp, rotation unknown (data_conflict)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.eurohandball.com/en/news/en/eight-play-off-berths-to-be-decided-in-last-group-phase-round",
+   "https://ehfel.eurohandball.com/men/2026-27/standings/Xg2Ubz1_S9dxy0p0unxCBg/GroupPhase"
+  ]
+ },
+ {
+  "eid": "sr:match:73709830",
+  "fx": "CSM Bucuresti v K. Schaffhausen",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "EHF EL Group C round 6: Kadetten Schaffhausen already qualified (9-1-0 last 10); CSM Bucuresti appear eliminated. Placing/dead rubber for both -> rotation risk Schaffhausen.",
+  "news": "Schaffhausen qualified; CSM out.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "away result-side (rotation risk, p 0.58 < 0.75)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.eurohandball.com/en/news/en/eight-play-off-berths-to-be-decided-in-last-group-phase-round"
+  ]
+ },
+ {
+  "eid": "sr:match:73709778",
+  "fx": "Elverum Handball v Saint Raphael",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "EHF EL Group A round 6 at Terningen Arena: Elverum (6 pts) must win and need Nexe-Hammarby help; goal margin may matter in a three-way tie at 8 pts. Saint Raphael out of contention (1-1-3 away last 5).",
+  "news": "Elverum must-win at home, goal difference relevant; Saint Raphael eliminated.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "16",
+    "spec": "hcp=-4.5",
+    "desc": "Home (-4.5)",
+    "odds": 1.54,
+    "p": 0.609558,
+    "why": "Mechanism: Elverum must win and maximise margin (3-way tie scenario on 8 pts), opponent eliminated and travelling to Norway. Elverum 8-2 last 10, +5.2/game. Own p 0.65 (house 0.61)."
+   }
+  ],
+  "avoid": "-6.5 line",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.eurohandball.com/en/news/en/eight-play-off-berths-to-be-decided-in-last-group-phase-round",
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_EHF_European_League_group_stage"
+  ]
+ },
+ {
+  "eid": "sr:match:73709780",
+  "fx": "RK Nexe v Hammarby IF HF",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "EHF EL Group A round 6, 18:45 CET: Nexe 1st on 8 pts (win or draw certain to progress); Hammarby 3rd on 6 pts must win (won reverse 30-28). Nexe 10/10 wins last 10.",
+  "news": "Nexe draw/win guarantees progress; Hammarby must win.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.3,
+    "p": 0.735195,
+    "why": "Mechanism: Nexe 10-0 last 10 incl. 3/3 home, at home with qualification on the line; Hammarby 2-1-2 away. Own p 0.76 (house 0.735). Risk: Hammarby must-win and won reverse leg."
+   }
+  ],
+  "avoid": "Nexe -3.5/-4.5 (Hammarby close in reverse)",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.eurohandball.com/en/news/en/eight-play-off-berths-to-be-decided-in-last-group-phase-round"
+  ]
+ },
+ {
+  "eid": "sr:match:73709952",
+  "fx": "Tatabanya KC v Mors-Thy Haandbold",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "EHF EL Group H round 6: Tatabanya 4th, practically out; Mors-Thy in race with Valur for 2nd behind qualified Slovan. Mors-Thy won reverse 35-33. Tatabanya 4-0 at home.",
+  "news": "Mors-Thy motivated for 2nd; Tatabanya near-eliminated.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "1X2 both ways (home form vs away motivation conflict)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.eurohandball.com/en/news/en/eight-play-off-berths-to-be-decided-in-last-group-phase-round",
+   "https://ticker.ehf.eu/"
+  ]
+ },
+ {
+  "eid": "sr:match:73709928",
+  "fx": "Wybrzeze Gdansk v VfL Gummersbach",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "EHF EL Group G round 6 decider: Gdansk and Gummersbach both 6 pts; winner tops group; Gdansk won R1 38-34 in Germany (holds H2H). Draw sends Gdansk through (with Pelister if Pelister win).",
+  "news": "Decisive group match; Gdansk hold H2H edge.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Gummersbach 1.17 (below band; Gdansk draw suffices in some scenarios)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.eurohandball.com/en/news/en/eight-play-off-berths-to-be-decided-in-last-group-phase-round"
+  ]
+ },
+ {
+  "eid": "sr:match:73890020",
+  "fx": "Arsenal Clube Da Devesa v Boa Hora FC",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "Portuguese Divisao de Honra; fixture not confirmed in sources. Devesa 0-5 at home, Boa Hora 0-1-3 away. Arsenal Devesa were promotion rivals in 2024/25.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Away 1X2 (p 0.60 < 0.75)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.ojogo.pt/2770031841/fc-gaia-sagra-se-campeao-da-divisao-de-honra-e-esta-de-regresso-ao-campeonato-placard/"
+  ]
+ },
+ {
+  "eid": "sr:match:73731748",
+  "fx": "IFK Kristianstad v IFK Skovde",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "Handbollsligan: fixture confirmed 1 Dec 19:00 (Skovde site). Table 11 Nov: Kristianstad 6th 12 pts/8 games, Skovde 8th 10/9. Skovde beat Kristianstad 32-28 at home ~mid-Nov.",
+  "news": "Skovde won recent meeting 32-28; mid-table both.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 1X2 (recent H2H loss)",
+  "confidence": 0.1,
+  "sources": [
+   "https://ifkskovdehandboll.com/",
+   "https://www.gp.se/sport/ifk-skovde-vann-mot-ifk-kristianstad-i-handbollsligan.028f6876-639e-58c3-bd6e-07f5b050459f",
+   "https://tabellen.se/handboll/handbollsligan"
+  ]
+ },
+ {
+  "eid": "sr:match:73350516",
+  "fx": "Esbjerg Energy v Rungsted Seier Capital",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Metal Ligaen 19:00 CET at Sydjysk Sparekasse Arena (refs Knosen/Kaptain). Esbjerg 3rd (34-37 pts), Rungsted 5th (27-30 pts, rising). Standings snapshots disagree.",
+  "news": "Fixture confirmed 19:00; no injury news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all (no mechanism)",
+  "confidence": 0.1,
+  "sources": [
+   "https://hockeymagasinet.dk/metal-ligaen-dagens-kampe-og-dommere-112/",
+   "https://hockeymagasinet.dk/metal-liga-stilling-rungsted-rykker-op-paa-femtepladsen/"
+  ]
+ },
+ {
+  "eid": "sr:match:73350518",
+  "fx": "SoenderjyskE Ishockey v Aalborg Pirates",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Metal Ligaen at Martinsen Arena (Vojens). Aalborg 8th (~23 pts).",
+  "news": "Start time conflict: Hockeymagasinet listing 19:30 vs its intro/Oddsportal 19:00 CET.",
+  "veto": true,
+  "veto_reason": "kick-off conflict between sources (19:00 vs 19:30 CET)",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.1,
+  "sources": [
+   "https://hockeymagasinet.dk/metal-ligaen-dagens-kampe-og-dommere-112/",
+   "https://www.oddsportal.com/hockey/denmark/metal-ligaen/"
+  ]
+ },
+ {
+  "eid": "sr:match:73873324",
+  "fx": "BO Ostrava Vitkovice Steel v HC Masaryk University",
+  "sport": "ice hockey",
+  "absences": "no news found (amateur university league)",
+  "context": "Czech University League (amateur). Ostrava 9th 9 pts/8 games; MUNI (Masaryk) last, 3 pts/8 games, 1 win. No date/venue conflict found.",
+  "news": "MUNI bottom with 1 win in 8.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.25,
+    "p": 0.751705,
+    "why": "Mechanism: obvious table mismatch - MUNI last with 1 win in 8. Regulation-time draw risk in hockey. Own p 0.77 (house 0.75). Amateur league - low confidence."
+   }
+  ],
+  "avoid": "-2.5 handicap",
+  "confidence": 0.15,
+  "sources": [
+   "https://ceskyhokej.cz/competition/standings/49"
+  ]
+ },
+ {
+  "eid": "sr:match:73350520",
+  "fx": "Herlev Eagles v Odense Bulldogs",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Metal Ligaen 19:30 CET in Herlev. Herlev 7th (23-26 pts), Odense 6th (29 pts, game in hand).",
+  "news": "Fixture confirmed 19:30 CET; no injury news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all (no mechanism)",
+  "confidence": 0.1,
+  "sources": [
+   "https://hockeymagasinet.dk/metal-ligaen-dagens-kampe-og-dommere-112/",
+   "https://hockeymagasinet.dk/metal-liga-stilling-rungsted-rykker-op-paa-femtepladsen/"
+  ]
+ },
+ {
+  "eid": "sr:match:76324098",
+  "fx": "Lovci Lovosice v Talent Plzen",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "Czech Chance Extraliga handball; Sept 2026 meeting at Plzen ended 29-29. No Dec 2026 fixture confirmation found.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all (coin-flip prices, no mechanism)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.hazenalovosice.cz/2026/09/po-13-letech-prvni-bod-z-plzne/"
+  ]
+ },
+ {
+  "eid": "sr:match:73873328",
+  "fx": "Vse Falcons Prague v Czu Farmers Prague",
+  "sport": "ice hockey",
+  "absences": "no news found (amateur university league)",
+  "context": "Czech University League (amateur). VSE Falcons 5th 15 pts/8 (3W 3OTW 2L); CZU Farmers 10th 7 pts/9 games, 1 regulation win.",
+  "news": "Farmers near bottom with 1 win in 9.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.25,
+    "p": 0.751327,
+    "why": "Mechanism: table mismatch, Falcons 6 wins (3 in OT) from 8 vs Farmers 1 win in 9; incl. OT market removes draw. Own p 0.78 (house 0.75). Amateur - low confidence."
+   }
+  ],
+  "avoid": "-1.5 handicap (Falcons win close/OT often)",
+  "confidence": 0.15,
+  "sources": [
+   "https://ceskyhokej.cz/competition/standings/49"
+  ]
+ },
+ {
+  "eid": "sr:match:76488338",
+  "fx": "Bangor 1876 FC v Ruthin Town",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Cymru North (Welsh tier 2, thin league): fixture confirmed Tue 1 Dec 19:30 (Bangor City 1876 v Ruthin). Bangor 7th, Ruthin 13th. Ruthin relegated Bangor in the past.",
+  "news": "Fixture confirmed 19:30; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Overs (thin league, trend O2.5 0.35); Unders need p>=0.82",
+  "confidence": 0.1,
+  "sources": [
+   "https://nwsport.co.uk/2026/11/30/tuesday-fixtures-december-1",
+   "https://www.sofascore.com/football/match/bangor-1876-fc-ruthin-town/JQosXODd#id:16448752"
+  ]
+ },
+ {
+  "eid": "sr:match:73709876",
+  "fx": "AA Aguas Santas v HC Buzau",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "EHF EL Group E round 6: Granollers and Flensburg fill both qualifying places, so Aguas Santas and Buzau are both eliminated - dead rubber.",
+  "news": "Dead rubber, both eliminated.",
+  "veto": true,
+  "veto_reason": "dead rubber (both eliminated)",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.eurohandball.com/en/news/en/eight-play-off-berths-to-be-decided-in-last-group-phase-round"
+  ]
+ },
+ {
+  "eid": "sr:match:73709852",
+  "fx": "Bergischer HC v HT Tatran Presov",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "EHF EL Group D round 6, 20:45 CET Solingen: Bergischer HC (5 pts) one behind Sesvete, must beat Presov (1 pt, eliminated) and hope Savehof beat Sesvete.",
+  "news": "BHC must-win v eliminated Presov.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "16",
+    "spec": "hcp=-4.5",
+    "desc": "Home (-4.5)",
+    "odds": 1.58,
+    "p": 0.593771,
+    "why": "Mechanism: BHC must win (possible margin/tie-break relevance) v eliminated Presov (1 pt from 5). Own p 0.63 (house 0.59). Caution: trend for home margin covers is low (0.15)."
+   }
+  ],
+  "avoid": "-6.5 line",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.eurohandball.com/en/news/en/eight-play-off-berths-to-be-decided-in-last-group-phase-round",
+   "https://www.handbalinside.nl/beslissende-avond-voor-houtepen-smits-en-kooij-in-europa/"
+  ]
+ },
+ {
+  "eid": "sr:match:73709802",
+  "fx": "Bidasoa Irun v AM Madeira Andebol S.A.D.",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "EHF EL Group B round 6, 20:45 CET Irun: Bidasoa and Maritimo Madeira both 6 pts; Bidasoa must WIN, a draw sends Maritimo through. Maritimo won first meeting 40-32 and have +17 GD vs Bidasoa -3.",
+  "news": "Winner-takes-place; Bidasoa must win, draw enough for Maritimo.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 1X2 (Maritimo +8 in first meeting); Home or Draw irrelevant to Bidasoa need",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.archysport.com/2026/12/irudek-bidasoa-irun-vs-maritimo-must-win-for-european-league/",
+   "https://portal.fpa.pt/2026/11/ehf-european-league-maritimo-adia-decisao-do-apuramento-para-a-ultima-jornada/"
+  ]
+ },
+ {
+  "eid": "sr:match:73709900",
+  "fx": "HCB Karvina v BM Torrelavega",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "EHF EL Group F round 6: Torrelavega already qualified as group leader; Karvina in contention for the remaining place (with Benfica/Holstebro). Rotation risk for Torrelavega.",
+  "news": "Torrelavega qualified; Karvina chasing play-off spot.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "16",
+    "spec": "hcp=3.5",
+    "desc": "Home (+3.5)",
+    "odds": 1.8,
+    "p": 0.507619,
+    "why": "Mechanism: motivation asymmetry - Torrelavega already through as leader (rotation likely), Karvina at home with play-off place at stake. Own p 0.58 (house 0.51)."
+   }
+  ],
+  "avoid": "Away 1X2 (p 0.72 < 0.75, rotation)",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.eurohandball.com/en/news/en/eight-play-off-berths-to-be-decided-in-last-group-phase-round",
+   "https://www.handbalinside.nl/beslissende-avond-voor-houtepen-smits-en-kooij-in-europa/"
+  ]
+ },
+ {
+  "eid": "sr:match:73709804",
+  "fx": "Limoges Handball v FH Hafnarfjardar",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "EHF EL Group B round 6: Limoges already qualified (placing only); FH Hafnarfjordur out of contention (remaining spot is Bidasoa v Maritimo).",
+  "news": "Limoges qualified, FH eliminated - near dead rubber.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Limoges handicaps (rotation)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.eurohandball.com/en/news/en/eight-play-off-berths-to-be-decided-in-last-group-phase-round"
+  ]
+ },
+ {
+  "eid": "sr:match:73709854",
+  "fx": "MRK Sesvete v IK Savehof",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "EHF EL Group D round 6, 20:45 CET: Savehof already qualified (group leader); Sesvete one point ahead of Bergischer HC, avoiding defeat likely enough given BHC v Presov.",
+  "news": "Savehof qualified; Sesvete at home with play-off place at stake.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "16",
+    "spec": "hcp=0.5",
+    "desc": "Home (+0.5)",
+    "odds": 1.51,
+    "p": 0.6245153228,
+    "why": "Mechanism: Sesvete at home need a result for the play-off place while Savehof are already through (rotation risk). Own p 0.66 (house 0.625)."
+   }
+  ],
+  "avoid": "Away side",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.eurohandball.com/en/news/en/eight-play-off-berths-to-be-decided-in-last-group-phase-round",
+   "https://www.handbalinside.nl/beslissende-avond-voor-houtepen-smits-en-kooij-in-europa/"
+  ]
+ },
+ {
+  "eid": "sr:match:73709902",
+  "fx": "SL Benfica v Tth Holstebro",
+  "sport": "handball",
+  "absences": "no news found",
+  "context": "EHF EL Group F round 6, 20:45 CET Lisbon: Benfica and Holstebro both 6 pts; Holstebro won first meeting 32-31 (holds H2H on a draw); Benfica must win. Karvina also in race.",
+  "news": "Benfica must-win at home; Holstebro H2H edge.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 1X2 (one-goal reverse fixture; margin-thin)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.handbalinside.nl/beslissende-avond-voor-houtepen-smits-en-kooij-in-europa/",
+   "https://www.eurohandball.com/en/news/en/eight-play-off-berths-to-be-decided-in-last-group-phase-round"
+  ]
+ },
+ {
+  "eid": "sr:match:77233898",
+  "fx": "Deportivo Tachira v Anzoategui FC",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Copa Venezuela FINAL, single match, Pueblo Nuevo (San Cristobal) 19:30 VET = 23:30 UTC. Tachira (Clausura champions) play with <48h rest after Sunday final; Anzoategui relegated in Oct but knocked out holders UCV on pens. Tachira won 3-0 at Anzoategui in July.",
+  "news": "Cup final (knockout, 90-min settlement); Tachira fatigue <48h rest.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all result-sides (knockout final; DNB 1.17 below band); Overs (fatigue, cagey final)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.elnacional.com/2026/11/final-de-la-copa-venezuela-se-jugara-con-menos-de-48-horas-de-descanso-para-el-tachira/",
+   "https://meridiano.net/futbol/futbol-venezolano/copa-venezuela-tachira-y-anzoategui-buscan-la-gloria-en-pueblo-nuevo-2026112717100",
+   "https://contrapunto.com/deportes/futbol/tachira-y-anzoategui-jugaran-la-final-de-la-copa-venezuela-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:72712646",
+  "fx": "Medicine Hat Tigers v Prince George Cougars",
+  "sport": "ice hockey",
+  "absences": "no news found (WHL junior league)",
+  "context": "WHL: Medicine Hat 16-6-1-2 (tied best in East, 7-game point streak), Prince George 7-11-3-2 (no win since Nov 14, start of 5-game Alberta trip, back-to-back at Lethbridge Wed). PG G Kason Kobelka .906.",
+  "news": "Kick-off conflict: CHL preview says 6:00 PM PT / 7:00 PM MT = 02:00 UTC Dec 2; board shows 01:00 UTC.",
+  "veto": true,
+  "veto_reason": "kick-off time conflict (board 01:00 UTC vs official preview 02:00 UTC)",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.1,
+  "sources": [
+   "https://chl.ca/whl-cougars/article/game-preview-cougars-at-tigers-12-01-26",
+   "https://www.myprincegeorgenow.com/256380/news/sports/hartleys-sports-shorts/hartleys-sports-shorts-tuesday-december-1st/"
+  ]
+ }
+]

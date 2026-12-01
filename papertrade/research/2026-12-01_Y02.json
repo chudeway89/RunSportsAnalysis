@@ -1,0 +1,587 @@
+[
+ {
+  "eid": "sr:match:76938340",
+  "fx": "Qalali Club v Al Ittihad",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Bahrain First Division (Gulf, thin league). Qalali 1W-1D-8L last 10 (gf 0.3, ga 3.2); Al Ittihad 2W in last 10 (gf 0.6). H2H heavily Ittihad (28 of 39).",
+  "news": "no news found for this fixture; only historic H2H/standings pages",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Ittihad -2.5 and Over 2.5/3.5: Ittihad scores only 0.6/game in last 10; Gulf league is a thin-Overs context; 1.11 favourite not bookable in band",
+  "confidence": 0.1,
+  "sources": [
+   "https://m.aiscore.com/head-to-head/soccer-al-ittihadbhr-vs-qalali",
+   "https://forzafootball.com/team/qalali-club-53501/tables"
+  ]
+ },
+ {
+  "eid": "sr:match:77284882",
+  "fx": "Gerasd. Stammersd. v SC Red Star Penzing",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Austrian amateur (Wiener Stadtliga). Gerasdorf 0W in last 10 (bottom area), Red Star Penzing 5W-3D-2L. Recent H2Hs in this fixture were 0-0, 1-1, 0-0 style draws.",
+  "news": "no news found for December 2026; ligaportal H2H reports show repeated tight draws",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "amateur competition: no Unders, no result-sides; H2H draw history makes Penzing -1.5/1X2 fragile",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.ligaportal.at/wien/wiener-liga/spielberichte/40144-torloses-remis-gerasdorf-stammersdorf-und-red-star-penzing-trennen-sich-0-0",
+   "https://ticker.ligaportal.at/mannschaft/942/sv-gerasdorf-stammersdorf/tabelle"
+  ]
+ },
+ {
+  "eid": "sr:match:76161582",
+  "fx": "FK Radnik Bijeljina v NK Celik Zenica",
+  "sport": "football",
+  "absences": "none named",
+  "context": "Premijer Liga BiH matchday 16, 18:00 local in Bijeljina (= 17:00 UTC, matches board). Celik 5th (17 pts), Radnik 8th (15 pts), Glas Srpske calls it a turning point for Radnik. Celik unbeaten in last 4 away (1-3-0).",
+  "news": "Radnik 'at a crossroads' v 5th-placed Celik; no named absences",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Radnik 1X2/DNB mid-band (p 0.75) against an unbeaten-away Celik; Under 3.5 p 0.77 < 0.82",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.glassrpske.com/lat/sport/fudbal/premijer-liga-radnik-na-prekretnici/664488",
+   "https://www.klix.ba/sport/nogomet/zeljeznicar-veceras-zeli-izbjeci-pisanje-crnog-rekorda-celik-gostuje-u-bijeljini/261201034"
+  ]
+ },
+ {
+  "eid": "sr:match:73658456",
+  "fx": "Pyramids FC v Modern Sport FC",
+  "sport": "football",
+  "absences": "Pyramids reported missing several key players (names not given in preview)",
+  "context": "Egyptian League Cup group B round 3 at 30 June Stadium; Pyramids 6 pts from 2, Modern 3 pts. Pyramids 10/10 wins in last 10 (ga 0.5). Modern lost 4 of last 5. Kick-off 18:00 UTC (one site shows 10:00, which is the US-Pacific display of the same time).",
+  "news": "Pyramids top of group on 5-game winning run but missing several players; Modern Sport in poor form",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.26,
+    "p": 0.758,
+    "why": "Pyramids 10 straight wins incl. 6/6 at home, Modern lost 4 of 5 and scored 0 in 3 of last 4; DNB removes the draw. Squad depth covers the absentees. Own p 0.79"
+   }
+  ],
+  "avoid": "Over 1.5 (Egypt is a thin-Overs context); Pyramids -1.5",
+  "confidence": 0.25,
+  "sources": [
+   "https://dailysports.net/predictions/pyramids-hit-their-stride-but-will-be-without-several-key-players-pyramids-vs-modern-sport-prediction/",
+   "https://www.ysscores.com/en/match/73503342/Pyramids-FC-vs-Modern-Sport-Club"
+  ]
+ },
+ {
+  "eid": "sr:match:76455596",
+  "fx": "Nykoebing FC v Broendby IF",
+  "sport": "football",
+  "absences": "none named",
+  "context": "DBU Pokalen quarter-final FIRST LEG (return at Brondby 12 Dec), Lollands Bank Park. Nykobing (1st Division) knocked out Vanlose and Middelfart. Two-legged tie: Brondby can manage the first leg.",
+  "news": "Kick-off 20:00 CET Tue 1 Dec per Campo/TV Sporten, but FotMob match page and Flashscore list Wed 2 Dec",
+  "veto": true,
+  "veto_reason": "date conflict between sources (FotMob/Flashscore show 02.12); also first leg of a two-legged cup tie (rotation/management risk)",
+  "picks": [],
+  "avoid": "all markets",
+  "confidence": 0.1,
+  "sources": [
+   "https://campo.dk/2026/12/01/hvor-kan-man-se-broendby-mod-nykoebing-i-pokalen/",
+   "https://www.fotmob.com/da/matches/brondby-if-vs-nykobing-fc/1dxhcbrc",
+   "https://onefootball.com/en/match/2738260"
+  ]
+ },
+ {
+  "eid": "sr:match:72341442",
+  "fx": "Leyton Orient London v Peterborough United",
+  "sport": "football",
+  "absences": "Orient: Demetri Mitchell, Nicholas Oyekunle, Ollie O'Neill (inj). Peterborough: Rio Adebisi, Matt Garbett, Danny Ormerod, Tom O'Connor out; CB Sam Hughes (calf) likely out; Owura Edwards doubt (groin)",
+  "context": "League One midweek. Orient chasing play-offs, won last 4 home games (home last 5: 4W, gf 2.8). Posh one point above the drop, 2W in last 10, failed to score in 4 of last 6 (0-3, 0-5, 0-2, 0-2).",
+  "news": "Orient in form at home; Posh depleted at centre-back (Hughes) with 4 others out",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.38,
+    "p": 0.6792223358,
+    "why": "Orient 4 straight home wins, Posh missing 5 incl. first-choice CB Hughes and losing 0-5/0-3 away. Own p 0.74"
+   },
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.18,
+    "p": 0.8186561412,
+    "why": "Orient home games avg 3.6 goals (gf 2.8, ga 0.8); Posh concede 2.2/game; Orient alone get 2 often. Own p 0.84"
+   }
+  ],
+  "avoid": "Under lines; Posh team goals",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.sportsmole.co.uk/football/leyton-orient/preview/leyton-orient-vs-peterborough-prediction-team-news-lineups_610156.html",
+   "https://peterboroughtoday.co.uk/sport/football/peterborough-united/key-peterborough-united-defender-set-to-sit-out-leyton-orient-clash-9382997",
+   "https://www.theposh.com/news/leyton-orient-v-posh-match-preview-0"
+  ]
+ },
+ {
+  "eid": "sr:match:76161576",
+  "fx": "FK Zeljeznicar Sarajevo v FK Sloga Doboj",
+  "sport": "football",
+  "absences": "none named",
+  "context": "Premijer Liga BiH md16, 20:30 local at Grbavica (= 19:30 UTC, matches board). Zeljeznicar in a terrible run (1W in 10, klix: trying to avoid a club 'black record'); Sloga Doboj last (9 pts, 1W-9L in last 10). Relegation six-pointer type game. NFSBiH schedule page lists the round dates differently but klix/Glas Srpske both confirm tonight.",
+  "news": "Zeljo out of form, wants to avoid a negative record v bottom side Sloga",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Zeljo result-side (1W in 10, 0 home wins in 3); Under 3.5 p 0.79 < 0.82",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.klix.ba/sport/nogomet/zeljeznicar-veceras-zeli-izbjeci-pisanje-crnog-rekorda-celik-gostuje-u-bijeljini/261201034",
+   "https://www.glassrpske.com/lat/sport/fudbal/premijer-liga-radnik-na-prekretnici/664488"
+  ]
+ },
+ {
+  "eid": "sr:match:72341430",
+  "fx": "Barnsley FC v Wycombe Wanderers",
+  "sport": "football",
+  "absences": "Barnsley: Arley Kay suspended (red v AFC Wimbledon), CB Connor O'Riordan injured; Reyes Cleary expected back. Wycombe: none listed",
+  "context": "League One, 19:45 UK at Oakwell (Goal.com's 11:45 is the US-Pacific display of the same time). Barnsley winless in 12 league games, 4 straight defeats, 5 pts from safety. Wycombe 2 defeats in 11 under Tom Hounsell, scored in 23 consecutive games.",
+  "news": "Barnsley in crisis and missing a CB; Wycombe scoring in 23 straight",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "16",
+    "spec": "hcp=-0.5",
+    "desc": "Away (+0.5)",
+    "odds": 1.41,
+    "p": 0.678307,
+    "why": "Wycombe 2 losses in 11 under Hounsell v Barnsley winless in 12 and without Kay/O'Riordan; +0.5 covers the draw. Own p 0.72"
+   },
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.48,
+    "p": 0.647841,
+    "why": "Barnsley home games avg 4.8 goals (gf 3.0 ga 1.8), Wycombe scored in 23 straight, Barnsley lose a CB. Own p 0.68"
+   }
+  ],
+  "avoid": "Wycombe 1X2 (p 0.43 < 0.75)",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.wwfc.com/news/2026/december/01/barnsley-vs-wycombe",
+   "https://www.whoscored.com/articles/0zKQrugg8E-coNsoZmAYDA/show/cng111-20261201-barnsley-vs-wycombe-prediction-1796127210",
+   "https://www.yorkshirepost.co.uk/sport/football/barnsley-fc-wycombe-wanderers-tv-channel-streaming-league-one-oakwell-9384256"
+  ]
+ },
+ {
+  "eid": "sr:match:76990444",
+  "fx": "CA Bucaramanga v Deportivo Cali",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Liga BetPlay 2026-II cuadrangulares Group B round 4, 6:20pm local at Americo Montanini (= 23:20 UTC, matches board). Both on 2 pts (Cali -1, Bucaramanga -3) behind Millonarios/America on 5: effectively must-win for both with 2 rounds left. First meeting 1-1. Cali 7 draws in last 10.",
+  "news": "decisive must-win game for both sides in the semifinal group",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "result-sides (Cali 7 draws in 10, both need a win but h2h 1-1); Under 3.5 p 0.78 < 0.82",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.infobae.com/colombia/deportes/2026/11/30/atletico-bucaramanga-vs-deportivo-cali-hora-y-canal-de-tv-para-ver-el-partido-decisivo-de-los-cuadrangulares-de-la-liga-betplay/",
+   "https://www.espn.com.co/futbol/colombia/nota/_/id/17522550/tabla-posiciones-grupo-b-cuadrangulares-liga-betplay-2026-ii-torneo-finalizacion"
+  ]
+ },
+ {
+  "eid": "sr:match:73904866",
+  "fx": "Maryland Terrapins v Ball State Cardinals",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NCAA Women's: Maryland v Ball State, Dec 1 6:30pm ET (= 23:30 UTC, matches board). Women's fixture: noted only.",
+  "news": "schedule confirmed on umterps.com; no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "women's basketball: no picks",
+  "confidence": 0.1,
+  "sources": [
+   "https://umterps.com/sports/womens-basketball"
+  ]
+ },
+ {
+  "eid": "sr:match:75449126",
+  "fx": "Real Potosi v FC Universitario de Vinto",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Bolivian Division Profesional at Potosi (~3,900 m altitude). Kick-off 18:30 Peru time per El Comercio and 20:30 Argentina per a second listing, both = 23:30 UTC (matches board). Real Potosi won the reverse 2-0 in Vinto in August; Vinto near the relegation zone (table figures differ between sources).",
+  "news": "no preview found; schedule consistent across listings",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.18,
+    "p": 0.80904,
+    "why": "Altitude home side v a relegation-zone visitor who lost the reverse 0-2; Vinto 1W in last 5 away. DNB voids the draw (Potosi drew 3 of last 4 at home). Own p 0.82"
+   }
+  ],
+  "avoid": "Potosi -1.5 / Over 3.5: Potosi home draws 0-0, 1-0 recently",
+  "confidence": 0.2,
+  "sources": [
+   "https://elcomercio.pe/deporte-total/futbol-mundial/partidos-de-hoy-martes-1-de-diciembre-del-2026-horarios-canales-tv-y-donde-ver-futbol-en-vivo-online-gratis-universitario-sport-huancayo-noticia",
+   "https://radiokollasuyo.bo/2026/08/06/real-potosi-se-reencuentra-con-la-victoria-con-diez-hombres/"
+  ]
+ },
+ {
+  "eid": "sr:match:73867058",
+  "fx": "Drake Bulldogs v Iowa Hawkeyes",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NCAA Women's: Drake v Iowa at Knapp Center, 6pm CT (= 00:00 UTC, matches board). Iowa 7-1, Drake 3-5; Iowa won 8 straight and 22 of last 23 v Drake. Second meeting this season.",
+  "news": "Iowa heavy favourite in in-state rivalry; schedule confirmed",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "women's basketball: no picks",
+  "confidence": 0.1,
+  "sources": [
+   "https://sports.yahoo.com/womens-college-basketball/articles/watch-iowa-womens-basketball-vs-110344721.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73719812",
+  "fx": "Cleveland Cavaliers v Indiana Pacers",
+  "sport": "basketball",
+  "absences": "Cavs: Evan Mobley OUT, Nae'Qwan Tomlin OUT. Pacers: Tyrese Haliburton PROBABLE (hamstring), Johnny Furphy OUT, Ben Sheppard OUT, T.J. McConnell QUESTIONABLE",
+  "context": "NBA. Pacers 0-5 in last 5 away. Cavs 3-2 home last 5 but without Mobley.",
+  "news": "Mobley out for Cleveland; Haliburton probable for Indiana",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=8.5",
+    "desc": "Home (+8.5)",
+    "odds": 1.24,
+    "p": 0.7892334926,
+    "why": "Cavs get 8.5 at home v a Pacers side 0-5 on the road; Mobley out keeps it a home catch rather than ML. Own p 0.80"
+   }
+  ],
+  "avoid": "Cavs ML (p 0.59) and spread -; totals mid-band",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.talkbasket.net/231348-nba-injury-report-haliburton-giannis-listed-tuesday-december-1",
+   "https://www.espn.com/nba/injuries"
+  ]
+ },
+ {
+  "eid": "sr:match:73719814",
+  "fx": "Philadelphia 76ers v Memphis Grizzlies",
+  "sport": "basketball",
+  "absences": "Grizzlies: Zach Edey, Jerami Grant, Cameron Boozer, GG Jackson, Scotty Pippen Jr. OUT. 76ers: Jaylen Brown, Dean Wade, Ariel Hukporti OUT; Dominick Barlow probable",
+  "context": "NBA. Memphis 8-2 last 10 but five out incl. Boozer and Edey. Philly missing Brown.",
+  "news": "Heavy absences on both sides",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML (0.61) and totals: both rosters changed a lot, the board may lag",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.talkbasket.net/231348-nba-injury-report-haliburton-giannis-listed-tuesday-december-1",
+   "https://www.yardbarker.com/nba/articles/76ers_vs_grizzlies_prediction_preview_injury_report_advantages_x_factors/s1_16751_44646119"
+  ]
+ },
+ {
+  "eid": "sr:match:73719816",
+  "fx": "Miami Heat v Atlanta Hawks",
+  "sport": "basketball",
+  "absences": "Giannis Antetokounmpo QUESTIONABLE (left posterior tibialis), Pelle Larsson QUESTIONABLE, Andrew Wiggins available. Hawks list incomplete",
+  "context": "NBA, coin-flip game (ML 0.53/0.47). Heat 5-0 home last 5.",
+  "news": "Giannis questionable; full Hawks report not found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: coin-flip, key star questionable",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.talkbasket.net/231348-nba-injury-report-haliburton-giannis-listed-tuesday-december-1",
+   "https://heavy.com/sports/nba/miami-heat/injury-report-vs-hawks-december-1"
+  ]
+ },
+ {
+  "eid": "sr:match:73719818",
+  "fx": "Chicago Bulls v New York Knicks",
+  "sport": "basketball",
+  "absences": "Bulls: Norman Powell OUT (hamstring), Caleb Wilson OUT (metacarpal fracture), Leonard Miller Q, Josh Giddey probable. Knicks: Andre Drummond OUT (concussion), Josh Hart Q, Jordan Clarkson Q; Brunson, Towns, Anunoby available (Anunoby back Sunday)",
+  "context": "NBA 8pm ET (= 01:00 UTC). Knicks 3-1 away last 4.",
+  "news": "Bulls without Powell and Wilson; Knicks core available",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=-2.5",
+    "desc": "Away (+2.5)",
+    "odds": 1.24,
+    "p": 0.7879150077,
+    "why": "Knicks' starting core all available while Chicago lose Powell and Wilson; +2.5 for the favourite covers a close loss. Own p 0.80"
+   }
+  ],
+  "avoid": "Knicks ML p 0.739 < 0.75; Bulls +16.5 catch",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.talkbasket.net/231348-nba-injury-report-haliburton-giannis-listed-tuesday-december-1",
+   "https://heavy.com/sports/nba/chicago-bulls/injury-report-vs-knicks-december-1",
+   "https://heavy.com/sports/nba/new-york-knicks/knicks-injury-report-bulls-game"
+  ]
+ },
+ {
+  "eid": "sr:match:73719820",
+  "fx": "Houston Rockets v Toronto Raptors",
+  "sport": "basketball",
+  "absences": "Raptors: Kawhi Leonard OUT (knee), RJ Barrett OUT (hamstring), Allen Graves Q. Rockets: report not submitted at last update",
+  "context": "NBA. Rockets 6-0 home last 6.",
+  "news": "Toronto without Leonard and Barrett, but one listing shows Houston's next game v the Lakers, not Toronto",
+  "veto": true,
+  "veto_reason": "fixture conflict: a separate listing shows Houston's next opponent as the Lakers; Rockets report not filed",
+  "picks": [],
+  "avoid": "all markets",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.talkbasket.net/231348-nba-injury-report-haliburton-giannis-listed-tuesday-december-1"
+  ]
+ },
+ {
+  "eid": "sr:match:76990446",
+  "fx": "America de Cali v Millonarios FC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Liga BetPlay cuadrangular Group B round 4, 8:30pm at Pascual Guerrero (= 01:30 UTC, matches board). Millonarios and America both 5 pts (top two). Big-club clash; the first-leg meeting ended 0-0 (h2h 0-0, 0-0).",
+  "news": "top-of-group big-club clash; both meetings 0-0",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "result-sides (big-club clash, rule); Under 3.5 p 0.79 < 0.82; Over 1.5 v a 0-0 history",
+  "confidence": 0.15,
+  "sources": [
+   "https://infobae.com/colombia/deportes/2026/11/30/medellin-y-millonarios-finalizaron-lideres-en-la-primera-vuelta-de-los-cuadrangulares-de-la-liga-betplay-2026-ii-asi-van-las-tablas-de-posiciones",
+   "https://www.futbolred.com/futbol-colombiano/liga-betplay/fecha-4-de-cuadrangulares-liga-betplay-grupo-b-programacion-horarios-y-donde-ver-en-vivo-275824"
+  ]
+ },
+ {
+  "eid": "sr:match:74777618",
+  "fx": "Northwestern Wildcats v Wisconsin Badgers",
+  "sport": "basketball",
+  "absences": "no specific names; both teams 'have struggled early with injuries'",
+  "context": "NCAA Big Ten opener, 8pm CT at Welsh-Ryan (= 02:00 UTC). Wisconsin 5-2, Northwestern 5-3; market spread Wisconsin -5.5/-6.5, total ~139.",
+  "news": "Wisconsin road favourite in early Big Ten opener",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Wisconsin ML p 0.71 < 0.75; no NCAA catches in Nov/early season",
+  "confidence": 0.15,
+  "sources": [
+   "https://nusports.com/news/2026/11/30/northwestern-hosts-wisconsin-for-2026-27-big-ten-opener",
+   "https://sports.betmgm.com/en/blog/ncaab/wisconsin-northwestern-prediction-odds-picks-dec-1-college-basketball-jaa/"
+  ]
+ },
+ {
+  "eid": "sr:match:73212436",
+  "fx": "Oklahoma Sooners v Syracuse Orange",
+  "sport": "basketball",
+  "absences": "Oklahoma lost its starting center to injury (name not given)",
+  "context": "SEC/ACC Challenge. Oklahoma were upset by East Texas A&M recently. Syracuse 0-4 away.",
+  "news": "Sooners lost starting center; recent upset loss",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Oklahoma ML p 0.68 < 0.75 and weakened",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.dukebasketballreport.com/acc/98044/acc-sec-challenge-a-breakdown"
+  ]
+ },
+ {
+  "eid": "sr:match:73498038",
+  "fx": "UC Davis Aggies v Portland Pilots",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NCAA non-conference, near coin-flip (ML 0.58).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: ML below gate",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:73690646",
+  "fx": "Virginia Tech Hokies v Ole Miss Rebels",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "SEC/ACC Challenge, coin-flip (ML 0.53). Game listed on ncaa.com for Dec 1.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: ML below gate",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.ncaa.com/game/6653394"
+  ]
+ },
+ {
+  "eid": "sr:match:73719822",
+  "fx": "Phoenix Suns v LA Clippers",
+  "sport": "basketball",
+  "absences": "Clippers: Bradley Beal OUT (knee management), Jordan Miller OUT (rotator cuff), Cam Christie & Nick Martinelli OUT (two-way), Yanic Niederhauser Q. Suns: Mark Williams OUT (shoulder)",
+  "context": "NBA 9pm ET (= 02:00 UTC). Clippers 2-8 last 10 and 0-6 away. Previous meeting Suns 133-110.",
+  "news": "Clippers depleted and winless away; Suns report light",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=4.5",
+    "desc": "Home (+4.5)",
+    "odds": 1.24,
+    "p": 0.7849978721,
+    "why": "Clippers 0-6 on the road and without Beal; Suns lost only Williams and won the last meeting by 23. Own p 0.81"
+   }
+  ],
+  "avoid": "Suns ML p 0.69 < 0.75",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.talkbasket.net/231348-nba-injury-report-haliburton-giannis-listed-tuesday-december-1",
+   "https://si.com/nba/suns/onsi/phoenix-suns-los-angeles-clippers-official-injury-report"
+  ]
+ },
+ {
+  "eid": "sr:match:73210222",
+  "fx": "Florida Gators v Duke Blue Devils",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "SEC/ACC Challenge headline game; Florida 7-1 at home last 8. No injury news in previews.",
+  "news": "no injury news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Florida ML p 0.61 < 0.75",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.cbssports.com/college-basketball/news/2026-sec-acc-challenge-picks-schedule-predictions-duke-florida-arkansas-unc-tuesday/"
+  ]
+ },
+ {
+  "eid": "sr:match:74270452",
+  "fx": "Saint Marys Gaels v Hofstra Pride",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NCAA non-conference; Saint Mary's 1.01 (just beat UCLA). Hofstra 0-4 away.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no in-band market (ML 1.01)",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:73246268",
+  "fx": "San Diego Toreros v Hawaii Rainbow Warriors",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NCAA; San Diego 6-0 home last 6.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "San Diego ML p 0.68 < 0.75",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:74148284",
+  "fx": "Seattle Redhawks v Norfolk State Spartans",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NCAA; Norfolk State 0-5 away. Seattle 1.01.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no in-band market (ML 1.01)",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:74777616",
+  "fx": "UCLA Bruins v Oregon Ducks",
+  "sport": "basketball",
+  "absences": "UCLA players and staff hit by flu; Oregon also hit by injuries (no names)",
+  "context": "Big Ten opener, 7pm PT at Pauley (= 03:00 UTC). UCLA 7-1, first loss to Saint Mary's; Oregon 4-3 under interim coach Tony Stubblefield. DraftKings UCLA -11.5. One outlet lists Dec 2 (UTC date) and 7:10pm.",
+  "news": "UCLA flu outbreak; Oregon on interim coach",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "UCLA ML 1.11 out of band; flu adds variance to any spread",
+  "confidence": 0.15,
+  "sources": [
+   "https://uclabruins.com/news/2026/11/29/no-6-mens-basketball-to-host-oregon-on-tuesday",
+   "https://wisevoter.com/world/us/ca/los-angeles/2026/11/30/ucla-oregon-flu-big-ten-opener"
+  ]
+ },
+ {
+  "eid": "sr:match:73719826",
+  "fx": "Golden State Warriors v Utah Jazz",
+  "sport": "basketball",
+  "absences": "Warriors: Stephen Curry OUT (oblique tear), Jimmy Butler OUT, Moses Moody OUT; Brandin Podziemski Q, De'Anthony Melton Q, Gui Santos Q. Jazz: Lauri Markkanen OUT (hand), Jaren Jackson Jr. OUT (MCL), Svi Mykhailiuk OUT",
+  "context": "NBA. Both sides badly depleted.",
+  "news": "Curry and Butler out; Markkanen and JJJ out",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: three Warriors rotation players questionable on top of Curry/Butler; volatile",
+  "confidence": 0.1,
+  "sources": [
+   "https://clutchpoints.com/nba/golden-state-warriors/jazz-vs-warriors-injury-report-brandin-podziemski-among-3-questionable-dubs",
+   "https://www.goldenstateofmind.com/warriors-injury-report/113833/several-warriors-key-rotation-pieces-listed-as-questionable-vs-jazz",
+   "https://www.talkbasket.net/231348-nba-injury-report-haliburton-giannis-listed-tuesday-december-1"
+  ]
+ },
+ {
+  "eid": "sr:match:73719824",
+  "fx": "Portland Trail Blazers v Minnesota Timberwolves",
+  "sport": "basketball",
+  "absences": "Blazers: Damian Lillard OUT (calf, 3rd game), Shaedon Sharpe OUT, Vit Krejci OUT, Yang Hansen OUT; Deni Avdija Q, Robert Williams III Q, Chris Youngblood Q. Wolves: Anthony Edwards OUT (knee arthroscopy), Donte DiVincenzo OUT, Jaylen Clark OUT (LaMelo Ball listed out by TalkBasket - roster listing unclear)",
+  "context": "NBA. Blazers 4-0 at home last 4; last two H2H were one- and eight-point Wolves wins (105-106, 98-106).",
+  "news": "Edwards out for Minnesota; Lillard out for Portland",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=8.5",
+    "desc": "Home (+8.5)",
+    "odds": 1.25,
+    "p": 0.779236,
+    "why": "Minnesota lose Anthony Edwards (knee) while Portland are 4-0 at home; both recent H2Hs within 8. Own p 0.80"
+   }
+  ],
+  "avoid": "Blazers ML (p 0.57); totals with so many absences",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.blazersedge.com/trail-blazers-injury-report/119140/portland-trail-blazers-minnesota-timberwolves-injury-report-deni-avdija-damian-lillard-nba-news",
+   "https://www.talkbasket.net/231348-nba-injury-report-haliburton-giannis-listed-tuesday-december-1"
+  ]
+ }
+]
