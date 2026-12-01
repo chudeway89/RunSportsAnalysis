@@ -1,0 +1,481 @@
+[
+ {
+  "eid": "sr:match:76915648",
+  "fx": "Northern Ireland v Greece",
+  "sport": "football",
+  "absences": "Natalie Johnson (Norwich, injured) left out of the NI squad.",
+  "context": "WOMEN'S friendly (NI W v Greece W), one of two friendlies vs Greece; NI's first friendlies in ~3 years, new manager Michael McArdle (Oxtoby left), 24-player panel with 5 changes, Simone Magill back. NI W last 10: 2W 8L.",
+  "news": "NI Women host Greece in a friendly double-header; McArdle squad named 19 Nov; venue and kick-off not confirmed by sources.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's friendly: no picks under the rules. Result sides banned (friendly + women's).",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.irishfa.com/news/2026/november/mcardle-names-squad-for-greece-friendlies",
+   "https://sports.yahoo.com/articles/three-years-ni-women-finally-080607288.html"
+  ]
+ },
+ {
+  "eid": "sr:match:75811928",
+  "fx": "Slovenia v Netherlands",
+  "sport": "football",
+  "absences": "Netherlands without Vivianne Miedema (injury, misses both legs).",
+  "context": "WOMEN'S World Cup qualifying play-off round 2, FIRST LEG in Domzale; return leg 5 Dec in Utrecht. Knockout tie (two-legged), 90-min settlement. Netherlands beat Hungary 11-0 on aggregate in round 1; Slovenia at a record-high FIFA 36th.",
+  "news": "First leg of a two-leg play-off; Miedema out. One OneFootball listing shows 'first leg 0-0' on the return fixture page, most likely a pre-match placeholder (minor data conflict; date and venue are otherwise consistent).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's + knockout: no result sides. Netherlands team Over 1.5 (1.29, p 0.741) is the only plausible goals leg, but in a first leg Netherlands can manage the tie; not recommended.",
+  "confidence": 0.15,
+  "sources": [
+   "https://en.wikipedia.org/wiki/2027_FIFA_Women%27s_World_Cup_qualification_%E2%80%93_UEFA_play-offs",
+   "https://onefootball.com/en/match/2692154",
+   "https://www.byteseu.com/2550796/",
+   "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/qualifiers/uefa/scores-fixtures"
+  ]
+ },
+ {
+  "eid": "sr:match:73160510",
+  "fx": "AEK Larnaca v AEL Limassol",
+  "sport": "football",
+  "absences": "No named absences found.",
+  "context": "Cyprus 1st Division round 12, top-of-table meeting at AEK Arena. AEK 6/6 home wins (GF 2.5, GA 0.5); AEL 7W 1D 2L in the last 10. A preview warns of possible squad rotation. AEK won the last two meetings (2-0, 1-0).",
+  "news": "Preview only: top-of-table clash, Larnaca strong at home; a betting preview mentions possible rotation; no team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.21,
+    "p": 0.7892,
+    "why": "AEK unbeaten at home (6W from 6, GA 0.5) and won the last two H2H meetings; double chance covers the draw in a top-of-table game. Own p ~0.80 vs house 0.789 (thin edge, fill)."
+   }
+  ],
+  "avoid": "Over 2.5 and result 1X2: AEL also in form (top-table clash). Cyprus is not a high-scoring league, so no O1.5.",
+  "confidence": 0.2,
+  "sources": [
+   "https://berita.itera.ac.id/prediksi-aek-larnaca-vs-ael-limassol-analisis-duel-papan-atas-cyprus-league/",
+   "https://scores24.live/en/soccer/m-01-12-2026-larnaca-ael-limassol-prediction"
+  ]
+ },
+ {
+  "eid": "sr:match:76314458",
+  "fx": "Holstein Kiel v Cologne",
+  "sport": "football",
+  "absences": "Koln: GK Marvin Schwabe (back, out; Ron-Robert Zieler starts), Castro-Montes, Dallinga, Hubers, Rondic, Skhiri, van den Berg out (kicker). Kiel: kicker lists 7 out (Abe, Kapralik, Muqaj, Nekic, Roslyng, Schonlau, Skrzybski); Yahoo lists only Roslyng (meniscus), Muqaj (knee) and Abe (back).",
+  "context": "DFB-Pokal round of 16, single-leg KNOCKOUT (90-min settlement for every market except To Qualify). Bundesliga Koln away to 2. Bundesliga Kiel; Wagner not expected to rotate much. Kiel strong at home (4W 2D 1L, GF 2.29); Koln away 0W 3D 2L.",
+  "news": "Both sides depleted (Koln without first-choice keeper Schwabe plus 6 others); kick-off 18:00 CET at the Holstein-Stadion, consistent across sources.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "16",
+    "spec": "hcp=2",
+    "desc": "Home (+2.0)",
+    "odds": 1.19,
+    "p": 0.8173,
+    "why": "Knockout, 90-min settlement: Kiel lose the leg only if Koln win by 3+ (push on 2). Koln are weakened (Schwabe, Skhiri and Dallinga out) and have no away win in 5; Kiel are strong at home. Favourite p 0.55, so +2.0 is the allowed catch. Own p ~0.85."
+   },
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.21,
+    "p": 0.8081,
+    "why": "German cup tie between two open sides: Kiel home GF 2.29, recent Koln games 5-0, 5-0; both defences depleted and the cup game state forces chasing. Own p ~0.82."
+   }
+  ],
+  "avoid": "Result sides (knockout), Koln DNB/ML; Unders.",
+  "confidence": 0.3,
+  "sources": [
+   "https://geissblog.koeln/2026/11/schwaebe-ausfall-perfekt-dieser-kader-reist-zum-pokal-duell-nach-kiel/",
+   "https://www.kicker.de/kiel-gegen-koeln-2026-dfb-pokal-5275754/aufstellung",
+   "https://sports.yahoo.com/soccer/articles/holstein-kiel-vs-1-fc-170000205.html",
+   "https://come-on-fc.com/profis/holstein-kiel-1-fc-koeln-kader-pokal-achtelfinale/"
+  ]
+ },
+ {
+  "eid": "sr:match:76314468",
+  "fx": "Stuttgart v Dynamo Dresden",
+  "sport": "football",
+  "absences": "Stuttgart: Angelo Stiller doubtful (neck), Fabian Bredlow starts in goal (Seimen rested). Dresden: Nicolai Rapp and Nils Froling out.",
+  "context": "DFB-Pokal round of 16, single-leg KNOCKOUT (90-min settlement). Stuttgart under a 'triple workload' (European football), with ROTATION signalled by Hoeness. Stuttgart form poor (3W 3D 4L, GF 1.1). High-risk police match; Dresden fan mood boycott after a raid.",
+  "news": "Stuttgart likely to rotate (Bredlow in goal, Stiller doubtful) under European congestion; Dresden without Rapp and Froling; kick-off 18:00 CET.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "16",
+    "spec": "hcp=-3.5",
+    "desc": "Away (+3.5)",
+    "odds": 1.23,
+    "p": 0.7907,
+    "why": "Dresden lose this only to a 4+ goal Stuttgart win. Stuttgart are rotating and scoring 1.1 per game in the last 10; trend 1.0 over 20 games. Own p ~0.83, but note the favourite's rout tail (p 0.78), so it suits a single, not a core."
+   }
+  ],
+  "avoid": "Stuttgart -1/-0.5 and any result side (knockout plus rotation); Stuttgart team Under 4.5 (favourite p >= 0.65, rout tail); Over 2.5/3.5 (rotation, Stuttgart's poor attack).",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.stuttgarter-nachrichten.de/sport/vfb-stuttgart-gegen-dynamo-dresden-bredlow-steht-im-tor-aber-wer-gehoert-sonst-noch-zur-vfb-startelf-79801067.html",
+   "https://kicker.de/nach-schockmoment-gegen-frankfurt-stiller-ist-im-dfb-pokal-fraglich-1276603/artikel",
+   "https://www.wnoz.de/nachrichten/baden-wuerttemberg-und-hessen/hoeness-erwartet-trotz-polizeieinsatz-laute-dynamo-fans-1201033.html",
+   "https://dresden.t-online.de/region/dresden/id_101554404/vfb-stuttgart-vs-dynamo-dresden-fanmarsch-der-sachsen-abgesagt.html"
+  ]
+ },
+ {
+  "eid": "sr:match:76915646",
+  "fx": "Morocco v Venezuela",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "WOMEN'S international friendly (Morocco W v Venezuela W). The search did not confirm the fixture (not on the ESPN women's friendly schedule snippet).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's friendly: no picks. Fixture unconfirmed by web sources; treat with caution.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.espn.com/soccer/schedule/_/league/fifa.friendly.w"
+  ]
+ },
+ {
+  "eid": "sr:match:75449122",
+  "fx": "Cdt Real Oruro v Academia del Balompie Boliviano",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Bolivia Division Profesional, Real Oruro (11th) v ABB (14th) at the Estadio Jesus Bermudez, Oruro (altitude ~3,700 m). ABB away 1W 5L, GA 2.17. ABB won the reverse fixture 4-1 (Aug 2026). Late season, mid-to-low table.",
+  "news": "Sources conflict on kick-off and round: Sofascore says R28 at 19:00 UTC, Forebet says R30 at 20:00 GMT.",
+  "veto": true,
+  "veto_reason": "Kick-off time and round conflict between sources (Sofascore 19:00 UTC R28 vs Forebet 20:00 GMT R30).",
+  "picks": [],
+  "avoid": "Veto. Otherwise the candidates were 1X (1.25, p 0.751; altitude, ABB poor away) and Over 2.5 (1.31, p 0.73).",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.sofascore.com/football/match/academia-de-balompie-boliviano-cdt-real-oruro/LnudsNnud",
+   "https://www.forebet.com/en/football/matches/cdt-real-oruro-abb-la-paz-2566219",
+   "https://footystats.org/bolivia/academia-del-balompie-boliviano-vs-cdt-real-oruro-h2h-stats"
+  ]
+ },
+ {
+  "eid": "sr:match:72341432",
+  "fx": "Blackpool FC v Luton",
+  "sport": "football",
+  "absences": "Blackpool: 11 players injured (interim boss Steve Thompson called it one of the worst injury crises he has seen); Oliver Casey suspended (5 yellows); Jerry Yates ineligible against his parent club Luton; Albie Morgan (hip flexor) assessed daily. Luton: none reported.",
+  "context": "League One R18, Bloomfield Road 19:45 (confirmed by the Luton club site). Blackpool 20th under an interim manager; Luton 4th and 9 unbeaten in all competitions under Jack Wilshere.",
+  "news": "Blackpool in an injury crisis (11 out, Casey banned, Yates ineligible) v a Luton side 9 unbeaten. One aggregator shows an 11:45 KO, an obvious error; club and broadcaster pages say 19:45.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.25,
+    "p": 0.7695,
+    "why": "Named mechanism: Blackpool are missing 11 injured players plus Casey (ban) and Yates (loan clause), with an interim manager; Luton are 9 unbeaten. Away p 0.61 < 0.75, so DNB instead of 1X2. Own p ~0.81."
+   }
+  ],
+  "avoid": "Luton 1X2 (away p < 0.75); Under markets.",
+  "confidence": 0.35,
+  "sources": [
+   "https://www.blackpoolgazette.co.uk/sport/football/blackpool-fc/blackpool-short-of-11-men-due-to-injuries-ahead-of-luton-9383758",
+   "https://www.lutontown.co.uk/en/news/team-news-blackpool-v-luton-town",
+   "https://www.sportsmole.co.uk/football/blackpool/preview/blackpool-vs-luton-prediction-team-news-lineups_610111.html",
+   "https://www.goal.com/en-gb/news/blackpool-v-luton-town-preview-team-news-injury-latest/bltbe2e800195e591a1"
+  ]
+ },
+ {
+  "eid": "sr:match:72341434",
+  "fx": "Bradford City FC v Milton Keynes Dons",
+  "sport": "football",
+  "absences": "Bradford: Bobby Pointon and George Lapslie (injured). MK Dons: Sam Nombe and Callum Paterson (injured); Aaron Collins leads the line.",
+  "context": "League One, Valley Parade 19:45. Bradford 6th and strong at home (5W 1D 1L, GF 2.86, GA 0.71); MK Dons 12th.",
+  "news": "Both sides missing two attackers or creators; Bradford's home record is the main edge.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.31,
+    "p": 0.726,
+    "why": "Bradford's home record (5W 1D 1L, GA 0.71) against a mid-table MK side missing Nombe and Paterson. Own p ~0.76 vs house 0.726 (statistical plus absences; fill)."
+   }
+  ],
+  "avoid": "Bradford -1; Unders (Bradford home games are high-scoring).",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.sportsmole.co.uk/football/bradford-city/preview/bradford-vs-mk-dons-prediction-team-news-lineups_610131.html",
+   "https://www.fotmob.com/en-GB/teams/8484/overview/bradford-city"
+  ]
+ },
+ {
+  "eid": "sr:match:72341436",
+  "fx": "Burton Albion v Wigan Athletic",
+  "sport": "football",
+  "absences": "Burton: Jason Sraha doubtful (Harvey Araujo to come in); squad injury-hit. Wigan: Finley Burns back from a ban; Max Power hoped to be available.",
+  "context": "League One, Burton 16th v Wigan 18th; lower mid-table, no special motivation.",
+  "news": "Injury-hit Burton; Wigan regain Burns. No strong edge.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No mechanism-backed edge; the match is close to a coin flip.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.whoscored.com/matches/1989633/preview/england-league-one-2026-2027-burton-wigan",
+   "https://mightytips.com/football-predictions/burton-albion-vs-wigan-athletic-prediction-01-12-2026"
+  ]
+ },
+ {
+  "eid": "sr:match:72341438",
+  "fx": "Cambridge United v Leicester",
+  "sport": "football",
+  "absences": "Cambridge: Sullay Kaikai out (hamstring); Kelland Watts a late call. Leicester: Will Smallbone, Christian McFarlane, Jakub Stolarczyk, Ben Nelson out (Sports Mole; Goal reports none, a minor conflict).",
+  "context": "League One, Abbey Stadium 19:45. Leicester (Russell Martin) 5 unbeaten in the league; Cambridge (Neil Harris) won the derby v Peterborough 2-1 on Saturday.",
+  "news": "Leicester unbeaten in 5 but missing four players per Sports Mole; Cambridge lifted by the derby win.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Draw or Away",
+    "odds": 1.29,
+    "p": 0.7382,
+    "why": "Leicester 5 unbeaten (away 3W 1D 1L, GA 1.0) and the stronger squad even with absences. Own p ~0.76 vs house 0.738."
+   }
+  ],
+  "avoid": "Leicester 1X2 (away p 0.48 < 0.75); Unders.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.sportsmole.co.uk/football/cambridge-united/preview/cambridge-vs-leicester-prediction-team-news-lineups_610127.html",
+   "https://www.whoscored.com/matches/1989634/preview/england-league-one-2026-2027-cambridge-u-leicester",
+   "https://the72.co.uk/2026/12/01/leicester-city-injury-news-predicted-xi-cambridge-united/",
+   "https://www.cambridgeindependent.co.uk/sport/what-an-opportunity-for-us-to-play-with-some-freedom-9493576/"
+  ]
+ },
+ {
+  "eid": "sr:match:72341444",
+  "fx": "Mansfield Town v Stockport County FC",
+  "sport": "football",
+  "absences": "Mansfield: Kyle Knoyle suspended (red card v Leicester); Jon Russell and Stephen McLaughlin may be recalled. Stockport: CB Ethan Pye suspended (Mamadou Jobe in).",
+  "context": "League One. Stockport are leaders (level on points with Huddersfield) after a 2-1 home loss to Leyton Orient; Mansfield 14th after a 1-0 loss to Leicester.",
+  "news": "Each side has one defender suspended; Stockport bouncing back from a home defeat in a title race.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Draw or Away",
+    "odds": 1.23,
+    "p": 0.7736,
+    "why": "Leaders Stockport (must-win to stay top, away 3W 1D 1L, GA 0.8) v mid-table Mansfield, who are also without Knoyle. Own p ~0.79 vs house 0.774."
+   }
+  ],
+  "avoid": "Stockport 1X2 (away p 0.54); Unders.",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.whoscored.com/matches/1989486/preview/england-league-one-2026-2027-mansfield-stockport-county",
+   "https://www.sportsmole.co.uk/football/mansfield-town/preview/mansfield-vs-stockport-prediction-team-news-lineups_610191.html",
+   "https://www.goal.com/en-gb/news/mansfield-town-v-stockport-county-preview-team-news-injury-latest/blt72c2a67d70b2c6ab"
+  ]
+ },
+ {
+  "eid": "sr:match:72341446",
+  "fx": "Notts County v AFC Wimbledon",
+  "sport": "football",
+  "absences": "Notts County: striker Daniel Kanu suspended (red card; LiveScore says a 3-game ban), Lee Ndlovu partners Luka Smyth; Nick Tsaroulla late fitness test. Wimbledon: Mathew Stevens, Dujuan Richards, Dan Sweeney, Steven Sessegnon out.",
+  "context": "League One, Meadow Lane 19:45. Wimbledon away 0W 5L (GA 3.0). Previews predict 1-1.",
+  "news": "Notts without Kanu; Wimbledon without 4 first-teamers including top scorer Stevens and poor on the road.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.2,
+    "p": 0.7973,
+    "why": "Wimbledon lose 4 starters (Stevens, Sweeney, Sessegnon, Richards) and have 0 points from 5 away games. Kanu's ban caps Notts' upside, so cover the draw. Own p ~0.81 vs house 0.797."
+   }
+  ],
+  "avoid": "Notts -1 or 1X2 (Kanu out); Over 2.5.",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.sportsmole.co.uk/football/notts-county/preview/notts-county-vs-afc-wimbledon-prediction-team-news-lineups_610135.html",
+   "https://www.whoscored.com/matches/1989488/preview/england-league-one-2026-2027-notts-co-afc-wimbledon",
+   "https://www.livescore.com/en/news/football/england-league-one/league-one-predictions-all-12-matchday-18-games/"
+  ]
+ },
+ {
+  "eid": "sr:match:72341448",
+  "fx": "Oxford United v Sheffield Wednesday",
+  "sport": "football",
+  "absences": "Oxford: captain Cameron Brannagan suspended (5 bookings), Siriki Dembele out, Peter Kioso (ankle) and Michal Helik doubtful. Wednesday: George Brown, Mason Burstow, Reece James, Max Lowe, Tyler Onyango, Ali Al-Hamadi out.",
+  "context": "League One, Kassam Stadium 19:45 (one aggregator shows an 11:45 error). Oxford strong at home (6W 1D 1L); press say Wednesday have the 3rd-best away record (14 pts from 8), which conflicts with the Sportradar last-5 away (1W 1D 3L).",
+  "news": "Both sides heavily depleted; Oxford lose their captain, Wednesday lose 6 including forwards Burstow and Al-Hamadi.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.34,
+    "p": 0.7064,
+    "why": "Oxford home 6W 1D 1L v a Wednesday side missing 6 players including both forwards; Brannagan's ban lowers Oxford's ceiling, hence 1X. Own p ~0.72 vs house 0.706 (weak, fill)."
+   }
+  ],
+  "avoid": "Oxford 1X2 (Brannagan out); Unders (house p < 0.82).",
+  "confidence": 0.2,
+  "sources": [
+   "https://lastwordonsports.com/football/2026/11/30/oxford-united-team-and-injury-news-for-visit-of-sheffield-wednesday/",
+   "https://www.yorkshirepost.co.uk/sport/football/oxford-united-sheffield-wednesday-tv-channel-streaming-league-one-9384215",
+   "https://www.sportsgambler.com/betting-tips/football/oxford-vs-sheffield-wednesday-prediction-lineups-odds-2026-12-01/"
+  ]
+ },
+ {
+  "eid": "sr:match:72342430",
+  "fx": "Accrington Stanley v Crewe Alexandra",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "League Two, 19:45. LiveScore predicts 2-2. Crewe concede 2.1 per game (recent 2-3, 3-3, 2-2); Over 1.5 trend 0.9 over 20 games.",
+  "news": "no news found (predictions only)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.31,
+    "p": 0.7368,
+    "why": "Statistical only: Crewe's games are high-scoring (GA 2.1, last 6 all had 2+ goals) and the 20-game trend is 0.90 vs house 0.74. Own p ~0.78. Fill only, no named mechanism."
+   }
+  ],
+  "avoid": "Result sides (no news); Unders.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.livescore.com/en/news/football/tips/all-11-league-two-predictions-december-1-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:72342438",
+  "fx": "Crawley Town v Port Vale",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "League Two, Broadfield Stadium 19:45. Crawley bottom (home 1W 3D 2L, GF 1.0 in the last 10); Port Vale in form (6W in the last 10, GF 2.4). Squawka predicts 2-0 Vale; LiveScore 1-1.",
+  "news": "No team news; Crawley bottom of the table.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Draw or Away",
+    "odds": 1.29,
+    "p": 0.7311,
+    "why": "Bottom side Crawley (GF 1.0, 2 wins in 10) v in-form Port Vale (6W in 10). Own p ~0.75 vs house 0.731 (statistical; fill)."
+   }
+  ],
+  "avoid": "Port Vale 1X2 (away p 0.46).",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.squawka.com/en/news/previews/crawley-vs-port-vale-predictions-tonight-01-12-2026/",
+   "https://www.livescore.com/en/news/football/tips/all-11-league-two-predictions-december-1-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:72342444",
+  "fx": "Newport County v Walsall FC",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "League Two. Walsall (Lee Grant) lost 3-2 at Port Vale on Saturday; Grant calls this the 'most difficult game'. Newport home 4W 1D 1L. LiveScore predicts 1-1. The last H2H was 3-1.",
+  "news": "No team news; previews only.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No mechanism; even match.",
+  "confidence": 0.15,
+  "sources": [
+   "https://expressandstar.com/sport/football/walsall-fc/newport-county-v-walsall-saddlers-boss-makes-most-difficult-game-prediction-9383432",
+   "https://www.livescore.com/en/news/football/tips/all-11-league-two-predictions-december-1-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:75879172",
+  "fx": "Marine FC v Bedford Town Football Club",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "AMATEUR, National League North (step 2 non-league). Bedford's fixture list confirms Tue 1 Dec, away at Marine, 7.45pm; Telefootball shows 14:45 or 2 Dec in some locales (timezone rendering).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "English non-league: thin context, so no O1.5 and no result sides without news.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.footballwebpages.co.uk/bedford-town/fixtures-results",
+   "https://www.telefootball.net/US/Marine-F.C.-Bedford-Town-2026-12-01-686059.html"
+  ]
+ },
+ {
+  "eid": "sr:match:77006778",
+  "fx": "Berkhamsted FC v Basingstoke Town FC",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "AMATEUR, Southern League Premier South. Footballtransfers lists the 1 Dec fixture as POSTPONED, while the Southern League club page and footballwebpages list it at 19:45 at the Glencar Community Stadium.",
+  "news": "Status conflict: one source shows the game postponed.",
+  "veto": true,
+  "veto_reason": "Date/status conflict: Footballtransfers lists the match as postponed; the league site still lists it at 19:45.",
+  "picks": [],
+  "avoid": "Veto (possible postponement); amateur thin league anyway.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.footballtransfers.com/en/teams/gb/berkhamsted/fixtures-results",
+   "https://www.southern-football-league.co.uk/clubs/berkhamsted",
+   "https://www.footballwebpages.co.uk/basingstoke-town/fixtures-results"
+  ]
+ },
+ {
+  "eid": "sr:match:72221444",
+  "fx": "Coventry City v Ipswich Town",
+  "sport": "football",
+  "absences": "Coventry: Taiwo Awoniyi (ankle, out for the rest of 2026), Haji Wright (match fitness), Luke Woolfenden (knee), Aurele Amenda (calf), Josh Eccles (ankle) out; Caleb Yirenkyi doubtful. Ipswich (Gary O'Neil): no injuries or suspensions.",
+  "context": "Premier League, Tuesday 20:00 GMT (Sky). Both sides in poor form (Coventry 4W 6L, GA 2.2; Ipswich 2W 3D 5L). Coventry face an H2H 'hoodoo' per Soccernet. 1X2 near even.",
+  "news": "Coventry lose both main strikers (Awoniyi, Wright) and two defenders; Ipswich have a clean bill of health.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "16",
+    "spec": "hcp=-1",
+    "desc": "Away (+1.0)",
+    "odds": 1.27,
+    "p": 0.7644,
+    "why": "Named absences: Coventry without both strikers (Awoniyi, Wright) and Woolfenden, Amenda and Eccles; Ipswich fully fit. Ipswich lose only to a 2+ goal Coventry win (push on 1). Coventry are not a big favourite (p 0.39). Own p ~0.80."
+   },
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.22,
+    "p": 0.7931,
+    "why": "Both defences leak (Coventry GA 2.2, Ipswich GA 2.0); 17 of 20 recent games had 2+ goals (trend 0.85), and Coventry's back line is depleted. Own p ~0.81. Caveat: Coventry's lost strikers trim their goal output."
+   }
+  ],
+  "avoid": "Coventry 1X2 or -handicap (strikers out); Unders.",
+  "confidence": 0.3,
+  "sources": [
+   "https://thefalse9.com/2026/11/coventry-vs-ipswich-predicted-lineup-team-news-1-december.html",
+   "https://www.itfc.co.uk/news/2026/november/30/Early-Ipswich-Town-team-news-Coventry-City-Premier-League/",
+   "https://www.rotowire.com/soccer/article/coventry-vs-ipswich-prediction-lineups-team-news-149453",
+   "https://soccernet.ng/2026/12/coventry-city-vs-ipswich-town-preview-team-news-h2h.html"
+  ]
+ }
+]
