@@ -1,6 +1,6 @@
 # Leg-class scorecard (auto)
 
-From `papertrade/legs.jsonl` (3644 unique legs). Expected = house probability at first sighting. A class whose actual win rate sits well below expected over 30+ decided legs is a candidate pick.py gate.
+From `papertrade/legs.jsonl` (3645 unique legs). Expected = house probability at first sighting. A class whose actual win rate sits well below expected over 30+ decided legs is a candidate pick.py gate.
 
 | Class | Split | Decided | W | L | V | Win % | Expected % | Gap (pp) |
 |---|---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ From `papertrade/legs.jsonl` (3644 unique legs). Expected = house probability at
 | team Over | all | 161 | 117 | 44 | 1 | 73 | 53 | +19 |
 | AH catch +1.5 | all | 155 | 110 | 45 | 0 | 71 | 64 | +7 |
 | AH catch +0.5-1 | all | 152 | 113 | 39 | 18 | 74 | 68 | +6 |
-| 1X2 Home | all | 141 | 114 | 27 | 0 | 81 | 75 | +6 |
+| 1X2 Home | all | 142 | 115 | 27 | 0 | 81 | 75 | +6 |
 | Double Chance | all | 140 | 109 | 31 | 2 | 78 | 77 | +1 |
 | Under (bball) | all | 133 | 95 | 38 | 0 | 71 | 62 | +9 |
 | DNB | all | 117 | 91 | 26 | 44 | 78 | 77 | +1 |
@@ -36,7 +36,7 @@ From `papertrade/legs.jsonl` (3644 unique legs). Expected = house probability at
 | AH catch +1.5 | weekday | 66 | 45 | 21 | 0 | 68 | 65 | +3 |
 | DNB | weekend | 64 | 50 | 14 | 22 | 78 | 82 | -4 |
 | Under (bball) | weekend | 63 | 43 | 20 | 0 | 68 | 59 | +9 |
-| 1X2 Home | weekday | 61 | 48 | 13 | 0 | 79 | 77 | +2 |
+| 1X2 Home | weekday | 62 | 49 | 13 | 0 | 79 | 77 | +2 |
 | other m858 | all | 61 | 44 | 17 | 1 | 72 | 73 | -1 |
 | GG/BTTS | all | 59 | 38 | 21 | 0 | 64 | 71 | -7 |
 | corners | all | 57 | 39 | 18 | 0 | 68 | 63 | +6 |
