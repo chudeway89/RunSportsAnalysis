@@ -1,12 +1,12 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-01 00:08 UTC. Totals: 19 won · 264 dead · 2 alive · 0 expired before settling · 97 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-01 10:26 UTC. Totals: 19 won · 266 dead · 0 alive · 0 expired before settling · 97 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 46 | 9 | 46 | 18.2 | -60% |
+| 1-7 legs | 48 | 9 | 48 | 18.2 | -62% |
 | 8-12 legs | 32 | 3 | 32 | 25.7 | -20% |
 | 13+ legs | 198 | 0 | 198 | 0.0 | -100% |
 
@@ -385,7 +385,7 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-11-30 | KWSW17 | U83D7Q edit (converted) (15 legs, 18.7x, 1 in 35) | 15 | 10W/2L/0V/3P | DEAD | Goztepe Izmir v Trabzonspor — Over/Under Over 1.5 (0:1); Northeast United FC v Punjab FC — Asian Handicap -1.5 Away (+1.5) (3:0) |
 | 2026-11-30 | MYJJRW | U83D7Q core (6 legs, 3.2x, 1 in 4) | 6 | 4W/1L/0V/1P | DEAD | Goztepe Izmir v Trabzonspor — Over/Under Over 1.5 (0:1) |
 | 2026-11-30 | RXSE6S | Monday panel max (9 legs, 5.9x, 1 in 8; 500/5000 not reachable from approved pool) | 9 | 2W/2L/1V/4P | DEAD | Finland v Estonia — Over/Under (incl. overtime) 155.5 Over 155.5 (63:88); CSKA Moscow v Shanghai Dragons — Winner (incl. overtime and penalties) Home (4:5) |
-| 2026-11-30 | RYL89A | Monday night panel double (2 legs, 1.44x, 67%) | 2 | 1W/0L/0V/1P | ALIVE |  |
+| 2026-11-30 | RYL89A | Monday night panel double (2 legs, 1.44x, 67%) | 2 | 1W/1L/0V/0P | DEAD | Utah Mammoth v Montreal Canadiens — Utah Mammoth Over/Under Over 1.5 (1:0) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
@@ -393,4 +393,4 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-11-10 | XMHZJT | single Cavs ML at Hornets (1.30) | 1 | 0W/1L/0V/0P | DEAD | Charlotte Hornets v Cleveland Cavaliers — Winner (incl. overtime) Away (124:112) |
 | 2026-11-10 | GXLJ7A | single Spurs ML at Suns (1.29) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-30 | R265WG | E1 single: Benfica v FC Famalicao Home (1 legs, 1.20x, 82%) | 1 | 1W/0L/0V/0P | **WON** |  |
-| 2026-11-30 | QYB5DZ | E1 single: Utah Mammoth v Montreal Canadiens Over 1.5 (1 legs, 1.20x, 81%) | 1 | 0W/0L/0V/1P | ALIVE |  |
+| 2026-11-30 | QYB5DZ | E1 single: Utah Mammoth v Montreal Canadiens Over 1.5 (1 legs, 1.20x, 81%) | 1 | 0W/1L/0V/0P | DEAD | Utah Mammoth v Montreal Canadiens — Utah Mammoth Over/Under Over 1.5 (1:0) |
