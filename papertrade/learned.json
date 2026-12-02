@@ -1,34 +1,34 @@
 {
- "as_of": "2026-12-02 08:49 UTC",
- "outcomes": 5125007,
+ "as_of": "2026-12-02 17:19 UTC",
+ "outcomes": 5149275,
  "first": "2026-10-12",
  "last": "2026-12-02",
  "calibration": {
-  "football|14|Handicap 0:1|Draw level|4.00+": 0.0126,
+  "football|14|Handicap 0:1|Draw level|4.00+": 0.0127,
   "football|37|1X2 & Over/Under 3.5|other|2.20-3.99": 0.013,
   "football|37|1X2 & Over/Under 3.5|other|4.00+": -0.005,
   "football|37|1X2 & Over/Under 4.5|other|4.00+": -0.0035,
-  "football|552|1st Half - Multigoals|other|4.00+": -0.0068,
-  "football|68|1st Half - Over/Under|Over|4.00+": -0.0127,
-  "football|68|1st Half - Over/Under|Under|<1.30": 0.0152,
+  "football|552|1st Half - Multigoals|other|4.00+": -0.0067,
+  "football|68|1st Half - Over/Under|Over|4.00+": -0.0125,
+  "football|68|1st Half - Over/Under|Under|<1.30": 0.0149,
   "football|900301|Away Team Total Corners|Over|1.30-1.59": -0.0226,
   "football|900301|Away Team Total Corners|Under|2.20-3.99": 0.0213,
   "football|15|Winning Margin|other|2.20-3.99": 0.0166,
-  "football|854|Home Team or Over 2.5|No|4.00+": -0.0165,
-  "football|97|2nd Half - Away Team Clean Sheet|Yes|1.60-2.19": 0.017,
-  "football|14|Handicap 0:1|Draw level|2.20-3.99": 0.0177,
-  "football|29|GG/NG|Yes|2.20-3.99": 0.0202,
-  "football|29|GG/NG|No|1.30-1.59": -0.0194,
-  "football|30|Teams to Score|Both teams|2.20-3.99": 0.0197
+  "football|854|Home Team or Over 2.5|No|4.00+": -0.0164,
+  "football|97|2nd Half - Away Team Clean Sheet|Yes|1.60-2.19": 0.0171,
+  "football|14|Handicap 0:1|Draw level|2.20-3.99": 0.0181,
+  "football|29|GG/NG|Yes|2.20-3.99": 0.0206,
+  "football|29|GG/NG|No|1.30-1.59": -0.0193,
+  "football|30|Teams to Score|Both teams|2.20-3.99": 0.0203
  },
- "slices_tested": 1296,
+ "slices_tested": 1298,
  "form": {
   "football": {
-   "b": -0.0035,
-   "se": 0.0234,
-   "z": -0.15,
-   "n": 121637,
-   "fixtures": 3367,
+   "b": -0.0069,
+   "se": 0.0231,
+   "z": -0.3,
+   "n": 124122,
+   "fixtures": 3449,
    "use": 0.0
   },
   "american football": {
@@ -40,27 +40,27 @@
    "use": 0.0
   },
   "basketball": {
-   "b": 0.0837,
-   "se": 0.0508,
-   "z": 1.65,
-   "n": 82735,
-   "fixtures": 1258,
+   "b": 0.0818,
+   "se": 0.0506,
+   "z": 1.62,
+   "n": 83449,
+   "fixtures": 1270,
    "use": 0.0
   },
   "volleyball": {
-   "b": -0.0694,
-   "se": 0.1686,
-   "z": -0.41,
-   "n": 657,
-   "fixtures": 355,
+   "b": -0.0765,
+   "se": 0.1666,
+   "z": -0.46,
+   "n": 672,
+   "fixtures": 364,
    "use": 0.0
   },
   "ice hockey": {
-   "b": 0.0448,
-   "se": 0.0899,
-   "z": 0.5,
-   "n": 21356,
-   "fixtures": 891,
+   "b": 0.0282,
+   "se": 0.0894,
+   "z": 0.32,
+   "n": 21557,
+   "fixtures": 899,
    "use": 0.0
   },
   "rugby": {
@@ -72,38 +72,38 @@
    "use": 0.0
   },
   "cricket": {
-   "b": 0.1611,
-   "se": 0.4083,
-   "z": 0.39,
-   "n": 183,
-   "fixtures": 93,
+   "b": 0.3528,
+   "se": 0.4133,
+   "z": 0.85,
+   "n": 193,
+   "fixtures": 98,
    "use": 0.0
   }
  },
  "research": {
   "vetoed fixtures: short-priced main markets": {
-   "n": 7363,
-   "fx": 481,
-   "resid": 0.0017391346554121944,
-   "se": 0.004317788138304189,
-   "z": 0.40278369380468015,
-   "roi": -0.06758793969849247
+   "n": 7435,
+   "fx": 487,
+   "resid": 0.002239896131271015,
+   "se": 0.004295840436999044,
+   "z": 0.5214104583539291,
+   "roi": -0.0667679892400807
   },
   "researched, not vetoed: same markets": {
-   "n": 107251,
-   "fx": 5490,
-   "resid": -0.0010802277669513605,
-   "se": 0.0013852645928445456,
-   "z": -0.7797988720214,
-   "roi": -0.06336845344099312
+   "n": 108414,
+   "fx": 5576,
+   "resid": -0.0010829124678491736,
+   "se": 0.001372732831364805,
+   "z": -0.7888734377923454,
+   "roi": -0.06351845702584485
   },
   "research picks": {
-   "n": 2338,
-   "fx": 1931,
-   "resid": 0.00020474712014542735,
-   "se": 0.009778304121853942,
-   "z": 0.02093891922299997,
-   "roi": -0.04225406330196739
+   "n": 2364,
+   "fx": 1955,
+   "resid": 0.00048583172529611217,
+   "se": 0.009708266881626465,
+   "z": 0.05004309535573036,
+   "roi": -0.04207275803722494
   }
  }
 }
