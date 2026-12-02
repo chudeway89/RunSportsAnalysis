@@ -107,7 +107,7 @@
   "context": "EuroLeague Women. CONFLICT: proballers schedule lists Galatasaray as HOST v Crvena Zvezda on Dec 2 (6:00 PM CET), board has Crvena Zvezda at home.",
   "news": "Venue conflict: schedule source lists Galatasaray v Crvena Zvezda (Galatasaray home) on Dec 2; board has Zvezda home.",
   "veto": true,
-  "veto_reason": "venue conflict between board (Zvezda home) and EuroLeague Women schedule listing (Galatasaray home)",
+  "veto_reason": "soft venue conflict: search summary of proballers schedule said Galatasaray hosts, while the raw row '6:00 PM | Crvena Zvezda | Galatasaray' matches the board (Zvezda home, 17:00 UTC). Veto kept as precaution; lift if venue is confirmed in Belgrade",
   "picks": [],
   "avoid": "all markets",
   "confidence": 0.1,
