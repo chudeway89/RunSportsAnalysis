@@ -1,0 +1,655 @@
+[
+ {
+  "eid": "sr:match:73687086",
+  "fx": "Sibirskie Snaipery v Reaktor Nizhnekamsk",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Youth (U20) fixture: goals markets only in clear mismatches. MHL regular season. Snaipery 1-6 at home in the last 7 (GA 4.57). Reaktor's away record is 1-2.",
+  "news": "Fixture confirmed for 14:30 Moscow (11:30 UTC) in the Reaktor schedule. No team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 406 at 1.41: Snaipery's home form (1W/6L) contradicts the price. No youth result-sides.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.eliteprospects.com/team/4913/reaktor-nizhnekamsk/schedule",
+   "https://www.championat.com/hockey/news-6722376-raspisanie-matchej-mhl-na-2-dekabrya-2026-goda.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73687082",
+  "fx": "Omskie Yastreby v Sputnik Almetievsk",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Youth (U20) fixture: goals markets only in clear mismatches. Clear mismatch: Omskie Yastreby are 7-3 and won 8-1 v Reaktor last time out. Sputnik are 1-9, have lost 5 straight and are 0-5 away (GF 1.4, GA 4.2), including a 0-6 loss to Tolpar.",
+  "news": "Kick-off 15:30 MSK (12:30 UTC), matching the board. Omsk won the last 6 H2H (last one 4-0, Mar 2026).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "19",
+    "spec": "total=3.5",
+    "desc": "Over 3.5",
+    "odds": 1.48,
+    "p": 0.635513,
+    "why": "Mismatch goals leg: Sputnik have lost 5 straight and concede 4.2 a game away; Omsk score 4.14 at home and just put 8 past Reaktor. My p ~0.65."
+   }
+  ],
+  "avoid": "Total Over 5.5: Sputnik score only 1.3 a game and the trend is 0.35. Omsk -2.5 is a result-side on a youth fixture.",
+  "confidence": 0.2,
+  "sources": [
+   "https://matchtv.ru/hockey/mkhl/552669775-omskieiastreby-sputnik-02-12-2026",
+   "https://stavka.tv/matches/ice-hockey/02-12-2026-omskie-yastreby-sputnik-almetievsk"
+  ]
+ },
+ {
+  "eid": "sr:match:73687088",
+  "fx": "Tolpar UFA v Avto Yekaterinburg",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Youth (U20) fixture: goals markets only in clear mismatches. Tolpar are 2-3 at home; Avto are 6-4 and won 1-0 at Tolpar recently.",
+  "news": "Kick-off 18:30 Ufa / 16:30 MSK (13:30 UTC), matching the board. Previews expect a cautious, defensive game.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result-sides: youth fixture, coin-flip pricing.",
+  "confidence": 0.15,
+  "sources": [
+   "https://mhl.khl.ru/media/video/3572/1176787/",
+   "https://ufa.aif.ru/sport/details/-tolpar-doma-srazitsya-s-avto",
+   "https://sportandbets.com/prognozy-na-hokkey/mkhl/tolpar-avto-prognoz-2026-12-02.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73810750",
+  "fx": "Gornyak Rudnyi v HC Aktobe",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Kazakhstan Pro Hockey League, back-to-back series v the same opponent. Gornyak are 9th, 8 points off the playoffs. Aktobe are bottom-tier (6W-25L per one source). Gornyak won 7-1 on Oct 3 and have 5 wins in the last 6 H2H.",
+  "news": "Kick-off conflicts between sources: Sportnet 16:00 MSK (13:00 UTC); Kushvsporte/1xbet 17:00 MSK/19:00 UTC+5 (14:00 UTC). The Dec 1 leg result also conflicts (4-2 v 2-1 OT).",
+  "veto": true,
+  "veto_reason": "Kick-off time conflict between sources (13:00 v 14:00 UTC), plus conflicting reports of the previous day's result.",
+  "picks": [],
+  "avoid": "All markets (veto).",
+  "confidence": 0.1,
+  "sources": [
+   "https://sportnet.live/hockey/event/78201/02-12-2026-qazaqstan-gornjak-vs-aktobe.html",
+   "https://stavka.tv/matches/ice-hockey/02-12-2026-gornyak-rudnyi-aktobe",
+   "https://tribuna.1xbet.kz/prognozy/02-12-2026-gornyak-rudnyi-vs-aktobe/",
+   "https://kushvsporte.ru/event/7132457-gornyak-rudnyy-aktobe"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114036274",
+  "fx": "JYP v KalPa U20",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Youth (U20) fixture: goals markets only in clear mismatches. No Sportradar form data.",
+  "news": "JYP schedule lists JYP-KalPa U20 on Wed 2.12 at 17.00 local (15:00 UTC), matching the board.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: no form data, youth.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.jypliiga.fi/otteluohjelma-u20/",
+   "https://www.eliteprospects.com/league/u20-sm-sarja/schedule"
+  ]
+ },
+ {
+  "eid": "sr:match:72176094",
+  "fx": "SaiPa Lappeenranta U20 v Jukurit U20",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Youth (U20) fixture: goals markets only in clear mismatches. Even game: SaiPa 5-5, Jukurit 7-3.",
+  "news": "Fixture not independently confirmed (no full U20 schedule found). No conflict found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: youth, no mismatch.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.jypliiga.fi/otteluohjelma-u20/",
+   "https://www.eliteprospects.com/league/u20-sm-sarja/schedule"
+  ]
+ },
+ {
+  "eid": "sr:match:73687078",
+  "fx": "Dinamo Shinnik Bobruysk v Mikhaylov Academy Novomoskovsk",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Youth (U20) fixture: goals markets only in clear mismatches. Second game of a back-to-back: Dinamo-Shinnik beat Mikhaylov Academy 2-1 on shootout on Dec 1. Bobruysk are 5th in the Western Gold division (29 pts / 26 games).",
+  "news": "Kick-off 18:30 MSK (15:30 UTC), matching the board. Dinamo-Shinnik won the last 3 H2H.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: youth, coin-flip, low-scoring.",
+  "confidence": 0.1,
+  "sources": [
+   "https://by.tribuna.com/hockey/1113098925-mxl-regulyarny-chempiyanat-dynamashynnik-zgulyae-z-akademiy/",
+   "https://sportandbets.com/prognozy-na-hokkey/mkhl/dinamo-shinnik-akademiya-khokkeya-im-mikhaylova-prognoz-2026-12-02.html"
+  ]
+ },
+ {
+  "eid": "sr:match:72176090",
+  "fx": "HPK Hameenlinna U20 v HIFK Helsinki U20",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Youth (U20) fixture: goals markets only in clear mismatches. Even: HPK U20 5-5, HIFK U20 7-3.",
+  "news": "Fixture not independently confirmed. No conflict found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: youth, no mismatch.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.jypliiga.fi/otteluohjelma-u20/",
+   "https://www.eliteprospects.com/league/u20-sm-sarja/schedule"
+  ]
+ },
+ {
+  "eid": "sr:match:72116600",
+  "fx": "Assat Pori v JYP Jyvaskyla",
+  "sport": "ice hockey",
+  "absences": "no news found (no current Liiga injury report found)",
+  "context": "Liiga regular season. JYP are 7-3 and 3-0 away; Ässät are 3-1 at home.",
+  "news": "Liiga lists all 7 games on Wed 2.12. Pallomeri gives 18:30 local (16:30 UTC); Ottelut lists 18:15 for some games (TV-slot start). Treated as a broadcast-time difference, not a conflict.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "JYP away 406 at p 0.55 (<0.75). Home +1.5/+2.5 catches (catch rule).",
+  "confidence": 0.15,
+  "sources": [
+   "https://pallomeri.net/urheilupala-2-12-2026/",
+   "https://www.ottelut.com/jaakiekko",
+   "https://liiga.fi/en/schedule?kausi=2026-2027&sarja=runkosarja"
+  ]
+ },
+ {
+  "eid": "sr:match:72116602",
+  "fx": "Ilves Tampere v Karpat Oulu",
+  "sport": "ice hockey",
+  "absences": "no news found (no current Ilves/Kärpät injury report found)",
+  "context": "Liiga. Ilves are 9-1 in the last 10 and 6-0 at home (GA 1.17). Kärpät are 3-7 and 1-3 away (GA 4.5).",
+  "news": "On the Liiga schedule for 2.12, 18:30 local. No team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.39,
+    "p": 0.697569,
+    "why": "Ilves are 6-0 at home, conceding 1.17; Kärpät have lost 7 of 10 and concede 4.5 away. Fixture-specific home/away split, not just aggregate form. My p ~0.72."
+   }
+  ],
+  "avoid": "Ilves -1.5 at 2.05 (outside the band in spirit, margin-dependent). Unders (p < 0.82).",
+  "confidence": 0.25,
+  "sources": [
+   "https://pallomeri.net/urheilupala-2-12-2026/",
+   "https://www.ottelut.com/jaakiekko",
+   "https://liiga.fi/en/schedule?kausi=2026-2027&sarja=runkosarja"
+  ]
+ },
+ {
+  "eid": "sr:match:72116604",
+  "fx": "Jokerit Helsinki v Vaasan Sport",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Liiga. Jokerit are 3-7 in the last 10; Sport are 5-5. Both sides' recent totals are mostly 5 or more (Jokerit 7,7,8,3,5,3; Sport 6,5,5,1,5,5).",
+  "news": "On the Liiga schedule for 2.12. No team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "412",
+    "spec": "total=4.5",
+    "desc": "Over 4.5",
+    "odds": 1.39,
+    "p": 0.6965353126,
+    "why": "Totals profile: 5 of each side's last 6 games had 5+ goals; the trend rate is 0.80 v house 0.70. Statistics-only (fill grade). My p ~0.72."
+   }
+  ],
+  "avoid": "Jokerit home ML at 1.53: they are 3-7 in form.",
+  "confidence": 0.15,
+  "sources": [
+   "https://pallomeri.net/urheilupala-2-12-2026/",
+   "https://www.ottelut.com/jaakiekko",
+   "https://liiga.fi/en/schedule?kausi=2026-2027&sarja=runkosarja"
+  ]
+ },
+ {
+  "eid": "sr:match:72116608",
+  "fx": "KalPa Hockey v HPK Hameenlinna",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Liiga. Both low-scoring (KalPa GF 2.2, HPK GF 2.3). HPK are on a road swing that goes straight from Mikkeli (Jukurit) to Kuopio. Their goalie is at .916 over 9 games.",
+  "news": "On the Liiga schedule for 2.12; Ottelut lists KalPa-HPK as the 18:15 Hockey Night TV game (broadcast slot).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "HPK +1.5: the favourite's p is 0.60 (catch rule). Unders: p < 0.82.",
+  "confidence": 0.15,
+  "sources": [
+   "https://pallomeri.net/urheilupala-2-12-2026/",
+   "https://www.ottelut.com/jaakiekko",
+   "https://liiga.fi/en/schedule?kausi=2026-2027&sarja=runkosarja",
+   "https://faneille.com/latka/liiga/liiga-ennakko-jukurit-hpk-tanaan-kalapudas-debytoi-krastenbergsin-ketjussa/"
+  ]
+ },
+ {
+  "eid": "sr:match:72116606",
+  "fx": "Kiekko-Espoo v SaiPa Lappeenranta",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Liiga. SaiPa are 0-4 away (GF 1.5, GA 4.25). Kiekko-Espoo's home games average 7.75 goals. Total trend: 0.85 of the last 20 games went over 4.5.",
+  "news": "On the Liiga schedule for 2.12. No team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "412",
+    "spec": "total=4.5",
+    "desc": "Over 4.5",
+    "odds": 1.35,
+    "p": 0.714247,
+    "why": "SaiPa concede 4.25 a game away, and Espoo's home games average 7.75 goals; 17 of the teams' last 20 games had 5+ goals. My p ~0.74."
+   }
+  ],
+  "avoid": "Result-sides: coin-flip. Home +2.5 at 1.18 is padding.",
+  "confidence": 0.2,
+  "sources": [
+   "https://pallomeri.net/urheilupala-2-12-2026/",
+   "https://www.ottelut.com/jaakiekko",
+   "https://liiga.fi/en/schedule?kausi=2026-2027&sarja=runkosarja"
+  ]
+ },
+ {
+  "eid": "sr:match:72116610",
+  "fx": "KooKoo v Lukko Rauma",
+  "sport": "ice hockey",
+  "absences": "no news found (Lukko pre-season injury list: Santeri Virtanen out for months, now stale)",
+  "context": "Liiga. Lukko are 9-1 and 5-1 away (GF 3.83). KooKoo are 2-8 (GA 4.5), conceding 7, 9 and 6 in recent away games. The only H2H was 1-3 to Lukko.",
+  "news": "On the Liiga schedule for 2.12. No current team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "20",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.45,
+    "p": 0.663499,
+    "why": "KooKoo concede 4.5 a game and Lukko score 3.8 (3.83 away); Lukko reached 3+ in 18 of 20 of the sampled games (trend 0.9). My p ~0.71."
+   },
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Draw or Away",
+    "odds": 1.25,
+    "p": 0.7571296607,
+    "why": "Lukko are 9-1 and KooKoo 2-8; house p 0.76 clears the away-side threshold. My p ~0.78."
+   }
+  ],
+  "avoid": "Lukko 406 ML at p 0.66 (<0.75 for away). KooKoo +2.5 catch: the favourite's p is 0.66 (rout rule).",
+  "confidence": 0.25,
+  "sources": [
+   "https://pallomeri.net/urheilupala-2-12-2026/",
+   "https://www.ottelut.com/jaakiekko",
+   "https://liiga.fi/en/schedule?kausi=2026-2027&sarja=runkosarja"
+  ]
+ },
+ {
+  "eid": "sr:match:72116612",
+  "fx": "Pelicans Lahti v TPS Turku",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Liiga. Pelicans are 3-7 overall and 1-3 at home; TPS are 6-4 but 1-3 away.",
+  "news": "On the Liiga schedule for 2.12, 18:15/18:30 local by source (TV slot).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: no mechanism. TPS +1.5 catch: the favourite's p is 0.55.",
+  "confidence": 0.1,
+  "sources": [
+   "https://pallomeri.net/urheilupala-2-12-2026/",
+   "https://www.ottelut.com/jaakiekko",
+   "https://liiga.fi/en/schedule?kausi=2026-2027&sarja=runkosarja"
+  ]
+ },
+ {
+  "eid": "sr:match:72117492",
+  "fx": "Kiekko-Vantaa v KeuPa HT Keuruu",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Mestis. Kiekko-Vantaa are only 2-4 at home (GF 2.0) despite the 1.38 home price; KeuPa are 4-6.",
+  "news": "The Mestis schedule confirms Wed 2.12.2026 at 18:30 local (16:30 UTC).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home ML at 1.38 contradicts Vantaa's home form. Unders (p < 0.82).",
+  "confidence": 0.1,
+  "sources": [
+   "https://mestis.fi/fi/joukkueet/k-vantaa/otteluohjelma",
+   "https://kiekko-vantaa.fi/ottelut/2027"
+  ]
+ },
+ {
+  "eid": "sr:match:72176098",
+  "fx": "Rovaniemen Kiekko U20 v Karpat Akatemia",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Youth (U20) fixture: goals markets only in clear mismatches. Clear mismatch: RoKi U20 are 1-9 (GA 5.2) and lost 0-10 and 1-7 recently. Kärpät Akatemia are 4-2 away with GF 4.33; H2H 2-7.",
+  "news": "Fixture not independently confirmed; no conflict found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "20",
+    "spec": "total=4.5",
+    "desc": "Over 4.5",
+    "odds": 1.39,
+    "p": 0.6816061967,
+    "why": "Mismatch goals leg: RoKi concede 5.2 a game (10, 6 and 7 in recent losses), Kärpät Akatemia score 4.33 away, and the last H2H was 7-2. My p ~0.67."
+   }
+  ],
+  "avoid": "Kärpät -3.5 (result-side on a youth fixture).",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.jypliiga.fi/otteluohjelma-u20/",
+   "https://www.eliteprospects.com/league/u20-sm-sarja/schedule"
+  ]
+ },
+ {
+  "eid": "sr:match:72176096",
+  "fx": "Jokerit v Pelicans U20",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Youth (U20) fixture: goals markets only in clear mismatches. Even game.",
+  "news": "Fixture not independently confirmed; no conflict found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: youth, no mismatch.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.jypliiga.fi/otteluohjelma-u20/",
+   "https://www.eliteprospects.com/league/u20-sm-sarja/schedule"
+  ]
+ },
+ {
+  "eid": "sr:match:74117406",
+  "fx": "HK Zemgale/Llu v HK Mogo/RSU",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Optibet league, billed as a 'Latvian hockey derby': the finalists of the last four seasons. Mogo/RSU are 2nd (29 pts / 15 GP); Zemgale/LBTU are 5th (18 / 13). The club is now named Zemgale/LBTU.",
+  "news": "Sportacentrs lists it for 02.12 at 19:00 Riga (17:00 UTC), matching the board. The LHF game on 28.11 is the reverse fixture, not a conflict.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "20",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.48,
+    "p": 0.637879,
+    "why": "Mogo score 3.5 a game and won 4-1 and 4-2 in the last two H2H; trend 0.75 v house 0.64. Derby, so goals rather than a result. My p ~0.66."
+   }
+  ],
+  "avoid": "Mogo ML at p 0.68: away and in a derby/big-club clash.",
+  "confidence": 0.15,
+  "sources": [
+   "https://sportacentrs.com/hokejs/latvijas_cempionats/02122026-klat_latvijas_hokeja_derbijs_vai_atkal_pa",
+   "https://www.lhf.lv/lv/turniri/optibet-hokeja-liga/speles",
+   "https://www.livesport.com/en/hockey/latvia/optibet-hokeja-liga/"
+  ]
+ },
+ {
+  "eid": "sr:match:74117408",
+  "fx": "Airwell Energija v Hockey Punks Vilnius",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Optibet league: Energija (9th) v Hockey Punks (8th), the two bottom sides.",
+  "news": "DATE CONFLICT: Sportacentrs lists 02.12 at 19:30, but Livesport lists Energija Elektrenai - Punks Vilnius on 05.12.",
+  "veto": true,
+  "veto_reason": "Date conflict between sources (02.12 v 05.12).",
+  "picks": [],
+  "avoid": "All markets (veto).",
+  "confidence": 0.1,
+  "sources": [
+   "https://sportacentrs.com/hokejs/latvijas_cempionats/02122026-klat_latvijas_hokeja_derbijs_vai_atkal_pa",
+   "https://www.lhf.lv/lv/turniri/optibet-hokeja-liga/speles",
+   "https://www.livesport.com/en/hockey/latvia/optibet-hokeja-liga/"
+  ]
+ },
+ {
+  "eid": "sr:match:73350522",
+  "fx": "Herning Blue Fox v Frederikshavn White Hawks",
+  "sport": "ice hockey",
+  "absences": "Frederikshavn's last known absences (Parik, Bank Olesen, David, M. Jensen) come from an older preview and are not current.",
+  "context": "Metal Ligaen top-of-table clash: Herning lead (60 pts), Frederikshavn 2nd (43). Herning are 8-2 and 3-0 at home (GF 7.33).",
+  "news": "The White Hawks fixture list confirms 02-12-26 19:00 CET (18:00 UTC), with the broadcast at 18:55.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Herning -2.5 (result-side in a big-club clash). Herning team Over 3.5 (trend 0.35). Unders (p < 0.82).",
+  "confidence": 0.15,
+  "sources": [
+   "https://whitehawks.dk/kampe/kampprogram/",
+   "https://direktesport.dk/ishockey",
+   "https://www.eliteprospects.com/league/denmark"
+  ]
+ },
+ {
+  "eid": "sr:match:73738148",
+  "fx": "Valenciennes v HC Cholet Dogs",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "French Division 1, matchday 12. Valenciennes are 3-7; Cholet are 4-6. The board total lines (6.5/7.5) look high next to the teams' recent totals.",
+  "news": "The Valenciennes club calendar confirms Wed 2 Dec at 19:00 at the Valigloo (18:00 UTC).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Cholet away ML at p 0.66 (<0.75). Totals: the lines look inconsistent with the form data.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.hockeyhebdo.com/news-division-1---programme-de-la-12eme-journee---1er-et-2-dec--2026,35542.html",
+   "https://www.diablesrouges.fr/diables-rouges-vhhc-hockey/matchs-championnat-hockey/"
+  ]
+ },
+ {
+  "eid": "sr:match:76997496",
+  "fx": "Eisbaren Berlin v HC Pardubice",
+  "sport": "ice hockey",
+  "absences": "Eisbären: Bergmann and Veilleux out, with an injury-plagued and tired squad. Pardubice: Lauko out.",
+  "context": "CHL quarter-final, FIRST LEG (knockout, two-legged; return in Pardubice on Dec 15). Reigning German v Czech champions. Some markets make Pardubice the favourite in Berlin.",
+  "news": "CHL confirms 19:00 CET (18:00 UTC) at the Wellblechpalast.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "20",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.24,
+    "p": 0.78123995,
+    "why": "Pardubice score 4.1 a game (9-1 last 10), against a depleted and tired Berlin defence missing Bergmann and Veilleux; trend 0.85. My p ~0.80."
+   },
+   {
+    "mid": "18",
+    "spec": "total=4.5",
+    "desc": "Over 4.5",
+    "odds": 1.4,
+    "p": 0.689794,
+    "why": "Both sides average 4+ goals scored (4.6 and 4.1), Berlin's home games have averaged 6.7 goals, and Berlin's injuries weaken their defence. My p ~0.70."
+   }
+  ],
+  "avoid": "Any result-side (knockout first leg; no To Qualify market on this leg).",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.chl.hockey/en/news/game-day-previews-2026-27/quarter-finals-start-now-26-27",
+   "https://www.sportschau.de/regional/rbb/rbb-muede-eisbaeren-wollen-in-der-champions-league-geschichte-schreiben-100.html",
+   "https://tipsterio.de/sportwetten-tipps/eisbaeren-berlin-vs-hc-dynamo-pardubice-wett-tipp-prognose-02-12-2026",
+   "https://www.blick.ch/sport/eishockey/championshockeyleague/champions-hockey-league-eisbaeren-berlin-hc-pardubice-02122026/ry060t8"
+  ]
+ },
+ {
+  "eid": "sr:match:72124148",
+  "fx": "Gruner IL Oslo v Manglerud Star Oslo",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Norway 1st Division. Grüner are 5-5; Manglerud Star are 6-4 and 4-1 away.",
+  "news": "Tipsbladet and Grüner's schedule confirm Wed 2 Dec at 19:00 CET (18:00 UTC).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: coin-flip.",
+  "confidence": 0.1,
+  "sources": [
+   "https://tipsbladet.no/sportsmeny-onsdag-2-desember/",
+   "https://www.cometelite.no/Terminliste",
+   "https://www.sofascore.com/ice-hockey/tournament/norway/1st-division/828"
+  ]
+ },
+ {
+  "eid": "sr:match:72124150",
+  "fx": "Kongsvinger IL v Ski Ishockey Elite",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Norway 1st Division. Two weak sides: Ski (in the relegation round, GA 5.1) and Kongsvinger (GA 3.9). Kongsvinger won both recent H2H, 5-2 and 4-1.",
+  "news": "Tipsbladet confirms Kongsvinger-Ski at 19:00 (18:00 UTC).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.45,
+    "p": 0.653159,
+    "why": "Fixture-specific H2H: Kongsvinger won 5-2 and 4-1, and Ski concede 5.1 a game in a relegation-round slump. My p ~0.67."
+   }
+  ],
+  "avoid": "Totals: both sides are erratic.",
+  "confidence": 0.15,
+  "sources": [
+   "https://tipsbladet.no/sportsmeny-onsdag-2-desember/",
+   "https://www.cometelite.no/Terminliste",
+   "https://www.sofascore.com/ice-hockey/tournament/norway/1st-division/828"
+  ]
+ },
+ {
+  "eid": "sr:match:72124152",
+  "fx": "Lorenskog IK v Comet",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "Norway 1st Division. Comet Halden lead the table (17-1 per Sofascore), are 9-1 in the last 10 and 6-0 away (GF 7.0). Lørenskog are 3rd (GA 2.4). Comet won the last 2 H2H, 4-1 and 3-0.",
+  "news": "Comet's schedule confirms 02-dec 19:00 at Lørenskog Ishall.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "20",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.42,
+    "p": 0.665741,
+    "why": "Comet average 7.0 goals away and 5.5 overall, and scored 4 and 3 in the last two H2H. Lørenskog are the stingiest opposition (GA 2.4), so this is not a lock. My p ~0.69."
+   }
+  ],
+  "avoid": "Comet 406 ML at p 0.67 (<0.75 for away). Comet -1.5.",
+  "confidence": 0.2,
+  "sources": [
+   "https://tipsbladet.no/sportsmeny-onsdag-2-desember/",
+   "https://www.cometelite.no/Terminliste",
+   "https://www.sofascore.com/ice-hockey/tournament/norway/1st-division/828"
+  ]
+ },
+ {
+  "eid": "sr:match:73738156",
+  "fx": "Neuilly-Sur-Marne v HC Nantes",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "French D1. Neuilly are 7-3; Nantes are 6-4. Even game.",
+  "news": "Listed on the matchday 12 programme for Wed 2 Dec; no kick-off time found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: coin-flip.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.hockeyhebdo.com/news-division-1---programme-de-la-12eme-journee---1er-et-2-dec--2026,35542.html",
+   "https://www.diablesrouges.fr/diables-rouges-vhhc-hockey/matchs-championnat-hockey/"
+  ]
+ },
+ {
+  "eid": "sr:match:73738150",
+  "fx": "SO Chambery Hockey v Morzine-Avoriaz",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "French D1. Chambéry are 6-0 at home (GF 4.67, GA 2.0). Morzine-Avoriaz are 0-5 away (GA 4.8) and 2-8 overall.",
+  "news": "Listed on the matchday 12 programme for Wed 2 Dec; no kick-off time found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "19",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.28,
+    "p": 0.743059,
+    "why": "Chambéry score 4.67 at home and Morzine concede 4.8 away (they conceded 9 in their last away game). My p ~0.77."
+   },
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.48,
+    "p": 0.640396,
+    "why": "Chambéry are 6-0 at home and Morzine 0-5 away: a fixture-specific home/away split. My p ~0.68."
+   }
+  ],
+  "avoid": "Chambéry -1.5 at 2.2. Unders.",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.hockeyhebdo.com/news-division-1---programme-de-la-12eme-journee---1er-et-2-dec--2026,35542.html",
+   "https://www.diablesrouges.fr/diables-rouges-vhhc-hockey/matchs-championnat-hockey/"
+  ]
+ },
+ {
+  "eid": "sr:match:75419656",
+  "fx": "Valerenga Ishockey v Lillehammer IK",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "WOMEN'S fixture (Norway women's elite league).",
+  "news": "Visit Oslo/TV Kampen list Wed 2 Dec at 20:00 at Jordal Amfi, but the club schedule shows the next home game v Lillehammer on 17 Dec, and HockeyLive shows no Dec 2 meeting.",
+  "veto": true,
+  "veto_reason": "Women's fixture, plus a date conflict (2 Dec v 17 Dec in the club schedule).",
+  "picks": [],
+  "avoid": "All markets (women's, veto).",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.tvkampen.com/kamp/valerenga-lillehammer-2001383",
+   "https://www.visitoslo.com/whats-on/events/sporting-events",
+   "https://www.vif-hockey.no/game-schedule?seasonUuid=y6dlh6y9mj&seriesUuid=qUu-397s1Dpwm&gameTypeUuid=qQ9-af37Ti40B&completeSeason=all&homeAway=all&allGames=all"
+  ]
+ },
+ {
+  "eid": "sr:match:73738152",
+  "fx": "Tours HC v Meudon Hockey Club",
+  "sport": "ice hockey",
+  "absences": "no news found",
+  "context": "French D1. Tours are 4-6 (3-2 at home); Meudon are 0-5 away. The total line of 7.5 looks high: their recent games averaged 5.6-6.6 goals.",
+  "news": "Listed on the matchday 12 programme for Wed 2 Dec; no kick-off time found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Under 7.5 at p 0.50 (below the 0.82 Under gate) despite the 0.75 trend. Result-sides: coin-flip.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.hockeyhebdo.com/news-division-1---programme-de-la-12eme-journee---1er-et-2-dec--2026,35542.html",
+   "https://www.diablesrouges.fr/diables-rouges-vhhc-hockey/matchs-championnat-hockey/"
+  ]
+ }
+]

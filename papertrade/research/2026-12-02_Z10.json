@@ -1,0 +1,550 @@
+[
+ {
+  "eid": "sr:match:77398044",
+  "fx": "Alliance v Titans",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Russia Liga Pro (3rd-tier men). Even 50/50 game; both 7-3 last 10, H2H 3-1, 2-3, 3-2 (long matches).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Winner both sides (coin flip); 1st-set markets.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.sports.ru/volleyball/tournament/top-league-a/"
+  ]
+ },
+ {
+  "eid": "sr:match:74602910",
+  "fx": "CS Stiinta Explorari Baia Mare v CS Universitatea Cluj",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Divizia A1 R8. Explorari Baia Mare newly promoted (replaced Timisoara); hosts U Cluj Wed 16:00 local (=14:00 UTC, matches board). Cluj 1-9 last 10, 0-5 away.",
+  "news": "Fixture confirmed by eMaramures and U Cluj club programme for 2 Dec 16:00 local.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home winner 1.06 (out of range); totals with no news edge. Baia Mare form 2-8 is odd for a 1.06 favourite (data caution).",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.emaramures.ro/volei-stiinta-explorari-baia-mare-intalneste-acasa-universitatea-cluj/",
+   "https://frvolei.ro/wp-content/uploads/2025/08/08-Programul-Jocurilor-A1-Masculin-1.pdf"
+  ]
+ },
+ {
+  "eid": "sr:match:74602904",
+  "fx": "Csm Bucuresti v CS Unirea Dej",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Divizia A1 R8. CSM Bucuresti 1-9 last 10 (0.6 sets/game), 0-5 at home; Unirea Dej 5-5 and produced an R2 upset. Fixture listed by federation for 2 Dec.",
+  "news": "Federation round listing confirms CSM Bucuresti v Unirea Dej on 2 Dec; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "186",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.19,
+    "p": 0.805489,
+    "why": "Mechanism: home side wins 0.6 sets/game and is 0-5 at home; Unirea 5-5 incl. wins over stronger sides. Own p 0.82. Statistics-led only, no named absences - low confidence."
+   }
+  ],
+  "avoid": "Under 4.5 sets (Under-class rules, p 0.78 < 0.82); home +2.5.",
+  "confidence": 0.25,
+  "sources": [
+   "https://frvolei.ro/",
+   "https://frvolei.ro/unirea-dej-surpriza-etapa-2-divizia-a1-volei-masculin/",
+   "https://frvolei.ro/wp-content/uploads/2025/08/08-Programul-Jocurilor-A1-Masculin-1.pdf"
+  ]
+ },
+ {
+  "eid": "sr:match:73499148",
+  "fx": "Fakel Novy Urengoy v Belogorie Belgorod",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Superliga R11. Fakel Yamal 3-7 last 10 but takes 1.7 sets/game; Belogorie 7-3, 5-1 away. 17:00 MSK = 14:00 UTC matches board.",
+  "news": "Schedule confirmed (championat/sportmaps 17:00 MSK); no injury news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "314",
+    "spec": "total=3.5",
+    "desc": "Over 3.5",
+    "odds": 1.76,
+    "p": 0.5349281996,
+    "why": "Fakel lost 1-3/2-3 repeatedly (last 6: 1-3,1-3,2-3,1-3,3-2,3-1) - they take sets; trend 0.80 on Over 3.5 vs house 0.535. Own p 0.58."
+   }
+  ],
+  "avoid": "Belogorie winner 1.13 (padding); -2.5 sets.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.championat.com/volleyball/news-6722694-raspisanie-matchej-muzhskoj-superligi-po-volejbolu-na-2-dekabrya.html",
+   "https://sportmaps.ru/2026/12/02/raspisanie-matchej-muzhskoj-superligi-po-volejbolu-na-2-dekabrya/"
+  ]
+ },
+ {
+  "eid": "sr:match:73499150",
+  "fx": "Gazprom-Ugra Surgut v Yaroslavich Yaroslavl",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Superliga R11. Gazprom-Ugra 2-8 last 10; Yaroslavich 5-5 and recently won away. 17:00 MSK = 14:00 UTC matches board.",
+  "news": "Schedule confirmed; Yaroslavich (coach Sergei Shlyapnikov) took a first away win in R10.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home favourite 1.64 despite 2-8 form - market/form disagree; skip result.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.championat.com/volleyball/news-6722694-raspisanie-matchej-muzhskoj-superligi-po-volejbolu-na-2-dekabrya.html",
+   "https://sportmaps.ru/2026/12/02/raspisanie-matchej-muzhskoj-superligi-po-volejbolu-na-2-dekabrya/"
+  ]
+ },
+ {
+  "eid": "sr:match:73499152",
+  "fx": "Neftyanik Orenburg v VC Yenisey Krasnoyarsk",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Superliga R11. Orenburg club now appears as \"Orenburzhye\" (board: Neftyanik Orenburg) - name only, same club. Orenburg 0-5 at home in Sportradar last 10; Yenisey 11th, improving.",
+  "news": "Match listed 2 Dec 14:00 (scores24/stavka.tv); club naming differs, date consistent.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Yenisey away 1.37 (p 0.70 < 0.75 away gate).",
+  "confidence": 0.15,
+  "sources": [
+   "https://scores24.live/ru/volleyball/m-02-12-2026-neftyanik-orenburg-vc-yenisey-krasnoyarsk-prediction",
+   "https://stavka.tv/matches/volleyball/02-12-2026-neftyanik-orenburg-vc-yenisey-krasnoyarsk"
+  ]
+ },
+ {
+  "eid": "sr:match:73662654",
+  "fx": "Dinamo Metar Chelyabinsk v Lokomotiv Kaliningrad Region",
+  "sport": "volleyball",
+  "absences": "none found; Lokomotiv Kaliningrad: Denis Ignatiev named acting head coach (coach change).",
+  "context": "Women's Superliga R11 (women's - no result picks). Dinamo-Metar 1-9 in table, bottom half.",
+  "news": "Coach change at Lokomotiv (acting coach Ignatiev); Dinamo-Metar 1-9.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's fixture: no picks per rules.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.championat.ru/volleyball/news-6722708-raspisanie-matchej-zhenskoj-superligi-po-volejbolu-na-2-dekabrya.html",
+   "https://www.sports.ru/volleyball/1117454907-chempionat-rossii-po-volejbolu-zhen-11-j-tur.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73662656",
+  "fx": "Proton Saratov v Omichka VK 2016",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Women's Superliga R11. Omichka 0-9 in table (winless).",
+  "news": "Omichka winless (0-9); no other news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's fixture; home 1.09 out of range.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.championat.ru/volleyball/news-6722708-raspisanie-matchej-zhenskoj-superligi-po-volejbolu-na-2-dekabrya.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73662660",
+  "fx": "Minchanka Minsk v VK Uralochka",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Women's Superliga R11 at Uruchye, Minsk on 2 Dec. Minchanka 1-9 (4 pts), Uralochka 7-3 last 10.",
+  "news": "Venue/date confirmed (Uruchye Palace, Minsk, 2 Dec).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's fixture: no picks.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.championat.ru/volleyball/news-6722708-raspisanie-matchej-zhenskoj-superligi-po-volejbolu-na-2-dekabrya.html",
+   "https://www.sports.ru/volleyball/1117454907-chempionat-rossii-po-volejbolu-zhen-11-j-tur.html"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114410011",
+  "fx": "Maccabi Hadera v MS Ramat Aviv",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Israel women's Premier League; no Sportradar form; synthetic-looking eid.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's fixture, no data: no picks.",
+  "confidence": 0.1,
+  "sources": [
+   "https://women.volleybox.net/maccabi-hadera-t5792"
+  ]
+ },
+ {
+  "eid": "sr:match:74602908",
+  "fx": "Css Cne Lapi Dej Scm Zalau v CSM Corona Brasov",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Divizia A1 R8. SCM Zalau (4-0 at home) v Corona Brasov - both tipped for podium pre-season; 50/50 market.",
+  "news": "Federation listing confirms Zalau v Corona on 2 Dec; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "314",
+    "spec": "total=3.5",
+    "desc": "Over 3.5",
+    "odds": 1.3,
+    "p": 0.7315763314,
+    "why": "Two podium-tipped sides priced 50/50; Zalau home games 3-2,3-2,3-0, Corona 2-3,2-3,3-1 away - trend 0.70. Own p 0.74 (= house; fill only)."
+   }
+  ],
+  "avoid": "Winner either side.",
+  "confidence": 0.15,
+  "sources": [
+   "https://frvolei.ro/",
+   "https://www.sport.ro/volei/azi-incepe-divizia-a1-la-volei-masculin-cu-cine-joaca-dinamo-campioana-ultimelor-doua-sezoane.html"
+  ]
+ },
+ {
+  "eid": "sr:match:74602906",
+  "fx": "SCMU Craiova v Csa Steaua Bucuresti",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Divizia A1 R8. Craiova (podium tip) 4-2 home; Steaua 0-5 away in last 10.",
+  "news": "Federation listing confirms Craiova v Steaua on 2 Dec; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Craiova -1.5 sets; Steaua win a set 1.19 (no edge).",
+  "confidence": 0.15,
+  "sources": [
+   "https://frvolei.ro/",
+   "https://www.sport.ro/volei/azi-incepe-divizia-a1-la-volei-masculin-cu-cine-joaca-dinamo-campioana-ultimelor-doua-sezoane.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73499154",
+  "fx": "Dinamo Moscow v Zenit St. Petersburg",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Superliga R11 big-club clash: Dinamo Moscow (8-2, 2nd) v Zenit St Petersburg (9-1 last 10, 6-0 away). Championat lists 19:00 MSK (=16:00 UTC, matches board) but Sofascore shows 13:00 UTC and a 365scores page shows 1 Dec.",
+  "news": "Kick-off time conflict between sources (13:00 vs 16:00 UTC; one page 1 Dec).",
+  "veto": true,
+  "veto_reason": "Date/kick-off conflict between sources (Sofascore 13:00 UTC, 365scores 1 Dec, championat/scores24 16:00 UTC); also big-club clash.",
+  "picks": [],
+  "avoid": "All result sides (big-club clash).",
+  "confidence": 0.2,
+  "sources": [
+   "https://sportmaps.ru/2026/12/02/raspisanie-matchej-muzhskoj-superligi-po-volejbolu-na-2-dekabrya/",
+   "https://www.sofascore.com/volleyball/match/zenit-st-petersburg-dynamo-moscow/huksdjgc",
+   "https://scores24.live/en/volleyball/m-02-12-2026-dinamo-moscow-zenit-st-petersburg-prediction"
+  ]
+ },
+ {
+  "eid": "sr:match:73499156",
+  "fx": "Dinamo-Lo v Nova Novokuybyishevsk",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Superliga R11. Dinamo-LO 6-4 but 1-3 at home; Nova 6-4. Zenit swept Dinamo-LO recently. 19:00 MSK = 16:00 UTC.",
+  "news": "Schedule confirmed (16:00 UTC); no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 1.28 with 1-3 home record; skip.",
+  "confidence": 0.15,
+  "sources": [
+   "https://sportmaps.ru/2026/12/02/raspisanie-matchej-muzhskoj-superligi-po-volejbolu-na-2-dekabrya/",
+   "https://scores24.live/en/volleyball/m-02-12-2026-dinamo-lo-nova-novokuybyishevsk-prediction"
+  ]
+ },
+ {
+  "eid": "sr:match:76729484",
+  "fx": "Eczacibasi Istanbul v Turan VC Tovuz",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Women's CEV Champions League Pool D (with Scandicci, Obrenovac, Voluntari). Eczacibasi heavy favourite.",
+  "news": "Pool D confirmed (Eczacibasi, Turan Tovuz); no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's fixture; winner 1.02.",
+  "confidence": 0.15,
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_CEV_Women's_Champions_League"
+  ]
+ },
+ {
+  "eid": "sr:match:72764984",
+  "fx": "ZAKSA Kedzierzyn-Kozle v Chks Chelm",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "PlusLiga (TAURON Liga) Wed 17:30 local (=16:30 UTC, matches board) at HWS Azoty, Kedzierzyn-Kozle. ZAKSA 6-4; Chelm (Podziemia Kredowe ChKS) 3-7.",
+  "news": "Fixture/time confirmed by mecze24 and Eurosport calendar; no injury news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "186",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.21,
+    "p": 0.792785,
+    "why": "ZAKSA at home v a 3-7 Chelm side; own p 0.80 (= house). Fill-level, no named absences."
+   }
+  ],
+  "avoid": "Chelm win a set / +2.5 (Chelm took sets in 3-2 games).",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.mecze24.pl/transmisje/zaksa-kedzierzyn-kozle-chks-chelm-transmisja-tv-i-online-gdzie-ogladac-02-12-2026",
+   "https://eurosport.tvn24.pl/siatkowka/plusliga/2026-2027/kalendarz-wyniki.shtml"
+  ]
+ },
+ {
+  "eid": "sr:match:72774756",
+  "fx": "Stal Nysa SA v Bielsko-Biala",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "PLS 1. Liga, 2 Dec 18:00 local (=17:00 UTC, matches board). Stal Nysa 8-2, 5-0 at home; but BBTS knocked Nysa out of last spring playoffs (won 3-0 in Nysa and 3-2), H2H 2-3.",
+  "news": "Fixture confirmed by Stal Nysa schedule; BBTS beat Nysa twice in 2026 playoffs.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Nysa winner 1.19 - H2H shows BBTS matches Nysa; skip.",
+  "confidence": 0.15,
+  "sources": [
+   "https://stalnysa.pl/terminarz",
+   "https://www.radiobielsko.pl/sport/tie-break-ktory-przejdzie-do-historii-bbts-wyszarpal-awans-do-polfinalu/75082/"
+  ]
+ },
+ {
+  "eid": "sr:match:72774826",
+  "fx": "Wks Czarni Radom v SMS PZPS Spala",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "PLS 1. Liga. Sources found no Czarni Radom v SMS Spala fixture on 2 Dec: they met on 24 Oct and SMS Spala is scheduled v BBTS on 5 Dec.",
+  "news": "Fixture date not confirmed; schedule evidence conflicts.",
+  "veto": true,
+  "veto_reason": "Date conflict: no source lists this game on 2 Dec (met 24 Oct; Spala plays 5 Dec).",
+  "picks": [],
+  "avoid": "Everything.",
+  "confidence": 0.1,
+  "sources": [
+   "https://pl.wikipedia.org/wiki/I_liga_polska_w_pi%C5%82ce_siatkowej_m%C4%99%C5%BCczyzn_(2026/2027)",
+   "https://www.tauron1liga.pl/games/action/show/id/1105225.html"
+  ]
+ },
+ {
+  "eid": "sr:match:76550576",
+  "fx": "Klub Sportowy Pajeczno v Chemik Police",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Women's Polish Cup: lower-tier Pajeczno v Chemik Police (TAURON Liga). Clear mismatch.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's fixture; Chemik 1.03.",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:74603032",
+  "fx": "Stiinta Bucuresti v Rapid Bucharesti",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Divizia A1 R8. Federation PDF shows a Rapid fixture on 2 Dec but the opponent could not be confirmed. Rapid 6-4, Stiinta Bucuresti 4-6.",
+  "news": "Pairing not confirmed by searched sources.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Rapid away 1.25 (pairing unconfirmed).",
+  "confidence": 0.15,
+  "sources": [
+   "https://frvolei.ro/wp-content/uploads/2025/08/08-Programul-Jocurilor-A1-Masculin-1.pdf",
+   "https://frvolei.ro/"
+  ]
+ },
+ {
+  "eid": "sr:match:77100566",
+  "fx": "Asterix AVO Beveren v Uni Opole",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Women's CEV Champions League Pool A. UNI Opole (first CL campaign, beat Mulhouse 3-0) at very young, student-based Asterix. Polish preview 19:00 local (=18:00 UTC, matches board); Sporza lists 17:00 broadcast.",
+  "news": "Opole beat Mulhouse 3-0; Asterix lost 0-3 to VakifBank. Minor time discrepancy (Sporza 17:00).",
+  "veto": true,
+  "veto_reason": "Kick-off conflict (Sporza 17:00 vs radio Opole 19:00 local); women's fixture anyway.",
+  "picks": [],
+  "avoid": "Women's fixture: no picks.",
+  "confidence": 0.15,
+  "sources": [
+   "http://radio.opole.pl/102,926386,po-francuskim-triumfie-czas-na-belgie-uni-opole-",
+   "https://sporza.be/nl/2026/11/24/-eerste-opdracht-is-ver-boven-ons-niveau-asterix-beveren-maakt-zich-op-voor-champions-league-avontuur-tegen-wereldtop~1795551121299/"
+  ]
+ },
+ {
+  "eid": "sr:match:75554250",
+  "fx": "Dresdner SC v Volley Conegliano",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Women's CEV Champions League Pool B (Conegliano, Rzeszow, Dresdner SC, Novara). Conegliano huge favourite.",
+  "news": "Pool B confirmed; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's fixture; winner 1.02.",
+  "confidence": 0.15,
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_CEV_Women's_Champions_League"
+  ]
+ },
+ {
+  "eid": "sr:match:73076868",
+  "fx": "Modena Volley v Cuneo Volley",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "SuperLega R8, Wed 20:00 local (=19:00 UTC). Modena 10 pts (5th), Cuneo 9 pts (6th) - near-level in table; Modena lost a 5-setter to Perugia in R7.",
+  "news": "Schedule confirmed (Corriere dello Sport); no injury news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "193",
+    "spec": null,
+    "desc": "Yes",
+    "odds": 1.63,
+    "p": 0.5698,
+    "why": "Table: Modena 10 pts v Cuneo 9 pts - near-equal sides, yet Modena priced 1.13; Cuneo taking at least one set has p 0.57 at the house. Own p 0.63."
+   }
+  ],
+  "avoid": "Modena 1.13 / -2.5 sets.",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.corrieredellosport.it/news/volley/superlega/2026/12/01-152972813/l_ottava_giornata_si_gioca_tra_mercoled_e_gioved",
+   "https://www.legavolley.it/2026/superlega-i-risultati-del-7-turno/"
+  ]
+ },
+ {
+  "eid": "sr:match:73076872",
+  "fx": "Power Volley Milano v Perugia Volley",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "SuperLega R8, 20:00 local. Perugia lead with 24 pts (unbeaten); Milano 6 pts.",
+  "news": "Schedule confirmed; no absence news for either side.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Perugia 1.13 (padding); totals.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.corrieredellosport.it/news/volley/superlega/2026/12/01-152972813/l_ottava_giornata_si_gioca_tra_mercoled_e_gioved",
+   "https://www.legavolley.it/2026/superlega-i-risultati-del-7-turno/"
+  ]
+ },
+ {
+  "eid": "sr:match:73076864",
+  "fx": "Volley Verona v Tinet Prata Di Pordenone",
+  "sport": "volleyball",
+  "absences": "Verona: Francesco Recine injured. Verona roster reshuffled after deal with Milano.",
+  "context": "SuperLega R8, 20:00 local. Verona last (5 pts) v Prata (6 pts) - bottom clash; Verona favourite 1.43 despite 2-8 form.",
+  "news": "Recine (Verona) injured; Verona bottom of table, heavily beaten by Trentino in R7.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Verona winner / -1.5 sets (favourite with injury and 2-8 form).",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.corrieredellosport.it/news/volley/superlega/2026/12/01-152972813/l_ottava_giornata_si_gioca_tra_mercoled_e_gioved",
+   "https://www.legavolley.it/2026/superlega-i-risultati-del-7-turno/"
+  ]
+ },
+ {
+  "eid": "sr:match:72917850",
+  "fx": "CD Heidelberg v SSC Schwerin",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Women's CEV Cup 16th-final 2nd leg: Heidelberg Gran Canaria (ESP) v SSC Palmberg Schwerin. Schwerin won 1st leg 3-0 (75-60); tie on aggregate with golden set if level.",
+  "news": "Kick-off sources conflict: 11:30 (EuroVolleyTV), 13:30, 19:30 (board). Schwerin with big 1st-leg cushion may rotate.",
+  "veto": true,
+  "veto_reason": "Kick-off conflict (11:30 / 13:30 / 19:30) and knockout 2nd leg with 3-0 cushion; women's fixture.",
+  "picks": [],
+  "avoid": "Everything.",
+  "confidence": 0.1,
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_Women's_CEV_Cup",
+   "https://www.ceroacero.es/partido/2026-11-25-ssc-schwerin-cd-heidelberg/12311079",
+   "https://www.eurovolley.tv/"
+  ]
+ },
+ {
+  "eid": "sr:match:75554252",
+  "fx": "Agil Volley Novara v KS Rzeszow",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Women's CEV Champions League Pool B. Novara 6-4 last 10, Rzeszow 10-0 last 10 - Novara 1.13 looks rich v form.",
+  "news": "Pool B confirmed; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's fixture: no picks.",
+  "confidence": 0.15,
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_CEV_Women's_Champions_League"
+  ]
+ },
+ {
+  "eid": "sr:match:73076874",
+  "fx": "Cisterna Volley v Volley Civitanova",
+  "sport": "volleyball",
+  "absences": "Civitanova: Davide Gardini back with the group after several weeks out (precautionary stop).",
+  "context": "SuperLega R8, Wed 20:30 local (=19:30 UTC), live on Rai Sport. Civitanova 2nd (20 pts) v Cisterna 6 pts.",
+  "news": "Gardini returns for Civitanova; schedule confirmed.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Civitanova 1.08 (padding); totals.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.corrieredellosport.it/news/volley/superlega/2026/12/01-152972813/l_ottava_giornata_si_gioca_tra_mercoled_e_gioved",
+   "https://www.legavolley.it/2026/superlega-i-risultati-del-7-turno/"
+  ]
+ },
+ {
+  "eid": "sr:match:73076866",
+  "fx": "Trentino Volley v Pallavolo Padova",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "SuperLega R8, 20:30 local. Trentino 3rd (18 pts) v Padova 6 pts.",
+  "news": "Schedule confirmed; no absence news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Trentino 1.02; totals.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.corrieredellosport.it/news/volley/superlega/2026/12/01-152972813/l_ottava_giornata_si_gioca_tra_mercoled_e_gioved",
+   "https://www.legavolley.it/2026/superlega-i-risultati-del-7-turno/"
+  ]
+ },
+ {
+  "eid": "sr:match:72764990",
+  "fx": "Skra Belchatow v Cuprum Lubin SA",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "TAURON Liga (PlusLiga) Wed 20:30 local (=19:30 UTC) v Cuprum Stilon Gorzow (club relocated from Lubin; board name outdated). Skra 5-1 at home, Gorzow 2-8.",
+  "news": "Fixture confirmed as Skra v Stilon Gorzow 20:30; naming only differs.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Skra winner 1.41 / -1.5 sets (no mechanism).",
+  "confidence": 0.15,
+  "sources": [
+   "https://eurosport.tvn24.pl/siatkowka/plusliga/2026-2027/kalendarz-wyniki.shtml"
+  ]
+ }
+]

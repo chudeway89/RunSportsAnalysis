@@ -1,0 +1,572 @@
+[
+ {
+  "eid": "sr:match:72409610",
+  "fx": "FC Dynamo Kyiv v FC Livyi Bereh Kyiv",
+  "sport": "football",
+  "absences": "No confirmed absence list for this match; summer reports had Mykhailenko (knee surgery), Salenko (thigh), Popov/Yatsyk/Osypenko missing games under Kostyuk - current status unverified.",
+  "context": "Postponed UPL round-1 match (orig. Aug 2, moved to Dec 2 13:00 Kyiv = 11:00 UTC, Lobanovskyi Stadium). Referee Klym Zabroda. Reports indicate Ihor Kostyuk replaced Shovkovskyi as coach. Livyi Bereh weak away attack (0.7 gf last 10, 2W in 10).",
+  "news": "Date/venue confirmed by Dynamo official site (rescheduled opener); no team news for the match.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.42,
+    "p": 0.67503,
+    "why": "Livyi Bereh 0.7 gf/10 and 2W in 10, Dynamo 4/5 home wins at 2.2 gf; club-site date confirmed. My p 0.68."
+   }
+  ],
+  "avoid": "Over 1.5 (UPL < 2.7 goals/game, Livyi Bereh games 4/6 at <=2 goals); Unders below 0.82; Dynamo -1.5.",
+  "confidence": 0.3,
+  "sources": [
+   "https://fcdynamo.com/en/news/matc-dinamo-livii-bereg-pereneseno",
+   "https://mezha.net/eng/bukvy/430c1dd0_dynamo_kyiv_postpones/",
+   "https://fcdynamo.com/en/match/436",
+   "https://sport.novyny.live/odrazu-dekilka-gravtsiv-dinamo-ne-potrapili-do-zaiavki-na-match-upl-322264.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73623538",
+  "fx": "FC Rukh LVIV U19 v FC Metalist 1925 Kharkiv II U19",
+  "sport": "football",
+  "absences": "n/a (youth)",
+  "context": "U19 youth fixture. Rukh U19 9W/10 at 3.8 gf; Metalist II U19 away only 0.75 gf / 0.25 ga.",
+  "news": "no news found (youth; no date/venue conflict seen in data).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Youth side - no result picks. Over 2.5 at 1.20 not a clean mismatch for goals: Metalist II away games average 1.0 total goal.",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:68380682",
+  "fx": "PFK Mash AL Mubarek v FK Neftchi Fargona",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Uzbek Super League round 30 (likely final round). Neftchi Fergana 1st, Mash'al Mubarek 16th/last (365Scores labels them relegated). First meeting 3-0 Neftchi (Perica, Ciger, Marusic).",
+  "news": "Date/kick-off conflict: Sofascore 2 Dec 11:00 UTC, 365Scores match page 03:00 and team page Thu 3 Dec 17:00.",
+  "veto": true,
+  "veto_reason": "Sources disagree on date/kick-off (Dec 2 11:00 UTC v Dec 3 17:00 v 03:00).",
+  "picks": [],
+  "avoid": "All markets (date conflict). Neftchi away 1.20 otherwise plausible but vetoed.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.sofascore.com/mash-al-mubarek-neftchi-fargona/gAosofq",
+   "https://www.365scores.com/football/match/super-league-5664/mash'al-mubarek-neftchi-fargona-15105-15156-5664",
+   "https://www.365scores.com/football/team/mash'al-mubarek-15156"
+  ]
+ },
+ {
+  "eid": "sr:match:74672892",
+  "fx": "Binh Dinh FC v Becamex Ho Chi Minh City",
+  "sport": "football",
+  "absences": "none found",
+  "context": "V.League 2 2026-27. Becamex TP.HCM relegated from V.League 1 in June 2026 after 22 years, now top-end of V2 (7W 2D 1L last 10, 0.7 ga). Binh Dinh (board team-total label shows \"Quy Nhon United\") 2W in 10, home 1-3-1.",
+  "news": "Becamex relegation confirmed; no Binh Dinh news or line-up info found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.22,
+    "p": 0.772303,
+    "why": "Relegated V1 side Becamex 7W/10, 0.7 ga, unbeaten in 5 away; Binh Dinh 2W in 10. Draw voids. Stats-led, no named absences. My p 0.77."
+   }
+  ],
+  "avoid": "Away 1X2 (p 0.59 < 0.75); Over 1.5 (thin V2 league, Binh Dinh 3 x 0-0 in last 6).",
+  "confidence": 0.2,
+  "sources": [
+   "https://tuoitre.vn/clb-becamex-tp-hcm-rot-hang-v-league-sau-22-nam-2026060719433563.htm",
+   "https://en.wikipedia.org/wiki/V.League_2"
+  ]
+ },
+ {
+  "eid": "sr:match:76915228",
+  "fx": "Iraero Irkutsk v MFk Kprf",
+  "sport": "futsal",
+  "absences": "none found",
+  "context": "Russian futsal Superliga: third straight meeting in Irkutsk (Trud arena) after 3-2 KPRF win (Nov 30) and 2-1 IrAero win (Dec 1).",
+  "news": "Ircity confirms 3rd game on Dec 2, but listed kick-off times differ (11:00/14:00/16:00) and KPRF site schedule shows these teams on Dec 23-24.",
+  "veto": true,
+  "veto_reason": "Kick-off time conflict between sources and club schedule conflict; back-to-back series fatigue.",
+  "picks": [],
+  "avoid": "All markets.",
+  "confidence": 0.1,
+  "sources": [
+   "https://ircity.ru/text/sport/2026/12/02/76804992/",
+   "https://www.mfc-kprf.ru/superleague",
+   "https://stavka.tv/matches/futsal/02-12-2026-iraero-irkutsk-mfk-kprf"
+  ]
+ },
+ {
+  "eid": "sr:match:77243236",
+  "fx": "Egypt v Cape Verde",
+  "sport": "handball",
+  "absences": "n/a (women's)",
+  "context": "27th African Women's Handball Championship, Tunisia (neutral venue), Dec 2-12 2026, opening day group stage. Angola defending champion; Egypt 4th in 2024. Egypt (1.02) huge favourite v Cape Verde (0/7 away form). Group A.",
+  "news": "Tournament and group confirmed (Tunisia Dec 2-12); no match-level news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's handball - no picks.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.moroccoworldnews.com/2026/10/344268/morocco-draw-angola-dr-congo-and-mali-in-womens-handball-afcon/",
+   "https://en.wikipedia.org/wiki/2024_African_Women%27s_Handball_Championship"
+  ]
+ },
+ {
+  "eid": "sr:match:77243238",
+  "fx": "Congo v Benin",
+  "sport": "handball",
+  "absences": "n/a (women's)",
+  "context": "27th African Women's Handball Championship, Tunisia (neutral venue), Dec 2-12 2026, opening day group stage. Angola defending champion; Egypt 4th in 2024. Group A. No Sportradar data for Benin.",
+  "news": "Tournament and group confirmed (Tunisia Dec 2-12); no match-level news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's handball - no picks.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.moroccoworldnews.com/2026/10/344268/morocco-draw-angola-dr-congo-and-mali-in-womens-handball-afcon/",
+   "https://en.wikipedia.org/wiki/2024_African_Women%27s_Handball_Championship"
+  ]
+ },
+ {
+  "eid": "sr:match:73961776",
+  "fx": "Kataka FC v Mbarara FC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Uganda Premier League 2026-27. Kataka 0W in last 10 (home 0W1D4L), Mbarara 0W in 4 away (0.25 gf). Low-scoring Mbarara.",
+  "news": "Fixture listed on 2 Dec by Forebet only, no kick-off time; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: away fav at 1.90 contradicts Mbarara 0/4 away form; Unders below 0.82.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.forebet.com/en/predictions-uganda/fixtures?league=386&start=210",
+   "https://www.monitor.co.ug/uganda/sports/soccer/first-round-fixtures-that-could-shape-the-2026-27-upl-title--5571818"
+  ]
+ },
+ {
+  "eid": "sr:match:73961780",
+  "fx": "NEC FC v Uganda Police FC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Uganda Premier League 2026-27. NEC 7W 2D 1L last 10, home 4W1D0L (2.4 gf, 0.6 ga). Police 3W 4D 3L.",
+  "news": "Fixture listed on 2 Dec (Forebet); NEC next v Villa Dec 8, v Vipers Dec 24; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.48,
+    "p": 0.635191,
+    "why": "NEC unbeaten at home (4W1D, 0.6 ga) and 7W in 10 v mid-table Police (3W in 10). Stats-led only. My p 0.65."
+   }
+  ],
+  "avoid": "Over 1.5 (Uganda thin/low scoring); Unders <0.82.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.forebet.com/en/predictions-uganda/fixtures?league=386&start=210",
+   "https://www.monitor.co.ug/uganda/sports/soccer/first-round-fixtures-that-could-shape-the-2026-27-upl-title--5571818"
+  ]
+ },
+ {
+  "eid": "sr:match:77232662",
+  "fx": "Chirundu United v Green Buffaloes",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Zambia Super League 2026-27 Group B: Green Buffaloes 3rd (12 pts), Chirundu 4th (11). Both sides 0.75-0.8 gf - very low scoring; H2H 0-2.",
+  "news": "Oddspedia lists the match on 2 Dec; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Unders need p >= 0.82 (U2.5 only 0.69); Over 1.5 banned in thin league; result sides near coin-flip.",
+  "confidence": 0.15,
+  "sources": [
+   "https://afreeque.com/en/football/standings/zambia-super-league",
+   "https://oddspedia.com/football/zambia/super-league",
+   "https://kalumiana.substack.com/p/blades-in-wednesday-grind-to-rekindle",
+   "https://soccer365.net/competitions/925/"
+  ]
+ },
+ {
+  "eid": "sr:match:77351236",
+  "fx": "Konkola Blades v FC Muza",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Zambia Super League Group A: Konkola Blades 3rd (16 pts after 9). Delayed Week 3 match v MUZA (3rd last season, unbeaten 6W4D in last 10, 4 away draws).",
+  "news": "Kalumiana confirms Blades host MUZA in a delayed Wednesday game; no absences found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: MUZA unbeaten form v Blades home form - no edge; Unders <0.82.",
+  "confidence": 0.15,
+  "sources": [
+   "https://afreeque.com/en/football/standings/zambia-super-league",
+   "https://oddspedia.com/football/zambia/super-league",
+   "https://kalumiana.substack.com/p/blades-in-wednesday-grind-to-rekindle",
+   "https://soccer365.net/competitions/925/"
+  ]
+ },
+ {
+  "eid": "sr:match:77232664",
+  "fx": "Zanaco FC v Nchanga Rangers",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Zambia Super League Group A: Nchanga 4th (14 pts), Zanaco 6th (11). H2H 1-0.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Zanaco home 2W/7; Nchanga higher in table - no clean side; Unders <0.82.",
+  "confidence": 0.15,
+  "sources": [
+   "https://afreeque.com/en/football/standings/zambia-super-league",
+   "https://oddspedia.com/football/zambia/super-league",
+   "https://kalumiana.substack.com/p/blades-in-wednesday-grind-to-rekindle",
+   "https://soccer365.net/competitions/925/"
+  ]
+ },
+ {
+  "eid": "sr:match:77243252",
+  "fx": "Senegal v Guinea",
+  "sport": "handball",
+  "absences": "n/a (women's)",
+  "context": "27th African Women's Handball Championship, Tunisia (neutral venue), Dec 2-12 2026, opening day group stage. Angola defending champion; Egypt 4th in 2024. Group B (with Algeria, Rwanda). Senegal were 2024 runners-up.",
+  "news": "Tournament/group confirmed; no match-level news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's - no picks.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.moroccoworldnews.com/2026/10/344268/morocco-draw-angola-dr-congo-and-mali-in-womens-handball-afcon/",
+   "https://en.wikipedia.org/wiki/2024_African_Women%27s_Handball_Championship"
+  ]
+ },
+ {
+  "eid": "sr:match:77243376",
+  "fx": "Angola v Morocco",
+  "sport": "handball",
+  "absences": "n/a (women's)",
+  "context": "27th African Women's Handball Championship, Tunisia (neutral venue), Dec 2-12 2026, opening day group stage. Angola defending champion; Egypt 4th in 2024. Group D (with DR Congo, Mali). Angola defending champions; Morocco 0/5 recent.",
+  "news": "Tournament/group confirmed; no match-level news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's - no picks (handicap -14.5 is not a goals market).",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.moroccoworldnews.com/2026/10/344268/morocco-draw-angola-dr-congo-and-mali-in-womens-handball-afcon/",
+   "https://en.wikipedia.org/wiki/2024_African_Women%27s_Handball_Championship"
+  ]
+ },
+ {
+  "eid": "sr:match:76775192",
+  "fx": "AC PAOK Thessaloniki v Olympiacos SFP",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "Greek Handball Premier round 10, PAOK v Olympiacos (big rivalry). Olympiacos 10/10 wins (38 gf); PAOK 5/5 home wins. Coach Riccardo Trillini (Olympiacos).",
+  "news": "ERT lists a programme change to Wed 2 Dec 17:00 Athens; Sofascore and PAOK club schedule show 28 Nov; Flashscore shows 05.12.",
+  "veto": true,
+  "veto_reason": "Date conflict across sources (Nov 28 / Dec 2 / Dec 5).",
+  "picks": [],
+  "avoid": "All. Also derby/big-club clash and away p 0.72 < 0.75.",
+  "confidence": 0.15,
+  "sources": [
+   "https://press.ert.gr/ert2/ert2-spor-handball-premier-paok-olympiakos-tropopoiisi-programmatos-02-12-2026/",
+   "https://www.sofascore.com/handball/match/olympiacos-ac-paok-thessaloniki/UIosmHvb",
+   "https://www.flashscore.com/team/paok/O2Dk55o7/",
+   "https://acpaok.gr/%CF%84%CE%BF-%CF%80%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CF%84%CE%BF%CF%85-%CF%80%CE%B1%CE%BF%CE%BA-%CF%83%CF%84%CE%B7%CE%BD-handball-premier-2026-2027/"
+  ]
+ },
+ {
+  "eid": "sr:match:76399786",
+  "fx": "FTC-Pler v Gyongyosi KK",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "Hungarian men's NB I 2026-27. FTC beat Eger 31-30 in Sept. Gyongyos 6W/10 but 1W3L away (38.5 ga away); FTC 3W3L at home.",
+  "news": "Nemzeti Sport season page did not show this fixture on Dec 2 (no explicit conflict, only absence); no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: away fav at 1.72 against Gyongyos 1W3L away; no mechanism.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.nemzetisport.hu/kezilabda/2026/08/ferfi-kezilabda-nb-i-2026-2027"
+  ]
+ },
+ {
+  "eid": "sr:match:75181780",
+  "fx": "HC Tallas Tallinn v Viljandi HC",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "Estonian men's Meistriliiga. Tallas home 2W5L in 7 despite 1.35 price; won both recent H2H 28-24 at home.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 1.35 contradicts home form; no mechanism.",
+  "confidence": 0.1,
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Meistriliiga",
+   "https://www.handball.ee/uudised"
+  ]
+ },
+ {
+  "eid": "sr:match:75181778",
+  "fx": "HC Viimsi v HC Kehra",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "Estonian Meistriliiga. Viimsi 0W in 10 (25.0 gf, 34.9 ga); Kehra won H2H by 10 and 17. Kehra next listed match: home v Tapa Dec 17 (no clash).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Kehra -6.5 at 1.90 (p 0.48) out of the price band; Kehra away 2W3L.",
+  "confidence": 0.15,
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Meistriliiga",
+   "https://www.handball.ee/uudised"
+  ]
+ },
+ {
+  "eid": "sr:match:74119764",
+  "fx": "SC Szeged v Eger-Eszterhazy SzSE",
+  "sport": "handball",
+  "absences": "none found (Szeged squad not reported)",
+  "context": "Rescheduled NB I round-23 game brought forward to Wed Dec 2 18:00 at Pick Arena. New coach Källman makes his home debut on the Szeged bench (plush-toy throw charity night). Eger newly promoted, last, no points; lost 50-24 to Szeged in Sept. Szeged in EHF Champions League the same week - rotation risk.",
+  "news": "Delmagyar preview confirms date/venue and Källman home debut; no injury news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Szeged -15.5/-16.5 handicaps (rotation risk with CL week, Eger lost away only by 1-7 in 4 of last 5); Eger team over 24.5 (scored 24 in first meeting).",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.delmagyar.hu/helyi-sport/2026/12/pick-szeged-eger-plussdobas-beharangozo",
+   "https://www.delmagyar.hu/helyi-sport/2026/09/pick-szeged-ferfi-kezilabda-nb-i-eger-elorehozott-meccs",
+   "https://www.nemzetisport.hu/kezilabda/2026/09/a-pick-szeged-felszaz-golig-jutott-a-bajnoki-ideny-rajtjan"
+  ]
+ },
+ {
+  "eid": "sr:match:72206420",
+  "fx": "Bergen Handball v Viking TIF",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "Norwegian men's top flight (renamed Elkjop-ligaen). Bergen 6W/10 but 2W3L at home; Viking 3W/10, 37.5 ga away.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 1.49 (p 0.63) - no mechanism.",
+  "confidence": 0.1,
+  "sources": [
+   "https://da.wikipedia.org/wiki/REMA_1000-ligaen_(herrer)",
+   "https://en.wikipedia.org/wiki/Runar_Sandefjord_(handball)"
+  ]
+ },
+ {
+  "eid": "sr:match:76225250",
+  "fx": "GOG Handbold v KS Iskra Kielce",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "EHF Champions League group phase. GOG 4W1D5L last 10 (conceding 32.8); Kielce 7W/10, 5W1L away.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "GOG home 1.72 against weaker form - no edge.",
+  "confidence": 0.1,
+  "sources": [
+   "https://ehfcl.eurohandball.com/news/en/high-intensity-main-round-gets-underway-with-12-clubs-in-contention/"
+  ]
+ },
+ {
+  "eid": "sr:match:76225248",
+  "fx": "Veszprem KC v MT Melsungen",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "EHF Champions League. Veszprem unbeaten in 10 (8W2D), home 4W1D (38 gf). Melsungen (2025-26 European League winners) 5W2D3L, away 2W1D2L.",
+  "news": "No match news found for Veszprem or Melsungen.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.18,
+    "p": 0.805042,
+    "why": "Veszprem unbeaten in 10 and 4W1D at home scoring 38/game v Melsungen 2W in 5 away; no named absences found. Draw risk ~6%. My p 0.81."
+   }
+  ],
+  "avoid": "Veszprem -4.5 handicap (coin-flip p 0.53).",
+  "confidence": 0.25,
+  "sources": [
+   "https://ehfcl.eurohandball.com/news/en/high-intensity-main-round-gets-underway-with-12-clubs-in-contention/",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Handball-Bundesliga"
+  ]
+ },
+ {
+  "eid": "sr:match:77211924",
+  "fx": "HBC Strakonice 1921 v HC Dukla Prague",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "Czech Chance Extraliga, catch-up of round 13 at Strakonice, 19:00 CET. Strakonice 11th (1W in 10), Dukla 5th with games in hand; Dukla won the Sept meeting 42-31.",
+  "news": "Strakonicky denik preview confirms Dec 2 19:00 home game; no absences.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Dukla -7.5 at 1.90 (p 0.48) outside band; no mechanism beyond form.",
+  "confidence": 0.15,
+  "sources": [
+   "https://strakonicky.denik.cz/ostatni-sporty/hazena-chance-extraliga-strakonice-dukla-praha-2/",
+   "https://hcduklapraha.cz/2026/09/13/presvedcive-vitezstvi-proti-strakonicim/"
+  ]
+ },
+ {
+  "eid": "sr:match:72206422",
+  "fx": "Kristiansand Topphandball v Runar Sandefjord IL",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "Norwegian top flight. Both sides 7W/10. Runar away 3W2L.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Away 1X2 at p 0.74 < 0.75 rule.",
+  "confidence": 0.1,
+  "sources": [
+   "https://da.wikipedia.org/wiki/REMA_1000-ligaen_(herrer)",
+   "https://en.wikipedia.org/wiki/Runar_Sandefjord_(handball)"
+  ]
+ },
+ {
+  "eid": "sr:match:72943676",
+  "fx": "MKS Jurand Ciechanow v AKPR AZS Awf Biala Podlaska",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "Polish Liga Centralna (2nd tier). Jurand 6W/10 but home 2W3L; Biala Podlaska 4W/10. Undated table had Jurand 6th, AZS 9th.",
+  "news": "no current news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 1.46 contradicts home form.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.sofascore.com/handball/match/ks-azs-awf-biala-podlaska-mks-jurand-ciechanow/XZwswyuc",
+   "https://sport.interia.pl/pilka-reczna/rozgr-polska-liga-centralna,spci,8370,tab,tabele"
+  ]
+ },
+ {
+  "eid": "sr:match:77361852",
+  "fx": "KS Stal Gorzow v SMS ZPRP Kielce",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "Polish Liga Centralna. SMS ZPRP Kielce is the federation's youth school team (youth side). Stal Gorzow home 1W3L.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Youth opponent - no result/handicap picks.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.sofascore.com/handball/match/ks-azs-awf-biala-podlaska-mks-jurand-ciechanow/XZwswyuc",
+   "https://sport.interia.pl/pilka-reczna/rozgr-polska-liga-centralna,spci,8370,tab,tabele",
+   "https://www.telewizjagorzow.pl/artykul/10411,rozpedzona-stal-zawalczy-z-jurandem"
+  ]
+ },
+ {
+  "eid": "sr:match:76225256",
+  "fx": "Aalborg Haandbold v Wisla Plock",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "EHF Champions League. Aalborg coach said Plock's form is much better than last season; Plock 7W1D2L, 33.7 gf. Aalborg home 3W1L.",
+  "news": "No injury news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Aalborg -1.5 / home 1.58: Plock in strong form.",
+  "confidence": 0.1,
+  "sources": [
+   "https://ehfcl.eurohandball.com/news/en/high-intensity-main-round-gets-underway-with-12-clubs-in-contention/"
+  ]
+ },
+ {
+  "eid": "sr:match:76225252",
+  "fx": "SC Magdeburg v CS Dinamo Bucuresti",
+  "sport": "handball",
+  "absences": "SC Magdeburg: Omar Ingi Magnusson out long-term (injury at GOG, maybe out for rest of 2026); Matthias Musche and Oscar Bergendahl hurt v Hamburg, doubtful.",
+  "context": "EHF Champions League. Magdeburg 10/10 wins; Dinamo Bucuresti 7W/10.",
+  "news": "Magdeburg missing top scorer Magnusson and possibly Musche/Bergendahl (Volksstimme/Sportschau, ~1 week old).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Magdeburg -7.5 and team over 34.5 - Magnusson absence cuts scoring.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.volksstimme.de/panorama/sc-magdeburg-vorerst-ohne-omar-ingi-magnusson-4360897",
+   "https://www.sportschau.de/regional/mdr/champions-league-sc-magdeburg-lissabon,vorschau-cl-scm-sporting-100.html"
+  ]
+ },
+ {
+  "eid": "sr:match:77407828",
+  "fx": "CA Penarol Montevideo v Defensor SC Montevideo",
+  "sport": "football",
+  "absences": "n/a (women's)",
+  "context": "Uruguayan women's top flight. Penarol 9W/10 (6.0 gf); Defensor 4W2D4L, 2.2 gf, 1.1 ga - a decent side, so not a clear mismatch.",
+  "news": "no news found (not searched beyond data; no date/venue conflict in data).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's - no result picks; Over 2.5 skipped because Defensor is not a clear weak side.",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:77285580",
+  "fx": "San Jose Earthquakes v Houston Dynamo",
+  "sport": "football",
+  "absences": "none found",
+  "context": "MLS Cup Playoffs Round One best-of-3, Game 3 (winner-take-all; a draw after 90 goes straight to penalties). Series tied 1-1. Winner plays top seed Vancouver on Dec 6. PayPal Park, Wed Dec 2 10pm ET = Dec 3 03:00 UTC (date difference is only the UTC conversion). Settlement on 90 minutes; knockout_90min.",
+  "news": "Game 3 confirmed for Dec 2 ET at PayPal Park (Houston release, Bleacher Nation); no injury news found. Sources disagree on regular-season standings (4th v 9th), not on the date.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.25,
+    "p": 0.771522,
+    "why": "San Jose games 6/6 with 2+ goals (home 2.0 gf, 1.2 ga); MLS averages ~3 goals; must-win game for both with penalties as the only alternative. My p 0.78."
+   },
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.51,
+    "p": 0.632379,
+    "why": "Knockout: DNB only. San Jose unbeaten at home (3W2D last 5), Houston 1W in 5 away (2.0 ga); a 90-minute draw voids. My p 0.64."
+   }
+  ],
+  "avoid": "1X2 result sides (knockout), Under 2.5/3/3.5 (p < 0.82), integer Over 2.",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.oursportscentral.com/services/releases/match-preview-houston-dynamo-fc-return-to-san-jose-earthquakes-for-decisive-game-3-in-the-round-one-best-of-3-series-aiming-for-spot-western-conference-semifinals/n-6427960",
+   "https://www.bleachernation.com/how-to-watch/2026/12/01/where-to-watch-san-jose-earthquakes-vs-houston-dynamo-tv-channel-start-time-and-live-stream-3/",
+   "https://www.sportskeeda.com/football/san-jose-earthquakes-vs-houston-dynamo-prediction-betting-tips-december-2nd-2026",
+   "https://sportsnewsreport.com/stories/san-jose-earthquakes-face-houston-dynamo-on-december-3-in-mls-mx56ra83-thrm"
+  ]
+ }
+]
