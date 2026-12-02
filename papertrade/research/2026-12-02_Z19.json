@@ -1,0 +1,537 @@
+[
+ {
+  "eid": "sr:match:73741314",
+  "fx": "Halmstad Hammers v Mariestads BOIS",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "HockeyEttan Södra; Mariestad 6-4 last 10 (3.8 GF), Halmstad 5-5; coin-flip price.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all; no mechanism, 50/50 price",
+  "confidence": 0.2,
+  "sources": [
+   "https://hockeynews.se/ligor/hockeyettan/resultat"
+  ]
+ },
+ {
+  "eid": "sr:match:73741312",
+  "fx": "Kungalvs IK v Tyringe SoS",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "HockeyEttan Södra; both weak (Kungälv 4-6, Tyringe 2-8, GA ~4/game).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Over 5.5 trend 0.65 v p0.51 is stats-only; no news",
+  "confidence": 0.2,
+  "sources": [
+   "https://hockeynews.se/ligor/hockeyettan/resultat"
+  ]
+ },
+ {
+  "eid": "sr:match:73741318",
+  "fx": "Morrum Gois IK v Tranaas AIF",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "HockeyEttan Södra; Tranås 7-3 (4.0 GF) at Mörrum 4-6. Tranås ML 1.24 p0.76 is the form read, but no named mechanism found.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Tranås ML: stats-only fill, not an anchor",
+  "confidence": 0.2,
+  "sources": [
+   "https://hockeynews.se/ligor/hockeyettan/resultat"
+  ]
+ },
+ {
+  "eid": "sr:match:73742156",
+  "fx": "Norrtalje IK v Wings Arlanda HC",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "HockeyEttan Norra; Wings 0-10 last 10.",
+  "news": "Hockeyettan live lists Norrtälje-Wings on Wed 2 Dec at 09:50; SweHockey schedule lists Norrtälje IK-Wings HC Arlanda at Roslagens Sparbank Arena on 2026-12-04.",
+  "veto": true,
+  "veto_reason": "date/kick-off conflict (2 Dec 09:50 vs 4 Dec on SweHockey vs board 18:00 UTC)",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.1,
+  "sources": [
+   "https://live.hockeyettan.se/sv/norra",
+   "https://stats.swehockey.se/ScheduleAndResults/Schedule/21043",
+   "https://www.hockeytabeller.se/hockeyettan/norra"
+  ]
+ },
+ {
+  "eid": "sr:match:73742152",
+  "fx": "Vasby IK HK v Jarfalla HC",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "HockeyEttan Norra; board has Väsby 0.72 fav but a 2026/27 standings snapshot has Järfälla 2nd, Väsby 12th.",
+  "news": "Hockeyettan live page lists Väsby-Järfälla on 2 Dec at 09:50 (page stale 59 days); standings conflict with house favourite.",
+  "veto": true,
+  "veto_reason": "kick-off time conflict (09:50 listed vs 18:00 UTC board) plus standings/price data conflict",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.1,
+  "sources": [
+   "https://live.hockeyettan.se/sv/norra",
+   "https://stats.swehockey.se/ScheduleAndResults/Schedule/21043",
+   "https://www.hockeytabeller.se/hockeyettan/norra"
+  ]
+ },
+ {
+  "eid": "sr:match:72127570",
+  "fx": "Huddinge IK U20 v Sollentuna HC",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "U20 Nationell YOUTH; both sides poor (2-8, 1-9). No date conflict found.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "youth: no result-side; no goals mismatch clear enough",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:72127758",
+  "fx": "HV 71 v Rogle BK",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "U20 Nationell YOUTH; even match.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "youth",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:72771654",
+  "fx": "TSV Hartberg v UVC Graz",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Austrian Volley League Men; Hartberg 3rd, Graz 4th after 5 rounds (12 pts Hartberg). Steirisches derby. Graz won 3-1 at Hartberg in Jan.",
+  "news": "Club schedule lists men's AVL Hartberg v UVC Holding Graz at Stadtwerke-Hartberg-Halle 19:00 in December (=18:00 UTC), consistent with board.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Hartberg ML 1.22 p0.78 looks rich for a 3rd-v-4th derby; Under 4.5 sets fails the p>=0.82 Under gate",
+  "confidence": 0.2,
+  "sources": [
+   "https://tsv-hb.at/spiele/",
+   "https://www.laola1.at/de/daten/tabelle/volleyball/austrian-volley-league-men/"
+  ]
+ },
+ {
+  "eid": "sr:match:72123620",
+  "fx": "HC Lausanne v SCL Tigers Langnau",
+  "sport": "ice hockey",
+  "absences": "SCL Tigers: Joel Salzgeber (lower body, ~6 wks from 24 Oct; may be back), Gian Meier (upper body) - stale reports",
+  "context": "Swiss NL; Tigers 6-4 last 10 with 3.8 GF; H2H 3-9 (Tigers won last).",
+  "news": "No current team news; only late-Oct Tigers injury report.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Lausanne ML 1.56; Over 4.5 incl OT p0.74 is stats-only",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.swisshabs.ch/fr/article/deux-blesses-dans-les-rangs-des-scl-tigers"
+  ]
+ },
+ {
+  "eid": "sr:match:72983776",
+  "fx": "Lindemans Aalst v Volley Gent",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Liga Heren; Aalst 7-3, Gent 4-6. No news.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Aalst ML 1.24 p0.77 form-only",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.volleywest-vlaanderen.be/kalender",
+   "https://nl.wikipedia.org/wiki/Liga_Heren_(volleybal)"
+  ]
+ },
+ {
+  "eid": "sr:match:72983780",
+  "fx": "VBC Waremme v VBC Guibertin",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Liga Heren; Guibertin 0-10 (0.6 sets/game) but Waremme only 3-7.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Waremme ML 1.19 p0.81 form-only; no named mechanism",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.volleywest-vlaanderen.be/kalender",
+   "https://nl.wikipedia.org/wiki/Liga_Heren_(volleybal)"
+  ]
+ },
+ {
+  "eid": "sr:match:72983782",
+  "fx": "VC Maaseik v Volley Menen",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Liga Heren; Maaseik (2026 champion) v Menen 8-2 last 10, 0.9 sets conceded; close contest.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "result side (near coin-flip); Under 4.5 sets fails gate",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.volleywest-vlaanderen.be/kalender",
+   "https://nl.wikipedia.org/wiki/Liga_Heren_(volleybal)"
+  ]
+ },
+ {
+  "eid": "sr:match:72983778",
+  "fx": "Volley Antwerpen v Tectum Achel",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Liga Heren; Antwerpen 2-8, Achel 3-7; H2H 0-3.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Achel away ML p0.73 < 0.75 away gate",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.volleywest-vlaanderen.be/kalender",
+   "https://nl.wikipedia.org/wiki/Liga_Heren_(volleybal)"
+  ]
+ },
+ {
+  "eid": "sr:match:75360682",
+  "fx": "Praia Clube v Minas",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Brazil Superliga; listed with men's round-7 fixtures but Praia Clube v Minas is the women's flagship rivalry (women's 2025/26 final, Praia won 3-0). Gender of this listing unconfirmed.",
+  "news": "No preview found for a 2 Dec Praia Clube v Minas game; possible women's fixture.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all; gender/date unverified",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.lance.com.br/volei/praia-clube-quebra-tabu-contra-o-minas-e-e-tricampeao-da-superliga-feminina.html",
+   "https://www.nsctotal.com.br/esportes/confira-os-jogos-da-7a-rodada-da-superliga-masculina-de-volei-2026-27",
+   "https://www.otempo.com.br/sports/volei/superliga-masculina"
+  ]
+ },
+ {
+  "eid": "sr:match:75360680",
+  "fx": "Unifucamp/Monete Carmelo v Norde Volei",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Superliga Masculina round 7; Monte Carmelo listed 5-1 in O Tempo table but Sportradar last 10 is 2-8 (data conflict on form).",
+  "news": "Round-7 listing confirms Monte Carmelo x Norde Vôlei Wed 2 Dec 18h30 BRT (21:30 UTC) - matches board.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Monte Carmelo ML: form sources conflict",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.nsctotal.com.br/esportes/confira-os-jogos-da-7a-rodada-da-superliga-masculina-de-volei-2026-27",
+   "https://www.otempo.com.br/sports/volei/superliga-masculina"
+  ]
+ },
+ {
+  "eid": "sr:match:72734846",
+  "fx": "Belleville Senators v Wilkes-Barre/Scranton Penguins",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "AHL; Belleville 10-11-2 per one table; WBS mid-Atlantic. Both leaky (3.1/3.7 GA).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all; no mechanism",
+  "confidence": 0.2,
+  "sources": [
+   "https://insidetherink.com/stats/ahl/standings/",
+   "https://www.eliteprospects.com/league/ahl"
+  ]
+ },
+ {
+  "eid": "sr:match:72734842",
+  "fx": "Cleveland Monsters v Rochester Americans",
+  "sport": "ice hockey",
+  "absences": "Rochester had 8 injured in early Nov (Meyer, Sheary, Savage, McCarthy, Bordeleau, Rathbone, Constantini) - current status unknown",
+  "context": "AHL; Rochester 12-7-0-1, 7-3 last 10, starts road swing at Cleveland (3-7). Cleveland schedule lists 12/2 7:00 PM ET = 00:00 UTC, matches board.",
+  "news": "Amerks begin road trip in Cleveland; injury list stale.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Rochester ML 1.67: injury status unknown",
+  "confidence": 0.2,
+  "sources": [
+   "https://clevelandmonsters.com/schedule",
+   "https://www.amerks.com/news/detail/game-preview-amerks-begin-four-game-road-trip-in-cleveland-1",
+   "https://www.fingerlakes1.com/2026/11/04/injury-hit-amerks-seek-consecutive-wins-as-cleveland-visits-rochester/"
+  ]
+ },
+ {
+  "eid": "sr:match:72734840",
+  "fx": "Grand Rapids Griffins v Manitoba Moose",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "AHL; Grand Rapids lead the AHL (8-2 last 10, 3.9 GF); Manitoba 2nd in Central. Top-of-division clash.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "GR ML p0.60 not extreme; Unders fail gate",
+  "confidence": 0.2,
+  "sources": [
+   "https://insidetherink.com/stats/ahl/standings/",
+   "https://www.eliteprospects.com/league/ahl"
+  ]
+ },
+ {
+  "eid": "sr:match:72734848",
+  "fx": "Laval Rocket v Toronto Marlies",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "AHL North; Laval v Toronto (Logan Shaw leads Toronto, 22 pts). Kalshi lists Laval ~57%, consistent with house.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all; no mechanism",
+  "confidence": 0.2,
+  "sources": [
+   "https://kalshi.com/category/sports/hockey/ahl",
+   "https://insidetherink.com/ahl-game-preview-rochester-americans-at-toronto-marlies-with-projected-lines-11-29-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:72734844",
+  "fx": "Utica Comets v Bridgeport Islanders",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "AHL North; Utica 10-2 start but 6-4 last 10; Bridgeport no standing found.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.2,
+  "sources": [
+   "https://insidetherink.com/stats/ahl/standings/",
+   "https://www.eliteprospects.com/league/ahl"
+  ]
+ },
+ {
+  "eid": "sr:match:75360684",
+  "fx": "Goias EC v Sao Jose Dos Campos",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Superliga Masculina round 7; Goiás 0-10 last 10 (0.4 sets/game won) v São José 5-5.",
+  "news": "Confirmed Goiás x Vôlei São José dos Campos Wed 2 Dec 21h BRT (00:00 UTC) - matches board.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "São José away ML 1.33 p0.72 < 0.75 away gate despite Goiás 0-10",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.nsctotal.com.br/esportes/confira-os-jogos-da-7a-rodada-da-superliga-masculina-de-volei-2026-27",
+   "https://www.otempo.com.br/sports/volei/superliga-masculina"
+  ]
+ },
+ {
+  "eid": "sr:match:72734850",
+  "fx": "Lehigh Valley Phantoms v Hershey Bears",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "AHL Atlantic; Lehigh Valley 1-9 last 10 (1.7 GF) v Hershey 6-4; Hershey ~64% on Kalshi.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Hershey away ML p0.65 < 0.75; Hershey team O2.5 is stats-only",
+  "confidence": 0.2,
+  "sources": [
+   "https://kalshi.com/category/sports/hockey/ahl"
+  ]
+ },
+ {
+  "eid": "sr:match:72909732",
+  "fx": "Montreal Canadiens v Tampa Bay Lightning",
+  "sport": "ice hockey",
+  "absences": "TB: Kucherov, Hedman, Hagel, Cernak (ill) expected out; Cirelli questionable; Geekie, Holmberg out. MTL: Matheson (LTIR), Anderson, Kreider (IR); Guhle, Bolduc day-to-day.",
+  "context": "NHL, Bell Centre 7:30 pm ET (=00:30 UTC, matches). Struggling Habs (3-7 last 10, 1.8 GF) meet depleted Lightning, first meeting since playoff series.",
+  "news": "Tampa without Kucherov, Hedman, Hagel and Cernak; Bleacher Nation lists some as day-to-day (minor conflict).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "19",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.21,
+    "p": 0.8047607446,
+    "why": "Montreal 2+ goals: Tampa missing top-pair D Hedman and Cernak plus two-way forwards Hagel/Cirelli(q) - weaker defensive structure offsets Habs' scoring slump; est 0.81"
+   }
+  ],
+  "avoid": "Tampa O1.5 and Tampa +1.5 (Kucherov/Hagel out, fav p 0.55); ML either side",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.tampabay.com/sports/lightning/2026/12/01/anthony-cirelli-montreal-canadiens-nikita-kucherov/",
+   "https://wisevoter.com/world/us/fl/tampa/2026/12/01/lightning-expected-without-four-vs-canadiens",
+   "https://www.bleachernation.com/picks/2026/12/01/canadiens-vs-lightning-how-to-watch-odds-picks-predictions-2/",
+   "https://www.1075thegame.com/2026/12/01/struggling-canadiens-meet-depleted-lightning-for-1st-time-since-playoff-series/"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114744107",
+  "fx": "Cangallo Voley v 77 FC",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Metropolitana Superiores (regional/amateur men); Cangallo 7-3, 77 FC 3-7 in Ganadores phase. Listings 16:30 in UTC-8 = 00:30 UTC, consistent.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "regional/amateur: no picks",
+  "confidence": 0.1,
+  "sources": [
+   "https://metrovoley.com.ar/tournaments/535",
+   "https://www.365scores.com/es-mx/volleyball/team/universitario-la-plata-81125/standings",
+   "https://www.football.com/ng/sport/volleyball/Argentina/Argentina_Metropolitana_Torneo_Superiores/Cangallo_Voley_vs_77_FC/sr:match:111111114744107"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114707221",
+  "fx": "Universitario de La Plata v GEVP Voley",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Metropolitana Superiores (regional); Universitario LP 1-9 v GEVP 5-4.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "regional; GEVP away p0.70 < 0.75",
+  "confidence": 0.1,
+  "sources": [
+   "https://metrovoley.com.ar/tournaments/535",
+   "https://www.365scores.com/es-mx/volleyball/team/universitario-la-plata-81125/standings"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114707220",
+  "fx": "Unión Vecinal General Belgrano v Ferro Carril Oeste B",
+  "sport": "volleyball",
+  "absences": "none found",
+  "context": "Metropolitana Superiores (regional); Ferro Carril Oeste listed 7-3 in Perdedores phase - but this is Ferro 'B' side (reserve).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "reserve side; no picks",
+  "confidence": 0.1,
+  "sources": [
+   "https://metrovoley.com.ar/tournaments/535",
+   "https://www.365scores.com/es-mx/volleyball/team/universitario-la-plata-81125/standings"
+  ]
+ },
+ {
+  "eid": "sr:match:72909734",
+  "fx": "St. Louis Blues v Pittsburgh Penguins",
+  "sport": "ice hockey",
+  "absences": "STL: Jimmy Snuggerud (IR, upper body, 14 G, possibly GTD), Brandon Carlo, Dillon Dube out; Krug (season), Tucker (knee). PIT: Chinakhov, Robertson, Soderblom, Graves IR; Rakell DTD; Rust return disputed; Malkin listed out by one source.",
+  "context": "NHL, Enterprise Center 8 pm ET (01:00 UTC, matches). Blues 7-3 last 10 (4.0 GF) at home; Hofer (.919) projected.",
+  "news": "Injury reports conflict (Snuggerud, McMichael, Malkin, Rust).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Over 4.5 / team overs: both attacks depleted (Snuggerud; Chinakhov/Rakell/Robertson) and reports conflict; Blues ML p0.55",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.habsmetrics.com/games/2026-12-02-pit-at-stl",
+   "https://www.therx.com/nhl/penguins-blues-nhl-prediction-december-2-2026/56529/",
+   "https://www.tonyspicks.com/2026/11/30/penguins-vs-blues-prediction-picks-12-2-26/",
+   "https://africa.espn.com/nhl/preview/_/gameId/401892841"
+  ]
+ },
+ {
+  "eid": "sr:match:72909736",
+  "fx": "Utah Mammoth v Winnipeg Jets",
+  "sport": "ice hockey",
+  "absences": "UTA: Sergachev, Marino, Schmidt, Lamoureux (D), Schmaltz, Carcone (surgery, 3-4 months) out; Cooley, But, Duda day-to-day. WPG: Bjugstad, DeMelo, Namestnikov, Rosén out.",
+  "context": "NHL, Delta Center (02:30 UTC). Utah won 3 of 4 (1-0 OT v MTL Mon - back-to-back-ish travel none). Goalies weak: Skinner .889 (WPG), Vejmelka .876 (UTA).",
+  "news": "Utah missing three top-4 D (Sergachev, Marino, Schmidt) plus Schmaltz; both starting goalies sub-.890.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "20",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.25,
+    "p": 0.777245,
+    "why": "Winnipeg 2+ goals: Utah without Sergachev, Marino, Schmidt and Lamoureux (four regular D) and Vejmelka at .876; Jets 3.6 GF last 10; est 0.81"
+   },
+   {
+    "mid": "18",
+    "spec": "total=4.5",
+    "desc": "Over 4.5",
+    "odds": 1.35,
+    "p": 0.716732,
+    "why": "Regulation 5+ goals: two sub-.890 starters (Skinner .889, Vejmelka .876), Utah's depleted blue line; Utah PP v Jets' fragile PK; est 0.74"
+   }
+  ],
+  "avoid": "Under lines; Utah ML (Schmaltz/Cooley doubts)",
+  "confidence": 0.3,
+  "sources": [
+   "https://africa.espn.com/nhl/preview/_/gameId/401892842",
+   "https://www.southernsportstoday.com/2026/12/02/mammoth-staying-poised-while-missing-key-trio-jets-up-next/",
+   "https://www.therx.com/nhl/jets-mammoth-nhl-prediction-december-2-2026/56528/",
+   "https://www.deseret.com/sports/2026/11/30/utah-mammoth-injury-update-november-30-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:72733810",
+  "fx": "Coachella Valley Firebirds v Tucson Roadrunners",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "AHL Pacific; both 8-2 last 10. Official Firebirds schedule: Dec 2 v Tucson 7:00 pm PST at Acrisure Arena (03:00 UTC, matches board); Elite Prospects lists different Dec dates v Calgary (not this fixture).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all; even top-of-table clash",
+  "confidence": 0.2,
+  "sources": [
+   "https://cvfirebirds.com/schedule/2026-27-schedule/",
+   "https://www.eliteprospects.com/team/30818/coachella-valley-firebirds/schedule"
+  ]
+ },
+ {
+  "eid": "sr:match:72733808",
+  "fx": "Ontario Reign v Calgary Wranglers",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "AHL Pacific; back-to-back-series meeting: Ontario played at Calgary 29 Nov (H2H 0-3, 5-1 recent). Even price.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.2,
+  "sources": [
+   "https://insidetherink.com/ahl-game-preview-ontario-reign-at-calgary-wranglers-with-projected-lines-11-29-2026/"
+  ]
+ }
+]
