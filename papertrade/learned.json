@@ -1,33 +1,34 @@
 {
- "as_of": "2026-12-01 10:26 UTC",
- "outcomes": 5053106,
+ "as_of": "2026-12-02 08:49 UTC",
+ "outcomes": 5125007,
  "first": "2026-10-12",
- "last": "2026-12-01",
+ "last": "2026-12-02",
  "calibration": {
-  "football|29|GG/NG|No|2.20-3.99": 0.0178,
-  "football|37|1X2 & Over/Under 3.5|other|2.20-3.99": 0.0133,
+  "football|14|Handicap 0:1|Draw level|4.00+": 0.0126,
+  "football|37|1X2 & Over/Under 3.5|other|2.20-3.99": 0.013,
   "football|37|1X2 & Over/Under 3.5|other|4.00+": -0.005,
-  "football|37|1X2 & Over/Under 4.5|other|4.00+": -0.0033,
-  "football|552|1st Half - Multigoals|other|4.00+": -0.0067,
-  "football|68|1st Half - Over/Under|Over|4.00+": -0.0123,
-  "football|68|1st Half - Over/Under|Under|<1.30": 0.0148,
-  "football|900301|Away Team Total Corners|Over|1.30-1.59": -0.0217,
-  "football|900301|Away Team Total Corners|Under|2.20-3.99": 0.0205,
-  "football|15|Winning Margin|other|2.20-3.99": 0.017,
-  "football|854|Home Team or Over 2.5|No|4.00+": -0.0166,
-  "football|14|Handicap 0:1|Draw level|2.20-3.99": 0.0179,
-  "football|29|GG/NG|Yes|2.20-3.99": 0.0196,
-  "football|29|GG/NG|No|1.30-1.59": -0.0192,
+  "football|37|1X2 & Over/Under 4.5|other|4.00+": -0.0035,
+  "football|552|1st Half - Multigoals|other|4.00+": -0.0068,
+  "football|68|1st Half - Over/Under|Over|4.00+": -0.0127,
+  "football|68|1st Half - Over/Under|Under|<1.30": 0.0152,
+  "football|900301|Away Team Total Corners|Over|1.30-1.59": -0.0226,
+  "football|900301|Away Team Total Corners|Under|2.20-3.99": 0.0213,
+  "football|15|Winning Margin|other|2.20-3.99": 0.0166,
+  "football|854|Home Team or Over 2.5|No|4.00+": -0.0165,
+  "football|97|2nd Half - Away Team Clean Sheet|Yes|1.60-2.19": 0.017,
+  "football|14|Handicap 0:1|Draw level|2.20-3.99": 0.0177,
+  "football|29|GG/NG|Yes|2.20-3.99": 0.0202,
+  "football|29|GG/NG|No|1.30-1.59": -0.0194,
   "football|30|Teams to Score|Both teams|2.20-3.99": 0.0197
  },
- "slices_tested": 1289,
+ "slices_tested": 1296,
  "form": {
   "football": {
-   "b": 0.0051,
-   "se": 0.0239,
-   "z": 0.21,
-   "n": 115480,
-   "fixtures": 3214,
+   "b": -0.0035,
+   "se": 0.0234,
+   "z": -0.15,
+   "n": 121637,
+   "fixtures": 3367,
    "use": 0.0
   },
   "american football": {
@@ -39,27 +40,27 @@
    "use": 0.0
   },
   "basketball": {
-   "b": 0.0673,
-   "se": 0.0521,
-   "z": 1.29,
-   "n": 78678,
-   "fixtures": 1188,
+   "b": 0.0837,
+   "se": 0.0508,
+   "z": 1.65,
+   "n": 82735,
+   "fixtures": 1258,
    "use": 0.0
   },
   "volleyball": {
-   "b": -0.094,
-   "se": 0.1702,
-   "z": -0.55,
-   "n": 638,
-   "fixtures": 344,
+   "b": -0.0694,
+   "se": 0.1686,
+   "z": -0.41,
+   "n": 657,
+   "fixtures": 355,
    "use": 0.0
   },
   "ice hockey": {
-   "b": 0.04,
-   "se": 0.0928,
-   "z": 0.43,
-   "n": 19801,
-   "fixtures": 827,
+   "b": 0.0448,
+   "se": 0.0899,
+   "z": 0.5,
+   "n": 21356,
+   "fixtures": 891,
    "use": 0.0
   },
   "rugby": {
@@ -71,38 +72,38 @@
    "use": 0.0
   },
   "cricket": {
-   "b": 0.1895,
-   "se": 0.4088,
-   "z": 0.46,
-   "n": 178,
-   "fixtures": 90,
+   "b": 0.1611,
+   "se": 0.4083,
+   "z": 0.39,
+   "n": 183,
+   "fixtures": 93,
    "use": 0.0
   }
  },
  "research": {
   "vetoed fixtures: short-priced main markets": {
-   "n": 7178,
-   "fx": 470,
-   "resid": 0.0023271408301755356,
-   "se": 0.004384315067800499,
-   "z": 0.5307877728192111,
-   "roi": -0.06700055725828921
+   "n": 7363,
+   "fx": 481,
+   "resid": 0.0017391346554121944,
+   "se": 0.004317788138304189,
+   "z": 0.40278369380468015,
+   "roi": -0.06758793969849247
   },
   "researched, not vetoed: same markets": {
-   "n": 103106,
-   "fx": 5286,
-   "resid": -0.0009187693920256866,
-   "se": 0.0014182438670927568,
-   "z": -0.6478218685401844,
-   "roi": -0.06306975345760638
+   "n": 107251,
+   "fx": 5490,
+   "resid": -0.0010802277669513605,
+   "se": 0.0013852645928445456,
+   "z": -0.7797988720214,
+   "roi": -0.06336845344099312
   },
   "research picks": {
-   "n": 2276,
-   "fx": 1876,
-   "resid": -0.0004684866683655492,
-   "se": 0.009944817057603897,
-   "z": -0.047108626096579634,
-   "roi": -0.04322934973637951
+   "n": 2338,
+   "fx": 1931,
+   "resid": 0.00020474712014542735,
+   "se": 0.009778304121853942,
+   "z": 0.02093891922299997,
+   "roi": -0.04225406330196739
   }
  }
 }
