@@ -1,0 +1,682 @@
+[
+ {
+  "key": "sr:match:77398734|10||Home or Draw",
+  "vote": "no",
+  "reason": "Mid-band DC at p 0.68 with conf 0.2 and no mechanism; loses outright to a Rivers win (about 1 in 3) in a game previews call 1-1."
+ },
+ {
+  "key": "sr:match:76341586|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "O2.5 at p 0.75 v an amateur side that just beat Heracles 1-0 by defending; modal loser is 2-0/1-0, and it stacks with two other KNVB legs."
+ },
+ {
+  "key": "sr:match:76626808|10||Home or Draw",
+  "vote": "no",
+  "reason": "Result-side on a reserve (B) team is a hard-excluded class; sim 0.78 also sits below house 0.80."
+ },
+ {
+  "key": "sr:match:76341588|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "O1.5 at p 0.82 (sim 0.81) with Eindhoven conceding 2.4/game; only 0-0/1-0 loses and the cup tie forces the chase."
+ },
+ {
+  "key": "sr:match:76341598|2||Away",
+  "vote": "yes",
+  "reason": "To Qualify includes ET/pens so 90-min draw risk is gone; Fortuna rotating with No.1 GK out offsets Twente's absentees."
+ },
+ {
+  "key": "sr:match:76224300|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "O1.5 at p 0.82 (sim 0.81); Polonia score in 95% and Rakow away games are open; loses only to 0-0/1-0."
+ },
+ {
+  "key": "sr:match:76626874|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "Goals-only on a reserve fixture is allowed; both sides' last 6 had 2+ goals in 11/12, p 0.76 matches sim 0.75."
+ },
+ {
+  "key": "sr:match:76626874|16|hcp=-1.5|Away (+1.5)",
+  "vote": "no",
+  "reason": "AH +1.5 catch on a reserve (B) side: a result-side on reserves, and yesterday's four catches all lost; loses on any 2-goal Leiria win."
+ },
+ {
+  "key": "sr:match:77363078|18|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Final-round fixture with unknown motivation (possible dead rubber) in a league below the 2.7-goal O1.5 threshold."
+ },
+ {
+  "key": "sr:match:76446706|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "O1.5 at p 0.82, sim 0.82; both sides' last 6 high-scoring; kept as one of two Turkish Cup totals."
+ },
+ {
+  "key": "sr:match:76446716|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Mid-band O2.5 (p 0.65) in a lower-tier knockout; 2-0/1-1 loses it, and seven Turkish Cup legs on one morning are one correlated bet."
+ },
+ {
+  "key": "sr:match:76446702|18|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Fourth same-direction total in the Turkish Cup on one morning (cap is 2 per league); same fixture also carries the DNB leg."
+ },
+ {
+  "key": "sr:match:76446702|11||Away",
+  "vote": "no",
+  "reason": "Away DNB in a lower-tier single-leg knockout with the favourite only p 0.625: a result-side dressed as protection, loses to the 21% upset."
+ },
+ {
+  "key": "sr:match:76446710|18|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Third/fourth Turkish Cup Over on one scoring morning; Sivasspor in 1-in-10 form could make it a 1-0, so cut on concentration."
+ },
+ {
+  "key": "sr:match:76446692|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "O1.5 at p 0.82, sim 0.82; Eskisehirspor games average 3.4 goals; kept as one of two Turkish Cup totals."
+ },
+ {
+  "key": "sr:match:76446680|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Mid-band O2.5 (p 0.67) in a lower-tier knockout, same correlated Turkish Cup block; 2-0 Corum loses it."
+ },
+ {
+  "key": "sr:match:75763082|29||Yes",
+  "vote": "no",
+  "reason": "GG at p 0.66 is mid-band; one blank side (e.g. 2-0) kills it and there is no named mechanism."
+ },
+ {
+  "key": "sr:match:75763090|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "O2.5 at p 0.66, mid-band; underdog-must-attack is a narrative, and a 0-2 Luzern cup win is the modal loss."
+ },
+ {
+  "key": "sr:match:77107418|11||Away",
+  "vote": "no",
+  "reason": "Mallorca rested Tenas, Valjent, Darder, Torre: rotation is a binding downgrade (R3), and DNB still loses to the cup upset."
+ },
+ {
+  "key": "sr:match:77107390|19|total=0.5|Over 0.5",
+  "vote": "no",
+  "reason": "Third-tier team-to-score v Villarreal at p 0.60 is mid-band and leans on rotation reports that conflict (Veiga/Saliba)."
+ },
+ {
+  "key": "sr:match:77287398|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "MLS O1.5 at p 0.79 (sim 0.78) in a winner-take-all game; both defences missing players, MLS averages about 3 goals."
+ },
+ {
+  "key": "sr:match:76907048|219||Home",
+  "vote": "no",
+  "reason": "Opponent's identity and base conflict between sources (data_conflict) and sim 0.74 sits 4pp under house 0.78."
+ },
+ {
+  "key": "sr:match:72627164|225|total=165.5|Over 165.5",
+  "vote": "yes",
+  "reason": "Alt total 12 points below the line centre (165.5 v 177.5); p 0.77 clears the 0.74 totals gate."
+ },
+ {
+  "key": "sr:match:72663230|225|total=156.5|Over 156.5",
+  "vote": "yes",
+  "reason": "Alt total 12 points below the line centre (156.5 v 168.5); p 0.77 clears the totals gate."
+ },
+ {
+  "key": "sr:match:74320806|219||Away",
+  "vote": "no",
+  "reason": "Away ML with Unifacisa 1-3 away (lost 88-57 at Minas); sim 0.77 vs house 0.80, so the margin to the 0.75 gate is thin."
+ },
+ {
+  "key": "sr:match:74320804|219||Away",
+  "vote": "yes",
+  "reason": "Away ML p 0.80 (sim 0.77) still clears the 0.75 gate v a 2-8 Pato; no conflicting news."
+ },
+ {
+  "key": "sr:match:75449128|18|total=2.5|Over 2.5",
+  "vote": "yes",
+  "reason": "Altitude home side scoring 3.25/g v a visitor missing three suspended players: a named mechanism, p 0.76."
+ },
+ {
+  "key": "sr:match:75449130|10||Home or Draw",
+  "vote": "yes",
+  "reason": "DC at altitude only loses to a Potosi win; p 0.77 matches sim 0.76."
+ },
+ {
+  "key": "sr:match:75449132|16|hcp=-0.5|Away (+0.5)",
+  "vote": "no",
+  "reason": "Rests on a wage-boycott rumour (possible forfeit or settlement oddity) and backs an away side against a home-unbeaten team."
+ },
+ {
+  "key": "sr:match:66887218|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Dead rubber for both sides (champions' party v relegated Chape) is a binding R3 veto; title-night complacency gives a 2-0 or 1-0."
+ },
+ {
+  "key": "sr:match:66887218|16|hcp=-1.5|Home (-1.5)",
+  "vote": "no",
+  "reason": "-1.5 is a result-side, not protection, in a dead rubber; sim 0.72 is below house 0.75 and Flamengo have several knocks."
+ },
+ {
+  "key": "sr:match:66887234|10||Home or Draw",
+  "vote": "no",
+  "reason": "Atletico must win for Libertadores while Bahia have nothing on it; the anchor is aggregate stats only (0W in 10)."
+ },
+ {
+  "key": "sr:match:66887230|10||Home or Draw",
+  "vote": "yes",
+  "reason": "Must-win Gremio at full strength v Mirassol missing two suspended starters; DC only loses to a Mirassol win."
+ },
+ {
+  "key": "sr:match:66887230|19|total=0.5|Over 0.5",
+  "vote": "no",
+  "reason": "Duplicates the Gremio DC (same failure mode: Gremio blank) and is exposed if Gremio rest players for the Dec 6 cup final."
+ },
+ {
+  "key": "sr:match:66887226|16|hcp=0|Home (0)",
+  "vote": "yes",
+  "reason": "AH 0 (DNB) with Fluminense missing four suspended plus Thiago Silva; a named mechanism, p 0.77 = sim."
+ },
+ {
+  "key": "sr:match:75937406|20|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Hajduk coach confirmed rotation (binding R3 downgrade) in a cup tie at a 6/6-at-home host; sim 0.77 < house 0.79."
+ },
+ {
+  "key": "sr:match:76455598|20|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "First leg of a two-legged tie with rotation risk; sim 0.74 below house 0.76, and AGF need only a draw-ish result."
+ },
+ {
+  "key": "sr:match:73160506|1||Away",
+  "vote": "no",
+  "reason": "Away 1X2 just at the 0.75 floor with Bakasetas plus three others out and Olympiakos next: a fragile favourite."
+ },
+ {
+  "key": "sr:match:73160506|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "O1.5 at p 0.82 (sim 0.82) v a bottom side conceding 2.0/game; total does not need APOEL's creator."
+ },
+ {
+  "key": "sr:match:76179314|11||Away",
+  "vote": "yes",
+  "reason": "DNB covers the 90-min draw; Zlin 0W at home scoring 0.4/game, p 0.81, sim 0.80."
+ },
+ {
+  "key": "sr:match:73160512|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "O1.5 at p 0.81 (sim 0.81); Apollon home games average 3.75 goals."
+ },
+ {
+  "key": "sr:match:77155122|11||Home",
+  "vote": "yes",
+  "reason": "DNB at p 0.80 (sim 0.79) for a 3rd-placed home side v a 14th-placed Banik; draw voids."
+ },
+ {
+  "key": "sr:match:73836184|11||Away",
+  "vote": "yes",
+  "reason": "DNB with Kashima needing a win to qualify v a nearly-out Port missing Kim Tae-hyeon; p 0.82, sim 0.81."
+ },
+ {
+  "key": "sr:match:73836184|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "O2.5 at p 0.65 is mid-band; a 0-2 Kashima win is the modal loss."
+ },
+ {
+  "key": "sr:match:74069152|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "O2.5 at p 0.66 with cup line-ups and a dead rubber for Panserraikos; mid-band."
+ },
+ {
+  "key": "sr:match:74069154|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "O2.5 at p 0.68 needs one side to score 3; a GD incentive is not a protected mechanism."
+ },
+ {
+  "key": "sr:match:77149948|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "O1.5 at p 0.79 with both sides scoring freely (1.9 and 2.5 GF); a single-leg tie forces a winner."
+ },
+ {
+  "key": "sr:match:73932772|11||Home",
+  "vote": "no",
+  "reason": "DNB at p 0.74 (sim 0.73), below 0.75, in a three-way group where UTA may also be chasing a result."
+ },
+ {
+  "key": "sr:match:77107392|11||Away",
+  "vote": "yes",
+  "reason": "DNB with a two-to-three-tier gap; draw voids, p 0.81 = sim. Loses only to the outright upset."
+ },
+ {
+  "key": "sr:match:77107438|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "O1.5 at p 0.77 with Granada rotating (looser defence) and both sides about 2 GF/game."
+ },
+ {
+  "key": "sr:match:72201742|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "O2.5 at p 0.67 with Dundee's strikers out, so Celtic must score 3 themselves; mid-band, and Scotland is over-represented."
+ },
+ {
+  "key": "sr:match:72201746|11||Home",
+  "vote": "yes",
+  "reason": "DNB at p 0.80 with Aberdeen missing most of their back line; one of three Scotland legs kept."
+ },
+ {
+  "key": "sr:match:72201748|16|hcp=1.5|Home (+1.5)",
+  "vote": "no",
+  "reason": "+1.5 catch for the bottom side with a backup keeper (Mantl); yesterday's Hibs and three other catches all lost; loses to 0-2."
+ },
+ {
+  "key": "sr:match:72201748|18|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Scotland already has 8 legs on one night; this Over is cut on concentration, with the Kilmarnock catch sharing the fixture."
+ },
+ {
+  "key": "sr:match:72201750|1||Home",
+  "vote": "yes",
+  "reason": "Rangers unbeaten in 10 at Ibrox v a side that shipped 7 at home; p 0.79 (sim 0.77). Kept as one of three Scotland legs."
+ },
+ {
+  "key": "sr:match:72201750|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Correlated with the Rangers win leg and mid-band at p 0.75; a 2-0 kills it."
+ },
+ {
+  "key": "sr:match:72201752|11||Home",
+  "vote": "no",
+  "reason": "DNB at p 0.65 is mid-band; a St Mirren upset loses it."
+ },
+ {
+  "key": "sr:match:72201752|19|total=0.5|Over 0.5",
+  "vote": "yes",
+  "reason": "Team to score at p 0.82 v a St Mirren side conceding 2.5/game; the only loss is a 0-0 or St Mirren clean sheet."
+ },
+ {
+  "key": "sr:match:72409610|1||Home",
+  "vote": "no",
+  "reason": "Mid-band 1X2 at p 0.68 with a coaching change and no team news, rescheduled from August; yesterday's unanimous Dynamo pick lost."
+ },
+ {
+  "key": "sr:match:74672892|11||Away",
+  "vote": "no",
+  "reason": "Board names the home side 'Quy Nhon United' (identity conflict) in a thin V2 league with stats-only reasons."
+ },
+ {
+  "key": "sr:match:73961780|1||Home",
+  "vote": "no",
+  "reason": "Mid-band home 1X2 at p 0.64 in Uganda; a draw loses it."
+ },
+ {
+  "key": "sr:match:76225248|1||Home",
+  "vote": "yes",
+  "reason": "Veszprem unbeaten in 10 and 4W1D at home; p 0.81 with about 6% draw risk."
+ },
+ {
+  "key": "sr:match:77285580|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "MLS decider O1.5 at p 0.77 (sim 0.77); San Jose games 6/6 with 2+ goals."
+ },
+ {
+  "key": "sr:match:77285580|11||Home",
+  "vote": "no",
+  "reason": "DNB at p 0.63 in a winner-take-all playoff: a mid-band result-side."
+ },
+ {
+  "key": "sr:match:72521588|186||Away",
+  "vote": "yes",
+  "reason": "Champions 10/10, 6/6 away, swept Savo last time; away ML p 0.78."
+ },
+ {
+  "key": "sr:match:77218292|193||Yes",
+  "vote": "yes",
+  "reason": "Kladno 10/10 and won the last H2H 3-2; win-a-set only loses to a 3-0 sweep."
+ },
+ {
+  "key": "sr:match:72524734|193||Yes",
+  "vote": "yes",
+  "reason": "Win-a-set only loses to a 3-0; Ludwigsburg 4-1 away v a 2-4 home side, p 0.76."
+ },
+ {
+  "key": "sr:match:74602904|186||Away",
+  "vote": "yes",
+  "reason": "CSM 0-5 at home and 1-9 overall; away ML p 0.81 (stats-only, so fill grade)."
+ },
+ {
+  "key": "sr:match:73499148|314|total=3.5|Over 3.5",
+  "vote": "no",
+  "reason": "Coin-flip at 1.76 (p 0.53); the case is a form trend, which the learned tape gives zero weight."
+ },
+ {
+  "key": "sr:match:72764984|186||Home",
+  "vote": "yes",
+  "reason": "Home ML p 0.79 v a 3-7 side; fill grade, no conflicting news."
+ },
+ {
+  "key": "sr:match:73076868|193||Yes",
+  "vote": "no",
+  "reason": "Win-a-set at p 0.57 is mid-band; a 3-0 Modena is near even money."
+ },
+ {
+  "key": "sr:match:73687082|19|total=3.5|Over 3.5",
+  "vote": "no",
+  "reason": "Youth (U20, MHL) fixture: the youth class is hard-excluded."
+ },
+ {
+  "key": "sr:match:72116602|406||Home",
+  "vote": "no",
+  "reason": "Hockey ML at p 0.70 with stats only; loses about 30% of the time."
+ },
+ {
+  "key": "sr:match:72116606|412|total=4.5|Over 4.5",
+  "vote": "no",
+  "reason": "Over 4.5 at p 0.71 needs 5 goals; 3-1/2-2 lose it, and there is no named absence."
+ },
+ {
+  "key": "sr:match:72116610|20|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Team O2.5 at p 0.66 is mid-band and correlated with the KooKoo DC leg."
+ },
+ {
+  "key": "sr:match:72116610|10||Draw or Away",
+  "vote": "yes",
+  "reason": "KooKoo 2-8 v Lukko 9-1; DC only loses to a KooKoo regulation win, p 0.76."
+ },
+ {
+  "key": "sr:match:76997496|20|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "Pardubice 2+ v a depleted, tired Berlin defence; p 0.78. A first-leg result-side is avoided."
+ },
+ {
+  "key": "sr:match:76997496|18|total=4.5|Over 4.5",
+  "vote": "no",
+  "reason": "Over 4.5 at p 0.69 in a cagey first leg of a two-legged knockout."
+ },
+ {
+  "key": "sr:match:72124152|20|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Comet team O2.5 at p 0.67 v the stingiest defence in the league; mid-band."
+ },
+ {
+  "key": "sr:match:73738150|19|total=2.5|Over 2.5",
+  "vote": "yes",
+  "reason": "Chambery 6-0 at home scoring 4.67 v a visitor conceding 4.8 away; team O2.5 at p 0.74."
+ },
+ {
+  "key": "sr:match:73738150|406||Home",
+  "vote": "no",
+  "reason": "Home ML at p 0.64, mid-band."
+ },
+ {
+  "key": "sr:match:74039774|1||Away",
+  "vote": "no",
+  "reason": "Semi-pro third-tier away 1X2: sim 0.74 is below the 0.75 away gate; a draw loses it."
+ },
+ {
+  "key": "sr:match:74040830|11||Away",
+  "vote": "no",
+  "reason": "DNB at p 0.71 v a home side, third tier; mid-band."
+ },
+ {
+  "key": "sr:match:74040836|1||Home",
+  "vote": "no",
+  "reason": "Egaleo win by one goal (1-0, 2-1), so a draw kills this 1X2 in a draw-prone semi-pro league."
+ },
+ {
+  "key": "sr:match:74039772|11||Home",
+  "vote": "no",
+  "reason": "DNB at p 0.72, mid-band, in the third tier."
+ },
+ {
+  "key": "sr:match:74040828|1||Home",
+  "vote": "no",
+  "reason": "Home 1X2 at p 0.69, mid-band, in the third tier."
+ },
+ {
+  "key": "sr:match:74038350|11||Away",
+  "vote": "yes",
+  "reason": "DNB covers draw-prone Elassona; Trikala 9W in 10, 4-0 away, GA 0.5; p 0.80. The only Gamma Ethniki leg kept."
+ },
+ {
+  "key": "sr:match:76314460|2||Away",
+  "vote": "no",
+  "reason": "To Qualify at p 0.69 is mid-band; a cup upset at a hostile Fritz-Walter-Stadion is the loss route."
+ },
+ {
+  "key": "sr:match:76314460|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "O1.5 at p 0.79 (sim 0.79); Freiburg scored in 6/6 and the underdog must open up."
+ },
+ {
+  "key": "sr:match:76314466|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Big-club clash total below the 0.82 gate (p 0.74)."
+ },
+ {
+  "key": "sr:match:76566752|18|total=2.5|Over 2.5",
+  "vote": "yes",
+  "reason": "Goals only on a reserve side, which is allowed; Bayern II games 2-2, 3-1, 5-5, 4-2 and Vilzing lost 4 straight; p 0.77."
+ },
+ {
+  "key": "sr:match:72221448|1||Home",
+  "vote": "no",
+  "reason": "Liverpool without Gakpo, Ekitike and Gravenberch at p 0.74; a 1-1 kills a straight 1X2."
+ },
+ {
+  "key": "sr:match:72221448|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "O1.5 at p 0.82 (sim 0.82); Liverpool home games average 5.4 goals. One of two EPL Overs kept."
+ },
+ {
+  "key": "sr:match:72221450|18|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Third EPL O1.5 on one night (cap is 2 per league); City on a winless, frustrating run."
+ },
+ {
+  "key": "sr:match:76314456|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "O2.5 at p 0.62, mid-band."
+ },
+ {
+  "key": "sr:match:76314470|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Big-club clash total below the 0.82 gate (p 0.68)."
+ },
+ {
+  "key": "sr:match:72221432|18|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Fourth EPL Over on one night; Villa low on confidence, sim 0.78 v p 0.77. Cut on concentration."
+ },
+ {
+  "key": "sr:match:72221434|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "O1.5 at p 0.79 with Brighton missing up to three centre-backs and Bournemouth 5/5 at home."
+ },
+ {
+  "key": "sr:match:72221436|18|total=4|Under 4",
+  "vote": "yes",
+  "reason": "Integer Under 4 at p 0.82: 4 goals voids, so only 5+ loses, and both attacks are depleted. Max one Under per core."
+ },
+ {
+  "key": "sr:match:72221452|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Big-club clash O2.5 at p 0.61, mid-band."
+ },
+ {
+  "key": "sr:match:72166750|406||Home",
+  "vote": "no",
+  "reason": "Hockey ML at p 0.63; Avangard have their own injuries."
+ },
+ {
+  "key": "sr:match:72166750|19|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "Team O1.5 at p 0.78 v Spartak missing Comtois and Orlov (GA 3.4)."
+ },
+ {
+  "key": "sr:match:73708676|20|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Team O1.5 at p 0.70, mid-band."
+ },
+ {
+  "key": "sr:match:72166748|20|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Team O1.5 at p 0.68 for an Amur side on a three-game losing run."
+ },
+ {
+  "key": "sr:match:72166754|19|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "Team O1.5 at p 0.82 v Admiral missing captain Sulak and conceding 4.0 away."
+ },
+ {
+  "key": "sr:match:72166752|19|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "Team O1.5 at p 0.80; league leaders score 3.7/game at home."
+ },
+ {
+  "key": "sr:match:73705586|406||Home",
+  "vote": "yes",
+  "reason": "ML incl. OT at p 0.76 v a 1-9 Topolcany; Humenne 4-1 at home."
+ },
+ {
+  "key": "sr:match:72005288|406||Home",
+  "vote": "no",
+  "reason": "ML at p 0.68 and Kalmar's injury status is unknown."
+ },
+ {
+  "key": "sr:match:72005286|406||Home",
+  "vote": "yes",
+  "reason": "ML incl. OT at p 0.80 v Visby 1-4 away, conceding 4.4."
+ },
+ {
+  "key": "sr:match:72005286|19|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Team O2.5 at p 0.73 is correlated with the MODO ML and below p 0.75."
+ },
+ {
+  "key": "sr:match:73753208|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "O2.5 at p 0.69 in the Albanian second tier: thin and mid-band."
+ },
+ {
+  "key": "sr:match:73753210|1||Home",
+  "vote": "no",
+  "reason": "Home 1X2 at p 0.75 (sim 0.73) in a low-scoring second tier; a draw loses it."
+ },
+ {
+  "key": "sr:match:73753206|11||Away",
+  "vote": "no",
+  "reason": "DNB at p 0.74 (sim 0.73), below 0.75, in a low-scoring league."
+ },
+ {
+  "key": "sr:match:72814320|11||Home",
+  "vote": "no",
+  "reason": "DNB at p 0.75 (sim 0.74), a fifth Albanian leg on one day; cut on concentration."
+ },
+ {
+  "key": "sr:match:72814326|11||Home",
+  "vote": "yes",
+  "reason": "DNB at p 0.78; Teuta concede 0.2 at home and draws void. The only Albanian leg kept."
+ },
+ {
+  "key": "sr:match:76869212|11||Home",
+  "vote": "no",
+  "reason": "Neutral-venue cup final with Boca fatigued after the Sudamericana and the No.1 GK out: a fragile favourite, and a loss in a final is not rare."
+ },
+ {
+  "key": "sr:match:73719838|219||Away",
+  "vote": "no",
+  "reason": "Sim 0.74 is below the 0.75 away-ML gate, and Lakers wing availability conflicts between sources."
+ },
+ {
+  "key": "sr:match:73719842|219||Home",
+  "vote": "yes",
+  "reason": "Kings 1-9, losing by 8-19; Suns missing only Mark Williams. p 0.78, sim 0.77."
+ },
+ {
+  "key": "sr:match:74232104|406||Home",
+  "vote": "no",
+  "reason": "Hockey ML at p 0.62, mid-band."
+ },
+ {
+  "key": "sr:match:72119126|20|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Team O2.5 at p 0.63, mid-band."
+ },
+ {
+  "key": "sr:match:72707624|20|total=3.5|Over 3.5",
+  "vote": "no",
+  "reason": "Team O3.5 at p 0.74 in the third tier; Sumperk concede only 2.3."
+ },
+ {
+  "key": "sr:match:72707614|406||Home",
+  "vote": "yes",
+  "reason": "ML incl. OT at p 0.80 v a 0-10 Novy Jicin conceding 5.3."
+ },
+ {
+  "key": "sr:match:72707614|19|total=3.5|Over 3.5",
+  "vote": "no",
+  "reason": "Team O3.5 at p 0.74 is correlated with the ML leg; Koprivnice average only 3.2."
+ },
+ {
+  "key": "sr:match:72887932|60||Home",
+  "vote": "yes",
+  "reason": "First-half lead for a full-time favourite at p 0.91 v a 0-10 side; p 0.80."
+ },
+ {
+  "key": "sr:match:73238640|406||Away",
+  "vote": "yes",
+  "reason": "Away ML incl. OT at p 0.79 v Innsbruck 0-4 at home, 1-9 overall."
+ },
+ {
+  "key": "sr:match:73238640|20|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Team O2.5 at p 0.74 stacks the same outcome as the Graz ML."
+ },
+ {
+  "key": "sr:match:73238644|406||Home",
+  "vote": "no",
+  "reason": "The researcher's own note says Ferencvaros' form beats the price; high-variance opponent, so pass."
+ },
+ {
+  "key": "sr:match:74777620|219||Home",
+  "vote": "no",
+  "reason": "Sim 0.73 v house 0.78 (5pp short) for a Big Ten opener v a 7-1 Minnesota."
+ },
+ {
+  "key": "sr:match:73690806|64||Home",
+  "vote": "yes",
+  "reason": "Half-DNB refunds a tied half; Akron 5-0 at home, both squads healthy, p 0.79."
+ },
+ {
+  "key": "sr:match:75000420|64||Home",
+  "vote": "yes",
+  "reason": "Half-DNB on a -14.5 home favourite; p 0.81."
+ },
+ {
+  "key": "sr:match:74562620|86||Home",
+  "vote": "no",
+  "reason": "Second-half DNB on a big favourite is structurally fragile: blowout leads bring benches and garbage time in the second half."
+ },
+ {
+  "key": "sr:match:72909732|19|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "Tampa without Kucherov, Hedman, Cernak and Hagel; Montreal team O1.5 at p 0.81."
+ },
+ {
+  "key": "sr:match:72909736|20|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "Utah missing four regular defencemen with a .876 starter; Winnipeg team O1.5 at p 0.78."
+ },
+ {
+  "key": "sr:match:72909736|18|total=4.5|Over 4.5",
+  "vote": "no",
+  "reason": "Over 4.5 at p 0.72 is mid-band and correlated with the Winnipeg team total."
+ },
+ {
+  "key": "sr:match:73690810|219||Home",
+  "vote": "no",
+  "reason": "Sim 0.70 v house 0.77 (7pp short); Buffalo won 88-71 here last season."
+ },
+ {
+  "key": "sr:match:74123588|219||Home",
+  "vote": "no",
+  "reason": "Sim 0.72 v house 0.76; the researcher calls it fill-grade, and Lipscomb lost by 22 last out."
+ }
+]

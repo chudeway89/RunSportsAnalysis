@@ -1,0 +1,682 @@
+[
+ {
+  "key": "sr:match:77398734|10||Home or Draw",
+  "vote": "no",
+  "reason": "Mid-band p 0.676 with conf 0.2 and rp below house; research has no signal between 0.52 and 0.75 (L78)."
+ },
+ {
+  "key": "sr:match:76341586|18|total=2.5|Over 2.5",
+  "vote": "yes",
+  "reason": "House p 0.754 matches sim 0.743 within noise; Eredivisie side v amateurs and the tape shows Dutch top-flight Unders over-rated (Overs under-priced), so no class against it."
+ },
+ {
+  "key": "sr:match:76626808|10||Home or Draw",
+  "vote": "no",
+  "reason": "Benfica B is a reserve side (excluded class), and the sim is 2.8pp below house (0.777 v 0.805)."
+ },
+ {
+  "key": "sr:match:76341588|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "p 0.818 = sim 0.814, Over 1.5 in a KKD v Tweede Divisie cup tie with a leaky host; no negative tape class."
+ },
+ {
+  "key": "sr:match:76341598|2||Away",
+  "vote": "yes",
+  "reason": "To Qualify (ET/pens count) at p 0.81 with named absences on Fortuna's side (No.1 GK out, rotation); cup-favourite slice is only -2.7pp, not significant."
+ },
+ {
+  "key": "sr:match:76224300|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "p 0.818 = sim 0.811 and both sides score; one TVP listing showed 12:00 but most sources confirm 21:00 CET, so price is clean."
+ },
+ {
+  "key": "sr:match:76626874|18|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Sporting B is a reserve side (the youth/reserve Over class runs -2.8pp), and there was a kick-off-time conflict (12:15 v 20:15)."
+ },
+ {
+  "key": "sr:match:76626874|16|hcp=-1.5|Away (+1.5)",
+  "vote": "no",
+  "reason": "A +1.5 catch for a reserve side, with the same time conflict; catches went 0/4 on Saturday."
+ },
+ {
+  "key": "sr:match:77363078|18|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Paraguay averages below the 2.7-goal Over 1.5 threshold, the final round brings unresolved dead-rubber motivation, and conf is 0.2."
+ },
+ {
+  "key": "sr:match:76446706|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "p 0.819 = sim 0.815, Turkish lower-tier sides with 11/12 recent 2+ goal games; keep as one of at most two Turkish Cup totals."
+ },
+ {
+  "key": "sr:match:76446716|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Mid-band Over 2.5 at p 0.652 in a lower-tier cup tie; no research signal at that p."
+ },
+ {
+  "key": "sr:match:76446702|18|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Third Turkish Cup total on the same lunchtime breaks the ≤2 same-direction totals per league rule; weaker than #9/#14."
+ },
+ {
+  "key": "sr:match:76446702|11||Away",
+  "vote": "yes",
+  "reason": "DNB in a knockout at p 0.791 v sim 0.781; DNB 1.18-2.2 is one of the few tape classes running above house (+1.1pp, z 2.8, both halves)."
+ },
+ {
+  "key": "sr:match:76446710|18|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Fourth Turkish Cup total (≤2 per league); Muglaspor's wild scores are aggregate stats, not a mechanism."
+ },
+ {
+  "key": "sr:match:76446692|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "Highest-p Turkish Cup total (0.822, sim 0.819); keep as one of at most two Turkish totals."
+ },
+ {
+  "key": "sr:match:76446680|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Mid-band Over 2.5 at p 0.668 in a lower-tier cup."
+ },
+ {
+  "key": "sr:match:75763082|29||Yes",
+  "vote": "no",
+  "reason": "BTTS Yes at p 0.658 is mid-band, and the cup BTTS Yes slice runs -1.8pp on the tape."
+ },
+ {
+  "key": "sr:match:75763090|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Mid-band Over 2.5 at p 0.656."
+ },
+ {
+  "key": "sr:match:77107418|11||Away",
+  "vote": "no",
+  "reason": "Mid-band DNB at p 0.716 with a heavily rotated Mallorca."
+ },
+ {
+  "key": "sr:match:77107390|19|total=0.5|Over 0.5",
+  "vote": "no",
+  "reason": "Team-to-score at p 0.603 is near a coin flip for a 3rd-tier side."
+ },
+ {
+  "key": "sr:match:77287398|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "p 0.787 = sim 0.784; MLS is a league where the house over-rates Unders (UBIAS), so Overs are not in a weak class."
+ },
+ {
+  "key": "sr:match:76907048|219||Home",
+  "vote": "no",
+  "reason": "Sim 0.737 v house 0.781 (4.4pp gap), the BB ML p≥0.75 class runs -1.3pp, and the Lions are an unknown quantity."
+ },
+ {
+  "key": "sr:match:72627164|225|total=165.5|Over 165.5",
+  "vote": "no",
+  "reason": "BB totals Over is a -1.1pp class (both halves), and the sim is 2.2pp below house."
+ },
+ {
+  "key": "sr:match:72663230|225|total=156.5|Over 156.5",
+  "vote": "no",
+  "reason": "BB totals Over is a -1.1pp class, and the sim is 2.5pp below house (0.746 v 0.771)."
+ },
+ {
+  "key": "sr:match:74320806|219||Away",
+  "vote": "no",
+  "reason": "Away BB ML with the sim 2.7pp below house, and Unifacisa only 1-3 away."
+ },
+ {
+  "key": "sr:match:74320804|219||Away",
+  "vote": "no",
+  "reason": "Away BB ML with the sim 2.8pp below house (0.770 v 0.798)."
+ },
+ {
+  "key": "sr:match:75449128|18|total=2.5|Over 2.5",
+  "vote": "yes",
+  "reason": "p 0.764 v sim 0.747 is within tolerance; altitude plus three named Blooming suspensions is a real mechanism, not aggregate form."
+ },
+ {
+  "key": "sr:match:75449130|10||Home or Draw",
+  "vote": "yes",
+  "reason": "p 0.768 = sim 0.757 at altitude; fill grade but no class against it - cap Bolivia at two legs."
+ },
+ {
+  "key": "sr:match:75449132|16|hcp=-0.5|Away (+0.5)",
+  "vote": "no",
+  "reason": "A +0.5 away catch resting on a speculative boycott 'mechanism'; the sim is 1.8pp below house, and Oriente are unbeaten at home."
+ },
+ {
+  "key": "sr:match:66887218|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "A dead rubber (Flamengo champions, Chape relegated) is an R3 veto; Over 2.5 needs Flamengo to score 3 on a party night."
+ },
+ {
+  "key": "sr:match:66887218|16|hcp=-1.5|Home (-1.5)",
+  "vote": "no",
+  "reason": "A -1.5 result-side in a dead rubber; the sim is 3.8pp below house (0.715 v 0.753)."
+ },
+ {
+  "key": "sr:match:66887234|10||Home or Draw",
+  "vote": "no",
+  "reason": "Resting on aggregate stats ('winless in 10') against a visitor with a Libertadores incentive; fill at best."
+ },
+ {
+  "key": "sr:match:66887230|10||Home or Draw",
+  "vote": "yes",
+  "reason": "Verified: Gremio must win by 2+ and Lance/Gaz list a full first XI with Mirassol missing Formiga and Lucas Oliveira; p 0.785 = sim 0.777."
+ },
+ {
+  "key": "sr:match:66887230|19|total=0.5|Over 0.5",
+  "vote": "yes",
+  "reason": "Must-win-by-two home side at full strength (verified line-up) makes team-to-score at p 0.798 (sim 0.799) sound; same fixture as the DC, so use only one of the two on any slip."
+ },
+ {
+  "key": "sr:match:66887226|16|hcp=0|Home (0)",
+  "vote": "yes",
+  "reason": "Fluminense missing four suspended starters plus Thiago Silva; AH 0 home is a tape class running +4.9pp (z 3.0, both halves), sim 0.763 agrees."
+ },
+ {
+  "key": "sr:match:75937406|20|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Hajduk's coach announced rotation and the sim is 1.8pp below house; a team total on a rotated side is fragile."
+ },
+ {
+  "key": "sr:match:76455598|20|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "The researcher's own p (0.74) is below house, the sim is 2.1pp lower, and in a two-legged first leg AGF has little urgency."
+ },
+ {
+  "key": "sr:match:73160506|1||Away",
+  "vote": "no",
+  "reason": "The researcher's own p (0.75) is below house; APOEL are missing Bakasetas plus three injured, and the sim is 1.8pp lower."
+ },
+ {
+  "key": "sr:match:73160506|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "p 0.823 = sim 0.819; bottom club conceding 2.0/game, no negative class."
+ },
+ {
+  "key": "sr:match:76179314|11||Away",
+  "vote": "yes",
+  "reason": "DNB at p 0.808 v sim 0.796 against a host scoring 0.4 at home; DNB class runs above house on the tape."
+ },
+ {
+  "key": "sr:match:73160512|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "p 0.809 = sim 0.809 exactly; second and last Cyprus total allowed."
+ },
+ {
+  "key": "sr:match:77155122|11||Home",
+  "vote": "yes",
+  "reason": "Home DNB at p 0.798 v sim 0.788; DNB home is a tape class running above house (+2.8pp at 1.30-1.59)."
+ },
+ {
+  "key": "sr:match:73836184|11||Away",
+  "vote": "yes",
+  "reason": "DNB p 0.815 = sim 0.806 with a qualification incentive and a named Port absence; not a knockout."
+ },
+ {
+  "key": "sr:match:73836184|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Mid-band Over 2.5 at p 0.646."
+ },
+ {
+  "key": "sr:match:74069152|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Mid-band Over 2.5 at p 0.657 with no team news."
+ },
+ {
+  "key": "sr:match:74069154|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Mid-band Over 2.5 at p 0.684 resting on a goal-difference incentive theory."
+ },
+ {
+  "key": "sr:match:77149948|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "p 0.785 = sim 0.779, both sides scoring ~2 per game; low confidence but no class against it."
+ },
+ {
+  "key": "sr:match:73932772|11||Home",
+  "vote": "no",
+  "reason": "Mid-band cup DNB at p 0.736, where the opponent is playing for the draw."
+ },
+ {
+  "key": "sr:match:77107392|11||Away",
+  "vote": "yes",
+  "reason": "DNB at p 0.812 = sim 0.810 across a 2-3 tier gap; the draw is refunded."
+ },
+ {
+  "key": "sr:match:77107438|18|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Segunda/derby context below the 2.7-goal Over 1.5 threshold; the derby plus Granada's rotation adds variance."
+ },
+ {
+  "key": "sr:match:72201742|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Mid-band Over 2.5 at p 0.665."
+ },
+ {
+  "key": "sr:match:72201746|11||Home",
+  "vote": "yes",
+  "reason": "DNB at p 0.795 v sim 0.777 against an Aberdeen missing most of its back line; marginal because of the 1.8pp sim gap and Scottish concentration."
+ },
+ {
+  "key": "sr:match:72201748|16|hcp=1.5|Home (+1.5)",
+  "vote": "no",
+  "reason": "A +1.5 catch in a class that went 0/4 on Saturday (including Hibs +1.0); Killie are bottom, and the Scotland pool is already overloaded."
+ },
+ {
+  "key": "sr:match:72201748|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "p 0.812 = sim 0.804 with Hibs missing five including Bushiri; one of at most two Scottish totals."
+ },
+ {
+  "key": "sr:match:72201750|1||Home",
+  "vote": "yes",
+  "reason": "League favourite p>=0.65 is a tape class running +1.3pp; p 0.786 = sim 0.774 and United shipped seven at home last time."
+ },
+ {
+  "key": "sr:match:72201750|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Same fixture as the Rangers 1X2, so it duplicates the risk; p 0.754 is below the extremes, and it would be a third Scottish total."
+ },
+ {
+  "key": "sr:match:72201752|11||Home",
+  "vote": "no",
+  "reason": "Mid-band DNB at p 0.645."
+ },
+ {
+  "key": "sr:match:72201752|19|total=0.5|Over 0.5",
+  "vote": "yes",
+  "reason": "Team to score at p 0.817 = sim 0.814 v a St Mirren side conceding 2.5/game with four out."
+ },
+ {
+  "key": "sr:match:72409610|1||Home",
+  "vote": "no",
+  "reason": "Mid-band 1X2 at p 0.675 in a rescheduled opener; Dynamo lost as a 'mechanism' pick on Saturday."
+ },
+ {
+  "key": "sr:match:74672892|11||Away",
+  "vote": "no",
+  "reason": "V-League 2 is thin, the case is statistics-led, and the sim is 1.5pp below house."
+ },
+ {
+  "key": "sr:match:73961780|1||Home",
+  "vote": "no",
+  "reason": "Mid-band 1X2 at p 0.635 on stats only."
+ },
+ {
+  "key": "sr:match:76225248|1||Home",
+  "vote": "yes",
+  "reason": "Veszprem at home at p 0.805 in handball, where the draw is ~6%; no tape evidence against it, though it is outside the football sim."
+ },
+ {
+  "key": "sr:match:77285580|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "p 0.772 = sim 0.766; MLS Overs are not a weak class, and a winner-take-all Game 3 does not dampen scoring."
+ },
+ {
+  "key": "sr:match:77285580|11||Home",
+  "vote": "no",
+  "reason": "Mid-band DNB at p 0.632."
+ },
+ {
+  "key": "sr:match:72521588|186||Away",
+  "vote": "yes",
+  "reason": "Away ML at p 0.784, champion 10-0 with sets 30-4; volleyball favourites are calibrated on the tape."
+ },
+ {
+  "key": "sr:match:77218292|193||Yes",
+  "vote": "yes",
+  "reason": "Kladno to win a set at p 0.797 between two top sides whose last meeting went 3-2; set-floor markets are the low-variance side."
+ },
+ {
+  "key": "sr:match:72524734|193||Yes",
+  "vote": "no",
+  "reason": "The case is 'form contradicts the house', and LEARNED shows form weight b≈0 (the price already contains form); conf 0.2."
+ },
+ {
+  "key": "sr:match:74602904|186||Away",
+  "vote": "yes",
+  "reason": "Away ML at p 0.805 against a home side 0-5 at home taking 0.6 sets/game; volleyball calibration is clean."
+ },
+ {
+  "key": "sr:match:73499148|314|total=3.5|Over 3.5",
+  "vote": "no",
+  "reason": "Near coin flip (p 0.535): a form trend of 0.80 v a house price of 0.535 is exactly the 15pp+ form-gap slice that does not beat the price."
+ },
+ {
+  "key": "sr:match:72764984|186||Home",
+  "vote": "yes",
+  "reason": "Fill-level home ML at p 0.793 = research; no class against it."
+ },
+ {
+  "key": "sr:match:73076868|193||Yes",
+  "vote": "no",
+  "reason": "Mid-band p 0.566."
+ },
+ {
+  "key": "sr:match:73687082|19|total=3.5|Over 3.5",
+  "vote": "no",
+  "reason": "A youth (U20) fixture at mid-band p 0.636; youth Overs run -2.8pp on the tape."
+ },
+ {
+  "key": "sr:match:72116602|406||Home",
+  "vote": "no",
+  "reason": "Mid-band ML at p 0.698."
+ },
+ {
+  "key": "sr:match:72116606|412|total=4.5|Over 4.5",
+  "vote": "no",
+  "reason": "Mid-band Over 4.5 at p 0.714."
+ },
+ {
+  "key": "sr:match:72116610|20|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Mid-band team total at p 0.663."
+ },
+ {
+  "key": "sr:match:72116610|10||Draw or Away",
+  "vote": "yes",
+  "reason": "Draw-or-away at p 0.757 for a 9-1 Lukko against a 2-8 KooKoo; ice-hockey 1.30-1.59 calibration is clean (+0.6pp)."
+ },
+ {
+  "key": "sr:match:76997496|20|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "Pardubice team Over 1.5 at p 0.781 with named Berlin defensive absences (Bergmann, Veilleux)."
+ },
+ {
+  "key": "sr:match:76997496|18|total=4.5|Over 4.5",
+  "vote": "no",
+  "reason": "Mid-band Over 4.5 at p 0.690 in a knockout first leg."
+ },
+ {
+  "key": "sr:match:72124152|20|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Mid-band team total at p 0.666 against the stingiest defence in the league."
+ },
+ {
+  "key": "sr:match:73738150|19|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "p 0.743 is below the extremes in a thin French D1 market, on stats only."
+ },
+ {
+  "key": "sr:match:73738150|406||Home",
+  "vote": "no",
+  "reason": "Mid-band ML at p 0.640."
+ },
+ {
+  "key": "sr:match:74039774|1||Away",
+  "vote": "no",
+  "reason": "The sim is 3.6pp below house (0.736 v 0.772) in a semi-pro third tier."
+ },
+ {
+  "key": "sr:match:74040830|11||Away",
+  "vote": "no",
+  "reason": "Mid-band DNB at p 0.707 in a semi-pro third tier."
+ },
+ {
+  "key": "sr:match:74040836|1||Home",
+  "vote": "no",
+  "reason": "The sim is 1.9pp below house in a semi-pro tier, and Egaleo's wins come by a single goal."
+ },
+ {
+  "key": "sr:match:74039772|11||Home",
+  "vote": "no",
+  "reason": "Mid-band DNB at p 0.722, with the sim 2.3pp lower."
+ },
+ {
+  "key": "sr:match:74040828|1||Home",
+  "vote": "no",
+  "reason": "Mid-band 1X2 at p 0.690."
+ },
+ {
+  "key": "sr:match:74038350|11||Away",
+  "vote": "no",
+  "reason": "The sim is 2.0pp below house, and this is the sixth Gamma Ethniki leg on one lunchtime: one correlated semi-pro block."
+ },
+ {
+  "key": "sr:match:76314460|2||Away",
+  "vote": "no",
+  "reason": "Mid-band To Qualify at p 0.692, and cup favourites run -2.7pp."
+ },
+ {
+  "key": "sr:match:76314460|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "p 0.788 = sim 0.786 in a cup tie that settles on 90 minutes; Freiburg scored in 6/6."
+ },
+ {
+  "key": "sr:match:76314466|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "p 0.745 is below the big-club totals gate of 0.82."
+ },
+ {
+  "key": "sr:match:76566752|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "A reserve side in an amateur Regionalliga; the youth/reserve Over class runs -2.8pp."
+ },
+ {
+  "key": "sr:match:72221448|1||Home",
+  "vote": "no",
+  "reason": "p 0.742 is below the extremes, and Liverpool are missing Gakpo, Ekitike and Gravenberch."
+ },
+ {
+  "key": "sr:match:72221448|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "p 0.816 with the sim higher (0.822); best of the EPL Overs - but the EPL Under slice is +14pp on the tape, so keep at most two EPL Overs."
+ },
+ {
+  "key": "sr:match:72221450|18|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "p 0.801 = sim 0.803 with Leeds missing Bogle and City conceding 2.1; second and last EPL Over."
+ },
+ {
+  "key": "sr:match:76314456|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Mid-band Over 2.5 at p 0.625."
+ },
+ {
+  "key": "sr:match:76314470|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Mid-band Over 2.5 at p 0.675 in a big-club knockout."
+ },
+ {
+  "key": "sr:match:72221432|18|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "A third EPL Over (≤2 per league); the EPL Under slice is +14pp on the tape, and Villa's form is low-confidence."
+ },
+ {
+  "key": "sr:match:72221434|18|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "A fourth EPL Over (≤2 per league); the tape says EPL Overs have been over-priced (Unders +14pp)."
+ },
+ {
+  "key": "sr:match:72221436|18|total=4|Under 4",
+  "vote": "yes",
+  "reason": "Under 4 at p 0.821 (sim 0.817) clears the Under gate, an exact 4 is void, both teams are missing strikers, and EPL Unders run +14pp on the tape."
+ },
+ {
+  "key": "sr:match:72221452|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Mid-band Over 2.5 at p 0.615 in a big-club clash."
+ },
+ {
+  "key": "sr:match:72166750|406||Home",
+  "vote": "no",
+  "reason": "Mid-band ML at p 0.632."
+ },
+ {
+  "key": "sr:match:72166750|19|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "A third KHL team total on one night (≤2 per league), and Avangard have their own injuries."
+ },
+ {
+  "key": "sr:match:73708676|20|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Mid-band team total at p 0.700."
+ },
+ {
+  "key": "sr:match:72166748|20|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Mid-band team total at p 0.680, and Amur have lost three straight."
+ },
+ {
+  "key": "sr:match:72166754|19|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "Minsk team Over 1.5 at p 0.822 with Admiral missing their captain and defenceman Sulak plus two others; keep as one of at most two KHL team totals."
+ },
+ {
+  "key": "sr:match:72166752|19|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "CSKA team Over 1.5 at p 0.799 for the league leaders at home scoring 3.7/game; second KHL team total."
+ },
+ {
+  "key": "sr:match:73705586|406||Home",
+  "vote": "yes",
+  "reason": "Home ML (incl. OT) at p 0.757 against a 1-9 Topolcany; reasonable, though statistics-led."
+ },
+ {
+  "key": "sr:match:72005288|406||Home",
+  "vote": "no",
+  "reason": "Mid-band ML at p 0.679 with injury status unknown."
+ },
+ {
+  "key": "sr:match:72005286|406||Home",
+  "vote": "yes",
+  "reason": "Home ML (incl. OT) at p 0.802 against a Visby-Roma side 1-4 away conceding 4.4."
+ },
+ {
+  "key": "sr:match:72005286|19|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "p 0.733 is below the extremes, and it duplicates the MODO ML fixture."
+ },
+ {
+  "key": "sr:match:73753208|18|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Mid-band Over 2.5 at p 0.689 in the Albanian second tier."
+ },
+ {
+  "key": "sr:match:73753210|1||Home",
+  "vote": "no",
+  "reason": "The sim is 2.0pp below house in the Albanian second tier, on stats only."
+ },
+ {
+  "key": "sr:match:73753206|11||Away",
+  "vote": "no",
+  "reason": "Mid-band DNB at p 0.741."
+ },
+ {
+  "key": "sr:match:72814320|11||Home",
+  "vote": "no",
+  "reason": "The sim is 1.2pp lower at p 0.753 in a low-scoring league; the researcher already flagged the 1X2 as fragile."
+ },
+ {
+  "key": "sr:match:72814326|11||Home",
+  "vote": "yes",
+  "reason": "Home DNB at p 0.779 = sim 0.768; a low-scoring pairing raises the draw share, but DNB refunds the draw."
+ },
+ {
+  "key": "sr:match:76869212|11||Home",
+  "vote": "no",
+  "reason": "A cup final at a neutral venue with Boca's No.1 GK out, and the sim 1.9pp below house: a cagey final is a draw-heavy setting."
+ },
+ {
+  "key": "sr:match:73719838|219||Away",
+  "vote": "no",
+  "reason": "The sim is 3.2pp below house (0.740 v 0.772), and the BB ML class runs -1.3pp."
+ },
+ {
+  "key": "sr:match:73719842|219||Home",
+  "vote": "yes",
+  "reason": "NBA home ML at p 0.782 against a 1-9 Kings side; the sim is 1.6pp lower and the BB ML class runs -1.3pp, so this is marginal approval only."
+ },
+ {
+  "key": "sr:match:74232104|406||Home",
+  "vote": "no",
+  "reason": "Mid-band ML at p 0.620."
+ },
+ {
+  "key": "sr:match:72119126|20|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "Mid-band team total at p 0.631."
+ },
+ {
+  "key": "sr:match:72707624|20|total=3.5|Over 3.5",
+  "vote": "no",
+  "reason": "p 0.741 is below the extremes in a third-tier hockey league."
+ },
+ {
+  "key": "sr:match:72707614|406||Home",
+  "vote": "yes",
+  "reason": "Home ML (incl. OT) at p 0.802 against a Novy Jicin side 0-10 conceding 5.3; the clearest mismatch in the hockey pool."
+ },
+ {
+  "key": "sr:match:72707614|19|total=3.5|Over 3.5",
+  "vote": "no",
+  "reason": "p 0.737 is below the extremes, and it duplicates the Koprivnice ML fixture."
+ },
+ {
+  "key": "sr:match:72887932|60||Home",
+  "vote": "yes",
+  "reason": "First-half home in handball at p 0.798 when full-time is 0.91, against a winless (0-10) Huddinge; the half-draw risk is priced."
+ },
+ {
+  "key": "sr:match:73238640|406||Away",
+  "vote": "yes",
+  "reason": "Away ML (incl. OT) at p 0.790, 8-2 v 1-9 with Innsbruck 0-4 at home; clears the away gate."
+ },
+ {
+  "key": "sr:match:73238640|20|total=2.5|Over 2.5",
+  "vote": "no",
+  "reason": "p 0.741 is below the extremes, and it duplicates the Graz ML fixture."
+ },
+ {
+  "key": "sr:match:73238644|406||Home",
+  "vote": "no",
+  "reason": "The researcher says Ferencvaros' run is better than the price implies, so the house p of 0.786 looks rich for a high-variance opponent."
+ },
+ {
+  "key": "sr:match:74777620|219||Home",
+  "vote": "no",
+  "reason": "The sim is 4.9pp below house (0.735 v 0.784), the BB ML class runs -1.3pp, and this is a conference opener."
+ },
+ {
+  "key": "sr:match:73690806|64||Home",
+  "vote": "yes",
+  "reason": "1st-half DNB refunds a tied half; Akron 5-0 at home at p 0.785 with no injuries either side."
+ },
+ {
+  "key": "sr:match:75000420|64||Home",
+  "vote": "yes",
+  "reason": "1st-half DNB at p 0.810 with a 14.5-point full-game spread; a tied half is refunded."
+ },
+ {
+  "key": "sr:match:74562620|86||Home",
+  "vote": "no",
+  "reason": "A second-half DNB in basketball regresses toward zero in blowouts (bench minutes), so the favourite's 2H edge is weaker than the FT gap implies."
+ },
+ {
+  "key": "sr:match:72909732|19|total=1.5|Over 1.5",
+  "vote": "no",
+  "reason": "Montreal are scoring 1.8 a game over their last 10, so a team p of 0.806 rests entirely on opponent absences the price already reflects."
+ },
+ {
+  "key": "sr:match:72909736|20|total=1.5|Over 1.5",
+  "vote": "yes",
+  "reason": "Winnipeg team Over 1.5 at p 0.777 against a Utah missing four regular defencemen, with a .876 goalie."
+ },
+ {
+  "key": "sr:match:72909736|18|total=4.5|Over 4.5",
+  "vote": "no",
+  "reason": "Mid-band Over 4.5 at p 0.717."
+ },
+ {
+  "key": "sr:match:73690810|219||Home",
+  "vote": "no",
+  "reason": "The sim is 6.3pp below house (0.705 v 0.768), the largest gap in the pool."
+ },
+ {
+  "key": "sr:match:74123588|219||Home",
+  "vote": "no",
+  "reason": "The sim is 4.1pp below house, and the researcher calls it fill-grade."
+ }
+]
