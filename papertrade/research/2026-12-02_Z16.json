@@ -1,0 +1,668 @@
+[
+ {
+  "eid": "sr:match:74232100",
+  "fx": "Khimik-Ska v HK Vitebsk",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Khimik-SKA last in Extraliga (~12 pts after 26 rounds, liveresult); Vitebsk 10th (24 pts) but 2-8 on the road in last 10 (0-7, 3-7, 2-5). Bottom-of-table game.",
+  "news": "hockey.by lists Khimik-Vitebsk 18:30 local (=15:30 UTC, matches board); no team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Vitebsk ML at 1.42: house p .66 but Vitebsk's away form is 2-8 and Khimik won 4 of the last 4 at home by one goal; signals conflict, no edge.",
+  "confidence": 0.15,
+  "sources": [
+   "https://hockey.by/calendar/",
+   "https://gomel.hockey.by/",
+   "https://www.liveresult.ru/hockey/Belarus/Extraleague/standings",
+   "https://stavka.tv/matches/ice-hockey/02-12-2026-khimik-ska-vitebsk",
+   "https://www.eliteprospects.com/league/belarus/standings"
+  ]
+ },
+ {
+  "eid": "sr:match:74232106",
+  "fx": "HK Gomel v HC Dinamo Molodechno",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Gomel 4th (38 pts), Molodechno 8th (34). Gomel 4-0 at home conceding 0.75; Molodechno 0-2 away in sample.",
+  "news": "Gomel official site confirms Gomel v Dinamo-Molodechno 2 Dec 19:00 local (=16:00 UTC). No injury news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Gomel ML 1.62 p .57 is mid-band; no named mechanism.",
+  "confidence": 0.2,
+  "sources": [
+   "https://hockey.by/calendar/",
+   "https://gomel.hockey.by/",
+   "https://www.liveresult.ru/hockey/Belarus/Extraleague/standings",
+   "https://stavka.tv/matches/ice-hockey/02-12-2026-khimik-ska-vitebsk",
+   "https://www.eliteprospects.com/league/belarus/standings"
+  ]
+ },
+ {
+  "eid": "sr:match:74232102",
+  "fx": "HK Lida v HK Brest",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Brest 7th (35 pts), Lida 9th (26). Lida 2-8 last 10, 1-5 at home; Brest 7-3 scoring 4.1.",
+  "news": "Pairing listed inconsistently: liveresult shows Brest - Vitebsk on 02.12 (and Vitebsk twice, so garbled); hockey.by mentions Lida and Brest on 2 Dec. No team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Brest away ML p .69 is below the 0.75 away gate; pairing listing partly conflicting, so no picks.",
+  "confidence": 0.15,
+  "sources": [
+   "https://hockey.by/calendar/",
+   "https://gomel.hockey.by/",
+   "https://www.liveresult.ru/hockey/Belarus/Extraleague/standings",
+   "https://stavka.tv/matches/ice-hockey/02-12-2026-khimik-ska-vitebsk",
+   "https://www.eliteprospects.com/league/belarus/standings"
+  ]
+ },
+ {
+  "eid": "sr:match:74232104",
+  "fx": "Metallurg Zhlobin v HK Neman Grodno",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Metallurg Zhlobin league leaders (43 pts after 26 rounds, liveresult; 39/24 on Elite Prospects), 9-1 last 10 and 7-1 at home. Neman 9th (32 pts).",
+  "news": "Leader v mid-table at home; no injury news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.5,
+    "p": 0.6196,
+    "why": "League leader 9-1 last 10, 7-1 at home v 9th-placed Neman; incl. OT/SO removes the draw. Own p 0.64."
+   }
+  ],
+  "avoid": "Neman +1.5 catch (p .65) - backing the weaker side against the leader.",
+  "confidence": 0.25,
+  "sources": [
+   "https://hockey.by/calendar/",
+   "https://gomel.hockey.by/",
+   "https://www.liveresult.ru/hockey/Belarus/Extraleague/standings",
+   "https://stavka.tv/matches/ice-hockey/02-12-2026-khimik-ska-vitebsk",
+   "https://www.eliteprospects.com/league/belarus/standings"
+  ]
+ },
+ {
+  "eid": "sr:match:72119132",
+  "fx": "Hockey Club Tabor v HC Dynamo Pardubice B",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Pardubice B is Dynamo Pardubice's farm/reserve side (roster fluctuates with Extraliga call-downs). Tabor 5-5, 2-3 at home.",
+  "news": "ceskyhokej.cz lists Tabor v Dynamo Pardubice B on Wed 2 Dec (Maxa liga). No team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Reserve side: no result-sides; not a clear mismatch so no goals picks either.",
+  "confidence": 0.15,
+  "sources": [
+   "https://ceskyhokej.cz/souteze-muzi/maxa-liga",
+   "https://www.hokej.cz/maxa-liga",
+   "https://www.hokej.cz/power-rankings-sokolov-potapi-zraneni-lidru-a-co-si-myslet-o-taboru/5094296",
+   "https://www.hokej.cz/slavii-trapi-zraneni-prisla-take-o-finskeho-golmana/5099318"
+  ]
+ },
+ {
+  "eid": "sr:match:72119124",
+  "fx": "HC Zubr Prerov v Horacka Trebic",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Trebic 7-3 last 10, Prerov 3-7.",
+  "news": "Kick-off conflict: ceskyhokej.cz snippet lists Prerov-Trebic at 17:15 local (=16:15 UTC) vs board 16:30 UTC (snippet garbled, may belong to Tabor game).",
+  "veto": true,
+  "veto_reason": "Kick-off time conflict between sources (17:15 local listing vs board 17:30 local).",
+  "picks": [],
+  "avoid": "Vetoed on kick-off conflict.",
+  "confidence": 0.1,
+  "sources": [
+   "https://ceskyhokej.cz/souteze-muzi/maxa-liga",
+   "https://www.hokej.cz/maxa-liga",
+   "https://www.hokej.cz/power-rankings-sokolov-potapi-zraneni-lidru-a-co-si-myslet-o-taboru/5094296",
+   "https://www.hokej.cz/slavii-trapi-zraneni-prisla-take-o-finskeho-golmana/5099318"
+  ]
+ },
+ {
+  "eid": "sr:match:72119126",
+  "fx": "Pirati Chomutov v HC Dukla Jihlava",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Jihlava 8-2 last 10 (gf 3.7, ga 1.8) at Chomutov 5-5.",
+  "news": "Chomutov v Jihlava confirmed 2 Dec 17:30 local (=16:30 UTC). No team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "20",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.49,
+    "p": 0.6306,
+    "why": "Jihlava avg 3.7 goals in last 10 and won 3-0, 3-1, 5-1, 4-1 recently; Chomutov concede 3.0. Own p 0.65."
+   }
+  ],
+  "avoid": "Jihlava away ML (p .66 < 0.75 away gate).",
+  "confidence": 0.2,
+  "sources": [
+   "https://ceskyhokej.cz/souteze-muzi/maxa-liga",
+   "https://www.hokej.cz/maxa-liga",
+   "https://www.hokej.cz/power-rankings-sokolov-potapi-zraneni-lidru-a-co-si-myslet-o-taboru/5094296",
+   "https://www.hokej.cz/slavii-trapi-zraneni-prisla-take-o-finskeho-golmana/5099318"
+  ]
+ },
+ {
+  "eid": "sr:match:72119122",
+  "fx": "Vhk Vsetin v HC Stadion Litomerice",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Vsetin 8-2 last 10 scoring 4.4; Litomerice 7-3. Both near the top; recent playoff rivals.",
+  "news": "Vsetin v Litomerice confirmed 2 Dec 17:30 local (=16:30 UTC). No team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "19",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.39,
+    "p": 0.68,
+    "why": "Vsetin scored 4.4/game in last 10 (6, 7, 3, 3); Litomerice concede 2.2 so slight lean only. Own p 0.69."
+   }
+  ],
+  "avoid": "Result-side in a top-of-table clash.",
+  "confidence": 0.15,
+  "sources": [
+   "https://ceskyhokej.cz/souteze-muzi/maxa-liga",
+   "https://www.hokej.cz/maxa-liga",
+   "https://www.hokej.cz/power-rankings-sokolov-potapi-zraneni-lidru-a-co-si-myslet-o-taboru/5094296",
+   "https://www.hokej.cz/slavii-trapi-zraneni-prisla-take-o-finskeho-golmana/5099318"
+  ]
+ },
+ {
+  "eid": "sr:match:72707100",
+  "fx": "SK Kadan v Usti Nad Labem",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Derby (Kadan v Slovan Usti), Kadan 15 pts, Usti 16. Kadan 0-10 in last 10 per data, mostly one-goal losses.",
+  "news": "chomutovky.cz: derby Wed 2 Dec 17:30 at Kadan stadium (=16:30 UTC, matches board).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Derby: no result-side; Over 7.5 at 50/50.",
+  "confidence": 0.15,
+  "sources": [
+   "https://ceskyhokej.cz/souteze-muzi/2-liga",
+   "https://www.chomutovky.cz/kadan-slovan-usti-hokej-derby-prosinec-2026/",
+   "https://www.dracisumperk.cz/tabulka.asp",
+   "https://www.hknj.cz/tabulka.asp",
+   "https://www.hokej.cz/druha-liga/table"
+  ]
+ },
+ {
+  "eid": "sr:match:72019662",
+  "fx": "HC Vitkovice v Bili Tygri Liberec",
+  "sport": "ice hockey",
+  "absences": "Vitkovice: earlier reports of Abdul concussion (date unconfirmed); none confirmed for this game",
+  "context": "Vitkovice 4-6, scoring 1.7; Liberec 4-6, 1-4 away. Mid-table Extraliga.",
+  "news": "No preview found for 2 Dec; last meeting (round 15) Vitkovice beat Liberec with Stransky back.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Liberec away ML (p .60 below away gate).",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.sport.cz/clanek/hokej-extraliga-serii-porazek-pomohly-utnout-sikovne-ruce-uz-jsme-ale-meli-cerne-myslenky-priznaval-stransky-5559614",
+   "https://www.hc-vitkovice.cz/article/13395-PREVIEW-Vitkovice-%E2%80%93-Liberec-239-1730"
+  ]
+ },
+ {
+  "eid": "sr:match:72119130",
+  "fx": "HC Banik Sokolov v HC Havirov Panthers",
+  "sport": "ice hockey",
+  "absences": "Sokolov: hokej.cz power rankings say offensive leaders injured (4 straight losses); D Tadeas Mack out for weeks (undated)",
+  "context": "Sokolov 1-9 last 10 (gf 1.3), Havirov 15th and 3-7.",
+  "news": "Kick-off conflict: ceskyhokej.cz listing has Sokolov-Havirov at 17:30 local (=16:30 UTC) vs board 17:00 UTC.",
+  "veto": true,
+  "veto_reason": "Kick-off time conflict (17:30 local listing vs board 18:00 local).",
+  "picks": [],
+  "avoid": "Vetoed on kick-off conflict.",
+  "confidence": 0.1,
+  "sources": [
+   "https://ceskyhokej.cz/souteze-muzi/maxa-liga",
+   "https://www.hokej.cz/maxa-liga",
+   "https://www.hokej.cz/power-rankings-sokolov-potapi-zraneni-lidru-a-co-si-myslet-o-taboru/5094296",
+   "https://www.hokej.cz/slavii-trapi-zraneni-prisla-take-o-finskeho-golmana/5099318"
+  ]
+ },
+ {
+  "eid": "sr:match:72119128",
+  "fx": "HC Slavia Prague v PSG Berani Zlin",
+  "sport": "ice hockey",
+  "absences": "Slavia: G Jere Huhtamaa and D Jan Piskacek injured (hokej.cz, undated)",
+  "context": "Slavia 4-6, 1-5 at home; Zlin 4-6.",
+  "news": "Slavia v Zlin 2 Dec 18:00 local (=17:00 UTC) confirmed. Slavia goalie injury reported.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Slavia ML 1.52 - home form 1-5 and goalie injury; Unders below 0.82.",
+  "confidence": 0.15,
+  "sources": [
+   "https://ceskyhokej.cz/souteze-muzi/maxa-liga",
+   "https://www.hokej.cz/maxa-liga",
+   "https://www.hokej.cz/power-rankings-sokolov-potapi-zraneni-lidru-a-co-si-myslet-o-taboru/5094296",
+   "https://www.hokej.cz/slavii-trapi-zraneni-prisla-take-o-finskeho-golmana/5099318"
+  ]
+ },
+ {
+  "eid": "sr:match:72707624",
+  "fx": "Draci Pars Sumperk v HK Jestrabi Prostejov",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Prostejov 8-2 last 10 (gf 4.6), 4-1 away; Sumperk 6-4. Third-tier (2. liga).",
+  "news": "Sumperk club site lists 02.12.2026 18:00 Draci Pars Sumperk - LHK Jestrabi Prostejov (=17:00 UTC, matches).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "20",
+    "spec": "total=3.5",
+    "desc": "Over 3.5",
+    "odds": 1.28,
+    "p": 0.7407,
+    "why": "Prostejov average 4.6 goals (6, 4, 3, 8, 4 in last 6); Sumperk concede 2.3 so only moderate. Own p 0.72."
+   }
+  ],
+  "avoid": "Prostejov ML at 1.19 (thin price); -2.5 handicap.",
+  "confidence": 0.2,
+  "sources": [
+   "https://ceskyhokej.cz/souteze-muzi/2-liga",
+   "https://www.chomutovky.cz/kadan-slovan-usti-hokej-derby-prosinec-2026/",
+   "https://www.dracisumperk.cz/tabulka.asp",
+   "https://www.hknj.cz/tabulka.asp",
+   "https://www.hokej.cz/druha-liga/table"
+  ]
+ },
+ {
+  "eid": "sr:match:72707614",
+  "fx": "HC Koprivnice v HC Novy Jicin",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Novy Jicin 0-10 last 10, conceding 5.3, 0-5 away. Koprivnice 4-6, scoring 3.2.",
+  "news": "No team news; standings on hknj.cz (2. liga vychod 2026/27).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.2,
+    "p": 0.8017,
+    "why": "Novy Jicin lost all 10 recent games conceding 5.3/game; incl. OT removes the draw. Own p 0.82."
+   },
+   {
+    "mid": "19",
+    "spec": "total=3.5",
+    "desc": "Over 3.5",
+    "odds": 1.29,
+    "p": 0.7366,
+    "why": "Novy Jicin concede 5.3/game, conceding 5+ in 6 of the last 6 listed. Own p 0.76."
+   }
+  ],
+  "avoid": "-2.5 handicap at 50/50.",
+  "confidence": 0.25,
+  "sources": [
+   "https://ceskyhokej.cz/souteze-muzi/2-liga",
+   "https://www.chomutovky.cz/kadan-slovan-usti-hokej-derby-prosinec-2026/",
+   "https://www.dracisumperk.cz/tabulka.asp",
+   "https://www.hknj.cz/tabulka.asp",
+   "https://www.hokej.cz/druha-liga/table"
+  ]
+ },
+ {
+  "eid": "sr:match:72707616",
+  "fx": "HC Poruba 2011 v Orli Znojmo",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Poruba 10-0 last 10 scoring 5.8 (9-0, 5-2, 6-3); Znojmo 7-3 but concede 2.9.",
+  "news": "No team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "19",
+    "spec": "total=4.5",
+    "desc": "Over 4.5",
+    "odds": 1.47,
+    "p": 0.6403,
+    "why": "Poruba scored 5+ in 4 of last 6 and average 5.8; Znojmo concede 2.9, so a lean only. Own p 0.64."
+   }
+  ],
+  "avoid": "-3.5 handicap: Znojmo is a 7-3 side.",
+  "confidence": 0.15,
+  "sources": [
+   "https://ceskyhokej.cz/souteze-muzi/2-liga",
+   "https://www.chomutovky.cz/kadan-slovan-usti-hokej-derby-prosinec-2026/",
+   "https://www.dracisumperk.cz/tabulka.asp",
+   "https://www.hknj.cz/tabulka.asp",
+   "https://www.hokej.cz/druha-liga/table"
+  ]
+ },
+ {
+  "eid": "sr:match:72707620",
+  "fx": "HC Spartak Uhersky Brod v HC Bobri Valasske Mezirici",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Uhersky Brod 4-6, Valasske Mezirici 6-4 (4-1 away). Evenly matched.",
+  "news": "No team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Even game, no mechanism.",
+  "confidence": 0.1,
+  "sources": [
+   "https://ceskyhokej.cz/souteze-muzi/2-liga",
+   "https://www.chomutovky.cz/kadan-slovan-usti-hokej-derby-prosinec-2026/",
+   "https://www.dracisumperk.cz/tabulka.asp",
+   "https://www.hknj.cz/tabulka.asp",
+   "https://www.hokej.cz/druha-liga/table"
+  ]
+ },
+ {
+  "eid": "sr:match:72707098",
+  "fx": "HC Stadion Vrchlabi v HC Decin",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Vrchlabi 5-5 (4-3 home), Decin 6-4 but concede 4.2.",
+  "news": "No team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No mechanism; home ML p .65 mid-band.",
+  "confidence": 0.1,
+  "sources": [
+   "https://ceskyhokej.cz/souteze-muzi/2-liga",
+   "https://www.chomutovky.cz/kadan-slovan-usti-hokej-derby-prosinec-2026/",
+   "https://www.dracisumperk.cz/tabulka.asp",
+   "https://www.hknj.cz/tabulka.asp",
+   "https://www.hokej.cz/druha-liga/table"
+  ]
+ },
+ {
+  "eid": "sr:match:72887932",
+  "fx": "HK Varberg v Huddinge HK",
+  "sport": "handball",
+  "absences": "none found",
+  "context": "Huddinge 0-10 last 10 (conceding 34/game); Varberg 5-4. House full-time Home p .91.",
+  "news": "Club, venue and Huddinge schedules all list 2 Dec 19:00 local (=18:00 UTC), Arena Varberg / Sparbankshallen (same venue). SolidSport 17:55 is a stream listing.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "60",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.18,
+    "p": 0.7984,
+    "why": "Winless Huddinge (0-10, -6.7 avg margin) away to Varberg; first-half lead follows from the FT gap. Own p 0.80."
+   }
+  ],
+  "avoid": "-6.5 handicap at 50/50.",
+  "confidence": 0.2,
+  "sources": [
+   "https://hkvarberg.myclub.se/menu/pages/28091",
+   "https://www.svenskalag.se/huddingehk-herrallsvenskan/matcher",
+   "https://arenavarberg.se/evenemang/allsvensk-handboll-hk-varberg/"
+  ]
+ },
+ {
+  "eid": "sr:match:73238646",
+  "fx": "Black Wings Linz v HC Bolzano-Bozen Foxes",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Top-3 clash: Linz 2nd, Bolzano 3rd (2026/27 table). Linz 5-0 at home.",
+  "news": "Elite Prospects lists Linz v Bolzano 2 Dec 19:15 local (=18:15 UTC). No injury news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Top-of-table clash: no result-side.",
+  "confidence": 0.15,
+  "sources": [
+   "https://calovo.de/sport/eishockey/ice-hockey-league/spielplan",
+   "https://www.eliteprospects.com/team/148/black-wings-linz/schedule",
+   "https://www.eliteprospects.com/league/icehl",
+   "https://www.hockey-news.info/leichte-entspannung-im-kac-lazarett-ein-comeback-ein-saisondebuet-stehen-an/"
+  ]
+ },
+ {
+  "eid": "sr:match:73238642",
+  "fx": "Fehervar AV19 v KAC Klagenfurt",
+  "sport": "ice hockey",
+  "absences": "KAC: weeks-long injury crisis; D Mattias Goransson returns after 3 games (hockey-news.info, 1 Dec)",
+  "context": "KAC 5th, Fehervar 12th. 100th meeting.",
+  "news": "KAC injury-depleted but getting bodies back; game confirmed 2 Dec.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "KAC away ML p .64 (< 0.75 away gate) with a depleted roster.",
+  "confidence": 0.15,
+  "sources": [
+   "https://calovo.de/sport/eishockey/ice-hockey-league/spielplan",
+   "https://www.eliteprospects.com/team/148/black-wings-linz/schedule",
+   "https://www.eliteprospects.com/league/icehl",
+   "https://www.hockey-news.info/leichte-entspannung-im-kac-lazarett-ein-comeback-ein-saisondebuet-stehen-an/"
+  ]
+ },
+ {
+  "eid": "sr:match:73238640",
+  "fx": "HC TWK Innsbruck v EC Graz 99Ers",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Innsbruck 1-9 last 10, 0-4 at home, conceding 4.1; Graz 8-2.",
+  "news": "Calovo: Innsbruck v Graz99ers 2 Dec 19:15 TIWAG Arena (=18:15 UTC). No injury news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.22,
+    "p": 0.7895,
+    "why": "Graz 8-2 v Innsbruck 1-9 (0-4 at home, -2.2 goal difference/game); incl. OT/SO, p above 0.75 away gate. Own p 0.80."
+   },
+   {
+    "mid": "20",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.28,
+    "p": 0.7411,
+    "why": "Innsbruck concede 4.1/game (1-10 loss recently); Graz score 3.8. Own p 0.76."
+   }
+  ],
+  "avoid": "Graz -1.5 at 1.67.",
+  "confidence": 0.25,
+  "sources": [
+   "https://calovo.de/sport/eishockey/ice-hockey-league/spielplan",
+   "https://www.eliteprospects.com/team/148/black-wings-linz/schedule",
+   "https://www.eliteprospects.com/league/icehl",
+   "https://www.hockey-news.info/leichte-entspannung-im-kac-lazarett-ein-comeback-ein-saisondebuet-stehen-an/"
+  ]
+ },
+ {
+  "eid": "sr:match:73238644",
+  "fx": "HK Olimpija Ljubljana v Ferencvaros-Esmtk",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Olimpija 8-2; Ferencvaros 7-3 scoring 5.8 but conceding 3.5 (games of 10-1, 9-3, 6-8).",
+  "news": "Calovo: Olimpija v FTC-Telekom 2 Dec 19:15 Hala Tivoli (=18:15 UTC). No team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.22,
+    "p": 0.7861,
+    "why": "Olimpija 8-2 at home v a Ferencvaros side whose wins come in a high-variance shootout style; incl. OT/SO. Own p 0.78."
+   }
+  ],
+  "avoid": "Over 6.5 at 50/50; Ferencvaros recent run is better than the price implies, so stay at ML only.",
+  "confidence": 0.2,
+  "sources": [
+   "https://calovo.de/sport/eishockey/ice-hockey-league/spielplan",
+   "https://www.eliteprospects.com/team/148/black-wings-linz/schedule",
+   "https://www.eliteprospects.com/league/icehl",
+   "https://www.hockey-news.info/leichte-entspannung-im-kac-lazarett-ein-comeback-ein-saisondebuet-stehen-an/"
+  ]
+ },
+ {
+  "eid": "sr:match:73873336",
+  "fx": "Engineers Prague v Riders Univerzita Pardubice",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Amateur Czech University League. Engineers top of the table; Riders 6th; last H2H Engineers 7-2.",
+  "news": "ceskyhokej.cz standings: CVUT Engineers 1st, UPCE Riders 6th. Amateur competition.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Amateur league: no picks.",
+  "confidence": 0.1,
+  "sources": [
+   "https://ceskyhokej.cz/competition/standings/49",
+   "https://www.eliteprospects.com/league/ullh",
+   "https://7sport.cz/hokej/univerzitni-hokejova-liga"
+  ]
+ },
+ {
+  "eid": "sr:match:73873334",
+  "fx": "HC Masaryk University v United Hradec Kralove",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Amateur. MUNI Bears 12th (last); Hradec 5-5.",
+  "news": "Amateur competition; no date conflict found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Amateur league: no picks.",
+  "confidence": 0.1,
+  "sources": [
+   "https://ceskyhokej.cz/competition/standings/49",
+   "https://www.eliteprospects.com/league/ullh",
+   "https://7sport.cz/hokej/univerzitni-hokejova-liga"
+  ]
+ },
+ {
+  "eid": "sr:match:73238650",
+  "fx": "Milano HC v Red Bull Salzburg",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Milano 3-7, Salzburg 4-6 in last 10.",
+  "news": "Calovo: Milano v Salzburg 2 Dec 19:45 Fiera Ice Arena (=18:45 UTC). No injury news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Big-club Salzburg out of form; no result-side.",
+  "confidence": 0.15,
+  "sources": [
+   "https://calovo.de/sport/eishockey/ice-hockey-league/spielplan",
+   "https://www.eliteprospects.com/team/148/black-wings-linz/schedule",
+   "https://www.eliteprospects.com/league/icehl",
+   "https://www.hockey-news.info/leichte-entspannung-im-kac-lazarett-ein-comeback-ein-saisondebuet-stehen-an/"
+  ]
+ },
+ {
+  "eid": "sr:match:73238648",
+  "fx": "Pustertal Wolfe v Vienna Capitals",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Pustertal 6-4 (4-2 home), Vienna 4-6.",
+  "news": "Calovo: Pustertal v Vienna Capitals 2 Dec 19:45 Intercable Arena (=18:45 UTC). No injury news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home ML p .68 mid-band; Vienna team Under 3.5 p .81 below 0.82.",
+  "confidence": 0.15,
+  "sources": [
+   "https://calovo.de/sport/eishockey/ice-hockey-league/spielplan",
+   "https://www.eliteprospects.com/team/148/black-wings-linz/schedule",
+   "https://www.eliteprospects.com/league/icehl",
+   "https://www.hockey-news.info/leichte-entspannung-im-kac-lazarett-ein-comeback-ein-saisondebuet-stehen-an/"
+  ]
+ },
+ {
+  "eid": "sr:match:73873338",
+  "fx": "Vut Brno v BO Ostrava Vitkovice Steel",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Amateur. VUT Cavaliers 3rd; Ostrava 4-6.",
+  "news": "Amateur competition; no date conflict found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Amateur league: no picks.",
+  "confidence": 0.1,
+  "sources": [
+   "https://ceskyhokej.cz/competition/standings/49",
+   "https://www.eliteprospects.com/league/ullh",
+   "https://7sport.cz/hokej/univerzitni-hokejova-liga"
+  ]
+ },
+ {
+  "eid": "sr:match:73873332",
+  "fx": "Academy Plzen v Czu Farmers Prague",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Amateur. ZCU Plzen 2nd; CZU Farmers 10th.",
+  "news": "Amateur competition; no date conflict found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Amateur league: no picks.",
+  "confidence": 0.1,
+  "sources": [
+   "https://ceskyhokej.cz/competition/standings/49",
+   "https://www.eliteprospects.com/league/ullh",
+   "https://7sport.cz/hokej/univerzitni-hokejova-liga"
+  ]
+ },
+ {
+  "eid": "sr:match:72712648",
+  "fx": "Lethbridge Hurricanes v Prince George Cougars",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Junior (WHL, U21). Lethbridge 3-7, Prince George 3-7 (6th in B.C. Division).",
+  "news": "Prince George played at Medicine Hat on 1 Dec (CHL preview), so on the road a second night in a row (back-to-back).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Junior: no result-sides; no clear mismatch.",
+  "confidence": 0.1,
+  "sources": [
+   "https://chl.ca/whl-royals/standings/",
+   "https://chl.ca/whl-cougars/article/game-preview-cougars-at-tigers-12-01-26"
+  ]
+ },
+ {
+  "eid": "sr:match:72712650",
+  "fx": "Everett Silvertips v Spokane Chiefs",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Junior (WHL). US Division rivals: Spokane 1st, Everett 2nd.",
+  "news": "No game-specific news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Junior; top rival clash.",
+  "confidence": 0.1,
+  "sources": [
+   "https://chl.ca/whl-royals/standings/",
+   "https://chl.ca/whl-cougars/article/game-preview-cougars-at-tigers-12-01-26"
+  ]
+ }
+]
