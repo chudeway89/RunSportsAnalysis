@@ -1,0 +1,598 @@
+[
+ {
+  "eid": "sr:match:111111114752459",
+  "fx": "Guarani Asuncion v Sportivo Trinidense",
+  "sport": "football",
+  "absences": "none known (reserve side)",
+  "context": "Paraguay reserve league (Clausura reserve). Reserve fixture - no picks by rule.",
+  "news": "no news found; ABC lists first-team Guarani v Trinidense on Friday Dec 4 20:00 at La Arboleda, reserve game on Dec 2 07:30 local could not be confirmed",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all markets - reserve side, kick-off unverified",
+  "confidence": 0.1,
+  "sources": [
+   "https://abc.com.py/deportes/futbol/2026/12/01/los-arbitros-designados-para-la-ultima-fecha-del-torneo-clausura-2026"
+  ]
+ },
+ {
+  "eid": "sr:match:74056976",
+  "fx": "Migori Youth FC v 3K FC",
+  "sport": "football",
+  "absences": "none reported",
+  "context": "Rescheduled FKF PL game; both newly promoted, near relegation zone (Migori 16th 8 pts, 3K 15th 9 pts from 8). Low-scoring both sides (home 0.9 gf/0.8 ga).",
+  "news": "Confirmed today 2pm EAT (11:00 UTC) at Awendo Green Stadium; relegation six-pointer between promoted sides",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Unders (p<0.82), result-sides in a coin-flip relegation game",
+  "confidence": 0.15,
+  "sources": [
+   "https://eastleighvoice.co.ke/football/430428/nairobi-united-seek-improvement-against-tusker-as-migori-youth-face-3k-fc",
+   "https://kenya-today.com/report-nairobi-united-aim-to-boost-points-against-tusker-as-migori-youth-host-3k-fc-36610/"
+  ]
+ },
+ {
+  "eid": "sr:match:72045852",
+  "fx": "Shkendija Tetovo v FK Arsimi 1973",
+  "sport": "football",
+  "absences": "none reported",
+  "context": "Round 16. Match moved from Gostivar to Bashkimi stadium in Kumanovo (construction in Tetovo), reportedly behind closed doors - home advantage largely removed. Shkendija won 2-0 at Tikves; Arsimi lost 0-1 to Vardar. First meeting 2-2.",
+  "news": "Venue moved to Kumanovo, empty stands; 12:00 local (11:00 UTC) confirmed; ref Benjamin Kerimi",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Shkendija result-sides and Over 2.5 (trend only 0.50; neutral venue, no crowd)",
+  "confidence": 0.2,
+  "sources": [
+   "https://sportski.mk/shkendija-go-seli-duelot-so-arsimi-vo-kumanovo-tribinite-kje-ostanat-prazni-mkf/",
+   "https://www.gol.mk/fudbal/shkendija-na-drug-stadion-kje-mu-bide-domakjin-na-arsimi",
+   "https://ekipa.mk/shkendija-po-nov-triumf-arsimi-sonuva-iznenaduvane/"
+  ]
+ },
+ {
+  "eid": "sr:match:72398820",
+  "fx": "Legia Warszawa II v Sandecja Nowy Sacz",
+  "sport": "football",
+  "absences": "none reported",
+  "context": "Postponed round-16 II Liga game (national-team call-ups) at LTC, 12:00 CET; may be played on artificial turf. Legia II 13th, lost 3-2 at Stal Stalowa Wola; Legia II defence leaky (2.3 ga, incl. 2-8).",
+  "news": "Postponed R16 fixture confirmed for Dec 2 12:00 CET (11:00 UTC) at LTC, possible artificial pitch",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result-sides (reserve side of a big club, squad depends on first-team needs)",
+  "confidence": 0.15,
+  "sources": [
+   "https://legionisci.com/news/107028/legia-ii-zagra-z-sandecja",
+   "https://www.podkarpacielive.pl/pl/wydarzenia/62822,mecz-legia-ii-warszawa---sandecja-nowy-sacz-przelozony-jest-nowy-termin"
+  ]
+ },
+ {
+  "eid": "sr:match:76512772",
+  "fx": "Sporting CP v Uniao de Leiria",
+  "sport": "football",
+  "absences": "n/a (youth)",
+  "context": "Portugal U19 national championship - youth, no picks by rule.",
+  "news": "no news found; fixture not confirmed in sources (no conflict found)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all - youth",
+  "confidence": 0.1,
+  "sources": [
+   "https://resultados.fpf.pt/Competition/Details?competitionId=18457&seasonId=99"
+  ]
+ },
+ {
+  "eid": "sr:match:76967116",
+  "fx": "Nairobi United FC v Tusker Football Club",
+  "sport": "football",
+  "absences": "none reported",
+  "context": "Rescheduled FKF PL game at Police Sacco Grounds. Nairobi United draw-heavy (7D in 10).",
+  "news": "Kick-off conflict: preview says 4:00 pm EAT (13:00 UTC) at Police Sacco Grounds, board has 12:00 UTC",
+  "veto": true,
+  "veto_reason": "kick-off time conflict (board 12:00 UTC vs reported 16:00 EAT = 13:00 UTC)",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.1,
+  "sources": [
+   "https://eastleighvoice.co.ke/football/430428/nairobi-united-seek-improvement-against-tusker-as-migori-youth-face-3k-fc"
+  ]
+ },
+ {
+  "eid": "sr:match:77318094",
+  "fx": "FK Jedinstvo Bijelo Polje v FK Berane",
+  "sport": "football",
+  "absences": "none reported",
+  "context": "Montenegro 2. CFL: Jedinstvo 3rd (34 pts) v Berane 10th (6 pts); Jedinstvo won reverse 2-1 away; Berane 0/4 away, 4.5 ga.",
+  "news": "Listed for Dec 2; no team news. Board only offers 1X2/DC/DNB, all below 1.18",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "nothing priced in range",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.telefootball.net/US/Jedinstvo-B.-Polje-Berane-2026-12-02-690630.html",
+   "https://www.sofascore.com/football/match/fk-jedinstvo-bijelo-polje-fk-berane/rzcsuzc"
+  ]
+ },
+ {
+  "eid": "sr:match:72045848",
+  "fx": "FK Vardar Skopje v KF Bashkimi Kumanovo 1947",
+  "sport": "football",
+  "absences": "none reported",
+  "context": "Round 16, 13:00 local (12:00 UTC). Vardar (champions 2025-26) beat Arsimi 1-0 last round; Vardar home form poor (1W 3L in last 4 home, 0.75 gf). First meeting 3-3.",
+  "news": "Confirmed in gol.mk schedule for Dec 2 13:00; no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Over 2.5 (Vardar 1.1 gf / 1.1 ga last 10 contradicts house 0.74), Vardar result-sides",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.gol.mk/fudbal/makedonija/pmfl/raspored",
+   "https://www.ffm.mk/en/natprevaruvanje/prva-mfl27/"
+  ]
+ },
+ {
+  "eid": "sr:match:77367476",
+  "fx": "FK Rabotnicki Skopje v FK Akademija Pandev",
+  "sport": "football",
+  "absences": "none reported",
+  "context": "Vtora Liga (West): Rabotnicki 3rd, 19 pts from 11 per snapshot; perfect home record 5/5 (3.8 gf). Akademija Pandev 5th, 0W in last 4 away (1.0 gf, 2.5 ga).",
+  "news": "Fixture confirmed for Wed Dec 2 (LiveSoccerTV); no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.18,
+    "p": 0.8045852918,
+    "why": "Rabotnicki 5/5 home wins (3.8 gf), Pandev lose 3 of last 4 away; DNB voids the draw. Own p 0.84 vs house 0.805"
+   }
+  ],
+  "avoid": "Over lines in a thin 2nd tier",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.livesoccertv.com/teams/north-macedonia/akademija-pandev/",
+   "https://www.livesoccertv.com/competitions/north-macedonia/vtora-liga/"
+  ]
+ },
+ {
+  "eid": "sr:match:76215764",
+  "fx": "US Albinoleffe U19 v Pro Vercelli 1892",
+  "sport": "football",
+  "absences": "n/a (youth)",
+  "context": "Coppa Italia Primavera round of 32, single game, pens if level (settles on 90 min); winner meets Roma. Youth - no picks.",
+  "news": "Confirmed 14:30 CET at CS Facchetti, Cologno al Serio",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all - youth",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.footballscouting.it/tornei/coppa-italia-primavera-2026-2027-sedicesimi-di-finale-il-programma-completo/"
+  ]
+ },
+ {
+  "eid": "sr:match:76215770",
+  "fx": "SSC Napoli U20 v SSC Bari",
+  "sport": "football",
+  "absences": "n/a (youth)",
+  "context": "Coppa Italia Primavera round of 32 single game at Stadio Piccolo, Cercola; winner meets Cesena. Recent Primavera 2 meeting 1-1. Youth - no picks.",
+  "news": "Confirmed 15:00 CET at Cercola",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all - youth",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.footballscouting.it/tornei/coppa-italia-primavera-2026-2027-sedicesimi-di-finale-il-programma-completo/",
+   "https://www.calcionapoli24.it/coppa_italia/coppa-italia-primavera-napoli-spezia-ai-trentaduesimi-di-finale-calendario-e-tabellone-n700302.html"
+  ]
+ },
+ {
+  "eid": "sr:match:76224304",
+  "fx": "GKS Tychy v Chrobry Glogow",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Puchar Polski 1/8 final, single-game knockout (90-min settlement). Chrobry poor form (1W in 10, 0.7 gf).",
+  "news": "Confirmed 15:00 CET (14:00 UTC), TVP Sport",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "result-sides (knockout); Chrobry Under (p<0.82)",
+  "confidence": 0.15,
+  "sources": [
+   "https://sportowefakty.wp.pl/pilka-nozna/puchar-polski",
+   "https://sport.tvp.pl/96777789/alt-cast-dzien-z-pucharem-polski-transmisja-na-zywo-online-live-stream-2122026"
+  ]
+ },
+ {
+  "eid": "sr:match:72962400",
+  "fx": "UD Leiria U23 v FC Felgueiras 1932 U23",
+  "sport": "football",
+  "absences": "n/a (youth)",
+  "context": "Portugal U23 Liga Revelacao - youth, no picks.",
+  "news": "no news found; fixture not confirmed in sources (no conflict found)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all - youth",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.365scores.com/pt/football/league/liga-revelacao-u23-7260"
+  ]
+ },
+ {
+  "eid": "sr:match:74289558",
+  "fx": "Qatar v Al Kharaitiyat SC",
+  "sport": "football",
+  "absences": "unknown",
+  "context": "Qatar 2nd Division; home side listed only as \"Qatar\" (likely a U23/national development side, not Qatar SC). Identity unclear.",
+  "news": "Kick-off conflict: football.com lists 06:15 on 02 Dec vs board 14:15 UTC; another page suggests a 12/01 date",
+  "veto": true,
+  "veto_reason": "kick-off/date conflict and unclear team identity",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.football.com/gh/sport/football/Qatar/2._Division/Qatar_vs_Al_Kharaitiyat_SC/sr:match:74289558"
+  ]
+ },
+ {
+  "eid": "sr:match:76638410",
+  "fx": "Doqarah FC v Al Baqaa",
+  "sport": "football",
+  "absences": "none reported",
+  "context": "Jordan League. Doqarah winless in last 6 (1W in 10, 0.8 gf); Al Baqaa won reverse 1-0.",
+  "news": "Preview confirms Dec 2; no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Al Baqaa DNB at p 0.53 - no edge large enough",
+  "confidence": 0.15,
+  "sources": [
+   "https://scores24.live/en/soccer/m-02-12-2026-doqarah-al-baqaa-prediction"
+  ]
+ },
+ {
+  "eid": "sr:match:77398734",
+  "fx": "Sporting Lagos FC v Rivers United FC",
+  "sport": "football",
+  "absences": "none reported (Victor Samuel key for Sporting Lagos; Chijioke Mbaoma for Rivers)",
+  "context": "NPFL rescheduled MD12 at Mobolaji Johnson Arena, Onikan. Sporting Lagos ~13th (17 pts/13), Rivers 6th (23 pts/14), a win puts Rivers level with 2nd. Rivers 0W in last 6 away (5D). Rivers just received N3m bonus after 1-1 at Shooting Stars.",
+  "news": "Confirmed Dec 2 15:00 GMT at Onikan; preview predicts 1-1",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.34,
+    "p": 0.670677,
+    "why": "NPFL structural home edge; Rivers 0W/5D/1L in last 6 away, Sporting Lagos unbeaten at home (1W 3D). Own p 0.72 vs house 0.67"
+   }
+  ],
+  "avoid": "Unders (p<0.82), Over 1.5 in low-scoring NPFL",
+  "confidence": 0.2,
+  "sources": [
+   "https://soccernet.ng/2026/12/sporting-lagos-vs-rivers-united-preview-team-news-npfl.html",
+   "https://www.footballinnigeria.com.ng/npfl/sporting-lagos-vs-rivers-united-moved-to-december-2/"
+  ]
+ },
+ {
+  "eid": "sr:match:72962402",
+  "fx": "Estrela Amadora v Rio Ave",
+  "sport": "football",
+  "absences": "n/a (youth)",
+  "context": "Portugal U23 Liga Revelacao - youth, no picks. Estrela earlier ended Rio Ave U23 eight-game win run.",
+  "news": "Confirmed on 365Scores agenda 02-12-2026 15:00",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all - youth",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.365scores.com/pt/football/league/liga-revelacao-u23-7260",
+   "https://rioavefc.pt/destaque/sub-23-caminhada-de-oito-vitorias-seguidas-travada-pelo-estrela-amadora/"
+  ]
+ },
+ {
+  "eid": "sr:match:77383462",
+  "fx": "Guadalajara v Club Leon",
+  "sport": "football",
+  "absences": "n/a (youth)",
+  "context": "Liga MX U21 Apertura 2026 semifinal first leg (two legs; return Sat Dec 5 at La Esmeralda). Chivas beat Leon 3-0 in regular season. Youth - no picks.",
+  "news": "Confirmed Wed Dec 2 10:00 local (16:00 UTC) at La Gigantera",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all - youth, knockout",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.chivasdecorazon.com.mx/en/noticias/41774/Chivas-Sub-21-venci-al-Len-y-estar-en-la-liguilla-del-AP26",
+   "https://sports.yahoo.com/high-school-sports/articles/cantera-rojiblanca-schedule-heres-chivas-125200969.html"
+  ]
+ },
+ {
+  "eid": "sr:match:76224308",
+  "fx": "Odra Opole v Ruch Chorzow",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Puchar Polski 1/8 final, single-game knockout. Odra poor (3W 7L last 10); Ruch won previous meeting 3-0.",
+  "news": "Confirmed 18:00 CET (17:00 UTC)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "result-sides (knockout)",
+  "confidence": 0.15,
+  "sources": [
+   "https://sportowefakty.wp.pl/pilka-nozna/puchar-polski"
+  ]
+ },
+ {
+  "eid": "sr:match:76341586",
+  "fx": "SC Heerenveen v De Treffers Groesbeek",
+  "sport": "football",
+  "absences": "Heerenveen: Hristiyan Petrov doubtful (returned injured from international duty); otherwise near-full squad. De Treffers: nearly fit squad.",
+  "context": "KNVB beker round 2, single game. De Treffers (amateur Tweede Divisie side, coach Theo Janssen) knocked out Heracles 1-0; Heerenveen in form (8W in 10). 400 away fans.",
+  "news": "Confirmed 18:45 CET at Abe Lenstra, ESPN 2",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.28,
+    "p": 0.754187,
+    "why": "In-form Eredivisie side v amateurs; Heerenveen last 6 all 2+ goals scored in 5, De Treffers games 3-3/2-2/1-3. Own p 0.77 vs 0.754 (90-min settlement)"
+   }
+  ],
+  "avoid": "Heerenveen -1.5 / result-sides (knockout rule); To Qualify 1.06 too short",
+  "confidence": 0.25,
+  "sources": [
+   "https://news.bet365.nl/nl-nl/article/sc-heerenveen-de-treffers-in-knvb-beker-blessures-opstellingen-h2h-tv-gids-vorm-voorspellingen-en-meer/2026113008455123859",
+   "https://www.voetbalgelderland.nl/de-treffers-vanavond-naar-friesland/",
+   "https://www.vi.nl/nieuws/knvb-beker-op-tv-op-deze-zender-komt-jouw-favoriete-club-deze-week"
+  ]
+ },
+ {
+  "eid": "sr:match:76626808",
+  "fx": "SL Benfica B v AVS Futebol SAD",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Liga Portugal 2 postponed R11 game, 18:00 Lisbon (BTV). Benfica B 21 pts from 11 v AVS 14 pts. AVS defence leaky (1.6 ga, 1-5 home loss recently).",
+  "news": "Confirmed Dec 2 18:00",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.21,
+    "p": 0.7855564949,
+    "why": "Benfica B lost 2 of 10 (0.8 ga), AVS 7 points behind and conceding 1.6. Own p 0.80 vs 0.786 (B-team, so modest)"
+   }
+  ],
+  "avoid": "integer Over 2; Overs (Benfica B low-event, 0-0 twice in last 6)",
+  "confidence": 0.2,
+  "sources": [
+   "https://diadejogo.pt/noticias/bom-dia-jogo-2026-12-02",
+   "https://www.apostaganha.com/benfica-b-vs-avs-prognostico-02-12-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:76341588",
+  "fx": "FC Eindhoven v K.v.v. Quick Boys",
+  "sport": "football",
+  "absences": "none found",
+  "context": "KNVB beker round 2 single game. Quick Boys (Tweede Divisie) in strong form 9W 1D in 10, scored in every game in sample; FC Eindhoven (KKD) concede 2.4 per game (2.17 at home).",
+  "news": "Confirmed 20:00 CET, ESPN 3; no preview found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.18,
+    "p": 0.8180614054,
+    "why": "Eindhoven concede 2.4/game, Quick Boys scored in 100% of last 20-sample, trend 0.90; cup tie with extra-time incentive to chase. Own p 0.85 vs 0.818"
+   }
+  ],
+  "avoid": "result-sides (knockout)",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.vi.nl/nieuws/knvb-beker-op-tv-op-deze-zender-komt-jouw-favoriete-club-deze-week",
+   "https://twenteinsite.nl/fc-twente-nieuws/programma-tweede-ronde-knvb-beker-fc-twente-wel-psv-feyenoord-en-az-deze-week-niet-in-actie"
+  ]
+ },
+ {
+  "eid": "sr:match:74317746",
+  "fx": "Como 1907 v US Cremonese",
+  "sport": "football",
+  "absences": "Como: Moise Kean and Jesus Rodriguez out injured; Caqueret, Diao, Addai just back. Cremonese (Serie B): Fabio Gerli, Alessandro Vogliacco, Salvatore Elia out.",
+  "context": "Coppa Italia round of 16, single game (settles on 90 min). Como heavy rotation expected (Monza derby and UCL trip to Sevilla next); came off 3-0 v Juventus. Cremonese beat Sampdoria 2-1. Winner v Milan/Monza.",
+  "news": "Confirmed 21:00 CET at Sinigaglia (Italia 1); Fabregas to rotate heavily",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Como 1X2/handicaps (knockout + rotation), Como team Over 1.5 (rotation, Kean out, trend 0.40)",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.diretta.it/news/coppa-italia-le-probabili-formazioni-di-como-cremonese-fabregas-prepara-il-turnover/nRqgoxp3/",
+   "https://www.sportsmole.co.uk/football/como/coppa-italia/preview/como-vs-cremonese-prediction-team-news-lineups_610226.html",
+   "https://www.goal.com/it/notizie/formazioni-como-cremonese-di-coppa-italia-le-ultime-sulla-partita-e-dove-vederla-in-tv-e-streaming/blt3b2d04649ded6d18"
+  ]
+ },
+ {
+  "eid": "sr:match:76341598",
+  "fx": "Fortuna Sittard v FC Twente Enschede",
+  "sport": "football",
+  "absences": "Fortuna: GK Mattijs Branderhorst likely out (ankle); rotation expected (3 games in a week). Twente: Van den Belt, Thorvaldsen, Kurowski, Unnerstall, Bruns out; Propper doubtful.",
+  "context": "KNVB beker round 2 single game, 21:00 CET. Twente had first-round bye (European commitments). Fortuna beat Sparta on pens in R1. Twente away 4/5 wins, 3.4 gf.",
+  "news": "Confirmed 21:00 at Fortuna Sittard Stadion; Fortuna rotating with first-choice keeper out",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "2",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.2,
+    "p": 0.8105148775,
+    "why": "To Qualify (incl. ET/pens) - allowed knockout instrument. Fortuna rotating and missing No.1 GK; Twente 7W in 10, 3.4 gf away. Own p 0.83 vs 0.81"
+   }
+  ],
+  "avoid": "Twente 1X2/handicaps (90-min knockout settlement)",
+  "confidence": 0.3,
+  "sources": [
+   "https://fortuna-online.nl/voorbeschouwing-fc-twente-thuis-4/",
+   "https://news.bet365.nl/nl-nl/article/knvb-beker-fortuna-sittard-twente-wedtips-mogelijke-opstellingen-en-waar-te-kijken/2026113005552109265",
+   "https://www.twentefans.nl/buijs-mist-7-spelers-bij-fortuna-zij-zijn-er-niet-klaar-voor/"
+  ]
+ },
+ {
+  "eid": "sr:match:76224300",
+  "fx": "Polonia Warszawa v Rakow Czestochowa",
+  "sport": "football",
+  "absences": "Rakow: Marko Perovic (ligament sprain) and Lamine Diaby-Fadiga (bruised ribs) out. Polonia: none reported.",
+  "context": "Puchar Polski 1/8 final single game, 21:00 CET. Polonia (1 Liga) unbeaten in 10, unbeaten in 5 at home; Rakow won 4 of last 5 but lost 1-2 to Piast last time. (One TVP listing showed 12:00 but most sources 21:00 CET = board 20:00 UTC.)",
+  "news": "Confirmed 21:00 CET at Stadion Polonii; Rakow two absentees",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.18,
+    "p": 0.817511,
+    "why": "Rakow away 2.6 gf / 2.0 ga, Polonia score in 95% of sample (1.8 gf); trend 0.90. Own p 0.84 vs 0.818"
+   }
+  ],
+  "avoid": "Rakow DNB/To Qualify (Polonia 10 unbeaten, cup upset risk)",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.mecze24.pl/aktualnosci/polonia-warszawa-rakow-czestochowa-typy-kursy-prognozy-02-12-2026",
+   "https://sportowefakty.wp.pl/pilka-nozna/puchar-polski"
+  ]
+ },
+ {
+  "eid": "sr:match:76626874",
+  "fx": "UD Leiria v Sporting Lisbon B",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Liga Portugal 2 postponed R11 game, 20:15 (SportTV1). Sporting B 2nd, 8W in 10 and 6/6 away wins (2.5 gf); Leiria 9th, home 4W in 5. One calendar (football.com) showed 12:15 but two sources say 20:15 = board.",
+  "news": "Confirmed 20:15 (maisfutebol, Diario de Jogo)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.28,
+    "p": 0.7551,
+    "why": "Leiria home games avg 3.0 goals, Sporting B away 3.5; last 6 of each 2+ goals in 11/12. Own p 0.80 vs 0.755"
+   },
+   {
+    "mid": "16",
+    "spec": "hcp=-1.5",
+    "desc": "Away (+1.5)",
+    "odds": 1.24,
+    "p": 0.775449,
+    "why": "Sporting B 2nd, 6/6 away wins; Leiria home favourite only p 0.45 so +1.5 catch allowed. Own p 0.82 vs 0.775"
+   }
+  ],
+  "avoid": "integer Over 2 / Under 3",
+  "confidence": 0.25,
+  "sources": [
+   "https://diadejogo.pt/noticias/bom-dia-jogo-2026-12-02",
+   "https://maisfutebol.iol.pt/hoje-vai-ser-noticia/agenda/hoje-vai-ser-noticia-179619840",
+   "https://www.365scores.com/football/league/liga-portugal-2-74/standings"
+  ]
+ },
+ {
+  "eid": "sr:match:77363078",
+  "fx": "Recoleta FC v Sportivo Luqueno",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Paraguay Clausura 2026 final round, 19:00 local at La Arboleda (=22:00 UTC). Recoleta home 3.0 gf / 1.75 ga (6-5, 3-0, 2-2); Luqueno lead H2H 6-1-2.",
+  "news": "Confirmed final round Dec 2 19:00 (ABC); motivation unclear",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.19,
+    "p": 0.80554414,
+    "why": "Recoleta home games avg 4.75 goals, Luqueno away 3.0; trend 0.80. Own p 0.82 vs 0.806 (final-round motivation unknown)"
+   }
+  ],
+  "avoid": "result-sides (motivation unknown, last round)",
+  "confidence": 0.2,
+  "sources": [
+   "https://abc.com.py/deportes/futbol/2026/12/01/los-arbitros-designados-para-la-ultima-fecha-del-torneo-clausura-2026",
+   "https://scores24.live/en/soccer/m-29-11-2026-cd-recoleta-sportivo-luqueno-prediction"
+  ]
+ },
+ {
+  "eid": "sr:match:77367754",
+  "fx": "Unan Managua v Managua FC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Liga Primera Nicaragua semifinal first leg (two legs). Managua FC qualified directly; UNAN came through the liguilla v Ferretti (pairing consistent with bracket, semifinal schedule itself not found). Managua FC eliminated Real Esteli in last season semi.",
+  "news": "Semifinal pairing consistent with La Prensa bracket; no confirmation of date found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "result-sides (two-legged knockout, away 1X2 p 0.68 < 0.75)",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.laprensani.com/2026/11/26/deportes/3816986-liguilla-liga-primera-real-esteli",
+   "https://www.laprensani.com/2026/11/22/deportes/3815318-clasificados-liguilla-semifinal-liga-primera"
+  ]
+ },
+ {
+  "eid": "sr:match:77357950",
+  "fx": "Deportivo Toluca FC v CF Cruz Azul",
+  "sport": "football",
+  "absences": "Cruz Azul: Amaury Garcia out (muscle injury, did not travel, up to 3 weeks). Toluca: Marcel Ruiz injured, Ivan Lopez doubtful, Franco Romero doubtful (knee); Luis Garcia, Bruno Mendez, Jesus Gallardo may leave for Intercontinental Cup duty (affects return leg).",
+  "context": "Liga MX Apertura 2026 semifinal first leg at Nemesio Diez 20:00 local; return Sat Dec 5 at Estadio Banorte. Two-legged knockout.",
+  "news": "Toluca with multiple absences; Cruz Azul without Amaury Garcia",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "result-sides (knockout); Over 1.5 at 1.17 below range; first-leg caution",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.debate.com.mx/deportes/toluca-y-cruz-azul-chocan-en-semifinales-con-la-mira-en-la-final-los-diablos-enfrentan-multiples-bajas-20261201-0131.html",
+   "https://vamoscruzazul.bolavip.com/noticias/una-baja-sensible-las-ausencias-de-cruz-azul-para-visitar-a-toluca-por-la-semifinal-de-ida-aaOW32P9Vjch",
+   "https://www.publimetro.com.mx/deportes/2026/12/01/semifinales-del-apertura-2026-de-liga-mx-donde-y-a-que-hora-ver-en-vivo-los-partidos-de-ida-y-vuelta/"
+  ]
+ },
+ {
+  "eid": "sr:match:77367756",
+  "fx": "Real Esteli FC v Diriangen FC Diriamba",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Liga Primera Nicaragua semifinal first leg (two legs). Diriangen qualified directly; Real Esteli via liguilla v Sebaco. Esteli home 4W 1D (2.8 gf); Diriangen away 5/5 wins.",
+  "news": "Pairing consistent with bracket; no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "result-sides (two-legged knockout)",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.laprensani.com/2026/11/26/deportes/3816986-liguilla-liga-primera-real-esteli"
+  ]
+ }
+]

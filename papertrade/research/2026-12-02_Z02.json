@@ -1,0 +1,616 @@
+[
+ {
+  "eid": "sr:match:76446706",
+  "fx": "Adana 1954 FK v Esenler Erokspor",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Ziraat Turkiye Kupasi 4th qualifying round, single-leg knockout (ET/pens; markets settle on 90 min). Adana 1954 strong at home (4W in 6, 2.17 gf); Esenler Erokspor away 2.17 gf, both sides' last 6 high-scoring.",
+  "news": "4th round programme confirmed for Dec 2 (13:30 TR = 10:30 UTC); no team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.18,
+    "p": 0.818681,
+    "why": "Both sides average 2+ goals in their recent games (Adana home 2.17 gf, Erokspor away 2.17 gf); 11 of 12 last games had 2+ goals; cup knockout pushes the trailing side forward. Est 0.84."
+   }
+  ],
+  "avoid": "Result-sides (single-leg knockout); integer Over 2.",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.fotomac.com.tr/turkiye-kupasi/2026/11/13/ziraat-turkiye-kupasinda-4-tur-mac-programi-aciklandi",
+   "https://turksporajansi.com/2026/12/01/turkiye-kupasinda-4-tur-basladi/"
+  ]
+ },
+ {
+  "eid": "sr:match:76446682",
+  "fx": "Ankara Keciorengucu v Mardin 1969 Spor",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Turkiye Kupasi 4th round single-leg knockout. Keciorengucu home form 1W-3D-1L (1.0 gf); Mardin 1969 away 2-0-3. Low-scoring, close tie (house home p 0.42).",
+  "news": "No team news found; fixture confirmed in the Dec 2 programme.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Everything: coin-flip knockout, low-scoring hosts; Under 4.5 p 0.806 is below the 0.82 Under gate.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.fotomac.com.tr/turkiye-kupasi/2026/11/13/ziraat-turkiye-kupasinda-4-tur-mac-programi-aciklandi"
+  ]
+ },
+ {
+  "eid": "sr:match:76446716",
+  "fx": "Batman Petrolspor v Malatya Yesilyurt Belediyespor",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Turkiye Kupasi 4th round knockout. Batman Petrolspor home 3-0-1 (2.5 gf); Malatya Yesilyurt Belediyespor unbeaten in 10 (7W) with 3.5 gf per game, but from a lower tier, which is why house has Batman at 0.75.",
+  "news": "No team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.47,
+    "p": 0.651582,
+    "why": "Malatya Yesilyurt last 10 average 4.6 total goals (3.5 gf, 1.1 ga) and Batman home games average 4.0; 5 of Batman's last 6 had 3+ goals. Lower-tier opposition attacking. Est 0.68 vs house 0.65 - fill-level, statistics only."
+   }
+  ],
+  "avoid": "Home result-side (knockout); +1.5/+2.5 catches for underdog with fav p 0.75.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.fotomac.com.tr/turkiye-kupasi/2026/11/13/ziraat-turkiye-kupasinda-4-tur-mac-programi-aciklandi"
+  ]
+ },
+ {
+  "eid": "sr:match:76446702",
+  "fx": "Silivrispor v Bursaspor",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Turkiye Kupasi 4th round single-leg knockout at Silivri Mujdat Gursu Stadium. Bursaspor (away fav, p 0.625) 6W-3D-1L last 10, unbeaten away; Silivrispor 4-1-0 at home.",
+  "news": "Venue Silivri Mujdat Gursu, 13:30 local; no team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.2,
+    "p": 0.807063,
+    "why": "Both teams in good scoring form (Silivrispor home 2.6 gf, Bursaspor 2.1 gf); 9 of 12 last games had 2+ goals. Est 0.82."
+   },
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.21,
+    "p": 0.7913214087,
+    "why": "DNB covers the draw in a knockout settled at 90 min; Bursaspor unbeaten in 9 of last 10, 0 away defeats in 5. Est 0.80. DNB allowed in knockouts."
+   }
+  ],
+  "avoid": "Away 1X2 (knockout, p 0.625 < 0.75).",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.fotomac.com.tr/turkiye-kupasi/2026/11/13/ziraat-turkiye-kupasinda-4-tur-mac-programi-aciklandi",
+   "https://www.sabah.com.tr/turkiye-kupasi/2026/11/14/iste-turkiye-kupasinda-4-tur-programi"
+  ]
+ },
+ {
+  "eid": "sr:match:76446710",
+  "fx": "Sivasspor v Muglaspor",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Turkiye Kupasi 4th round knockout. Sivasspor in poor form (1W in last 10, conceding 2.0); Muglaspor's games are wild (3-0, 0-2, 0-5, 0-6, 5-0, 4-3). H2H 1-1.",
+  "news": "Ekenler Beton Sivasspor v Muglaspor confirmed 13:30 local; no team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.18,
+    "p": 0.802825,
+    "why": "All of Muglaspor's last 6 had 2+ goals (avg 4.7), Sivasspor concede 2.0/game; trend 1.0 over 20 games. Est 0.84."
+   }
+  ],
+  "avoid": "Sivasspor result-side (knockout, poor form).",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.fotomac.com.tr/turkiye-kupasi/2026/11/13/ziraat-turkiye-kupasinda-4-tur-mac-programi-aciklandi"
+  ]
+ },
+ {
+  "eid": "sr:match:76446688",
+  "fx": "Eskisehir Anadolu Spor Faaliyetleri AS v Samsunspor",
+  "sport": "football",
+  "absences": "Samsunspor rotation expected for cup trip (no named list found).",
+  "context": "Turkiye Kupasi 4th round knockout. Super Lig Samsunspor away at amateur/regional Eskisehir Anadolu; Samsunspor 0W in last 5 away (0.8 gf).",
+  "news": "Kick-off 14:00 local (11:00 UTC) Dec 2 confirmed; venue reported as Osmangazi Universitesi pitch in one source and Anadolu Universitesi in another (both Eskisehir) - minor venue inconsistency, date/time agree.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Samsunspor DNB/result (rotation + 0/5 away form + knockout); Over 1.5 below 1.18.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.fotomac.com.tr/turkiye-kupasi/2026/11/13/ziraat-turkiye-kupasinda-4-tur-mac-programi-aciklandi",
+   "https://www.sozcu.com.tr/ziraat-turkiye-kupasi-4-tur-da-hakemler-belli-oldu-p385633"
+  ]
+ },
+ {
+  "eid": "sr:match:76446684",
+  "fx": "Antalyaspor v Bursa Yildirim Spor",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Turkiye Kupasi 4th round knockout at ADO Antalya Stadium, referee Onur Can Dolgun. Antalyaspor (coach Osman Ozkoylu) beat Karagumruk 3-0 in the league, ending a four-game winless run; Bursa Yildirimspor are a TFF 3. Lig (group 2) side.",
+  "news": "Antalyaspor host 3. Lig Bursa Yildirimspor after a 3-0 league win over Karagumruk; rotation likely but large class gap.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Antalyaspor -1/-1.5 and 1X2 (knockout result-side, rotation). Over-market fill removed: own estimate not above house p.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.akdenizmanset.com.tr/antalyaspor-turkiye-kupasinda-bursa-yildirimspor-karsisinda-tur-pesinde",
+   "https://www.haberantalya.com/antalyaspor-bugun-kupada-bursa-yildirimsporu-agirlayacak/534426",
+   "https://www.sozcu.com.tr/ziraat-turkiye-kupasi-4-tur-da-hakemler-belli-oldu-p385633"
+  ]
+ },
+ {
+  "eid": "sr:match:76446692",
+  "fx": "Bodrum FK v Eskisehirspor",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Turkiye Kupasi 4th round knockout at Bodrum Ilce Stadium. Bodrum FK 7W-2D-1L; Eskisehirspor (lower tier) unbeaten in 10, 4/4 away wins at 3.5 gf.",
+  "news": "Fixture confirmed Dec 2 15:00 local at Bodrum Ilce; no team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.18,
+    "p": 0.8217553076,
+    "why": "Eskisehirspor average 3.4 total goals per game, Bodrum 3.1; 11 of 12 last games had 2+ goals. Est 0.85."
+   }
+  ],
+  "avoid": "Bodrum 1X2 / -1 (knockout result-side vs an in-form opponent).",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.sozcu.com.tr/ziraat-turkiye-kupasi-4-tur-da-hakemler-belli-oldu-p385633",
+   "https://www.fotomac.com.tr/turkiye-kupasi/2026/11/30/ziraat-turkiye-kupasinda-4-eleme-turu-heyecani-iste-mac-takvimi"
+  ]
+ },
+ {
+  "eid": "sr:match:76446676",
+  "fx": "Orduspor 1967 v Fatih Karagumruk Istanbul",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Turkiye Kupasi 4th round knockout at 19 Eylul Stadium, referee Erdem Demirtas. Karagumruk (away fav p 0.47) lost 0-3 at Antalyaspor last weekend.",
+  "news": "Karagumruk lost 3-0 at Antalyaspor in their last league game; no squad news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Karagumruk result-side (knockout, poor form). Over-market fill removed: own estimate not above house p.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.sozcu.com.tr/ziraat-turkiye-kupasi-4-tur-da-hakemler-belli-oldu-p385633",
+   "https://www.akdenizmanset.com.tr/antalyaspor-turkiye-kupasinda-bursa-yildirimspor-karsisinda-tur-pesinde"
+  ]
+ },
+ {
+  "eid": "sr:match:76446680",
+  "fx": "Karacabey Belediyespor v Corum FK",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Turkiye Kupasi 4th round knockout. Corum FK (higher tier) away fav p 0.67; Karacabey home games 1.6 gf / 1.8 ga, Corum away 2.6 gf / 1.6 ga.",
+  "news": "No team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.43,
+    "p": 0.6682261446,
+    "why": "Corum's away games average 4.2 goals and Karacabey concede 1.8/game; 8 of 12 last games had 3+ goals. Est 0.70."
+   }
+  ],
+  "avoid": "Corum result-side (knockout).",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.fotomac.com.tr/turkiye-kupasi/2026/11/30/ziraat-turkiye-kupasinda-4-eleme-turu-heyecani-iste-mac-takvimi"
+  ]
+ },
+ {
+  "eid": "sr:match:76446704",
+  "fx": "Kocaelispor v Serik Belediyespor",
+  "sport": "football",
+  "absences": "no named absences found; Kocaelispor rotation likely",
+  "context": "Turkiye Kupasi 4th round knockout at Kocaeli stadium, 18:00 local. Kocaelispor (Super Lig) huge fav (0.92) v Serik Belediyespor (lower tier); Kocaelispor low-scoring (1.4 gf last 10).",
+  "news": "Kocaelispor v Serikspor confirmed 18:00 local Dec 2; no squad news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Over 2.5 at p 0.818: Kocaelispor's games rarely high-scoring (trend 0.5); rotation. Result-sides barred (knockout).",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.haber.tr/kocaelispor-ile-serikspor-turkiye-kupasi-4-tur-macinda-karsilasacak",
+   "https://www.sozcu.com.tr/ziraat-turkiye-kupasi-4-tur-da-hakemler-belli-oldu-p385633"
+  ]
+ },
+ {
+  "eid": "sr:match:76446724",
+  "fx": "Amed Sportif Faaliyetler v Karsiyaka",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Turkiye Kupasi 4th round knockout in Diyarbakir, 20:30 local. Amedspor (higher tier, p 0.83) v Karsiyaka who are 9W-1D-0L in their lower division (2.4 gf, 0.5 ga).",
+  "news": "Fixture confirmed 20:30 local; no team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Amed -1.5/-2 (knockout result-side; Karsiyaka in strong form); Karsiyaka catches with fav p 0.83. Over-market fill removed: own estimate not above house p.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.sozcu.com.tr/ziraat-turkiye-kupasi-4-tur-da-hakemler-belli-oldu-p385633"
+  ]
+ },
+ {
+  "eid": "sr:match:72478922",
+  "fx": "Real Sociedad v Real Madrid",
+  "sport": "football",
+  "absences": "Real Sociedad: Jon Aramburu (5th yellow, suspended), Ander Barrenetxea (hamstring), Yangel Herrera (calf/foot), Alvaro Odriozola (knee), Inaki Ruperez out; Jon Martin available. Real Madrid: Jude Bellingham (red card v Alaves; suspended per Sports Mole, appeal pending per Yahoo), Rodrygo (knee), Raul Asencio (leg), Endrick (groin) out; Konate doubtful; Alexander-Arnold back from illness.",
+  "context": "LaLiga midweek, Anoeta 19:00 local. Real Madrid (Mourinho) 9W in last 10, 5/5 away wins; Real Sociedad played Europa League last week (Jon Martin red there). Big-club fixture.",
+  "news": "Madrid without Bellingham (red), Rodrygo, Endrick, Asencio; La Real without suspended Aramburu plus Barrenetxea, Herrera, Odriozola.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Madrid result-side/DNB (big-club clash rule); totals - none at p>=0.82 (Under 5.5 p 0.80).",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.sportsmole.co.uk/football/real-madrid/race-for-the-la-liga-title/team-news/real-sociedad-vs-real-madrid-injury-suspension-list-predicted-xis_610213.html",
+   "https://sports.yahoo.com/soccer/articles/real-sociedad-vs-real-madrid-045200216.html",
+   "https://www.si.com/soccer/real-madrid-predicted-lineup-vs-real-sociedad-12-2-26",
+   "https://thehardtackle.com/round-up/2026/12/01/real-sociedad-vs-real-madrid-preview-prediction-probable-lineups-tactics-team-news-key-stats/"
+  ]
+ },
+ {
+  "eid": "sr:match:75763094",
+  "fx": "Stade Lausanne Ouchy v FC Sion",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Swiss Cup round of 16, single-leg knockout (settles on 90 min). Challenge League Stade Lausanne-Ouchy unbeaten in 10 (0.4 ga) v Super League Sion.",
+  "news": "Tie confirmed among round-of-16 pairings; no team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Sion result-side (knockout, p 0.50); Over 1.5 - SLO concede 0.4/game.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.20min.ch/story/auslosung-yb-gegen-basel-hammerduell-im-cup-achtelfinal-782924337325"
+  ]
+ },
+ {
+  "eid": "sr:match:75763082",
+  "fx": "Yverdon-Sport v FC Thun",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Swiss Cup round of 16 knockout, Stade Municipal Yverdon 19:00 local. Yverdon home 3-2-0 (2.2 gf); Thun's away games wild (3.4 gf, 4.2 ga per game, e.g. 5-4, 2-3, 0-4). Furkan Dursun leads Thun's cup scoring.",
+  "news": "FC Thun match preview confirms 19:00 kick-off at Yverdon; no absences reported.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "29",
+    "spec": null,
+    "desc": "Yes",
+    "odds": 1.42,
+    "p": 0.657887,
+    "why": "Thun's last 5 away games averaged 7.6 total goals with both sides scoring in most; Yverdon score 2.2/game at home; knockout open game. Est 0.69 vs house 0.66."
+   }
+  ],
+  "avoid": "Result-sides (knockout, near coin-flip).",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.fcthun.ch/de/news/2026/matchvorschau-cup-yverdon-thun"
+  ]
+ },
+ {
+  "eid": "sr:match:75763088",
+  "fx": "FC St. Gallen 1879 v Lugano",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Swiss Cup round of 16 knockout, Kybunpark 19:30 local. Lugano are Super League leaders (4-point cushion) after a 2-2 at Luzern on Sunday; St. Gallen 3/3 home wins. H2H 5-0 and 1-4.",
+  "news": "Lugano drew 2-2 at Luzern Sunday, still 4 points clear at the top; no injury news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result-sides (knockout, top-side clash); Over 1.5 under 1.18.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.fcsg.ch/pages/news/alles-nomol-cup-duell-gegen-lugano",
+   "https://cup.fcsg.ch/"
+  ]
+ },
+ {
+  "eid": "sr:match:75763090",
+  "fx": "FC Wil 1900 v FC Luzern",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Swiss Cup round of 16 knockout at Lidl Arena. Challenge League Wil (first last-16 in four years) v Super League Luzern, who drew 2-2 with leaders Lugano on Sunday. Wil home games average 4.5 goals.",
+  "news": "Wil hope for a cup upset v Luzern; no absences reported.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.46,
+    "p": 0.655653,
+    "why": "Wil home games average 4.5 goals (2.75 gf / 1.75 ga); Luzern's last 10 average 3.9 total goals and they drew 2-2 v Lugano; underdog hosts must attack in a one-off tie. Est 0.68 vs house 0.656."
+   }
+  ],
+  "avoid": "Luzern 1X2 (knockout, p 0.56).",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.beloud.com/news/150311741",
+   "https://www.fcsg.ch/pages/news/alles-nomol-cup-duell-gegen-lugano"
+  ]
+ },
+ {
+  "eid": "sr:match:77107420",
+  "fx": "CD Mirandes v Leganes",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Copa del Rey 2nd round, single-leg knockout at Anduva, 20:00 local. Mirandes went through on penalties after 3-3 at Atletico Tordesillas; Leganes won 1-0 at Alcorcon. Even tie (0.36/0.36).",
+  "news": "No TV; no team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Everything - coin-flip knockout.",
+  "confidence": 0.1,
+  "sources": [
+   "https://es.wikipedia.org/wiki/Anexo:Segunda_ronda_de_la_Copa_del_Rey_de_f%C3%BAtbol_2026-27",
+   "https://www.sportaragon.com/futbol-aragon/copa-rey-hoy-horarios-donde-ver-12-partidos-miercoles/20261202092118163999.html"
+  ]
+ },
+ {
+  "eid": "sr:match:77107424",
+  "fx": "CE Sabadell FC v Sporting Gijon",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Copa del Rey 2nd round knockout at Nova Creu Alta. Sabadell beat Utebo 3-0 in R1; Sabadell 4 home draws in 4 (0.5 gf). Low-scoring.",
+  "news": "No rotation/team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Unders below 0.82; result-sides (knockout).",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.sportaragon.com/futbol-aragon/copa-rey-horarios-donde-ver-28-partidos-segunda-ronda/20261130103601163846.html"
+  ]
+ },
+ {
+  "eid": "sr:match:77107442",
+  "fx": "Club Deportivo Eldense v Tenerife CD",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Copa del Rey 2nd round knockout at Nuevo Pepico Amat. Eldense beat Atletico Baleares 1-0, Tenerife beat Badajoz 5-2 in R1.",
+  "news": "No team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result-sides (knockout); Unders below 0.82.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.sportaragon.com/futbol-aragon/copa-rey-horarios-donde-ver-28-partidos-segunda-ronda/20261130103601163846.html"
+  ]
+ },
+ {
+  "eid": "sr:match:77107412",
+  "fx": "Cultural Leonesa v CD Castellon",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Copa del Rey 2nd round knockout at Reino de Leon. Castellon concede 0.3/game over last 10; Cultural score 1.0/game.",
+  "news": "No team news found; A Punt broadcasts.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Castellon result-side (knockout); Unders below 0.82.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.sportaragon.com/futbol-aragon/copa-rey-horarios-donde-ver-28-partidos-segunda-ronda/20261130103601163846.html"
+  ]
+ },
+ {
+  "eid": "sr:match:77107416",
+  "fx": "Zamora CF v Valladolid",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Copa del Rey 2nd round knockout at Ruta de la Plata. Zamora beat Coruxo 2-0 in R1; Valladolid (Segunda) favourites 0.45.",
+  "news": "No team news found; no TV.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Valladolid result-side (knockout).",
+  "confidence": 0.1,
+  "sources": [
+   "https://es.wikipedia.org/wiki/Anexo:Segunda_ronda_de_la_Copa_del_Rey_de_f%C3%BAtbol_2026-27"
+  ]
+ },
+ {
+  "eid": "sr:match:75024616",
+  "fx": "CD Egues v Beti Kozkor KE",
+  "sport": "football",
+  "absences": "n/a (amateur)",
+  "context": "Spanish Tercera Federacion Group 15 (amateur). Valle de Egues (formerly CD Egues) v Beti Kozkor.",
+  "news": "Only betting-site listings found; they disagree on kick-off (19:15 vs 11:15 on Dec 2), no official confirmation.",
+  "veto": true,
+  "veto_reason": "Kick-off time conflict between sources; amateur competition with no official listing found.",
+  "picks": [],
+  "avoid": "All markets.",
+  "confidence": 0.1,
+  "sources": [
+   "https://betmaster.com.mx/es-mx/sportsbook/sports/soccer/match/5860102",
+   "https://en.wikipedia.org/wiki/CD_Valle_de_Eg%C3%BC%C3%A9s"
+  ]
+ },
+ {
+  "eid": "sr:match:75763092",
+  "fx": "Young Boys Bern v Basel",
+  "sport": "football",
+  "absences": "Basel: Bennett Hoch (injured), Keigo Tsunemoto (post-illness, not fit), Kaio Eduardo out. YB: Cedric Zesiger thigh injury reported ~6 weeks ago, current status unconfirmed.",
+  "context": "Swiss Cup round of 16 knockout, Wankdorf 20:30 local. Klassiker; YB 8W in 10, Basel 2W in 10 (2.4 ga).",
+  "news": "Basel coach Jokanovic: 'we can win at YB'; Basel without Hoch, Tsunemoto, Kaio Eduardo.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result-sides (knockout + big-club clash); totals none at p>=0.82.",
+  "confidence": 0.15,
+  "sources": [
+   "https://fcb.ch/pages/news/cup-achtelfinale-gegen-den-bsc-young-boys",
+   "https://www.nau.ch/sport/fussball/fc-basel-jokanovic-glaube-wir-konnen-bei-yb-gewinnen-67208894",
+   "https://www.bazonline.ch/schweizer-cup-fc-basel-trifft-am-2-dezember-auf-yb-774148713716"
+  ]
+ },
+ {
+  "eid": "sr:match:77107398",
+  "fx": "Arosa SC v Celta",
+  "sport": "football",
+  "absences": "Celta: Miguel Roman, Hugo Gonzalez injured; Iago Aspas, Pablo Duran rested in Vigo; Marcos Alonso, Javi Rueda not called up (Barcelona trip Saturday); Faye and Yoel Lago return; five Fortuna (B team) players in squad.",
+  "context": "Copa del Rey 2nd round knockout at A Lomba, 21:00 local. Celta on a three-match losing run, heavily rotated; Arosa (lower tier) score 2.0/game at home.",
+  "news": "Celta travel without Aspas, Duran, Alonso, Rueda; Giraldez warns of a tough tie.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Celta 1X2/handicaps (knockout, rotation, losing run); Celta Over 1.5 (house 0.77 above own est).",
+  "confidence": 0.2,
+  "sources": [
+   "https://metropolitano.gal/celta-de-vigo/la-convocatoria-del-celta-ante-el-arosa-sc-en-copa-cuatro-descansos-dos-lesionados-y-cinco-del-fortuna/",
+   "https://rccelta.es/en/equipo/actualidad/celta-squad-list-for-copa-del-rey-clash-against-arosa-sc/"
+  ]
+ },
+ {
+  "eid": "sr:match:77107418",
+  "fx": "CF Rayo Majadahonda v Mallorca",
+  "sport": "football",
+  "absences": "Mallorca: Arnau Tenas, Martin Valjent, Sergi Darder, Pablo Torre likely rested; B-team players travel.",
+  "context": "Copa del Rey 2nd round knockout at Cerro del Espino, 21:00 local. Rayo Majadahonda bottom of their Primera RFEF group (8 pts, 10 defeats in 14, 0.4 gf/game over last 10).",
+  "news": "Luis Garcia leaves key players in Palma to rest; Majadahonda last in their group.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.34,
+    "p": 0.7163082604,
+    "why": "DNB only needs Majadahonda not to win: hosts are bottom with 10 losses in 14 and score 0.4/game; even a rotated Mallorca has a top-flight edge. Est 0.77 vs house 0.716. DNB permitted in knockouts."
+   }
+  ],
+  "avoid": "Mallorca 1X2 (knockout, rotation); Unders on the hosts (below 0.82).",
+  "confidence": 0.3,
+  "sources": [
+   "https://majadahondamagazin.es/un-mallorca-con-dudas-y-portero-suplente-confia-en-eliminar-al-rayo-majadahonda-esta-noche-2100-en-la-copa-del-rey/",
+   "https://www.ultimahora.es/deportes/real-mallorca/2026/12/02/2761765/mallorca-quiere-esquivar-trampa-copa.html"
+  ]
+ },
+ {
+  "eid": "sr:match:77107390",
+  "fx": "Sestao River Club v Villarreal",
+  "sport": "football",
+  "absences": "Villarreal: Juan Foyth, Ilias Akhomach, Alassane Diatta out; Nathan Saliba listed injured in one source; Renato Veiga doubtful (sources conflict). Rotation confirmed by Inigo Perez.",
+  "context": "Copa del Rey 2nd round knockout at Las Llanas, 21:00 local. Sestao top of their Segunda Federacion group, unbeaten in 10, 6/6 home wins (2.33 gf); Villarreal in the Champions League.",
+  "news": "Inigo Perez confirms rotations; Sestao 'lanzado' at the top of their group.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "19",
+    "spec": "total=0.5",
+    "desc": "Over 0.5",
+    "odds": 1.57,
+    "p": 0.603036,
+    "why": "Sestao River team to score: they have scored in all 6 home games (2.33 gf) and face a rotated Villarreal missing Foyth/Diatta/possibly Veiga, who concede 1.5/game away. Est 0.66 vs house 0.60."
+   }
+  ],
+  "avoid": "Villarreal result-side/handicaps (knockout, rotation).",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.infobae.com/espana/agencias/2026/12/01/un-sestao-river-lanzado-recibe-a-un-villarreal-de-champions-en-las-llanas/",
+   "https://www.vavel.com/es/futbol/2026/12/01/villarreal/1281668-el-submarino-amarillo-busca-hundir-al-sestao.html",
+   "https://bilbaohiria.com/deportes/sestao-river-villarreal-copa-del-rey-inigo-perez-las-llanas"
+  ]
+ },
+ {
+  "eid": "sr:match:72478918",
+  "fx": "Barcelona v Atletico Madrid",
+  "sport": "football",
+  "absences": "Barcelona: Frenkie de Jong (calf, ~5 weeks), Fermin Lopez (suspended), Marc Bernal, Xavi Espart, Roony Bardghji out; Christensen doubtful; Balde status conflicting; Rodri back from hamstring. Atletico: Ademola Lookman (knee), Alexander Sorloth (calf), Cristian Romero (muscle) out; Marc Pubill suspended; Jonathan David near fitness.",
+  "context": "LaLiga top-two clash at Camp Nou: Barcelona 39 pts (six straight wins) v Atletico 34. Barca play Manchester City next (UCL).",
+  "news": "Barca without De Jong and suspended Fermin; Atletico without Lookman, Sorloth, Romero and suspended Pubill.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result-sides (big-club clash); totals none at p>=0.82 (Under 5.5 0.814).",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.goal.com/en/news/barcelona-atletico-madrid-laliga-preview/blt3a672255fa444e9f",
+   "https://sports.yahoo.com/soccer/articles/jong-calf-injury-leaves-barcelona-071800985.html",
+   "https://m.dongqiudi.com/en/news/307592"
+  ]
+ },
+ {
+  "eid": "sr:match:77287410",
+  "fx": "New England Revolution v Philadelphia Union",
+  "sport": "football",
+  "absences": "New England: Leo Campana, Alejandro Bedoya out; Griffin Yow questionable. Philadelphia: Japhet Sery Larsen, Finn Sundstrom out (concussions); Andre Blake, Frankie Westfield questionable.",
+  "context": "MLS Cup Playoffs Round One Game 3 (series 1-1), winner-take-all at Gillette Stadium, 7pm ET; level after 90 goes to penalties. Game 1 NE won 2-1 in Philadelphia, Game 2 Union won 1-0.",
+  "news": "Decisive Game 3; Union's Blake could return in goal.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result-sides (knockout); goals - series games had 3 and 1 goals, no edge.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.mlssoccer.com/news/mls-player-status-report-round-one-best-of-3-series-game-3-x4376",
+   "https://www.bostonglobe.com/2026/12/01/sports/mls-playoffs-revolution-union-game-3-preview-analysis/",
+   "https://www.espn.com/soccer/schedule/_/league/usa.1"
+  ]
+ },
+ {
+  "eid": "sr:match:77287398",
+  "fx": "Saint Louis City SC v Los Angeles FC",
+  "sport": "football",
+  "absences": "St. Louis: Carlo Holse (knee), Celio Pompeu (knee) out; Alex Matan questionable. LAFC: Tyler Boyd, Cabral Carter, Jacob Shaffelburg (rest of postseason), Thayllon out.",
+  "context": "MLS Round One Game 3 (series 1-1), winner-take-all at Energizer Park, 8:30pm ET; penalties if level after 90. LAFC sacked Marc Dos Santos during a mediocre second half of the season. H2H 1-4, 3-2.",
+  "news": "Decisive Game 3; LAFC without Shaffelburg, Boyd; St. Louis without Holse, Pompeu.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.23,
+    "p": 0.787241109,
+    "why": "St. Louis games average 4.1 goals (2.0 gf / 2.1 ga), LAFC 3.4; the two series games produced 5 goals each; MLS averages ~3 goals. Est 0.82 vs house 0.787."
+   }
+  ],
+  "avoid": "Result-sides (knockout).",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.mlssoccer.com/news/mls-player-status-report-round-one-best-of-3-series-game-3-x4376",
+   "https://www.stlmag.com/news/sports/st-louis-city-sc-lafc-game-three-keys-playoffs/",
+   "https://canadiansoccerdaily.com/2026/12/01/mathieu-choinieres-lafc-visit-st-louis-city-in-winner-take-all-game-3-for-mls-western-conference-semifinal-spot"
+  ]
+ }
+]
