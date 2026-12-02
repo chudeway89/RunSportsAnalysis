@@ -1,0 +1,611 @@
+[
+ {
+  "eid": "sr:match:75879042",
+  "fx": "FC Urartu Yerevan 2 v FC Shirak Gyumri 2",
+  "sport": "football",
+  "absences": "none reported",
+  "context": "Reserve v reserve (Urartu-2 v Shirak-2) in Armenian First League; FFA fixture list confirms 02/12 15:00 local (=11:00 UTC) at Urartu 3rd pitch, Yerevan.",
+  "news": "Date/venue confirmed by FFA; reserve sides, no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Reserve sides: no result-side picks; Shirak-2 concede 2.7/g but O2.5 p0.65 is mid-band.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.ffa.am/en/first-league"
+  ]
+ },
+ {
+  "eid": "sr:match:75879040",
+  "fx": "Noah Yerevan 2 v FC Ararati Araks",
+  "sport": "football",
+  "absences": "none reported",
+  "context": "Noah-2 is a reserve side. FFA fixture list shows Noah-2 v 'Avshar Ararat' 02/12 15:00 local at the Football Academy, Ejmiatsin; SportyBet lists opponent as 'FC Ararati Araks' - opponent identity does not match cleanly.",
+  "news": "FFA lists Noah-2 v Avshar Ararat at the same time; opponent name mismatch with the board.",
+  "veto": true,
+  "veto_reason": "Opponent identity/data conflict (board 'Ararati Araks' vs FFA 'Avshar Ararat'); reserve side.",
+  "picks": [],
+  "avoid": "Everything.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.ffa.am/en/first-league"
+  ]
+ },
+ {
+  "eid": "sr:match:76420382",
+  "fx": "Gabala FK v Shahdagh-Samur Gusar",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Azerbaijan Cup 1/8 final (knockout). 7M lists Gabala v Shahdagh Qusar 02/12. Shahdagh (8W-1D-1L last 10, 2.7 GF / 0.3 GA, likely lower-tier opposition) in strong form; Gabala 3W in 10.",
+  "news": "Cup R16 confirmed for 02/12; no lineup news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No result-side in knockout; house makes Gabala 0.55 fav while form favours Shahdagh - divergence, stay out.",
+  "confidence": 0.15,
+  "sources": [
+   "https://qol.az/news/233806-azerbaycan-kubokunda-son-18-finalcilar-mueyyenlesir",
+   "https://apasport.az/azerbaycan/azerbaycan-kuboku-18-final-merhelesinin-teyinatlari-237522",
+   "https://www.365scores.com/en-us/football/league/cup-5804",
+   "https://data.7msport.com/matches_data/671/en/index.shtml"
+  ]
+ },
+ {
+  "eid": "sr:match:76420386",
+  "fx": "Neftchi Baku PFC v Safa",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Azerbaijan Cup 1/8 final (knockout). Neftchi unbeaten in 10 (7W-3D); Safa 2W in 10. H2H 4-1.",
+  "news": "Neftchi host Safa in same round as Gabala and Araz; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Neftchi 1X2 1.19 is a result-side in a knockout (banned); goal lines mid-band.",
+  "confidence": 0.15,
+  "sources": [
+   "https://qol.az/news/233806-azerbaycan-kubokunda-son-18-finalcilar-mueyyenlesir",
+   "https://apasport.az/azerbaycan/azerbaycan-kuboku-18-final-merhelesinin-teyinatlari-237522",
+   "https://www.365scores.com/en-us/football/league/cup-5804",
+   "https://data.7msport.com/matches_data/671/en/index.shtml"
+  ]
+ },
+ {
+  "eid": "sr:match:76161574",
+  "fx": "FK BSK Banja Luka v NK Siroki Brijeg",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Bosnian Premijer Liga; NFSBiH lists BSK v Široki Brijeg 02/12 13:00 local (=12:00 UTC). Široki lost 1-2 to Zrinjski last round; BSK winless in 4 at home (0W-3D-1L).",
+  "news": "Date/time confirmed by NFSBiH; no absences found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All lines mid-band (Under 3.5 p0.75 < 0.82).",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.nfsbih.ba/takmicenja/nogomet-muskarci/wwin-liga-bih/"
+  ]
+ },
+ {
+  "eid": "sr:match:76420384",
+  "fx": "Cabrayil v Shamakhi FK",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Azerbaijan Cup 1/8 final (knockout). Shamakhi listed among 1/8-finalists; Cabrayil fixture date not independently confirmed.",
+  "news": "No independent confirmation of date found; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No result-side in knockout; Shamakhi away fav at p0.61 only.",
+  "confidence": 0.1,
+  "sources": [
+   "https://qol.az/news/233806-azerbaycan-kubokunda-son-18-finalcilar-mueyyenlesir",
+   "https://apasport.az/azerbaycan/azerbaycan-kuboku-18-final-merhelesinin-teyinatlari-237522",
+   "https://www.365scores.com/en-us/football/league/cup-5804",
+   "https://data.7msport.com/matches_data/671/en/index.shtml"
+  ]
+ },
+ {
+  "eid": "sr:match:76420380",
+  "fx": "Sumgayit FK v Qarabag",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Azerbaijan Cup 1/8 final (knockout), confirmed 02/12 19:00 local (=15:00 UTC) at Mehdi Huseynzade stadium, Sumgayit. Qarabag in European season - rotation likely in cup; Qarabag away last 5: 0.6 GF, three 0-0s.",
+  "news": "Referees appointed (Cavid Celilov); Qarabag won last cup meeting 3-0 (2011/12). No lineups.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Qarabag 1X2 1.33 = result-side in knockout (banned) and rotation risk; Over 1.5 risky given Qarabag away 0-0s.",
+  "confidence": 0.15,
+  "sources": [
+   "https://qol.az/news/233806-azerbaycan-kubokunda-son-18-finalcilar-mueyyenlesir",
+   "https://apasport.az/azerbaycan/azerbaycan-kuboku-18-final-merhelesinin-teyinatlari-237522",
+   "https://www.365scores.com/en-us/football/league/cup-5804",
+   "https://data.7msport.com/matches_data/671/en/index.shtml"
+  ]
+ },
+ {
+  "eid": "sr:match:77363122",
+  "fx": "FK Arsenal Dzerzhinsk v FC Slutsk",
+  "sport": "football",
+  "absences": "Arsenal Dzerzhinsk: head coach Igor Trukhov and two assistants left before the play-off.",
+  "context": "Relegation/promotion play-off FIRST LEG (two-legged; return 5 Dec in Slutsk). Played at FC Minsk stadium, 18:00 local (=15:00 UTC). Arsenal finished 14th (27 pts) in Vysshaya Liga; Slutsk 3rd in First League (7W in last 10).",
+  "news": "Play-off 1st leg confirmed 02/12 18:00 at FC Minsk stadium; Arsenal coaching staff departed.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No result-side in a two-legged knockout; house favours Arsenal (p0.45) despite coaching exodus and 1W in 10 - avoid Arsenal sides.",
+  "confidence": 0.15,
+  "sources": [
+   "https://pressball.by/news/football/pervyj-stykovoj-match-za-pravo-uchastiya-v-betera-vysshej-lige-projdet-na-stadione-fk-minsk/",
+   "https://bel.football/news/betera-vysshaya-liga-perehodnye-matchi-pervaya-igra-arsenal-protiv-slucka",
+   "https://dzr.by/30112026/v-otpusk-poka-rano-porazhenie-v-vitebske-otpravlyaet-arsenal-v-stykovye-matchi/"
+  ]
+ },
+ {
+  "eid": "sr:match:77247918",
+  "fx": "Simmeringer SC v LAC Inter",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Amateur Wiener Stadtliga round 15, rescheduled ('neuer Spieltermin') to Wed 02.12 18:00 CET (=17:00 UTC) per ligaportal. Simmeringer bottom (9 pts, 3W-10L); LAC-Inter 2nd (23 pts). A LAC club schedule page showed a different 02/12 opponent but ligaportal's round preview confirms this fixture.",
+  "news": "Rescheduled R15 game confirmed for 02.12 18:00; LAC-Inter title chaser v last-placed Simmering.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Amateur competition: no Unders; LAC away 1X2 p0.71 < 0.75.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.ligaportal.at/wien/wiener-liga/vorschau/44951-wiener-stadtliga-2026-2027-interwetten-vorschau-runde-15",
+   "https://www.firstviennafc.at/u23/tabelle.html",
+   "https://ticker.ligaportal.at/mannschaft/949/landstrasser-ac-inter/spielplan"
+  ]
+ },
+ {
+  "eid": "sr:match:76161580",
+  "fx": "FK Sarajevo v FK Velez Mostar",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Bosnian Premijer Liga; NFSBiH lists Sarajevo v Velež 02/12 18:00 local (=17:00 UTC). Sarajevo lost 2-3 at Borac last round; Velež won 1-0 v Željezničar. Sarajevo 3/3 at home; Velež 1W in 5 away.",
+  "news": "Date confirmed; historic big-club fixture, no absences found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Big-club clash: no result-side; Velež +1.5 catch banned (fav p0.59 >= 0.55); Under 3.5 p0.79 < 0.82.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.nfsbih.ba/takmicenja/nogomet-muskarci/wwin-liga-bih/"
+  ]
+ },
+ {
+  "eid": "sr:match:75619132",
+  "fx": "Unisport Du Haut Nkam v Coton Sport de Garoua",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Cameroon Elite One; last found meeting (Mar 2026) Unisport won 1-0 at Bafang. No 2026-27 December schedule found to confirm date.",
+  "news": "No news found for this December fixture.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Unverified date; all lines mid-band.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.camfoot.com/championnat/elite-one-qui-va-arreter-unisport-du-haut-nkam,543060.html",
+   "https://footazimuts.com/elite-one-unisport-coton-sport-12e-journee/"
+  ]
+ },
+ {
+  "eid": "sr:match:77398818",
+  "fx": "Vienna Amateure v TWL Elektra",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "First Vienna FC Amateure (RESERVE side) v Team Wiener Linien Elektra, Wiener Stadtliga R15 rescheduled to Wed 02.12 18:30 CET (=17:30 UTC) per ligaportal.",
+  "news": "Date confirmed (rescheduled); reserve/amateur.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Reserve side + amateur league: no picks.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.ligaportal.at/wien/wiener-liga/vorschau/44951-wiener-stadtliga-2026-2027-interwetten-vorschau-runde-15",
+   "https://www.firstviennafc.at/u23/tabelle.html"
+  ]
+ },
+ {
+  "eid": "sr:match:77135118",
+  "fx": "Guarani de Paripueira Al v Independente Atalaia AL",
+  "sport": "football",
+  "absences": "n/a (women's)",
+  "context": "Women's state championship (Alagoano). Extreme scorelines in recent form (15-0, 12-0, 0-9).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Women's: no picks; Home -1.5 p0.54 not a clear-mismatch goals line.",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:77260234",
+  "fx": "Resende FC RJ v Americano RJ",
+  "sport": "football",
+  "absences": "n/a (U20)",
+  "context": "U20 Carioca Série A2 youth fixture.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Youth: no picks.",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:75449128",
+  "fx": "Always Ready v Blooming Santa Cruz",
+  "sport": "football",
+  "absences": "Blooming: Julio Vila, Juan González and Richard Spenhay suspended (red cards in the Santa Cruz clásico).",
+  "context": "Bolivian top flight, confirmed 02/12 15:00 local (=19:00 UTC) at Municipal de El Alto (~4,000 m altitude). Always Ready (title race, 2nd) 4/4 home wins at 3.25 GF/g; Blooming mid-table (11th per Wikipedia table), away 1W in 5 conceding 2.2/g.",
+  "news": "Blooming without three suspended players for trip to El Alto; Always Ready chasing title.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.25,
+    "p": 0.7641380755,
+    "why": "Altitude home side scoring 3.25/g at home, Blooming conceding 2.2/g away and missing 3 suspended players; my p 0.79 v house 0.76."
+   }
+  ],
+  "avoid": "Unders; Blooming anything.",
+  "confidence": 0.3,
+  "sources": [
+   "https://diez.bo/futbol/blooming-no-podra-contar-con-vila-gonzalez-y-spenhay-ante-always-ready_1796132515",
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Bolivia_2026",
+   "https://footballdatabase.com/league-scores-tables/bolivia-division-profesional-2026"
+  ]
+ },
+ {
+  "eid": "sr:match:76161578",
+  "fx": "HSK Zrinjski Mostar v FK Borac Banja Luka",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Bosnian Premijer Liga top clash; NFSBiH lists Zrinjski v Borac 02/12 20:30 local (=19:30 UTC). Zrinjski 8W in 10 (beat Široki 2-1 last round), unbeaten and 0 GA in 3 home; Borac 7W in 10, beat Sarajevo 3-2.",
+  "news": "Date confirmed; top-of-table big-club clash, no absences found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Big-club clash: no result-side; Under 3.5 p0.79 < 0.82.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.nfsbih.ba/takmicenja/nogomet-muskarci/wwin-liga-bih/"
+  ]
+ },
+ {
+  "eid": "sr:match:77155964",
+  "fx": "CD O'Higgins v Colo-Colo",
+  "sport": "football",
+  "absences": "Colo-Colo: Javier Correa (knee, out for season), Claudio Aquino (post-appendectomy); Diego Ulloa conflicting (rib fracture per one source, named in squad per another). Víctor Felipe Méndez returns. Arturo Vidal expected in midfield.",
+  "context": "Copa Chile SEMIFINAL FIRST LEG (two-legged; return ~10 Dec, venue unconfirmed). Estadio El Teniente, Rancagua, 19:00 local (=22:00 UTC). Colo-Colo reigning league champions, 7 unbeaten; O'Higgins beat Colo-Colo 4-1 in July group stage.",
+  "news": "1st leg semi confirmed 02/12 19:00 in Rancagua; Colo-Colo missing Correa and Aquino.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Knockout first leg: no result-side; Colo-Colo DNB 1.18 at floor with away record 2W in 4.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.elrancaguino.cl/2026/12/01/ohiggins-y-colo-colo-juegan-su-primer-partido-por-la-semifinal/",
+   "https://dalealbo.cl/copa-chile/con-lo-mejor-los-citados-de-colo-colo-para-la-semifinal-ida-de-la-copa-chile-ante-ohiggins",
+   "https://dalealbo.cl/copa-chile/las-bajas-que-lamenta-colo-colo-por-las-semifinales-de-copa-chile-ante-ohiggins"
+  ]
+ },
+ {
+  "eid": "sr:match:75449130",
+  "fx": "The Strongest v CA Nacional Potosi",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Bolivian top flight, Hernando Siles La Paz (3,600 m) 02/12 18:30 local (=22:30 UTC). The Strongest top-3 contender, 3W-1L at home scoring 2.75/g; Nacional Potosí high-scoring (2.7 GF/1.5 GA, recent 5-0, 5-1, 5-5).",
+  "news": "Date/venue confirmed by Wikipedia fixture list; no absences found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.23,
+    "p": 0.7684499585,
+    "why": "Altitude home side (3W-1L home) v visitor conceding 2.5/g away; my p 0.79 v house 0.77. Statistics-plus-altitude only - fill grade."
+   }
+  ],
+  "avoid": "Unders (Nacional games very open).",
+  "confidence": 0.2,
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Bolivia_2026",
+   "https://footballdatabase.com/league-scores-tables/bolivia-division-profesional-2026"
+  ]
+ },
+ {
+  "eid": "sr:match:77360260",
+  "fx": "Deportivo Madryn v CA Atlanta",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Primera Nacional REDUCIDO SEMIFINAL FIRST LEG (promotion play-off). Madryn (lower-placed) host; Atlanta hold sporting advantage on aggregate tie. La Capital: Wed 02/12 20:00 ART (=23:00 UTC, matches board); Flashscore lists 03/12 (timezone artefact, consistent).",
+  "news": "Promotion semi 1st leg; Atlanta advance on level aggregate.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Knockout: no result-side; Argentina lower tier: no Over 1.5; Under 2.5 p0.68 < 0.82; integer O1/O2 banned.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.lacapital.com.ar/ovacion/semifinales-del-reducido-la-primera-nacional-colon-suena-el-segundo-ascenso-n10295190.html",
+   "https://www.adnsur.com.ar/deportes/deportivo-madryn-va-por-el-ascenso-historico--jugara-las-semifinales-del-reducido-ante-atlanta_a6b0ea94e40470e6bfedd8a9d"
+  ]
+ },
+ {
+  "eid": "sr:match:75449132",
+  "fx": "Oriente Petrolero v Club Bolivar",
+  "sport": "football",
+  "absences": "Oriente Petrolero: squad availability in doubt - players paid only 25% of an overdue salary; goalkeeper Alejandro Torres warned the group would decide what to do if the rest was not paid by Tuesday.",
+  "context": "Bolivian top flight, Tahuichi Aguilera 20:30 local (=00:30 UTC 03/12). Bolívar top of table / chasing title final; Oriente unbeaten at home (4W-2D) but in wage crisis.",
+  "news": "Oriente wage dispute threatens availability; Bolívar title-chasing.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "16",
+    "spec": "hcp=-0.5",
+    "desc": "Away (+0.5)",
+    "odds": 1.21,
+    "p": 0.793523145,
+    "why": "Named mechanism: Oriente unpaid-wage dispute (possible boycott/weakened XI) v title-chasing Bolívar; my p 0.81 v house 0.79."
+   }
+  ],
+  "avoid": "Oriente result-sides.",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.vision360.bo/noticias/2026/11/30/79677-oriente-prepara-sus-armas-para-recibir-a-bolivar-pero-antes-esperan-que-aparezca-el-dinero",
+   "https://www.bolivia.com/futbol/liga-boliviana/oriente-petrolero-buscara-vencer-a-bolivar-esta-noche-498362"
+  ]
+ },
+ {
+  "eid": "sr:match:66887232",
+  "fx": "CA Paranaense PR v Sao Paulo FC SP",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Brasileirão round 38 (final), all 10 games simultaneous 21:30 BRT (=00:30 UTC). No specific stakes found for Athletico or São Paulo.",
+  "news": "Final round; no team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All lines mid-band; +2.5 catch banned (fav p0.63).",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.cnnbrasil.com.br/esportes/brasileirao/super-rodada-o-que-esta-em-jogo-na-ultima-data-do-brasileirao-2026/",
+   "https://maringapost.com.br/2026/12/02/brasileirao-chega-a-ultima-rodada-com-10-jogos-nesta-quarta-2/",
+   "https://gcmais.com.br/noticias/2026/12/01/quais-times-podem-ser-rebaixados-no-brasileirao-2026-veja-chances-antes-da-ultima-rodada",
+   "https://www.goal.com/br/not%C3%ADcias/tempo-real/ao-vivo-briga-contra-o-rebaixamento-e-por-libertadores-agitam-a-ultima-rodada-do-brasileirao-2026-veja-como-estao-as-disputas/blt1e5458a2e2c27368"
+  ]
+ },
+ {
+  "eid": "sr:match:66887236",
+  "fx": "Clube do Remo PA v SC Corinthians SP",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Brasileirão R38. Remo ALREADY RELEGATED; Corinthians 44 pts, practically safe (only goal-difference mathematical risk). Low stakes both sides; Corinthians away 0W in 5.",
+  "news": "Remo relegated; Corinthians near-safe; dead-ish rubber.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Dead rubber; Remo +1.5 banned (fav p0.56 >= 0.55).",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.cnnbrasil.com.br/esportes/brasileirao/super-rodada-o-que-esta-em-jogo-na-ultima-data-do-brasileirao-2026/",
+   "https://maringapost.com.br/2026/12/02/brasileirao-chega-a-ultima-rodada-com-10-jogos-nesta-quarta-2/",
+   "https://gcmais.com.br/noticias/2026/12/01/quais-times-podem-ser-rebaixados-no-brasileirao-2026-veja-chances-antes-da-ultima-rodada",
+   "https://www.goal.com/br/not%C3%ADcias/tempo-real/ao-vivo-briga-contra-o-rebaixamento-e-por-libertadores-agitam-a-ultima-rodada-do-brasileirao-2026-veja-como-estao-as-disputas/blt1e5458a2e2c27368"
+  ]
+ },
+ {
+  "eid": "sr:match:66887218",
+  "fx": "CR Flamengo RJ v Chapecoense SC",
+  "sport": "football",
+  "absences": "Flamengo: Gonzalo Plata injured, Rossi may be rested (Dyogo Alves), Léo Pereira muscle soreness, Bruno Henrique conjunctivitis; Alex Sandro back from suspension; Jorginho under doping alert. Pedro starts chasing Golden Boot.",
+  "context": "Brasileirão R38 at Maracanã. Flamengo already CHAMPIONS - trophy night and farewell game of coach Leonardo Jardim. Chapecoense ALREADY RELEGATED, five straight defeats, 0 goals in last 4 away games.",
+  "news": "Title party + Jardim farewell v relegated Chape on 5-game losing run; Pedro chasing top-scorer crown.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.23,
+    "p": 0.7863013305,
+    "why": "Relegated Chape (5 straight losses, 0 GF in 4 aways, 2.5 GA away) v champions with Pedro chasing Golden Boot; my p 0.81 v house 0.79."
+   },
+   {
+    "mid": "16",
+    "spec": "hcp=-1.5",
+    "desc": "Home (-1.5)",
+    "odds": 1.3,
+    "p": 0.7427786753,
+    "why": "Same mechanism; champions at home v demoralised relegated side; my p 0.75 v 0.74 (lower confidence - title-party complacency risk)."
+   }
+  ],
+  "avoid": "Chape goals; Under lines.",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/brasileirao-serie-a/flamengo-recebe-a-chapecoense-em-jogo-da-taca-do-brasileiro-e-despedida-de-jardim/",
+   "https://www.lance.com.br/onde-assistir/flamengo-x-chapecoense-onde-assistir-horario-e-escalacoes.html",
+   "https://plantaodabola.com.br/pt/noticia/cartola-2026-veja-suspensos-lesionados-e-escalacoes-provaveis-da-rodada-37-do-brasileirao",
+   "https://www.cnnbrasil.com.br/esportes/brasileirao/super-rodada-o-que-esta-em-jogo-na-ultima-data-do-brasileirao-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:66887220",
+  "fx": "CR Vasco da Gama RJ v EC Vitoria BA",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Brasileirão R38. Vasco chasing a Libertadores place; Vitória not in relegation fight per sources. Vasco home defence leaky (3.2 GA/g last 5 home).",
+  "news": "Vasco need result for Libertadores spot.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Vasco leaky at home; result-sides mid-band; Over 1.5 restricted (Brazil < 2.7 goals avg).",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.cnnbrasil.com.br/esportes/brasileirao/super-rodada-o-que-esta-em-jogo-na-ultima-data-do-brasileirao-2026/",
+   "https://maringapost.com.br/2026/12/02/brasileirao-chega-a-ultima-rodada-com-10-jogos-nesta-quarta-2/",
+   "https://gcmais.com.br/noticias/2026/12/01/quais-times-podem-ser-rebaixados-no-brasileirao-2026-veja-chances-antes-da-ultima-rodada",
+   "https://www.goal.com/br/not%C3%ADcias/tempo-real/ao-vivo-briga-contra-o-rebaixamento-e-por-libertadores-agitam-a-ultima-rodada-do-brasileirao-2026-veja-como-estao-as-disputas/blt1e5458a2e2c27368"
+  ]
+ },
+ {
+  "eid": "sr:match:66887228",
+  "fx": "Cruzeiro EC MG v SC Internacional RS",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Brasileirão R38 at Mineirão. Internacional 41 pts, ~89% relegation risk (UFMG) - MUST WIN. Cruzeiro 9W in 10, 4/4 at home; Inter away 0W in 5.",
+  "news": "Inter must win to survive; Cruzeiro in strong home form.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Must-win desperate visitor; no clean line.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.cnnbrasil.com.br/esportes/brasileirao/super-rodada-o-que-esta-em-jogo-na-ultima-data-do-brasileirao-2026/",
+   "https://maringapost.com.br/2026/12/02/brasileirao-chega-a-ultima-rodada-com-10-jogos-nesta-quarta-2/",
+   "https://gcmais.com.br/noticias/2026/12/01/quais-times-podem-ser-rebaixados-no-brasileirao-2026-veja-chances-antes-da-ultima-rodada",
+   "https://www.goal.com/br/not%C3%ADcias/tempo-real/ao-vivo-briga-contra-o-rebaixamento-e-por-libertadores-agitam-a-ultima-rodada-do-brasileirao-2026-veja-como-estao-as-disputas/blt1e5458a2e2c27368"
+  ]
+ },
+ {
+  "eid": "sr:match:66887234",
+  "fx": "EC Bahia BA v Atletico Mineiro MG",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Brasileirão R38. Atlético-MG chasing Libertadores place but 0W in last 10 (3D-7L) scoring 0.4/g; Bahia 2W-2L at home.",
+  "news": "Atlético still in Libertadores race despite 10 winless.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.26,
+    "p": 0.7563461914,
+    "why": "Atlético winless in 10 (0.4 GF/g); my p 0.78 v house 0.76. Motivation of visitor (Libertadores) tempers - fill grade."
+   }
+  ],
+  "avoid": "Atlético result-sides.",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.cnnbrasil.com.br/esportes/brasileirao/super-rodada-o-que-esta-em-jogo-na-ultima-data-do-brasileirao-2026/",
+   "https://maringapost.com.br/2026/12/02/brasileirao-chega-a-ultima-rodada-com-10-jogos-nesta-quarta-2/",
+   "https://gcmais.com.br/noticias/2026/12/01/quais-times-podem-ser-rebaixados-no-brasileirao-2026-veja-chances-antes-da-ultima-rodada",
+   "https://www.goal.com/br/not%C3%ADcias/tempo-real/ao-vivo-briga-contra-o-rebaixamento-e-por-libertadores-agitam-a-ultima-rodada-do-brasileirao-2026-veja-como-estao-as-disputas/blt1e5458a2e2c27368"
+  ]
+ },
+ {
+  "eid": "sr:match:66887230",
+  "fx": "Gremio FB Porto Alegrense RS v Mirassol FC SP",
+  "sport": "football",
+  "absences": "Mirassol: Igor Formiga and Lucas Oliveira suspended. Grêmio expected full-strength (Weverton; Gustavo Martins, Balbuena, Kannemann; João Pedro, Noriega, Villasanti, Marlon; Pavón, Carlos Vinícius, Amuzu).",
+  "context": "Brasileirão R38. Grêmio 41 pts, ~66% relegation risk - MUST WIN (by 2+ plus help); Copa do Brasil final v Palmeiras on 6 Dec but strong XI expected. Mirassol not yet mathematically safe.",
+  "news": "Grêmio must win at home with full XI; Mirassol two suspended.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.22,
+    "p": 0.785433,
+    "why": "Must-win home side at full strength v Mirassol missing two suspended starters (away 1W in 5, 0.6 GF/g); my p 0.81 v house 0.79."
+   },
+   {
+    "mid": "19",
+    "spec": "total=0.5",
+    "desc": "Over 0.5",
+    "odds": 1.2,
+    "p": 0.797771,
+    "why": "Grêmio must chase goals (needs 2+ margin); my p 0.83 v house 0.80."
+   }
+  ],
+  "avoid": "Mirassol; Grêmio could rotate if news shows Copa do Brasil priority - recheck lineup.",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.metropoles.com/esportes/gremio-pode-perder-vaga-na-libertadores-mesmo-apos-final-da-copa-do-brasil",
+   "https://www.cnnbrasil.com.br/esportes/brasileirao/super-rodada-o-que-esta-em-jogo-na-ultima-data-do-brasileirao-2026/",
+   "https://maringapost.com.br/2026/12/02/brasileirao-chega-a-ultima-rodada-com-10-jogos-nesta-quarta-2/",
+   "https://gcmais.com.br/noticias/2026/12/01/quais-times-podem-ser-rebaixados-no-brasileirao-2026-veja-chances-antes-da-ultima-rodada",
+   "https://www.goal.com/br/not%C3%ADcias/tempo-real/ao-vivo-briga-contra-o-rebaixamento-e-por-libertadores-agitam-a-ultima-rodada-do-brasileirao-2026-veja-como-estao-as-disputas/blt1e5458a2e2c27368"
+  ]
+ },
+ {
+  "eid": "sr:match:66887226",
+  "fx": "Red Bull Bragantino SP v Fluminense FC RJ",
+  "sport": "football",
+  "absences": "Fluminense: Lucho Acosta, Rodrigo Castillo, Riquelme Felipe, Samuel Xavier suspended; John Kennedy injured; Fábio may be out (Pitaluga in goal); Thiago Silva reportedly did not travel. Bragantino: Alix Vinícius and Vanderlan suspended.",
+  "context": "Brasileirão R38 in Bragança Paulista. Bragantino 9th (50 pts) still chasing Libertadores; 4W-1D at home last 5 (2.2 GF, 0.8 GA).",
+  "news": "Fluminense depleted (4 suspended, Thiago Silva absent) v motivated Bragantino.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "16",
+    "spec": "hcp=0",
+    "desc": "Home (0)",
+    "odds": 1.25,
+    "p": 0.768769,
+    "why": "Named absences: Fluminense missing Acosta, Castillo, Riquelme Felipe, Samuel Xavier (susp.) + Thiago Silva; Bragantino unbeaten at home and chasing Libertadores; my p 0.80 v house 0.77."
+   }
+  ],
+  "avoid": "Fluminense sides.",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.band.com.br/esportes/futebol/fluminense-e-red-bull-bragantino-fazem-duelo-de-g-5-na-volta-do-brasileirao",
+   "https://www.ogol.com.br/noticias/red-bull-bragantino-x-fluminense-horario-escalacoes-e-onde-assistir-brasileirao-02-12/1275145",
+   "https://trivela.com.br/onde-assistir/palpite-escalacoes-rb-bragantino-x-fluminense-02-12-2026"
+  ]
+ },
+ {
+  "eid": "sr:match:66887222",
+  "fx": "Santos FC SP v Botafogo FR RJ",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Brasileirão R38 at Vila Belmiro. Santos chasing Libertadores; Botafogo 43 pts, ~35% relegation risk - needs points. Santos 0W in 4 home; Botafogo 0W in 5 away.",
+  "news": "Both motivated (Libertadores v survival); Inter need Botafogo not to win.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Two motivated sides, both poor in venue form - no clean line.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.cnnbrasil.com.br/esportes/brasileirao/super-rodada-o-que-esta-em-jogo-na-ultima-data-do-brasileirao-2026/",
+   "https://maringapost.com.br/2026/12/02/brasileirao-chega-a-ultima-rodada-com-10-jogos-nesta-quarta-2/",
+   "https://gcmais.com.br/noticias/2026/12/01/quais-times-podem-ser-rebaixados-no-brasileirao-2026-veja-chances-antes-da-ultima-rodada",
+   "https://www.goal.com/br/not%C3%ADcias/tempo-real/ao-vivo-briga-contra-o-rebaixamento-e-por-libertadores-agitam-a-ultima-rodada-do-brasileirao-2026-veja-como-estao-as-disputas/blt1e5458a2e2c27368"
+  ]
+ },
+ {
+  "eid": "sr:match:66887224",
+  "fx": "SE Palmeiras SP v Coritiba FC PR",
+  "sport": "football",
+  "absences": "Palmeiras: Abel Ferreira fielding a fully RESERVE/academy XI (Marcelo Lomba; Emiliano Martínez, Koné, Benedetti; ... Belé, Heittor) ahead of Copa do Brasil final v Grêmio (6 Dec) and Intercontinental v Toluca (9 Dec); Rony out (forearm fracture). Coritiba: Lucas Ronier, Rodrigo Moledo injured.",
+  "context": "Brasileirão R38. Palmeiras already runners-up (74 pts), nothing at stake. Coritiba (46 pts) need a win for Sul-Americana 2027. Similar Palmeiras reserve side lost 0-3 to Chapecoense.",
+  "news": "Palmeiras full reserves; Coritiba need win; house already has Coritiba favourite.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Palmeiras sides. Coritiba DNB/+0.5 not taken: house already prices reserves (Coritiba fav) and Coritiba away record is 1W-4L, 0.2 GF/g - edge unclear.",
+  "confidence": 0.15,
+  "sources": [
+   "https://m.dongqiudi.com/en/news/300827",
+   "https://portaldopalestra.com.br/provavel-escalacao-palmeiras-x-coritiba-38-rodada-brasileirao-2026-time-alternativo-reservas/",
+   "https://diariodopara.com.br/bola/palmeiras-x-coritiba-onde-assistir-ultima-rodada-brasileirao/"
+  ]
+ }
+]
