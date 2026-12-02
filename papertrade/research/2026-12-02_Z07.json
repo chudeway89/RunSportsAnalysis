@@ -1,0 +1,669 @@
+[
+ {
+  "eid": "sr:match:73842754",
+  "fx": "CS Gloria 2018 Bistrita-Nasaud v AFC Universitatea Olimpia Cluj",
+  "sport": "football",
+  "absences": "no news found (women's league)",
+  "context": "Romanian women's Superliga; Gloria last10 8-0-2 GF5.6, Olimpia Cluj 3-0-7 GA2.9; clear mismatch. Women's side: goals markets only.",
+  "news": "no current news found; only past meetings (Gloria 4-0 May 2025)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.28,
+    "p": 0.7362056174,
+    "why": "Women's clear mismatch: Gloria avg 5.6 GF/0.9 GA last 10, Olimpia concede 2.9; goals-only per rule. Own p 0.76."
+   }
+  ],
+  "avoid": "Result sides, handicaps (women's)",
+  "confidence": 0.15,
+  "sources": [
+   "https://sofascore.com/football/match/cs-gloria-2018-bistrita-nasaud-fcu-olimpia-cluj/GrwsAGXd",
+   "https://sporteden.com/football/match/118343/olimpia-cluj-vs-gloria-bistrita-nasaud"
+  ]
+ },
+ {
+  "eid": "sr:match:77149934",
+  "fx": "FK Zemun v FK Radnicki Nis",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Serbian Cup R16, single-leg knockout.",
+  "news": "Serbian sources list Zemun-Radnicki Nis at 15:30 local (14:30 UTC); board says 12:00 UTC",
+  "veto": true,
+  "veto_reason": "Kick-off conflict: sources 15:30 CET (14:30 UTC) vs board 12:00 UTC",
+  "picks": [],
+  "avoid": "All",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.tanjug.rs/english/sports/300570/red-star-v-sloven-partizan-v-teleoptik-in-round-of-16-of-serbian-football-cup/vest",
+   "https://naslovi.net/2026-12-02/rtv/nastavlja-se-kup-zvezda-u-rumi-partizan-sa-teleoptikom-u-humskoj/42683616",
+   "https://www.max-sport.rs/partizan-teleoptik-kup-srbije-promena-domacinstva-764104/",
+   "https://www.b92.net/sport/fudbal/srpski-fudbal/289919/kup-srbije-18-finala-zvezda-gostuje-slovenu-partizan-protiv-teleoptika/vest"
+  ]
+ },
+ {
+  "eid": "sr:match:77062306",
+  "fx": "Gicumbi FC v Al-Merrikh SC (SDN)",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Rwanda PL, rescheduled MW5. Gicumbi near the top (2nd-3rd, ~13-16 pts), Al-Merrikh (Sudanese guest club) also in contention. Low-scoring league.",
+  "news": "Official RPL site: rescheduled, 15:00 Kigali (=13:00 UTC, matches board); Afreeque shows 13:00 Casablanca (12:00 UTC) - aggregator offset",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Under 2.5 (p 0.62 < 0.82); away 1X2 (p 0.46)",
+  "confidence": 0.15,
+  "sources": [
+   "https://rwandapremierleague.rw/info/fixtures",
+   "https://afreeque.com/en/football/match/gicumbi-al-merreikh-2026-12-02",
+   "https://afreeque.com/en/football/match/rayon-sports-mukura-2026-12-02"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114714242",
+  "fx": "Magesi FC v Hope FC",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Nedbank Cup qualifier (knockout). Magesi 2nd in Motsepe Championship, Hope 5th; both newcomers to tier 2.",
+  "news": "Flashscore lists 06:30, board 13:30 UTC; no markets on board",
+  "veto": true,
+  "veto_reason": "Kick-off conflict (Flashscore 06:30 vs board 13:30) and no markets on board",
+  "picks": [],
+  "avoid": "All",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.soccerladuma.co.za/news/local/nedbank-cup-qualification-draw-confirmed",
+   "https://farpost.co.za/2026/11/16/psl-confirm-mfc-nedbank-cup-qualification-draw/",
+   "https://www.flashscore.com/football/south-africa/nedbank-cup/"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114714245",
+  "fx": "The Bees FC v Leicesterford City FC",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Nedbank Cup qualifier (knockout, lower-tier SA sides). Draw confirmed 16 Nov; kick-off/venue not confirmed in coverage; LiveSoccerTV spells opponent \"Leicesterfield\".",
+  "news": "Tie confirmed for 1-2 Dec; no team news, no Sportradar form data",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All result sides (knockout, SA, no data); Unders",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.idiskitimes.co.za/nedbank-cup/nedbank-cup-qualification-draw/",
+   "https://www.livesoccertv.com/competitions/south-africa/nedbank-cup/"
+  ]
+ },
+ {
+  "eid": "sr:match:77149948",
+  "fx": "Cukaricki v FK Javor Ivanjica",
+  "sport": "football",
+  "absences": "no news found (no lineups published)",
+  "context": "Serbian Cup R16 single-leg knockout, 15:30 local (=14:30 UTC, matches board). Both SuperLiga sides in form (each 6-3-1 last 10; Javor 2.5 GF).",
+  "news": "Schedule confirmed; no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.22,
+    "p": 0.785016,
+    "why": "Both sides scoring freely (Cukaricki 1.9, Javor 2.5 GF/game last 10); cup tie needs a winner (ET/pens beyond 90 do not count, but open game). Own p 0.79."
+   }
+  ],
+  "avoid": "DC/1X2 (knockout result-side rule)",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.tanjug.rs/english/sports/300570/red-star-v-sloven-partizan-v-teleoptik-in-round-of-16-of-serbian-football-cup/vest",
+   "https://naslovi.net/2026-12-02/rtv/nastavlja-se-kup-zvezda-u-rumi-partizan-sa-teleoptikom-u-humskoj/42683616",
+   "https://www.max-sport.rs/partizan-teleoptik-kup-srbije-promena-domacinstva-764104/",
+   "https://www.b92.net/sport/fudbal/srpski-fudbal/289919/kup-srbije-18-finala-zvezda-gostuje-slovenu-partizan-protiv-teleoptika/vest"
+  ]
+ },
+ {
+  "eid": "sr:match:77149930",
+  "fx": "FK Macva Sabac v FK Novi Pazar",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Serbian Cup R16 knockout; Macva (2-2-6 last 10) v Novi Pazar (SuperLiga). 15:30 local = board.",
+  "news": "Schedule confirmed; no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result sides (knockout, coin-flip)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.tanjug.rs/english/sports/300570/red-star-v-sloven-partizan-v-teleoptik-in-round-of-16-of-serbian-football-cup/vest",
+   "https://naslovi.net/2026-12-02/rtv/nastavlja-se-kup-zvezda-u-rumi-partizan-sa-teleoptikom-u-humskoj/42683616",
+   "https://www.max-sport.rs/partizan-teleoptik-kup-srbije-promena-domacinstva-764104/",
+   "https://www.b92.net/sport/fudbal/srpski-fudbal/289919/kup-srbije-18-finala-zvezda-gostuje-slovenu-partizan-protiv-teleoptika/vest"
+  ]
+ },
+ {
+  "eid": "sr:match:77149942",
+  "fx": "FK Radnik Surdulica v RFK Graficar Beograd",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Serbian Cup R16 knockout; Radnik Surdulica v Graficar (Red Star feeder, First League). 15:30 local = board.",
+  "news": "Schedule confirmed; no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "1X2/DC; Unders",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.tanjug.rs/english/sports/300570/red-star-v-sloven-partizan-v-teleoptik-in-round-of-16-of-serbian-football-cup/vest",
+   "https://naslovi.net/2026-12-02/rtv/nastavlja-se-kup-zvezda-u-rumi-partizan-sa-teleoptikom-u-humskoj/42683616",
+   "https://www.max-sport.rs/partizan-teleoptik-kup-srbije-promena-domacinstva-764104/",
+   "https://www.b92.net/sport/fudbal/srpski-fudbal/289919/kup-srbije-18-finala-zvezda-gostuje-slovenu-partizan-protiv-teleoptika/vest"
+  ]
+ },
+ {
+  "eid": "sr:match:77149946",
+  "fx": "FK Teleoptik v FK Partizan Belgrade",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Serbian Cup R16 knockout: Partizan v its own feeder club Teleoptik. Clubs agreed to switch venue to Partizan's Humska stadium, 16:00 local (15:00 UTC = board).",
+  "news": "Venue moved from Teleoptik to Partizan stadium (board still lists Teleoptik as home); parent-v-feeder tie, intensity/rotation unclear",
+  "veto": true,
+  "veto_reason": "Venue change (home side listed on board no longer hosts) + parent-club v feeder dynamics; veto on venue conflict",
+  "picks": [],
+  "avoid": "All",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.tanjug.rs/english/sports/300570/red-star-v-sloven-partizan-v-teleoptik-in-round-of-16-of-serbian-football-cup/vest",
+   "https://naslovi.net/2026-12-02/rtv/nastavlja-se-kup-zvezda-u-rumi-partizan-sa-teleoptikom-u-humskoj/42683616",
+   "https://www.max-sport.rs/partizan-teleoptik-kup-srbije-promena-domacinstva-764104/",
+   "https://www.b92.net/sport/fudbal/srpski-fudbal/289919/kup-srbije-18-finala-zvezda-gostuje-slovenu-partizan-protiv-teleoptika/vest"
+  ]
+ },
+ {
+  "eid": "sr:match:77014694",
+  "fx": "NK Brezice 1919 v Ilirija Ljubljana",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Slovenia 2. SNL: Brezice (9th) v Ilirija (1st).",
+  "news": "Sofascore lists this fixture for 14/15 Nov 2026 (R15); board has 2 Dec 16:00 UTC - possibly a postponed/rescheduled game, unconfirmed. No markets on board.",
+  "veto": true,
+  "veto_reason": "Date conflict (Sofascore 14-15 Nov vs board 2 Dec); no markets",
+  "picks": [],
+  "avoid": "All",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.sofascore.com/football/match/nk-brezice-1919-ilirija-1911/OYEbsVQOb#id:16378959",
+   "https://www.sofascore.com/football/team/ilirija-1911/199939"
+  ]
+ },
+ {
+  "eid": "sr:match:74289560",
+  "fx": "AL Markhiya v Al Mesaimeer",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Qatar 2nd Division: Al Markhiya top, unbeaten (16 pts, 5-1-0, 15-3) v Al Mesaimeer 6th (7 pts).",
+  "news": "LiveSoccerTV lists 2 Dec 10:30am (ET => 15:30 UTC) vs board 16:30 UTC - 1h discrepancy",
+  "veto": true,
+  "veto_reason": "Kick-off conflict (LiveSoccerTV 10:30 ET = 15:30 UTC vs board 16:30 UTC); Gulf thin-scoring context",
+  "picks": [],
+  "avoid": "Over 1.5 (Gulf thin league); Unders",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.livesoccertv.com/teams/qatar/al-mesaimeer/",
+   "https://betimate.com/en/football-tables/qatar/qatar-stars-league-2",
+   "https://www.transferhunt.com/competition/qatar-second-division-217542/standings"
+  ]
+ },
+ {
+  "eid": "sr:match:77062308",
+  "fx": "Rayon Sports FC v Mukura VS",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Rwanda PL rescheduled MW2 game. Mukura near top (~12 pts), tight defence (GA 0.5 last 10), Rayon 4-4-2. Low-scoring, draw-prone (draw trend 0.45).",
+  "news": "Official RPL site lists as rescheduled MW2; Afreeque 16:30 Casablanca time - minor offset unresolved",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 1X2 (draw-prone); Unders p 0.61 < 0.82",
+  "confidence": 0.15,
+  "sources": [
+   "https://rwandapremierleague.rw/info/fixtures",
+   "https://afreeque.com/en/football/match/gicumbi-al-merreikh-2026-12-02",
+   "https://afreeque.com/en/football/match/rayon-sports-mukura-2026-12-02"
+  ]
+ },
+ {
+  "eid": "sr:match:73932776",
+  "fx": "CS Minerul Lupeni v FC Botosani",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Romanian Cup group stage, final round. Minerul Lupeni (lower tier, bottom of group) v FC Botosani (Superliga). Venue uncertain: Jiul refused, reports of Sibiu.",
+  "news": "Venue reported differently (Sibiu per Tribuna/Golazo; other reports say stadium still uncertain)",
+  "veto": true,
+  "veto_reason": "Venue conflict between sources",
+  "picks": [],
+  "avoid": "All",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.flashscore.ro/stiri/fotbal-cupa-romaniei-live-rapid-uta-calificare-sferturi/630Q3dEk/",
+   "https://www.mediafax.ro/sport/cupa-romaniei-primele-patru-echipe-calificate-in-sferturile-de-finala-ce-meciuri-sunt-programate-miercuri-23852978",
+   "https://golazo.ro/minerul-lupeni-stadion-sibiu-cupa-romaniei-fc-botosani-193144",
+   "https://www.tribuna.ro/inca-un-meci-din-cupa-romaniei-se-joaca-in-sub-arini-minerii-pun-stapanire-pe-sibiu-si-poli-timisoara-corvinul-se-joaca-pe-municipal/",
+   "https://liga2.prosport.ro/cupa-romaniei/dupa-46-de-ani-poli-si-corvinul-se-dueleaza-din-nou-la-drobeta-turnu-severin-19409287"
+  ]
+ },
+ {
+  "eid": "sr:match:73932772",
+  "fx": "Rapid Bucuresti 1923 v FC Uta Arad",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Romanian Cup group, last round, 19:30 local (=board). UTA, Rapid, Corvinul all on 4 pts, top two qualify; Rapid qualify with a win regardless of other result. Rapid home form 7-2-1 last 10, UTA away weak (0.8 GF).",
+  "news": "Rapid must-win to be safe; UTA may settle for draw",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.28,
+    "p": 0.736093,
+    "why": "Must-win for Rapid at home (win = sure qualification), UTA scoring 0.8/game last 10; DNB covers the draw UTA would play for. Own p 0.76."
+   }
+  ],
+  "avoid": "1X2 Home (draw is UTA's target); Unders",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.flashscore.ro/stiri/fotbal-cupa-romaniei-live-rapid-uta-calificare-sferturi/630Q3dEk/",
+   "https://www.mediafax.ro/sport/cupa-romaniei-primele-patru-echipe-calificate-in-sferturile-de-finala-ce-meciuri-sunt-programate-miercuri-23852978",
+   "https://golazo.ro/minerul-lupeni-stadion-sibiu-cupa-romaniei-fc-botosani-193144",
+   "https://www.tribuna.ro/inca-un-meci-din-cupa-romaniei-se-joaca-in-sub-arini-minerii-pun-stapanire-pe-sibiu-si-poli-timisoara-corvinul-se-joaca-pe-municipal/",
+   "https://liga2.prosport.ro/cupa-romaniei/dupa-46-de-ani-poli-si-corvinul-se-dueleaza-din-nou-la-drobeta-turnu-severin-19409287"
+  ]
+ },
+ {
+  "eid": "sr:match:73932774",
+  "fx": "Stinta Poli Timisoara v FC Corvinul Hunedoara 1921",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Romanian Cup group, last round, at neutral Drobeta Turnu Severin (not Timisoara). Poli 1 pt (nearly out), Corvinul 4 pts needs result.",
+  "news": "Neutral venue confirmed by multiple sources (board lists Poli as home); Poli near-dead rubber",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Away 1X2 p 0.69 < 0.75; Unders; motivation asymmetry already priced",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.flashscore.ro/stiri/fotbal-cupa-romaniei-live-rapid-uta-calificare-sferturi/630Q3dEk/",
+   "https://www.mediafax.ro/sport/cupa-romaniei-primele-patru-echipe-calificate-in-sferturile-de-finala-ce-meciuri-sunt-programate-miercuri-23852978",
+   "https://golazo.ro/minerul-lupeni-stadion-sibiu-cupa-romaniei-fc-botosani-193144",
+   "https://www.tribuna.ro/inca-un-meci-din-cupa-romaniei-se-joaca-in-sub-arini-minerii-pun-stapanire-pe-sibiu-si-poli-timisoara-corvinul-se-joaca-pe-municipal/",
+   "https://liga2.prosport.ro/cupa-romaniei/dupa-46-de-ani-poli-si-corvinul-se-dueleaza-din-nou-la-drobeta-turnu-severin-19409287"
+  ]
+ },
+ {
+  "eid": "sr:match:77107444",
+  "fx": "AD Ceuta v Cadiz",
+  "sport": "football",
+  "absences": "no news found (probable XIs only; Cadiz coach Borja Jimenez, Ceuta coach Sergio Lobera)",
+  "context": "Copa del Rey R2 single-leg; both Segunda sides in relegation zone. 18:30 CET (=board).",
+  "news": "Cup a distraction for two struggling sides; Cadiz lost to Cordoba last weekend",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result sides (knockout coin flip); Unders",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.andaluciainformacion.es/cadiz/corazon-cadista/previa-ceuta-cadiz-cf-alegria-copa/202612020940213554969.html",
+   "https://futeros.com/ceuta-cadiz-alineaciones-probables-horario-y-donde-ver-en-tv-el-partido-de-la-copa-del-rey/",
+   "https://www.ceutatv.com/ad-ceuta-fc/ad-ceuta-fc-conoce-horario-encuentro-cadiz-copa-rey/20261123212608261873.html"
+  ]
+ },
+ {
+  "eid": "sr:match:77107392",
+  "fx": "Club Portugalete v RC Deportivo de A Coruna",
+  "sport": "football",
+  "absences": "no news found (possible starts for Lucas Noubi, Riki Rodriguez - unconfirmed)",
+  "context": "Copa del Rey R2 single-leg: 4th-tier Portugalete (beat Real Union on pens in R1) v Deportivo (top-flight, winless in 3). 19:00 CET = board.",
+  "news": "Depor needs a lift; Portugalete dreaming of upset",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.19,
+    "p": 0.8122422669,
+    "why": "Knockout: DNB allowed. Two-to-three-tier gap; Depor beat Auriense 3-0 in R1; DNB voids the 90-min draw. Own p 0.82."
+   }
+  ],
+  "avoid": "Away 1X2 (p 0.65 <0.75; knockout); Unders",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.infobae.com/espana/agencias/2026/12/01/el-portugalete-suena-con-una-hazana-ante-un-deportivo-necesitado-de-alegrias/",
+   "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/previa-el-depor-busca-un-punto-de-inflexion-en-la-florida-894282.html",
+   "https://www.betfair.es/blog/futbol/futbol-espanol/copa-del-rey/portugalete---deportivo-de-a-coruna-alineaciones-horario-donde-ver-pronosticos-y-estadisticas-011226-1210.html"
+  ]
+ },
+ {
+  "eid": "sr:match:77107410",
+  "fx": "UE Sant Andreu v Eibar",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Copa del Rey R2 single-leg: UE Sant Andreu (lower tier) v Eibar (Segunda). 19:00 CET = board. Round already produced several upsets (Reus 3-1 Racing, Cartagena 4-3 Elche AET).",
+  "news": "No squad/rotation news for either side",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result sides (knockout, upset-prone round); Unders",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.ahoragranada.com/noticias/el-granada-cf-afronta-en-almeria-un-examen-de-altura-en-la-copa-del-rey/",
+   "https://okdiario.com/deportes/segunda-ronda-copa-del-rey-cruces-horarios-todos-partidos-canal-television-verlos-directo-gratis-streaming-21302345",
+   "https://www.idman.biz/en/news/world-football/169640"
+  ]
+ },
+ {
+  "eid": "sr:match:77107438",
+  "fx": "Almeria v Granada",
+  "sport": "football",
+  "absences": "absences: Almeria - Rodrigo Ely, Nico Melamed. Granada coach Pacheta expected to rotate (predicted XI: Lizoain; Pampin, Bourama, Gimber, Angelo, Alcaraz, Dylan, Hormigo, Gambin, Kader Bamba, Marques).",
+  "context": "Copa del Rey R2 single-leg, Andalusian regional derby. Both in strong form (each 8 wins last 10, ~2 GF/game). 20:00 CET = board.",
+  "news": "Granada rotating; Almeria near full strength",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.26,
+    "p": 0.76405,
+    "why": "Both sides 2.0-2.1 GF/game last 10, Granada rotating (weaker defensive cohesion), single-leg tie forces openness late. Own p 0.78."
+   }
+  ],
+  "avoid": "Result sides (derby + knockout); Unders",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.ahoragranada.com/noticias/el-granada-cf-afronta-en-almeria-un-examen-de-altura-en-la-copa-del-rey/",
+   "https://okdiario.com/deportes/segunda-ronda-copa-del-rey-cruces-horarios-todos-partidos-canal-television-verlos-directo-gratis-streaming-21302345",
+   "https://www.granadadigital.es/copa-prueba-granada-almeria-diciembre/"
+  ]
+ },
+ {
+  "eid": "sr:match:72201742",
+  "fx": "Dundee FC v Celtic",
+  "sport": "football",
+  "absences": "Dundee: Simon Murray, Bobby Wales, Fin Robertson, Jack Moorhouse (Brad Halliday per Sports Mole). Celtic: Alistair Johnston, Mika Baur, Benjamin Nygren (light training), Callum Osmand (hamstring).",
+  "context": "Premiership MD16, 19:45 GMT. Dundee 8th, lost last 4 incl. 0-8 at Hearts; Celtic 2nd (34 pts), lost 3-1 at Hearts at weekend and lost top spot - must respond.",
+  "news": "Dundee in defensive collapse and missing two strikers; Celtic bounce-back game",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.45,
+    "p": 0.665058,
+    "why": "Dundee conceding heavily (0-8 at Hearts, 4 straight losses, 2.3 GA/10), Celtic need a response after Hearts loss; Dundee strikers out makes it mostly Celtic goals. Own p 0.69."
+   }
+  ],
+  "avoid": "Away 1X2 p 0.72 <0.75; Home +2.0 catch (Dundee in collapse)",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.sportsmole.co.uk/football/dundee/preview/dundee-vs-celtic-prediction-team-news-lineups_610220.html",
+   "https://www.scotsman.com/sport/football/celtic/latest-celtic-news/what-channel-is-dundee-v-celtic-on-tv-live-stream-and-highlights-details-plus-team-news-9386611",
+   "https://dave.sport/news/dundee-v-celtic-preview-december-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:72201744",
+  "fx": "Falkirk FC v Motherwell FC",
+  "sport": "football",
+  "absences": "Motherwell: Ibrahim Said (calf, ~2 months; Regan Charles-Cook in); Koutroumbis, Dylan Williams not in team training. Falkirk: squad subject to fitness checks.",
+  "context": "Premiership MD16, 19:45 GMT. Falkirk lost late at Rangers; Motherwell beat Hibs 3-0. Falkirk home-strong (7-1-2 last 10).",
+  "news": "Second midweek trip for Motherwell",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result sides (coin flip); Unders",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.motherwellfc.co.uk/2026/12/01/regan-charles-cook-ahead-falkirk/",
+   "https://dave.sport/news/falkirk-v-motherwell-preview-december-2026/",
+   "https://www.motherwellfc.co.uk/2026/11/30/falkirk-another-midweek-trip/"
+  ]
+ },
+ {
+  "eid": "sr:match:72201746",
+  "fx": "Heart of Midlothian FC v Aberdeen",
+  "sport": "football",
+  "absences": "Hearts: Fagan-Walcott, Kingsley, Magnusson, Calvin Miller (knee, 6-8 wks), McEntee, Milne, Renaud (near return), Halkett. Aberdeen: Palaversa, Cadden, Ronan, Gyamfi, Mayo, Tobers, Knoester.",
+  "context": "Premiership MD16, 19:45 GMT. Hearts in big form (8-0 v Dundee, 3-1 v Celtic). Aberdeen under new boss Mario Frick; Aberdeen missing most of their back line (Tobers, Knoester, Mayo, Cadden).",
+  "news": "Hearts long injury list but momentum; Aberdeen defence depleted",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.18,
+    "p": 0.823928,
+    "why": "Hearts scoring 2.2/game and conceding 2.5 last 10; Aberdeen without four defenders (Tobers, Knoester, Mayo, Cadden). Own p 0.85."
+   },
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.23,
+    "p": 0.785844555,
+    "why": "Hearts at Tynecastle on 8-0 and 3-1 wins; Aberdeen defensive absences and new-coach bedding in. Own p 0.80."
+   }
+  ],
+  "avoid": "Unders",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.sportsmole.co.uk/football/hearts/preview/hearts-vs-aberdeen-prediction-team-news-lineups_610229.html",
+   "https://www.fotmob.com/matches/aberdeen-vs-heart-midlothian/2s709t",
+   "https://dave.sport/news/hearts-v-aberdeen-injury-news-december-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:72201748",
+  "fx": "Kilmarnock FC v Hibernian FC",
+  "sport": "football",
+  "absences": "Kilmarnock: GK Max Stryjek (knee; Nico Mantl starts), likely unchanged XI. Hibernian: Adam Mayor, Felix Passlack, Nathan Lowe, Kanayochukwu Megwa, Rocky Bushiri out; Marko Ivezic doubt (off injured v Motherwell).",
+  "context": "Premiership MD16, 19:45 GMT. Kilmarnock bottom, but beat St Mirren 4-1 to end 5-game winless run. Hibs lost 3-0 at Motherwell.",
+  "news": "Hibs depleted (5 out + Ivezic doubt), Killie with momentum",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "16",
+    "spec": "hcp=1.5",
+    "desc": "Home (+1.5)",
+    "odds": 1.24,
+    "p": 0.780379,
+    "why": "Hibs fav p 0.42 (<0.55, +1.5 allowed); Hibs missing 5-6 incl. Bushiri/Ivezic and lost 3-0 last out; Killie unchanged after 4-1 win. Own p 0.81."
+   },
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.2,
+    "p": 0.811637,
+    "why": "Killie 4 goals last out; Hibs defence missing Bushiri/Passlack; both concede ~1.6-2.0/game. Own p 0.82."
+   }
+  ],
+  "avoid": "Hibs 1X2 (fragile depleted favourite); Unders",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.sportsmole.co.uk/football/kilmarnock/preview/kilmarnock-vs-hibernian-prediction-team-news-lineups_610222.html",
+   "https://www.livescore.com/en/news/football/scottish-premiership/predictions/scottish-premiership-predictions-all-6-matchday-16-games/"
+  ]
+ },
+ {
+  "eid": "sr:match:72201750",
+  "fx": "Rangers v Dundee United",
+  "sport": "football",
+  "absences": "Rangers: Cammy Devlin, Lawrence Shankland unlikely; Ross McCrorie doubt. Dundee United: Will Ferry, Neil Farrugia (groin) out.",
+  "context": "Premiership MD16, 19:45 GMT. Rangers top (8-2-0 last 10, unbeaten), came back late v Falkirk; United lost 7-2 at home to St Johnstone.",
+  "news": "United defence shipped 7 at home last out",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.24,
+    "p": 0.785883,
+    "why": "Rangers top and unbeaten in 10 at Ibrox; United conceded 7 at home last game, Ferry/Farrugia out. Own p 0.80."
+   },
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.29,
+    "p": 0.753514,
+    "why": "United shipped 7 (and concede 1.7/game), Rangers score 2.2/game; United themselves score 1.8. Own p 0.77."
+   }
+  ],
+  "avoid": "Away +2.0 catch; Unders",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.scotsman.com/sport/football/rangers/latest-rangers-news/what-channel-is-rangers-v-dundee-united-on-tv-live-stream-and-highlights-details-plus-team-news-9386594",
+   "https://dave.sport/news/rangers-v-dundee-united-preview-december-2026/",
+   "https://britbrief.co.uk/sports/football/rangers-host-dundee-united-aiming-to-cement-top-spot.html"
+  ]
+ },
+ {
+  "eid": "sr:match:72201752",
+  "fx": "St. Johnstone FC v St Mirren FC",
+  "sport": "football",
+  "absences": "St Johnstone: Jamie Gullan, Unax Alvares, Morgan Boyes out. St Mirren: Malik Dijksteel, Nikolas Agrafiotis, Keanu Baccus, Jonah Ayunga out.",
+  "context": "Premiership MD16, 19:45 GMT. St Johnstone won 7-2 at Dundee Utd (Josh Campbell hat-trick, on loan from Hibs). St Mirren: 0 pts from last 15 away, lost 4-1 at Kilmarnock; 1-1-8 last 10.",
+  "news": "St Mirren four out incl. striker Ayunga, dire away form",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.48,
+    "p": 0.645341,
+    "why": "St Mirren 0 pts last 5 away, 0.6 GF/game last 10, 4 out incl. Ayunga/Baccus; Saints in scoring form. Own p 0.71."
+   },
+   {
+    "mid": "19",
+    "spec": "total=0.5",
+    "desc": "Over 0.5",
+    "odds": 1.18,
+    "p": 0.8166933864,
+    "why": "St Johnstone to score: 7 goals last out, Campbell in form, St Mirren concede 2.5/game last 10. Own p 0.86."
+   }
+  ],
+  "avoid": "Unders; Away",
+  "confidence": 0.3,
+  "sources": [
+   "https://sportsmole.co.uk/football/st-johnstone/preview/st-johnstone-vs-st-mirren-prediction-team-news-lineups_610230.html",
+   "https://www.livescore.com/en/news/football/scottish-premiership/predictions/scottish-premiership-predictions-all-6-matchday-16-games/"
+  ]
+ },
+ {
+  "eid": "sr:match:76224072",
+  "fx": "FC Domagnano v San Marino Academy",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "San Marino amateur league. San Marino Academy is a development/youth-type side (0.4 GF/game last 10).",
+  "news": "Fixture not found on FSGC page (only first matchday visible); no conflict found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result sides v youth/academy side; Unders (amateur)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.fsgc.sm/it/campionato/campionato-sammarinese/1"
+  ]
+ },
+ {
+  "eid": "sr:match:76224074",
+  "fx": "SP Cailungo v Cosmos Serravalle",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "San Marino amateur league; Cosmos 7-2-1 last 10 (GA 0.5) v Cailungo 2-3-5.",
+  "news": "Not found on FSGC page; no conflict found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Away 1X2 p 0.65 <0.75; DNB 1.16 below floor; Unders (amateur)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.fsgc.sm/it/campionato/campionato-sammarinese/1"
+  ]
+ },
+ {
+  "eid": "sr:match:76224080",
+  "fx": "SP Tre Fiori v AC Libertas",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "San Marino amateur league; Tre Fiori 7-2-1 last 10 (GA 0.6) v Libertas 1-2-7.",
+  "news": "Not found on FSGC page; no conflict found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Unders (amateur); -1.5 handicap",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.fsgc.sm/it/campionato/campionato-sammarinese/1"
+  ]
+ },
+ {
+  "eid": "sr:match:76224078",
+  "fx": "SP Tre Penne v SS Virtus",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "San Marino amateur league top-of-table clash: Tre Penne (7-3-0) v Virtus (9-0-1). FSGC: 21:15 local at Acquaviva (=board 20:15 UTC).",
+  "news": "Confirmed on FSGC fixtures page",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All result sides (evenly matched); Unders (amateur)",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.fsgc.sm/it/campionato/campionato-sammarinese/1"
+  ]
+ },
+ {
+  "eid": "sr:match:76224076",
+  "fx": "SS Pennarossa v SP La Fiorita",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "San Marino amateur league: Pennarossa (2-2-6, concede 3.1/game) v La Fiorita (5-5-0 unbeaten, GA 0.6). FSGC: 21:15 local at Dogana (=board).",
+  "news": "Confirmed on FSGC fixtures page",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.23,
+    "p": 0.760585,
+    "why": "Away p 0.76 >= 0.75: La Fiorita unbeaten in 10 (GA 0.6), Pennarossa concede 3.1/game. Statistical anchor only (no news). Own p 0.77."
+   }
+  ],
+  "avoid": "Unders (amateur)",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.fsgc.sm/it/campionato/campionato-sammarinese/1"
+  ]
+ }
+]
