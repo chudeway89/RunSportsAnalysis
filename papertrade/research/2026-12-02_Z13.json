@@ -1,0 +1,609 @@
+[
+ {
+  "eid": "sr:match:73708668",
+  "fx": "Metallurg Novokuznetsk v HK Ryazan",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "VHL regular season; Metallurg 7-3 last 10, 4-2 at home; Ryazan 6-4.",
+  "news": "Allhockey lists 15:00 MSK (=board 12:00 UTC) but Championat VHL schedule lists 17:00 MSK; no team news found.",
+  "veto": true,
+  "veto_reason": "kick-off conflict between sources: Allhockey 15:00 MSK vs Championat 17:00 MSK (Championat note also contains a stale season-end date, so likely its error, but rule is veto).",
+  "picks": [],
+  "avoid": "all markets",
+  "confidence": 0.15,
+  "sources": [
+   "https://allhockey.ru/news/show/618097-VHL_raspisanie_matchej_2_dekabrya_2026_goda",
+   "https://www.championat.com/hockey/news-6722370-raspisanie-matchej-vhl-na-2-dekabrya-2026-goda.html"
+  ]
+ },
+ {
+  "eid": "sr:match:74326986",
+  "fx": "Beliye Medveditsy Chelyabinsk v Biryusa Krasnoyarsk",
+  "sport": "ice hockey",
+  "absences": "not researched (women's)",
+  "context": "Women's WHL; Beliye Medveditsy 1-9 last 10, Biryusa 5-5.",
+  "news": "no news found; could not confirm 2 Dec fixture in WHL sources (no conflict found, just no listing).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "women's fixture: no result-side; no clear goals mismatch",
+  "confidence": 0.1,
+  "sources": [
+   "https://whl.ru/",
+   "https://hctraktor.org/media/news/43026-zhkhl-belye-medveditsy-protiv-biryusy/"
+  ]
+ },
+ {
+  "eid": "sr:match:72166750",
+  "fx": "HK Avangard Omsk v Spartak Moscow",
+  "sport": "ice hockey",
+  "absences": "Avangard: Cedric Paquette (up to 6 weeks, Buchet 20 Nov), D Marsel Ibragimov (hurt v Admiral), Rashevsky reported injured; Spartak: Comtois, Orlov (both injured).",
+  "context": "KHL. Avangard on 7-game win streak, 9-1 last 10, 5/5 at home (GA 1.4); Spartak lost 3 straight, 3-7 last 10, 1-3 away. 16:30 MSK = board 13:30 UTC (consistent across sources).",
+  "news": "Avangard 7 straight wins vs Spartak 3 straight losses; Spartak without Comtois and Orlov; Avangard missing Paquette/Ibragimov.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.53,
+    "p": 0.632188,
+    "why": "Mechanism: Spartak missing Comtois + Orlov and on a 3-game losing run vs Avangard 5/5 home wins; my p ~0.67 (incl. OT/SO)."
+   },
+   {
+    "mid": "19",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.25,
+    "p": 0.778047,
+    "why": "Avangard scored 2+ in 18/20 trend sample (0.90); Spartak GA 3.4 last 10 with defensive absences; my p ~0.81."
+   }
+  ],
+  "avoid": "Spartak team totals over; Avangard -1.5 (Avangard own injuries)",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.championat.ru/bets/article-6720310-avangard-spartak-2-dekabrya-2026-prognoz-na-match-gde-smotret-besplatno-kakoj-kanal-schyot-goly-pryamoj-efir-sostavy.html",
+   "https://stavka.tv/matches/ice-hockey/02-12-2026-avangard-omsk-spartak-moscow",
+   "https://vseprosport.ru/news/2026/12/01/avangard-spartak-prognoz-kf-1-80-i-stavki-na-match-khl-2-dekabrja-2026-goda",
+   "https://www.championat.ru/hockey/news-6722364-raspisanie-matchej-khl-na-2-dekabrya-2026-goda.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73708672",
+  "fx": "HC Yugra Khanty-Mansiysk v Neftyanik Almetyevsk",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "VHL; even sides (both 6-4 last 10).",
+  "news": "Allhockey/Championat hub list 17:00 MSK (=board 14:00 UTC) but Championat daily note lists 17:30 MSK.",
+  "veto": true,
+  "veto_reason": "kick-off conflict between sources: 17:00 vs 17:30 MSK.",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.15,
+  "sources": [
+   "https://allhockey.ru/news/show/618097-VHL_raspisanie_matchej_2_dekabrya_2026_goda",
+   "https://www.championat.com/hockey/news-6722370-raspisanie-matchej-vhl-na-2-dekabrya-2026-goda.html",
+   "https://www.vseprosport.ru/news/2026/12/01/jugra-neftjanik-al-prognoz-kf-1-23-i-stavki-na-match-vhl-02-dekabrya-2026-goda-ot-vps"
+  ]
+ },
+ {
+  "eid": "sr:match:73708670",
+  "fx": "Rubin Tyumen v CSK VVS Samara",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "VHL; Rubin 4-6 last 10 (2-4 at home), CSK VVS 4-6 (1-5 away). 17:00 MSK consistent.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Rubin ML: no mechanism, home form 2-4",
+  "confidence": 0.15,
+  "sources": [
+   "https://allhockey.ru/news/show/618097-VHL_raspisanie_matchej_2_dekabrya_2026_goda",
+   "https://www.championat.com/hockey/news-6722370-raspisanie-matchej-vhl-na-2-dekabrya-2026-goda.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73708674",
+  "fx": "Kristall Saratov v HK Dinamo St. Petersburg",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "VHL; Kristall 4-6, Dinamo SPb 3-7.",
+  "news": "Allhockey and vseprosport list 17:30 MSK (=board 14:30 UTC) but Championat daily note lists 19:00 MSK.",
+  "veto": true,
+  "veto_reason": "kick-off conflict between sources: 17:30 vs 19:00 MSK.",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.15,
+  "sources": [
+   "https://allhockey.ru/news/show/618097-VHL_raspisanie_matchej_2_dekabrya_2026_goda",
+   "https://www.championat.com/hockey/news-6722370-raspisanie-matchej-vhl-na-2-dekabrya-2026-goda.html",
+   "https://www.vseprosport.ru/news/2026/12/01/kristall-dinamo-s-pb-prognoz-kf-1-40-i-stavki-na-match-vhl-02-dekabrya-2026-goda-ot-vps"
+  ]
+ },
+ {
+  "eid": "sr:match:73687080",
+  "fx": "Loko Yaroslavl v MHC Dinamo Saint Petersburg",
+  "sport": "ice hockey",
+  "absences": "not researched (junior)",
+  "context": "MHL (junior). Loko lost to Chaika 2-3, Krasnaya Armiya 1-4, SKA-1946 2-3; Dinamo SPb 8-2 last 10. 18:30 MSK = board 15:30 UTC.",
+  "news": "Loko on 3-game losing run; Dinamo SPb in form; time consistent.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "youth: no result-side; Loko ML (p 0.75) contradicts form (trend 0.30)",
+  "confidence": 0.1,
+  "sources": [
+   "https://allhockey.ru/news/show/618098-MHL_raspisanie_matchej_2_dekabrya_2026_goda",
+   "https://sportandbets.com/prognozy-na-hokkey/mkhl/loko-mkhk-dinamo-sankt-peterburg-prognoz-2026-12-02.html"
+  ]
+ },
+ {
+  "eid": "sr:match:74326992",
+  "fx": "Khimik Voskresensk v Skso",
+  "sport": "ice hockey",
+  "absences": "not researched (women's)",
+  "context": "Women's WHL; Khimik 9-1 (GA 1.0), SKSO 0-10 (GA 7.3); H2H 7-0.",
+  "news": "no news found; 2 Dec fixture not confirmed in sources found (no conflict).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "women's; goals lines at 7/7.5/8 have trend 0.3 for Over (Khimik rarely runs up 8+) - no clean goals pick",
+  "confidence": 0.1,
+  "sources": [
+   "https://whl.ru/",
+   "https://hctraktor.org/media/news/43026-zhkhl-belye-medveditsy-protiv-biryusy/"
+  ]
+ },
+ {
+  "eid": "sr:match:73687076",
+  "fx": "Akademiya SKA-Junior Saint Petersburg v Red Machine Yunior",
+  "sport": "ice hockey",
+  "absences": "not researched (junior)",
+  "context": "MHL (junior). Red Machine Yunior lost last 3 with aggregate 2:8; SKA Academy 3-7 last 10. 19:00 MSK = board 16:00 UTC.",
+  "news": "Red Machine Yunior 3 straight defeats (2:8).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "youth: no result-side; not a clear goals mismatch",
+  "confidence": 0.1,
+  "sources": [
+   "https://allhockey.ru/news/show/618098-MHL_raspisanie_matchej_2_dekabrya_2026_goda",
+   "https://sportandbets.com/prognozy-na-hokkey/mkhl/loko-mkhk-dinamo-sankt-peterburg-prognoz-2026-12-02.html",
+   "https://sportandbets.com/prognozy-na-hokkey/mkhl/akademiya-ska-krasnaya-mashina-yunior-prognoz-2026-12-02.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73708676",
+  "fx": "Dizel Penza v Ska-Vmf",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "VHL; Dizel 2-8 last 10 (1-5 at home, GA 3.83 home); SKA-VMF 7-3 (5-1 away). Official SKA-VMF site: 19:00 MSK at Dizel-Arena, Penza (=board 16:00 UTC).",
+  "news": "Time/venue confirmed by club site; no team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "20",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.38,
+    "p": 0.700235,
+    "why": "Dizel concede 3.8/game (3.83 at home), SKA-VMF 2+ in 0.80 of trend sample; my p ~0.73."
+   }
+  ],
+  "avoid": "SKA-VMF ML (away p 0.60 < 0.75); Dizel +2.5 (fav p >= 0.60 rule)",
+  "confidence": 0.25,
+  "sources": [
+   "https://vmf.ska.ru/championship/games/47753/",
+   "https://www.vseprosport.ru/news/2026/12/01/dizel-ska-vmf-prognoz-kf-1-33-i-stavki-na-match-vhl-02-dekabrya-2026-goda-ot-vps",
+   "https://allhockey.ru/news/show/618097-VHL_raspisanie_matchej_2_dekabrya_2026_goda"
+  ]
+ },
+ {
+  "eid": "sr:match:72166746",
+  "fx": "Lokomotiv Yaroslavl v HC Dynamo Moscow",
+  "sport": "ice hockey",
+  "absences": "no current report found (Oct preview had Loko: Berezkin, Romantsev; Dynamo: Rimashevsky - stale)",
+  "context": "KHL top-of-table clash: Loko 7-3 (GA 1.4), Dynamo 9-1 last 10 (5-1 away). 19:00 MSK consistent.",
+  "news": "no current team news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "result-side (strong v strong); Unders below 0.82",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.championat.ru/hockey/news-6722364-raspisanie-matchej-khl-na-2-dekabrya-2026-goda.html",
+   "https://allhockey.ru/news/show/618096-KHL_raspisanie_matchej_2_dekabrya_2026_goda",
+   "https://www.sport-express.net/hockey/khl/news/khl-raspisanie-rezultaty-i-video-golov-2-dekabrya-2026-avangard-spartak-lokomotiv-dinamo-moskva-cska-severstal-2481383/",
+   "https://www.livesport.ru/tips/hockey/2026/10/23/lokomotiv-yaroslavl-hc-dynamo-moscow/"
+  ]
+ },
+ {
+  "eid": "sr:match:72166748",
+  "fx": "Neftekhimik Nizhnekamsk v Amur Khabarovsk",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "KHL; Neftekhimik 4-6 (GA 3.8); Amur lost 3 straight but 5-1 away in sample. 19:00 MSK consistent.",
+  "news": "Amur on 3-game losing run; no injury news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "20",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.42,
+    "p": 0.679576,
+    "why": "Neftekhimik concede 3.8/game last 10; Amur scored 2+ in 0.95 of trend sample, 5-1 away; my p ~0.72."
+   }
+  ],
+  "avoid": "result-side (coin flip)",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.championat.ru/hockey/news-6722364-raspisanie-matchej-khl-na-2-dekabrya-2026-goda.html",
+   "https://allhockey.ru/news/show/618096-KHL_raspisanie_matchej_2_dekabrya_2026_goda",
+   "https://www.sport-express.net/hockey/khl/news/khl-raspisanie-rezultaty-i-video-golov-2-dekabrya-2026-avangard-spartak-lokomotiv-dinamo-moskva-cska-severstal-2481383/"
+  ]
+ },
+ {
+  "eid": "sr:match:74701018",
+  "fx": "HK Spisska Nova Ves U20 v Dukla Trencin",
+  "sport": "ice hockey",
+  "absences": "not researched (U20)",
+  "context": "Slovak U20 Extraliga; even sides.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "youth: no picks",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:72166754",
+  "fx": "HC Dinamo Minsk v Admiral Vladivostok",
+  "sport": "ice hockey",
+  "absences": "Admiral: captain Libor Sulak, Fyodor Kroshchinsky, Mikhail Grass out; Dinamo Minsk: Da Costa, Karaban, Maltsev, Melosh out; Minsk goalies possibly not fully recovered (unconfirmed).",
+  "context": "KHL; Admiral 3-7 last 10, 1-4 away (GA 4.0); Minsk 5-5. 19:10 MSK = board 16:10 UTC.",
+  "news": "Heavy absences both sides; Admiral without captain Sulak.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "19",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.18,
+    "p": 0.821567041,
+    "why": "Admiral concede 3.7/game (4.0 away) and miss D-man captain Sulak; Minsk 2+ in 0.80 of sample; my p ~0.84."
+   }
+  ],
+  "avoid": "Minsk -1.5 (Minsk also missing 4 forwards/D); Under 5.5",
+  "confidence": 0.25,
+  "sources": [
+   "https://stavka.tv/matches/ice-hockey/02-12-2026-dinamo-minsk-admiral-vladivostok",
+   "https://metaratings.ru/prognozy/hokkey/dinamo-minsk-admiral-prognoz-na-match-khl-2-dekabrya-2026-goda/",
+   "https://vprognoze.ru/topforecast/8270175-dinamo-minsk-admiral-vladivostok-2026-12-02.html"
+  ]
+ },
+ {
+  "eid": "sr:match:72166752",
+  "fx": "CSKA Moscow v Severstal Cherepovets",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "KHL; CSKA league leaders (47 pts/31 GP), 9 of last 11 home games won, 3.7 GF last 10; Severstal 7-3 in November, 3rd in West. 19:30 MSK = board 16:30 UTC.",
+  "news": "CSKA leaders with strong home record; Severstal in good form.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "19",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.22,
+    "p": 0.798963,
+    "why": "CSKA 3.7 GF/game last 10, 2+ in 0.80 of sample, leaders at home; my p ~0.81."
+   }
+  ],
+  "avoid": "CSKA ML (Severstal in form, trend 0.45)",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.vseprosport.ru/news/2026/12/01/cska-severstal-prognoz-kf-1-68-i-stavki-na-match-khl-2-dekabrja-2026-goda",
+   "https://odds.ru/forecast/cska-severstal-prognoz-i-stavka-na-2-dekabrya/",
+   "https://vprognoze.ru/topforecast/8270616-cska-moskva-severstal-cherepovec-2026-12-02.html"
+  ]
+ },
+ {
+  "eid": "sr:match:74467280",
+  "fx": "Torpedo N. Novgorod v HC Sochi",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "KHL; Torpedo 5-5 (4-2 home), Sochi 2-8.",
+  "news": "Championat and Sport-Express list 19:00 MSK; Allhockey and board list 19:30 MSK (16:30 UTC).",
+  "veto": true,
+  "veto_reason": "kick-off conflict between sources: 19:00 vs 19:30 MSK.",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.championat.ru/hockey/news-6722364-raspisanie-matchej-khl-na-2-dekabrya-2026-goda.html",
+   "https://allhockey.ru/news/show/618096-KHL_raspisanie_matchej_2_dekabrya_2026_goda",
+   "https://www.sport-express.net/hockey/khl/news/khl-raspisanie-rezultaty-i-video-golov-2-dekabrya-2026-avangard-spartak-lokomotiv-dinamo-moskva-cska-severstal-2481383/"
+  ]
+ },
+ {
+  "eid": "sr:match:73705582",
+  "fx": "95 Povazska Bystrica v HK Levice",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "Slovak 1st league (TIPOS SHL) round 21, 18:00 CET (=board 17:00 UTC) consistent.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "coin-flip; +1.5 catch rule",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.hokejspravy.sk/rubriky/1-liga/tipos-shl-tv-program-zapasy-21-kolo-dnes-2026-12-02_3734.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73705586",
+  "fx": "HC 19 Humenne v HC Topolcany",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "TIPOS SHL rd 21, 18:00 CET consistent. Topolcany 1-9 last 10 (1-4 away); Humenne 4-1 at home (3.8 GF); H2H 4-2 Humenne.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.25,
+    "p": 0.756674374,
+    "why": "Topolcany won 1 of last 10 (GA 3.7) vs Humenne 4-1 at home and won H2H 4-2; fixture-specific form edge; my p ~0.77."
+   }
+  ],
+  "avoid": "Humenne -1.5",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.hokejspravy.sk/rubriky/1-liga/tipos-shl-tv-program-zapasy-21-kolo-dnes-2026-12-02_3734.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73705584",
+  "fx": "HK Detva v Nove Zamky",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "TIPOS SHL rd 21, 18:00 CET consistent. High-scoring Nove Zamky (4.6 GF, 3.9 GA).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "result-side coin flip",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.hokejspravy.sk/rubriky/1-liga/tipos-shl-tv-program-zapasy-21-kolo-dnes-2026-12-02_3734.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73705588",
+  "fx": "HK Indian Ziar Nad Hronom v HC TEBS Bratislava",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "TIPOS SHL rd 21, 18:00 CET consistent.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Ziar ML: lost H2H 0-3",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.hokejspravy.sk/rubriky/1-liga/tipos-shl-tv-program-zapasy-21-kolo-dnes-2026-12-02_3734.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73705580",
+  "fx": "HK Spartak Dubnica v HK 36 Skalica",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "TIPOS SHL rd 21, 18:00 CET consistent; TV on Sport1.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "no markets in range worth backing",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.hokejspravy.sk/rubriky/1-liga/tipos-shl-tv-program-zapasy-21-kolo-dnes-2026-12-02_3734.html"
+  ]
+ },
+ {
+  "eid": "sr:match:74701000",
+  "fx": "Hoba Bratislava v HC Nitra",
+  "sport": "ice hockey",
+  "absences": "not researched (U20)",
+  "context": "Slovak U20 Extraliga.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "youth: no picks",
+  "confidence": 0.1,
+  "sources": []
+ },
+ {
+  "eid": "sr:match:72005292",
+  "fx": "AIK IF v Nybro Vikings IF",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "HockeyAllsvenskan; at Hovet 19:00 CET (=board 18:00 UTC). AIK 6-4, Nybro 4-6 (1-4 away).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "AIK ML p 0.75 but trend 0.60, no mechanism",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.flashscore.com/hockey/sweden/hockeyallsvenskan/",
+   "https://stats.swehockey.se/ScheduleAndResults/Overview/20962",
+   "https://www.betexplorer.com/hockey/sweden/hockeyallsvenskan/"
+  ]
+ },
+ {
+  "eid": "sr:match:72005294",
+  "fx": "Almtuna IS v Leksands IF",
+  "sport": "ice hockey",
+  "absences": "Leksand: six on injury list incl. Carter Berger, Alexander Lundqvist, Pax Kleffner (~6 weeks); Jonas Ahnelov returns/debuts Wednesday.",
+  "context": "HockeyAllsvenskan; Leksand 6-4, 4-1 away; Almtuna 4-2 at home.",
+  "news": "Leksand injury crisis (6 out).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Leksand ML (away p 0.73 < 0.75, and injury crisis)",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.flashscore.com/hockey/sweden/hockeyallsvenskan/",
+   "https://stats.swehockey.se/ScheduleAndResults/Overview/20962",
+   "https://www.betexplorer.com/hockey/sweden/hockeyallsvenskan/",
+   "https://hockeysverige.se/hockeyallsvenskan/jonas-ahnelov-leksand-hockeyallsvenskan-redo-for-match-abgin1L0Vy2v/",
+   "https://hockeynews.se/nyheter/skadebesked-i-leksand-da-kan-spelarna-vara-tillbaka"
+  ]
+ },
+ {
+  "eid": "sr:match:72005284",
+  "fx": "IK Oskarshamn v Vasteras IK",
+  "sport": "ice hockey",
+  "absences": "no current news (old Oct report of Markman/Georgsson day-to-day - stale)",
+  "context": "HockeyAllsvenskan; Be-Ge Hockey Center 19:00 CET consistent.",
+  "news": "no current news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.flashscore.com/hockey/sweden/hockeyallsvenskan/",
+   "https://stats.swehockey.se/ScheduleAndResults/Overview/20962",
+   "https://www.betexplorer.com/hockey/sweden/hockeyallsvenskan/"
+  ]
+ },
+ {
+  "eid": "sr:match:72005288",
+  "fx": "Kalmar HC v BIK Karlskoga",
+  "sport": "ice hockey",
+  "absences": "no current news (Vitelli, Ihs-Wozniak hurt ~late Oct - status unknown)",
+  "context": "HockeyAllsvenskan; Kalmar 6/6 at home (6.17 GF, 1.5 GA); Karlskoga 6-4.",
+  "news": "no current news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.4,
+    "p": 0.6792005334,
+    "why": "Kalmar 6-0 at home this sample scoring 6.2/game; Karlskoga only 3-2 away; my p ~0.70 (low conf, injury status of Vitelli/Ihs-Wozniak unknown)."
+   }
+  ],
+  "avoid": "Kalmar -1.5",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.flashscore.com/hockey/sweden/hockeyallsvenskan/",
+   "https://stats.swehockey.se/ScheduleAndResults/Overview/20962",
+   "https://www.betexplorer.com/hockey/sweden/hockeyallsvenskan/"
+  ]
+ },
+ {
+  "eid": "sr:match:72005286",
+  "fx": "MODO Hockey v Visby-Roma HK",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "HockeyAllsvenskan; MODO 6-4 (3.0 GF); Visby-Roma 3-7, 1-4 away (GA 4.4).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "406",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.2,
+    "p": 0.8021607269,
+    "why": "Visby-Roma 1-4 away conceding 4.4/game vs MODO; my p ~0.81 (incl. OT)."
+   },
+   {
+    "mid": "19",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.3,
+    "p": 0.732647,
+    "why": "Visby away GA 4.4, MODO 3+ in 0.65 of sample; my p ~0.74."
+   }
+  ],
+  "avoid": "MODO -2.5",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.flashscore.com/hockey/sweden/hockeyallsvenskan/",
+   "https://stats.swehockey.se/ScheduleAndResults/Overview/20962",
+   "https://www.betexplorer.com/hockey/sweden/hockeyallsvenskan/"
+  ]
+ },
+ {
+  "eid": "sr:match:72005290",
+  "fx": "Ostersunds IK v Sodertalje SK",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "HockeyAllsvenskan; Ostersund Arena 19:00 CET consistent.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.flashscore.com/hockey/sweden/hockeyallsvenskan/",
+   "https://stats.swehockey.se/ScheduleAndResults/Overview/20962",
+   "https://www.betexplorer.com/hockey/sweden/hockeyallsvenskan/"
+  ]
+ },
+ {
+  "eid": "sr:match:73741316",
+  "fx": "Boraas HC v HC Vita Hasten",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "HockeyEttan Sodra; Boras Ishall 19:00 CET (club + Vita Hasten sites agree; TV site 18:00 = UTC).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "coin flip",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.borashockey.se/tabell-spelschema/",
+   "https://www.vitahasten.se/"
+  ]
+ },
+ {
+  "eid": "sr:match:73742154",
+  "fx": "Borlange HF v Enkopings SK HK",
+  "sport": "ice hockey",
+  "absences": "none found",
+  "context": "HockeyEttan Norra; Borlange Ishall 19:00 CET; first of a double-header v Borlange this week. Enkoping trending up per club; Borlange 2-8 last 10 (1-5 home).",
+  "news": "Enkoping preview: Borlange hard to read, Enkoping on upward trend; double-header week.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Borlange ML (p 0.65 contradicts 1-5 home form); Enkoping +1.5 (catch rule fav p>=0.55)",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.hockeyettan.se/2026/12/01/viktiga-veckan-vantar-dubbelmote-mot-borlange-pa-schemat/",
+   "https://www.kmhockey.se/matchtipset-oppet-2026-12-02/"
+  ]
+ }
+]
