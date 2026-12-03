@@ -1,0 +1,284 @@
+[
+ {
+  "eid": "sr:match:74075878",
+  "fx": "Akademik Bulteks 99 v Lokomotiv Plovdiv 1926",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Plovdiv city derby (NBL). Split meetings last season (Akademik 90-86 in Feb; Loko 91-59 in Apr). House has Loko 0.72 away.",
+  "news": "no news found for the 3 Dec game; only last-season derby reports",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result sides (derby rule; away ML p 0.72 < 0.75); handicaps < 8.5",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.bta.bg/bg/news/sport/1056084-akademik-bulteks-99-napravi-obrat-i-specheli-plovdivskoto-derbi-s-lokomotiv-v-nb",
+   "http://bball.bg/"
+  ]
+ },
+ {
+  "eid": "sr:match:72627136",
+  "fx": "BK Olomoucko v SK Slavia Prague",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Mismatch: Olomoucko 1-9 last 10, Slavia 8-2. Slavia won reverse fixture 88-62 on 30 Sep (150 pts, Olomoucko won the 2nd half). Preview places game 18:00 local in Prostejov (Olomoucko's usual hall; NBL page says Olomouc) - KO consistent with board.",
+  "news": "Preview: 3 Dec 18:00 at Sportcentrum DDM Prostejov, Slavia favourite; no injury news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Over 159.5 (p 0.744) - reverse fixture totalled only 150; any +15+ catch on weak Olomoucko (L26); Slavia -22.5+ lines",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.hanackyvecernik.cz/sport/ostatni/basketbaliste-bk-olomoucko-privitaji-mistra",
+   "https://cz.basketball/tym/13466"
+  ]
+ },
+ {
+  "eid": "sr:match:74764838",
+  "fx": "AEL Limassol BC v HKK Zrinjski Mostar",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "ENBL regular season. Zrinjski reportedly 0-4 in ENBL (sources inconsistent on table), 3-7 last 10; AEL 7-3. Board 17:00 UTC matches listings.",
+  "news": "no team news found; ENBL standings sources conflict (17 vs 18 teams)",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "AEL ML 1.16 below 1.18 floor; AEL -8.5 only p 0.57",
+  "confidence": 0.15,
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_European_North_Basketball_League",
+   "https://www.eurobasket.com/European-North-Basketball-League/basketball.aspx"
+  ]
+ },
+ {
+  "eid": "sr:match:76841526",
+  "fx": "Bears Academy v Svendborg Rabbits",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Bears Academy = Bakken Bears development/academy side (youth-type roster) - 2-8 last 10; Rabbits 8-2. Rabbits homepage lists Thu 3 Dec 18:30 CET (=17:30 UTC, matches); other Rabbits pages list an 18 Nov meeting (likely first leg of the season series).",
+  "news": "Rabbits site confirms Thu 3 Dec 18:30 at Sparekassen Danmark Basketball Center",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All markets - academy/youth side; 18.5-20.5 catch for weak academy side banned (L26)",
+  "confidence": 0.1,
+  "sources": [
+   "https://rabbits.dk/",
+   "https://www.rabbits.dk/event/bears-academy-vs-svendborg-rabbits/"
+  ]
+ },
+ {
+  "eid": "sr:match:73451730",
+  "fx": "Skyliners Frankfurt v Wurzburg Baskets",
+  "sport": "basketball",
+  "absences": "no current injury list found",
+  "context": "BBL: Wurzburg arrive on 3 straight losses (pre-break), first of two away games (Frankfurt, Ludwigsburg); Skyliners 5-3, 7th. Hessenschau 'home curse' angle for Frankfurt.",
+  "news": "Wurzburg 3-game losing run after international break; no named absences found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Close spread / ML both ways - no mechanism",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.mannheimer-morgen.de/sport/vereine_artikel,-wuerzburg-baskets-nach-laenderspielpause-auf-die-wuerzburg-baskets-warten-zwei-wichtige-spiele-_arid,2415905.html",
+   "https://www.hessenschau.de/sport/basketball/skyliners-frankfurt/bbl-den-heimfluch-beenden-skyliners-frankfurt-empfangen-wuerzburg-v1,kurz-skyliners-vor-sa-102.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73263218",
+  "fx": "Anadolu Efes SK v Valencia Basket",
+  "sport": "basketball",
+  "absences": "EFES: Mike James (Achilles, season), Isaia Cordinier (post-surgery) OUT; Bruno Fernando (calf) GTD per EuroLeague / OUT per Spanish preview; Fatts Russell left club. VALENCIA: Nate Reuvers OUT (foot edema, ~6 wks); Jasiel Rivero RETURNS.",
+  "context": "EuroLeague R15, 18:30 CET. Efes struggling, Pablo Laso under pressure; Valencia 8-2 last 10, 4-1 away.",
+  "news": "Efes depleted (James, Cordinier, likely Fernando out, Russell gone); Valencia get Rivero back",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=-2.5",
+    "desc": "Away (+2.5)",
+    "odds": 1.54,
+    "p": 0.62837,
+    "why": "Valencia credible receiver (8-2 L10, 4-1 away) v an Efes missing Mike James, Cordinier, Russell and probably Fernando; Laso under pressure. My p ~0.66."
+   }
+  ],
+  "avoid": "Valencia ML 1.71 (away ML p < 0.75 gate)",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-injury-report-round-15-fantasy/",
+   "https://www.teleprensa.com/deportes/previa-anadolu-efes-valencia-basket/202612021712222573756.html",
+   "https://plazadeportiva.valenciaplaza.com/plazadeportiva/baloncesto/el-valencia-a-reencontrarse-con-el-triunfo-en-la-pista-del-efes-de-un-laso-en-apuros"
+  ]
+ },
+ {
+  "eid": "sr:match:73263220",
+  "fx": "Fenerbahce Istanbul v KK Crvena zvezda Belgrade",
+  "sport": "basketball",
+  "absences": "FENER: Nicolo Melli, Braxton Key OUT; Trent Forrest (wrist) conflicting (available vs out). ZVEZDA: Chris Jones (starting PG) OUT per Meridian/Eurohoops; Nikola Djurisic (quad, 1 month+) OUT; Stefan Miljenovic (ankle surgery) OUT.",
+  "context": "EuroLeague R15, 18:45 CET Istanbul. Fener 4-0 at home in sample; Zvezda 2-2 away.",
+  "news": "Zvezda without PG Chris Jones, Djurisic and Miljenovic; Fener without Melli and Key",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Fener ML 1.31 house p 0.744 just below 0.75 gate (my p ~0.77 given Zvezda PG absence) - lean only; spreads < 8.5",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.eurohoops.net/en/euroleague/2043859/chris-jones-will-miss-the-clash-against-fenerbahce/",
+   "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
+   "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-injury-report-round-15-fantasy/"
+  ]
+ },
+ {
+  "eid": "sr:match:73062908",
+  "fx": "ALM Evreux Basket v Caen Basket Calvados",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Elite 2 J12, Thu 3 Dec 19:00 CET Salle Jean Fourre (France.tv). Evreux 8th, lost late 81-77 at Antibes; Caen lost at home 76-81 to La Rochelle; one win apart.",
+  "news": "Date/venue confirmed by LNB preview and club calendar; no absences reported",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ML 1.42 p 0.67 below gate; spreads < 8.5",
+  "confidence": 0.15,
+  "sources": [
+   "https://lnb.fr/fr/news/elite-2-la-preview-de-la-12e-journee",
+   "https://www.francetvpro.fr/contenu-de-presse/79452463"
+  ]
+ },
+ {
+  "eid": "sr:match:72467062",
+  "fx": "Armann v UMF Sindri",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Bonus deild R8 (19:15, Laugardalsholl). Armann winless in league (0-7) and tipped for relegation; Sindri 10th, 0-3 away in sample, also tipped to go down - bottom clash.",
+  "news": "Armann still seeking first league win; both predicted to be relegated",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Sindri ML 1.28 p 0.742 < 0.75 and Sindri 0-3 away; no away catch",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.karfan.is/fjorir-leikir-i-8-umferd-bonus-deildar-karla-i-korfubolta-alftanes-heimsaekir-njardvik-og-stjarnan-tekur-a-moti-tindastoli/",
+   "https://www.karfan.is/ny-spa-fyrir-bonus-alftanes-a-toppinn-en-armanni-og-sindra-spad-falli/"
+  ]
+ },
+ {
+  "eid": "sr:match:72467064",
+  "fx": "Stjarnan v UMF Tindastoll",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Bonus deild R8. Tindastoll 5th (10 pts), Stjarnan 7th (8 pts); Tindastoll 8-2 L10 incl ENBL - midweek ENBL load possible.",
+  "news": "no injury news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Stjarnan ML 1.42 / spreads - near-even table sides",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.karfan.is/fjorir-leikir-i-8-umferd-bonus-deildar-karla-i-korfubolta-alftanes-heimsaekir-njardvik-og-stjarnan-tekur-a-moti-tindastoli/"
+  ]
+ },
+ {
+  "eid": "sr:match:72467058",
+  "fx": "UMF Grindavik v Hottur",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Bonus deild R8. Grindavik 6th (8 pts) v Hottur 8th (6 pts) - only one win apart; Hottur 1-4 away (conceding 103). House 0.80 on Grindavik looks rich vs table gap; trend 0.55.",
+  "news": "no injury news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Grindavik ML 1.19 (p 0.80) - table gap is one win, no named mechanism; Grindavik lost to Alftanes last time out",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.karfan.is/fjorir-leikir-i-8-umferd-bonus-deildar-karla-i-korfubolta-alftanes-heimsaekir-njardvik-og-stjarnan-tekur-a-moti-tindastoli/",
+   "https://www.mbl.is/sport/korfubolti/2026/11/25/stefnum_hatt_a_alftanesi/"
+  ]
+ },
+ {
+  "eid": "sr:match:72467060",
+  "fx": "UMFN Njardvik v Alftanes",
+  "sport": "basketball",
+  "absences": "NJARDVIK: Mario Matasovic RETURNS from long ACL layoff. ALFTANES: three players missed the previous game (names not given) yet they beat Grindavik.",
+  "context": "Bonus deild R8. Njardvik 11th, 1 win in 7; Alftanes 2nd (12 pts, 6-1), tipped for the title.",
+  "news": "Matasovic back for Njardvik; Alftanes carrying knocks",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Alftanes ML 1.17 below 1.18 floor; -9.5 only p 0.53 and Matasovic return narrows gap",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.karfan.is/snyr-aftur-i-lid-njardvikur-gegn-alftanesi-i-kvold-eftir-long-meidsli/",
+   "https://www.karfan.is/fjorir-leikir-i-8-umferd-bonus-deildar-karla-i-korfubolta-alftanes-heimsaekir-njardvik-og-stjarnan-tekur-a-moti-tindastoli/"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114435980",
+  "fx": "Thor Akureyri v Skallagrímur",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Icelandic 1. deild. Thor schedule lists Thor - Skallagrimur Thu 3 Dec 19:15 at Ithrottahollin (matches board). A Karfan preview (apparently older season) labels the fixture top-flight - league label conflict, not a date conflict. No Sportradar form data; only 11 markets.",
+  "news": "Fixture confirmed on Thor schedule; no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Everything - no form data, thin market",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.thorsport.is/",
+   "https://www.mbl.is/sport/stadan/963/"
+  ]
+ },
+ {
+  "eid": "sr:match:74765640",
+  "fx": "Bristol Flyers v Kapfenberg Bulls",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "ENBL regular season. Kapfenberg reported 1-0 in one table; Bristol 1 win in 3 per another (tables conflict). Coin-flip pricing.",
+  "news": "no team news found; listing times consistent with board 19:45 UTC",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All - near 50/50, no mechanism",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.eurobasket.com/European-North-Basketball-League/basketball.aspx",
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_European_North_Basketball_League"
+  ]
+ },
+ {
+  "eid": "sr:match:74320812",
+  "fx": "CA Paulistano SP v Basquete Osasco",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NBB. O Tempo (2 Dec) says Paulistano v Osasco is played Wed 2 Dec 19:30 BRT in Sao Paulo; Flashscore lists 4 Dec; board says 3 Dec 22:30 UTC.",
+  "news": "DATE CONFLICT: O Tempo puts the game on 2 Dec, Flashscore on 4 Dec",
+  "veto": true,
+  "veto_reason": "Date conflict between sources (2 Dec per O Tempo vs 3 Dec board vs 4 Dec Flashscore)",
+  "picks": [],
+  "avoid": "All markets (veto); Paulistano ML 1.19 would otherwise be the candidate",
+  "confidence": 0.1,
+  "sources": [
+   "https://otempo.com.br/sports/basquete/nbb/2026/12/2/nbb-volta-com-cinco-jogos-nesta-quarta-incluindo-franca-x-bauru-veja-onde-assistir",
+   "https://www.flashscore.com/basketball/brazil/nbb/"
+  ]
+ },
+ {
+  "eid": "sr:match:76836322",
+  "fx": "Minas Tenis Clube MG v Cruzeiro Basquete",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NBB Minas derby (Minas Storm v Itatiaiucu Cruzeiro). O Tempo says Wed 2 Dec 19:30 BRT in Belo Horizonte; RealGM lists 3 Dec; Flashscore 4 Dec. Minas 10-0 last 10.",
+  "news": "DATE CONFLICT: O Tempo puts the game on 2 Dec",
+  "veto": true,
+  "veto_reason": "Date conflict between sources (2 Dec per O Tempo vs 3 Dec board/RealGM vs 4 Dec Flashscore); also a state derby",
+  "picks": [],
+  "avoid": "All markets (veto)",
+  "confidence": 0.1,
+  "sources": [
+   "https://otempo.com.br/sports/basquete/nbb/2026/12/2/nbb-volta-com-cinco-jogos-nesta-quarta-incluindo-franca-x-bauru-veja-onde-assistir",
+   "https://basketball.realgm.com/international/league/59/Brazilian-NBB/team/209/Minas"
+  ]
+ }
+]

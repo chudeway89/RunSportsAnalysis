@@ -1,0 +1,320 @@
+[
+ {
+  "eid": "sr:match:73078886",
+  "fx": "El Mansurah v El Sekka El Hadid",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Egypt 2nd Div A round 15 at Stadium Mansoura; Mansoura 6th (24 pts) v El Sekka 10th (20 pts). Thin low-scoring league.",
+  "news": "Fixture confirmed 3 Dec, referee Ahmed Gamal; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All totals (Egypt thin league, Unders below 0.82); result-sides not offered in range.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.youm7.com/story/2026/12/3/4-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D9%82%D9%88%D9%8A%D8%A9-%D9%81%D9%89-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%8015-%D8%A8%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86-%D8%A7%D9%84%D9%84%D9%8A%D9%84%D8%A9/7641099",
+   "https://www.cairo24.com/2540134",
+   "https://www.vetogate.com/5783480"
+  ]
+ },
+ {
+  "eid": "sr:match:75619136",
+  "fx": "Canon Sportif Yaounde v Aigle Royal Du Moungo",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Cameroon Elite One; only AiScore confirms a 03/12 date (Stade Ahmadou Ahidjo); Canon weak at home (1W in 4).",
+  "news": "Single aggregator source for date; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Everything: thin league, single-source date, Canon poor home form.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.aiscore.com/live/football-aigle-royal-du-moungo-vs-canon-yaounde",
+   "https://sportnewsafrica.com/actualites/calendrier-elite-one-cameroun-programme-et-horaires-du-week-end-6-decembre-2026"
+  ]
+ },
+ {
+  "eid": "sr:match:75619138",
+  "fx": "Dynamo de Douala v Union Sportive D Abong Mbang",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Cameroon Elite One; Union Abong-Mbang 14th (3 pts from 5).",
+  "news": "DATE CONFLICT: Footystats lists 1 Dec, Afreeque 2 Dec 16:00; no source has 3 Dec.",
+  "veto": true,
+  "veto_reason": "Date conflict between sources (1 Dec / 2 Dec vs board 3 Dec 14:30 UTC).",
+  "picks": [],
+  "avoid": "All markets.",
+  "confidence": 0.1,
+  "sources": [
+   "https://footystats.org/cameroon/dynamo-de-douala-fc-vs-union-sportive-dabong-mbang-h2h-stats",
+   "https://afreeque.com/en/football/match/dynamo-de-douala-union-abong-mbang-2026-12-02"
+  ]
+ },
+ {
+  "eid": "sr:match:76937372",
+  "fx": "Al Ittifaq BHR v Sitra Club",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Bahrain PL round 9; Al Ittifaq top or 3rd on 17 pts from 8 (tables conflict on leader), Sitra 8th on 8 pts.",
+  "news": "Fixture confirmed 3 Dec; standings sources disagree; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Gulf league totals (thin, excluded); Ittifaq DNB 1.52 is stats-only, no mechanism.",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.ysscores.com/en/match/6825653/Al-Ettifaq-SC-(Bahrain)-vs-Sitra-SC",
+   "https://www.livesoccertv.com/competitions/bahrain/premier-league/"
+  ]
+ },
+ {
+  "eid": "sr:match:76937374",
+  "fx": "Al-Ahli SC Manama v Al-Najma Manama",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Bahrain PL; Al Ahli 5th (9 pts), Al Najma 9th (8 pts); Al Ahli 0W in last 4 home.",
+  "news": "No team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "All: coin-flip, Gulf thin league.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.livesoccertv.com/competitions/bahrain/premier-league/"
+  ]
+ },
+ {
+  "eid": "sr:match:73160500",
+  "fx": "Aris Limassol v Als Omonia",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Cyprus round 12; Aris 2nd on 21 pts v Omonia 29is Maiou (12 pts, 0W in last 5 away). Board name 'Als Omonia' = Omonia 29 Maiou per telefootball 3 Dec listing; Aris v Omonia Aradippou is a separate 4/5 Dec listing.",
+  "news": "Aris chasing leaders Omonia Nicosia (22); opponent identity naming only, date consistent.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "1",
+    "spec": null,
+    "desc": "Home",
+    "odds": 1.28,
+    "p": 0.749768,
+    "why": "Aris 2nd, 3W2D1L home, Omonia 29M lost 4 of 5 away conceding 2.8/g; my p 0.76."
+   }
+  ],
+  "avoid": "Overs on 3 lines; +2.5 catches.",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.telefootball.net/US/Aris-Limassol-Omonia-29-Maiou-2026-12-03-684971.html",
+   "https://protathlima.cyprustimes.com/podosfairo-kyprou/a-katigoria/nea-salamina/paremvasi-avgousti-me-to-xekinima-tou-defterou-imichronou",
+   "https://www.sofascore.com/football/match/omonia-aradippou-aris-limassol/XrbsRkk"
+  ]
+ },
+ {
+  "eid": "sr:match:75413680",
+  "fx": "PFC Levski Sofia v Ludogorets",
+  "sport": "football",
+  "absences": "Levski: Sangare, Kirilov, Akram Bouras doubtful (knee).",
+  "context": "Rescheduled MW10 Eternal-derby-level big-club clash at Georgi Asparuhov, 16:30 UTC; Levski coach Julio Velazquez. H2H Ludogorets 14W-8D-2L over 24.",
+  "news": "Levski cancelled pre-match activities after attacks on their supporters in Marseille (European away trip midweek); three Levski players doubtful.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No result-side in big-club clash; Unders below 0.82; Levski emotional/fatigue after Marseille trip.",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.world-today-news.com/levski-sofia-cancels-pre-match-activities-for-ludogorets-derby-after-marseille-attacks/",
+   "https://www.infobetting.com/blog/levski-sofia-ludogorets-razgrad-03-12-2026-formazioni-quote-pronostici-20262027-parva-liga/"
+  ]
+ },
+ {
+  "eid": "sr:match:75042940",
+  "fx": "HNK Rijeka v GNK Dinamo Zagreb",
+  "sport": "football",
+  "absences": "Dinamo: Smail Prevljak, Iker Almena out. Rijeka: Barisic long-term out; Orec, Juric, Vignato doubtful/returning; Gojak doubtful (illness); Majstorovic, Lasickas back from suspension.",
+  "context": "Postponed round-2 derby at Rujevica, 18:00 local; Rijeka 6th (21 pts), Dinamo chasing Hajduk after 3-0 at Gorica. Coaches Kek v Leko.",
+  "news": "Big-club derby; injury lists conflict between Sportnet and Novi list for Rijeka.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No result-side (big-club derby); Under 4 integer/Under below 0.82; Dinamo DNB away p 0.64 not allowed as fragile big clash.",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.tportal.hr/sport/clanak/dinamo-i-rijeka-igraju-odgodenu-utakmicu-2-kola-evo-gdje-gledati-derbi-na-rujevici-20261203",
+   "https://www.telegram.hr/telesport/na-prvu/koga-ce-leko-poslati-na-rujevicu-u-lov-za-hajdukom-izgleda-da-ima-dvije-obrambene-nedoumice/",
+   "https://www.novilist.hr/sport/rijecani-docekuju-dinamo-jedno-je-igrati-na-maksimiru-drugo-na-rujevici-tu-igramo-s-armadom-iza-sebe",
+   "https://sportnet.hr/vijesti/nogomet-supersport-hnl/sto-spremaju-kek-i-leko-i-gdje-mozete-gledati-derbi-izmedju-rijeke-i-dinama/636554/"
+  ]
+ },
+ {
+  "eid": "sr:match:73160502",
+  "fx": "AC Omonia Nicosia v Pafos FC",
+  "sport": "football",
+  "absences": "Omonia: Mihlali Mayambela out (muscle, return unknown). Pafos (late-Nov list): Jay Gorter (shoulder), Jaja (ACL), Moumi Ngamaleu out.",
+  "context": "Cyprus top clash: leaders Omonia (22 pts, coach Henning Berg, beat Nea Salamis 2-0 on 30 Nov) v Pafos, who are in the Conference League (played Midtjylland late Nov) - congestion.",
+  "news": "Big-club clash; both on short rest (Omonia played 30 Nov).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No result-side (big-club clash); big-club totals need p>=0.82, none qualify.",
+  "confidence": 0.25,
+  "sources": [
+   "https://farpost.co.za/2026/12/03/omonia-coach-issues-update-on-mayambela-it-was-very-strange/",
+   "https://sports.yahoo.com/articles/preview-pafos-fc-vs-midtjylland-172500689.html",
+   "https://www.fotmob.com/teams/8044/overview/omonia-nicosia"
+  ]
+ },
+ {
+  "eid": "sr:match:73160504",
+  "fx": "Krasava ENY Ypsonas FC v Nea Salamina Famagusta",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Cyprus relegation six-pointer: Krasava ENY (5 pts, bottom) v Nea Salamis (8 pts).",
+  "news": "VENUE/DATE CONFLICT: FotMob lists the match at Ammochostos Stadium (Nea Salamis' home) with Salamis first in URL; Dongqiudi lists 1 Dec, telefootball 3/4 Dec.",
+  "veto": true,
+  "veto_reason": "Venue conflict (Krasava home on board vs Ammochostos Stadium on FotMob) and date conflict across listings.",
+  "picks": [],
+  "avoid": "All markets.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.fotmob.com/matches/nea-salamis-vs-krasava-ypsonas-fc/7hv4h234",
+   "https://www.whoscored.com/matches/2015858/show/cyprus-first-division-2026-2027-krasava-ypsonas-fc-nea-salamis",
+   "https://m.dongqiudi.com/en/team/50098514"
+  ]
+ },
+ {
+  "eid": "sr:match:72814322",
+  "fx": "Af Elbasani v KF Tirana",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Albania round 14 at Elbasan Arena 18:30 local; Elbasani 2 pts behind Tirana and overtake with a win; Elbasani improved under new coach Glen Daja (4W1D0L at home); Tirana coach Dean Klafuric.",
+  "news": "Klafuric praised Elbasani under Daja; 365Scores lists 2 Dec but Albanian media and Sofascore agree on 3 Dec (resolved).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Home or Draw",
+    "odds": 1.31,
+    "p": 0.7163265183,
+    "why": "Elbasani unbeaten at home (4W1D in 5) and in form under new coach Glen Daja; Tirana 1W in 4 away. My p 0.74."
+   }
+  ],
+  "avoid": "Tirana result; Overs in low-scoring Albanian league; Unders below 0.82.",
+  "confidence": 0.25,
+  "sources": [
+   "https://newsport.al/perballje-zjarri-ne-elbasani-tirana-glen-daja-kerkon-reagim-nga-te-tijte-bardheblute-te-paparashikueshem-i540938",
+   "https://albeu.com/sport/klafuric-vlereson-elbasanin-e-glen-dajes-me-trajnerin-e-ri-po-paraqiten-shume-mire/1125372/",
+   "https://cna.al/sport/java-e-14-te-ne-mesjave-superiorja-ndahet-ne-dy-dite-i481765"
+  ]
+ },
+ {
+  "eid": "sr:match:72814328",
+  "fx": "Partizani Tirana v KF Egnatia Rrogozhine",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Albania round 14; champions Egnatia (1st) at Partizani (8th). Partizani lost all 4 recent home games (0.75 gf, 2.5 ga). Egnatia won reverse 2-1 in Sept.",
+  "news": "Kick-off 17:30 UTC per FotMob and Sofascore (tips.gg 09:30 outlier).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "10",
+    "spec": null,
+    "desc": "Draw or Away",
+    "odds": 1.23,
+    "p": 0.7667307442,
+    "why": "Champions/leaders Egnatia v Partizani 0W in 4 at home; double chance avoids the away 1X2 p<0.75 rule. My p 0.79."
+   }
+  ],
+  "avoid": "Away 1X2 (p 0.51 < 0.75); Overs (Albania low scoring).",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.fotmob.com/matches/partizani-vs-egnatia/3bvw5p",
+   "https://top-channel.tv/2026/09/20/egnatia-mposht-partizanin-ne-shtepi-kampionet-rikthehen-te-fitorja/",
+   "https://www.sofascore.com/football/match/kf-egnatia-fk-partizani/xecsuRfc"
+  ]
+ },
+ {
+  "eid": "sr:match:75449134",
+  "fx": "San Antonio Bulo Bulo v GV Club Deportivo San Jose de Oruro",
+  "sport": "football",
+  "absences": "no news found",
+  "context": "Bolivia late season; San Jose (Oruro) lost all 5 recent away games; Bulo Bulo 1W in 4 home.",
+  "news": "KICK-OFF CONFLICT: football.com lists 11:00 UTC 3 Dec, other listings 19:00 UTC (board 19:00); unresolved, no official source found.",
+  "veto": true,
+  "veto_reason": "Unresolved kick-off conflict (11:00 vs 19:00 UTC).",
+  "picks": [],
+  "avoid": "All markets until kick-off confirmed.",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.football.com/gh/sport/football/Bolivia/Division_Profesional/San_Antonio_Bulo_Bulo_vs_GV_Club_Deportivo_San_Jose_de_Oruro/sr:match:75449134",
+   "https://m.aiscore.com/es/head-to-head/gualberto-villarroel-deportivo-san-jose-vs-san-antonio-bulo-bulo"
+  ]
+ },
+ {
+  "eid": "sr:match:76455602",
+  "fx": "Lyngby BK v Nordsjaelland",
+  "sport": "football",
+  "absences": "Lyngby: Oskar Snorre, Munashe Garananga recently out.",
+  "context": "DBU Pokalen quarter-final FIRST LEG (two-legged; return at Farum Mon 14 Dec, no ET/pens in leg 1) at Lyngby Stadion 20:00 local (19:00 UTC, club-confirmed). Teams meet again in Superliga Sun 6 Dec - three meetings in 12 days, rotation likely on both sides.",
+  "news": "Kick-off confirmed by Lyngby club site; aggregator 14:00 listings are display errors. Last H2H 3-3.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=2.5",
+    "desc": "Over 2.5",
+    "odds": 1.5,
+    "p": 0.628879,
+    "why": "FCN score 2.4/g, Lyngby concede 2.4/g, last H2H 3-3, Danish unders over-rated by house (UBIAS); rotation risk in leg 1 keeps it modest. My p 0.65."
+   }
+  ],
+  "avoid": "FCN to win (away p 0.57 < 0.75, knockout leg 1, rotation); Unders.",
+  "confidence": 0.25,
+  "sources": [
+   "https://lyngby-boldklub.dk/2026/11/04/datoerne-for-pokalkvartfinalerne-mod-fc-nordsjaelland-er-paa-plads/",
+   "https://www.spilxperten.com/fodbold/fortsaetter-lyngbys-pokaleventyr-mod-fc-nordsjaelland/",
+   "https://www.fotmob.com/matches/lyngby-vs-nordsjaelland/3cdz2m"
+  ]
+ },
+ {
+  "eid": "sr:match:77155966",
+  "fx": "Coquimbo Unido v Universidad de Chile",
+  "sport": "football",
+  "absences": "no named absences found",
+  "context": "Copa Chile 2026 SEMI-FINAL FIRST LEG at Estadio Francisco Sanchez Rumoroso (Coquimbo), 18:00 local; return Thu 10 Dec at El Teniente, Rancagua (U de Chile home). Two-legged: no ET/pens in leg 1. ~14k crowd, 2k away fans.",
+  "news": "Date/venue consistent across ESPN, Diario El Dia, Radio Maray; big-club clash, cagey first leg expected.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "No result-side (knockout/big-club); Under 3.5 p 0.73 < 0.82; Over 1.5 in cagey first leg is stats-only.",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.espn.com.mx/futbol/chile/nota/_/id/17587117/coquimbo-unido-vs-universidad-de-chile-semifinal-ida-copa-chile-equipo-fecha-y-hora",
+   "https://www.diarioeldia.cl/noticias/2026/11/30/158397-coquimbo-recibira-a-la-u-con-aforo-de-casi-14-mil-personas-y-2-mil-cupos-para-hinchas-azules",
+   "https://www.maray.cl/deportes/25/11/2026/coquimbo-unido-ya-tiene-fecha-para-enfrentar-a-la-u-por-semifinales-de-copa-chile/"
+  ]
+ },
+ {
+  "eid": "sr:match:77243680",
+  "fx": "Club Bigua de Villa Biarritz v Club Atletico Atenas",
+  "sport": "basketball",
+  "absences": "no news found",
+  "context": "LUB fecha 9 after window; Bigua 3rd (6-2), Atenas 1-7.",
+  "news": "VENUE CONFLICT: El Observador lists Bigua at home; Montevideo.com.uy and Flashscore list Atenas v Bigua with Atenas home. Board has Bigua home.",
+  "veto": true,
+  "veto_reason": "Home/venue conflict between sources.",
+  "picks": [],
+  "avoid": "All; also -17.5/+17.5 handicap is a 15+ catch for weak Atenas (banned).",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.elobservador.com.uy/basquetbol/vuelve-la-liga-uruguaya-basquetbol-la-clasificacion-uruguay-al-mundial-qatar-los-partidos-la-fecha-9-y-la-tabla-posiciones-penarol-lider-n6065905",
+   "https://www.montevideo.com.uy/Deportes/Basquet-la-Liga-Uruguaya-se-reanudara-hoy-con-un-partido-Habra-27-hasta-el-lunes-22-uc984179",
+   "https://www.flashscore.com/match/basketball/atenas-OEQ4KVZd/bigua-I5to0CHQ/summary/lineups/"
+  ]
+ }
+]

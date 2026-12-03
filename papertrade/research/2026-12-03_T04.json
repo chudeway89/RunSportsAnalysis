@@ -1,0 +1,315 @@
+[
+ {
+  "eid": "sr:match:73078894",
+  "fx": "Kahrabaa Ismailia v Haras El Hodood",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Egypt 2nd Div A, Round 15. Several Arabic sources (dostor, twaslnews, vetogate) put it at Thu 3 Dec 14:30 local (12:30 UTC) at Kahrabaa Ismailia stadium, but Soccerway lists it under 04.12.",
+  "news": "Date conflict: Soccerway lists Kahrabaa v Haras El Hodood on 4 Dec; Arabic press says 3 Dec 14:30 local.",
+  "veto": true,
+  "veto_reason": "date conflict between sources (Soccerway 04.12 vs Arabic press 03.12); also a thin, low-scoring Egyptian second tier",
+  "picks": [],
+  "avoid": "all markets; Unders below p 0.82 anyway",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.soccerway.com/egypt/division-2-a/",
+   "https://twaslnews1.twaslnews.com/8729766/",
+   "https://www.dostor.org/5560589"
+  ]
+ },
+ {
+  "eid": "sr:match:73078888",
+  "fx": "Pharco FC v Ismaily SC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Egypt 2nd Div A, Round 15. 12:30 UTC (14:30 local), Haras El Hodoud Stadium, Alexandria (Pharco home ground) per the Ismaily club site, Sofascore and 365Scores; consistent.",
+  "news": "Ismaily (historic club, relegated) away at Pharco; no team news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Unders (house p 0.62, below the 0.82 gate); Overs (thin Egyptian league, 0-0 and 1-0 profile)",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.sofascore.com/football/match/pharco-fc-ismaily/qXqsdJWb",
+   "https://ismailyclub.org/en/fixtures",
+   "https://www.vetogate.com/5783476"
+  ]
+ },
+ {
+  "eid": "sr:match:73078890",
+  "fx": "Team FC Cairo v Al Nasr Cairo",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Egypt 2nd Div A, Round 15, 14:30 local (12:30 UTC), per the twaslnews round preview (Team hosts Al Nasr).",
+  "news": "No news found beyond the schedule.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: thin league; Unders below p 0.82",
+  "confidence": 0.15,
+  "sources": [
+   "https://twaslnews1.twaslnews.com/8729766/"
+  ]
+ },
+ {
+  "eid": "sr:match:76570826",
+  "fx": "Zob Ahan Isfahan FC v Esteghlal FC Tehran",
+  "sport": "football",
+  "absences": "Esteghlal: Yaser Asani and Amirmohammad Razzaghinia suspended; Alireza Koushki and Hossein Goudarzi injured. Zob Ahan: Nima Entezari injured (since Sep).",
+  "context": "Persian Gulf Pro League week 15, Foolad Shahr, 16:15 Tehran (12:45 UTC, one source says 16:30). Esteghlal are 4th on 24 pts from 12 games and the only unbeaten side; Zob Ahan are 11th on 16 pts and have won 2 in a row (2-0 v Tractor), with a strong defence.",
+  "news": "Esteghlal travel without 4 (Asani and Razzaghinia suspended, Koushki and Goudarzi injured) to an in-form, defensive Zob Ahan.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Esteghlal 1X2 (p 0.46, below the away gate); X2/DNB: the absentees and Esteghlal's away record of 1W 4D in 6 make the favourite fragile",
+  "confidence": 0.3,
+  "sources": [
+   "https://meydannews.com/fa/news/29924/",
+   "https://www.qudsonline.ir/news/685850/",
+   "https://parsfootball.com/na/news/2516823/",
+   "https://www.ysscores.com/en/match/90119741/Zob-Ahan-Esfahan-vs-Esteghlal-FC"
+  ]
+ },
+ {
+  "eid": "sr:match:75949164",
+  "fx": "Al Quwa Al Jawiya v Zakho FC",
+  "sport": "football",
+  "absences": "Al Quwa Al Jawiya: one absentee (ultrasawt headline, name not given in the snippet).",
+  "context": "Iraq Stars League R16, at Captain Sharar Haidar stadium, 16:00 local (13:00 UTC) per INA and Al Fallujah TV. Al Quwa 10th on 19 pts (defending champions), Zakho 13th on 17 pts. Soccerway lists the game on 04.12.",
+  "news": "Date conflict: INA says Thu 3 Dec; Soccerway says 4 Dec.",
+  "veto": true,
+  "veto_reason": "date conflict (Soccerway 04.12 vs INA/worldfootball 03.12)",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.15,
+  "sources": [
+   "https://ina.iq/ar/sport/281431-16.html",
+   "https://alfallujah.tv/",
+   "https://www.soccerway.com/iraq/stars-league/",
+   "https://ultrairaq.ultrasawt.com/"
+  ]
+ },
+ {
+  "eid": "sr:match:73658476",
+  "fx": "Asyut Petroleum v Al Mokawloon Al Arab",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Egyptian League Cup Group C, single group game (no ET/pens). Asyut Petroleum are promoted and 18th in the EPL on 6 pts from 8 (home record 0W 1D 3L, 0.25 goals per game); Al Mokawloon are 7th on 11 pts and lost 0-1 to Al Ahly in their last cup game. Both sides usually rotate in the League Cup.",
+  "news": "Promoted bottom side Asyut host mid-table Mokawloon in a League Cup group game; rotation is likely on both sides.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.32,
+    "p": 0.719,
+    "why": "Mokawloon DNB: Asyut have no home win and 0.25 home goals per game, and sit 18th; DNB keeps the draw void against League Cup rotation. My p ~0.73."
+   }
+  ],
+  "avoid": "Away 1X2 (p 0.51, below the away gate); Unders (p 0.64); Over 1.5 (thin Egypt)",
+  "confidence": 0.25,
+  "sources": [
+   "https://www.fotmob.com/teams/101757/fixtures/al-mokawloon-al-arab",
+   "https://www.365scores.com/football/team/al-mokawloon-al-arab-8310"
+  ]
+ },
+ {
+  "eid": "sr:match:75949166",
+  "fx": "AL Mosul SC v AL Minaa",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Iraq Stars League R16. INA and Shafaqna say Thu 3 Dec 18:30 local at Franso Hariri, Erbil (Mosul home games are played away from home); koooragool says 2026-12-04 19:00.",
+  "news": "Date conflict: INA says 3 Dec 18:30 in Erbil; koooragool says 4 Dec.",
+  "veto": true,
+  "veto_reason": "date conflict (koooragool 04.12 vs INA 03.12); neutral venue in Erbil",
+  "picks": [],
+  "avoid": "all",
+  "confidence": 0.15,
+  "sources": [
+   "https://ina.iq/ar/sport/281431-16.html",
+   "https://iraq.shafaqna.com/AR/677946/",
+   "https://koooragool.com/match/23683/almosl-vs-almynaaa"
+  ]
+ },
+ {
+  "eid": "sr:match:77119148",
+  "fx": "Hapoel Marmorek FC v Maccabi Ironi Sderot",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Israel Liga Alef (third tier, semi-amateur), 16:00 UTC per 365Scores. Marmorek have no home win in 5 (0W 3D 2L).",
+  "news": "No team news found; 365Scores lists the game on 03/12 16:00.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: amateur tier, Unders banned; no named mechanism",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.365scores.com/he/football/league/iraqi-league-8248"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114287363",
+  "fx": "Hapoel Nir Ramat Hasharon FC v FC Jerusalem",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Israel Liga Alef South, Grundman Stadium, Ramat HaSharon, 18:00 local (16:00 UTC) per ONE. Ramat HaSharon were relegated administratively in July 2025; both sides sit near the top (11 pts each in an earlier table). No Sportradar data.",
+  "news": "ONE round preview confirms tonight 18:00 at Grundman; no team news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: amateur tier, no form data",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.one.co.il/Article/540609.html",
+   "https://he.wikipedia.org/wiki/%D7%94%D7%A4%D7%95%D7%A2%D7%9C_%D7%A0%D7%99%D7%A8_%D7%A8%D7%9E%D7%AA_%D7%94%D7%A9%D7%A8%D7%95%D7%9F"
+  ]
+ },
+ {
+  "eid": "sr:match:72302584",
+  "fx": "Ferencvarosi Budapest v Budapest Honved FC",
+  "sport": "football",
+  "absences": "none found (no confirmed injury news in the previews)",
+  "context": "NB I postponed Round 5 game, Groupama Arena, 17:45 local (16:45 UTC). Fradi are 2nd on 26 pts from 14 with the best defence (13 conceded); a draw puts them top. Honved are 8th on 17 pts, with 1 away win in 7, and have not beaten Fradi since April 2019. The teams meet again on Sun 6 Dec at Bozsik Arena, so rotation is possible with two games in 3 days. It is a Budapest derby (\"rangado\").",
+  "news": "Rescheduled R5 game; Fradi can go top; double-header with a return game on 6 Dec; Honved winless v Fradi since 2019.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 1X2 1.22 (strong on the numbers, p ~0.80, but this is a Budapest derby, so no result-side under the rules); Fradi team O1.5 (only 3 of their last 6 games had 2+ Fradi goals)",
+  "confidence": 0.3,
+  "sources": [
+   "https://nb1.hu/hir/ferencvarosi-tc-kispest-honved-fc-5-fordulo-otp-bank-liga-elmaradt-merkozes/",
+   "https://hunfoci.hu/nb1/mar-egy-dontetlennel-is-elre-allhat-a-ferencvaros-csutortokon-potoljak-a-honved-elleni-rangadot.html",
+   "https://www.nemzetisport.hu/labdarugo-nb-i/2026/12/a-honved-het-eve-nem-verte-meg-a-fradit-most-harom-napon-belul-ketszer-is-nekifuthat",
+   "https://honvedfc.hu/hu/hirek/tortenelmi-dupla-negy-nap-leforgasa-alatt-jon-a-220-fradi-honved-az-nb-i-ben/2026-12-02"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114287673",
+  "fx": "Hapoel Migdal Haemeq v Hapoel Karmiel FC",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Israel Liga Alef North (Migdal HaEmek around 6th). No Sportradar data, no news.",
+  "news": "No news found.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: amateur tier, no data",
+  "confidence": 0.1,
+  "sources": [
+   "https://www.one.co.il/Soccer/League/1108"
+  ]
+ },
+ {
+  "eid": "sr:match:111111114287665",
+  "fx": "Maccabi Neve Shaanan Eldad v Ironi Nesher",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Israel Liga Alef North, Haifa Agrotech, 19:00 local (17:00 UTC) per ONE. Nesher lead the league; Neve Shaanan are bottom (2 pts in an earlier table, 1 home win). Short local derby trip. Nesher concede most of their goals away (5 of 7). No Sportradar data.",
+  "news": "ONE preview: leaders Nesher make the short trip to bottom side Neve Shaanan tonight 19:00.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "11",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.25,
+    "p": 0.7650249125,
+    "why": "Nesher DNB: league leaders v the bottom side (one home win). DNB covers the draw in an amateur game. My p ~0.76, but no form data, so low confidence."
+   }
+  ],
+  "avoid": "Away 1X2 (p 0.59, below the away gate); Unders (amateur tier)",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.one.co.il/Article/540609.html",
+   "https://www.one.co.il/Article/535299.html"
+  ]
+ },
+ {
+  "eid": "sr:match:72225456",
+  "fx": "Hapoel Be`er Sheva FC v Bnei Sakhnin FC",
+  "sport": "football",
+  "absences": "Beer Sheva: Miguel Vitor (CB) suspended (sent off at Netanya); Lucas Ventura injured; Ofir Marciano (GK) not recovered. 7 players suspended after the Georgia incidents (incl. Mizrahi and Peretz) have been reinstated and fined.",
+  "context": "Ligat HaAl MD12, Turner Stadium, Thu 19:45 local (17:45 UTC) per Walla and footaz; a FotMob listing shows a placeholder date of 1 Dec 00:00 UTC, which looks like a TBD stub. Beer Sheva are 3rd on 22 pts but have lost 4 in a row in all competitions, the last 0-4 at Netanya. Sakhnin are 7th on 16 pts and stingy (0.8 GA, last 6 all with 2 or fewer goals).",
+  "news": "Beer Sheva in crisis: 4 straight defeats, Vitor suspended, Ventura and Marciano out, 7 suspended players back after a disciplinary deal.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Home 1X2/AH (research-flagged fragile favourite, skip); Sakhnin team U1.5 (p 0.80, below the 0.82 gate); Over 1.5 (Sakhnin games low-scoring)",
+  "confidence": 0.3,
+  "sources": [
+   "https://sports.walla.co.il/item/3878231",
+   "https://0404.co.il/article/1194796",
+   "https://br7news.co.il/he/sports/sport-1796119920",
+   "https://www.footaz.net/match/hapoel-beer-sheva-vs-bnei-sakhnin/",
+   "https://www.fotmob.com/matches/bnei-sakhnin-vs-hapoel-beer-sheva/2tl45q"
+  ]
+ },
+ {
+  "eid": "sr:match:72524048",
+  "fx": "SM Caen v AS Cannes",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Ligue 3 (National), Stade Michel d'Ornano, 20:45 Paris (19:45 UTC), on Ligue 1+. Caen are 4th (6-1-4) and 4/4 at home; Cannes are still in the Coupe de France R32, while Caen went out to a Regional 1 side. H2H last 5: Caen 2, Cannes 3.",
+  "news": "Caen strong at home (4/4); Cannes in the Coupe de France R32; no injury news.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all: mid-band prices with no named mechanism; Ligue 3 is ~2.5 goals per game, so no O1.5",
+  "confidence": 0.2,
+  "sources": [
+   "https://news.footeo.com/2026/12/03/caen-cannes-a-quelle-heure-et-sur-quelle-chaine-voir-le-match-de-ligue-3-19233",
+   "https://www.sportytrader.com/en/results-live/caen-cannes-8599210/"
+  ]
+ },
+ {
+  "eid": "sr:match:72221454",
+  "fx": "Tottenham v Fulham",
+  "sport": "football",
+  "absences": "Spurs (De Zerbi): Mathys Tel, Savio, Mykhailo Mudryk, Xavi Simons and Wilson Odobert out; Maddison doubtful (assessed after Sunderland); Bergvall and Tosin available per the club (Bergvall ~50% per other outlets). Fulham (Arbeloa): Joachim Andersen (knee, 25%) and Smith Rowe (hip, ruled out) likely out; Oscar Bobb (groin, surgery) and Lecomte (Achilles) out.",
+  "context": "Premier League midweek, Thu 3 Dec 20:00 GMT, a London derby. Spurs W5 of last 6 (4 clean sheets); Fulham have won 1 of their last 6.",
+  "news": "Spurs missing 5 attackers and Maddison doubtful; Fulham without CB Andersen and Smith Rowe, Bobb and Lecomte.",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "18",
+    "spec": "total=1.5",
+    "desc": "Over 1.5",
+    "odds": 1.25,
+    "p": 0.7684613384,
+    "why": "O1.5: PL ~2.8 goals per game. Fulham lose their main CB Andersen, Spurs score at home (1.8 per game at home). Risk: Spurs missing 5 forwards and their 1-0/2-0 profile. My p ~0.77."
+   }
+  ],
+  "avoid": "Result-sides (London derby): Spurs DNB/1X look fine on the numbers but are not allowed; Over 2.5 (Spurs attack depleted)",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.tottenhamhotspur.com/news/1269721/team-news-bergvall-tosin-available-maddison-latest-ahead-of-fulham",
+   "https://www.spurs-web.com/spurs-news/nine-players-could-miss-tottenham-vs-fulham-through-injury-including-mathys-tel/",
+   "https://www.sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-reveals-james-maddison-latest-in-six-man-injury-update-before-fulham_610380.html",
+   "https://www.foxsports.com/soccer/fulham-team",
+   "https://www.covers.com/soccer/tottenham-vs-fulham-prediction-picks-dec-3-2026"
+  ]
+ },
+ {
+  "eid": "sr:match:77298152",
+  "fx": "Deportivo San Pedro v Deportivo Mixco",
+  "sport": "football",
+  "absences": "none found",
+  "context": "Guatemala Apertura 2026 quarter-final (repechaje), FIRST LEG of two (2nd leg Sun 6 Dec at Mixco, Santo Domingo de Guzman). Mixco finished 3rd and have the sporting advantage; San Pedro finished 6th. Thu 3 Dec 15:00 local (21:00 UTC) at Estadio Municipal San Pedro per AGN and Antorcha; La Red 106.1 says \"Wednesday\" (likely a slip). Regular season: San Pedro 2-0 at home, Mixco 2-1.",
+  "news": "Two-legged QF first leg; Mixco hold the tiebreak advantage; San Pedro strong at home (4W 1D in 5).",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Result-sides (knockout first leg); Unders (p 0.74 or below, under the gate); Overs (low-scoring league, cagey first leg)",
+  "confidence": 0.2,
+  "sources": [
+   "https://agn.gt/como-se-jugaran-los-juegos-de-clasificacion-a-las-semifinales-del-apertura-2026",
+   "https://antorchadeportiva.com/comunicaciones-suma-una-nueva-eliminacion-en-el-apertura-2026/",
+   "https://www.lared1061.com/posts/asi-se-resolveran-los-empates-en-la-fase-final-del-torneo-apertura-2026",
+   "https://www.prensalibre.com/deportes/futbol-nacional/apertura-2026-edwin-chino-vasquez-analiza-el-duelo-de-san-pedro-ante-mixco-es-una-llave-dificil/"
+  ]
+ }
+]

@@ -1,0 +1,315 @@
+[
+ {
+  "eid": "sr:match:75145540",
+  "fx": "Atletas Kaunas v Kedainiu Sporto Centras",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NKL regular season. Atletas last (0-6/0-7); Kedainiai 3-5 (13th). Atletas home losses by 39, 34 and 21 in last 6.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=10.5",
+    "desc": "Away (-10.5)",
+    "odds": 1.65,
+    "p": 0.563112,
+    "why": "Atletas winless and conceding 93/game; home losses by 21-39. Est p 0.60 vs house 0.56. Fill, stats-only."
+   }
+  ],
+  "avoid": "Kedainiai ML 1.12 is too short; Atletas +12.5",
+  "confidence": 0.2,
+  "sources": [
+   "https://infolaikas.lt/krepsinis/nkl/",
+   "https://nkl.lt/turnyro-lentele/"
+  ]
+ },
+ {
+  "eid": "sr:match:75110030",
+  "fx": "BC Silute v BC Telsiai",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NKL. Telsiai unbeaten league leaders (8-0); Silute 4-2 (7th). Previous H2H 103-63 Telsiai.",
+  "news": "Telsiai 8-0 top of NKL per infolaikas standings",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "219",
+    "spec": null,
+    "desc": "Away",
+    "odds": 1.26,
+    "p": 0.7529659905,
+    "why": "Unbeaten leaders (8-0) v mid-table side; last-10 8-2, +12.5 pts/game; last H2H won by 40. Est p 0.79 vs house 0.753."
+   }
+  ],
+  "avoid": "Telsiai -7.5+ handicaps",
+  "confidence": 0.3,
+  "sources": [
+   "https://infolaikas.lt/krepsinis/nkl/",
+   "https://nkl.lt/turnyro-lentele/"
+  ]
+ },
+ {
+  "eid": "sr:match:75110024",
+  "fx": "Suduva Mantinga Marijampole v Neptunas Klaipeda 2",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NKL. Neptunas Klaipeda 2 is the Neptunas RESERVE/farm side; both clubs near the top (Suduva 3rd, Neptunas-II 4th in an older snapshot). Last-10 Suduva 8-2, Neptunas-2 9-1.",
+  "news": "Neptunas reserves rising in NKL table (ve.lt); no injury news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "reserve side: no result picks; Suduva ML 1.16 too short; totals p<0.74",
+  "confidence": 0.15,
+  "sources": [
+   "https://infolaikas.lt/krepsinis/nkl/",
+   "https://nkl.lt/turnyro-lentele/",
+   "https://ve.lt/sportas/neptuno-dubleriai-igauna-pasitikejimo-nkl-turnyrineje-lenteleje-kyla-aukstyn"
+  ]
+ },
+ {
+  "eid": "sr:match:75110028",
+  "fx": "Vytis Sakiai v Mazeikiai M Basket",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NKL. Vytis Sakiai 4-1 (8th); Mazeikiai M Basket 1-7 (16th).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Vytis ML p 0.63 < 0.75; handicap -4.5 no edge",
+  "confidence": 0.2,
+  "sources": [
+   "https://infolaikas.lt/krepsinis/nkl/",
+   "https://nkl.lt/turnyro-lentele/"
+  ]
+ },
+ {
+  "eid": "sr:match:75110032",
+  "fx": "BC Jurbarkas-Karys v Omega Tauras LSU",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NKL. Jurbarkas-Karys last-10 7-3; Omega Tauras LSU 3-7 (LSU university side).",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Jurbarkas ML p 0.69 < 0.75",
+  "confidence": 0.15,
+  "sources": [
+   "https://infolaikas.lt/krepsinis/nkl/",
+   "https://nkl.lt/turnyro-lentele/"
+  ]
+ },
+ {
+  "eid": "sr:match:75110034",
+  "fx": "Palangos Olimpas v Kretingos Kretinga",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NKL. nkl.lt lists 'Palangos Palanga v Kretingos Kretinga-FlexBlow' 2026-12-03 19:00 local (=17:00 UTC, matches board); board's 'Olimpas' name is a naming difference only. Palanga 8-2 last 10 (100 ppg), Kretinga 2-8 (78 ppg).",
+  "news": "schedule confirmed on nkl.lt; no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=-17.5",
+    "desc": "Home (-17.5)",
+    "odds": 1.65,
+    "p": 0.564943,
+    "why": "Palanga home wins by 14/33/34; Kretinga away losses by 17/24/9, scoring 78/game. Est p 0.60 vs 0.565. Fill, stats-only."
+   }
+  ],
+  "avoid": "ML 1.02; Over 169.5 p 0.67 below totals gate",
+  "confidence": 0.2,
+  "sources": [
+   "https://infolaikas.lt/krepsinis/nkl/",
+   "https://nkl.lt/turnyro-lentele/",
+   "https://www.eurobasket.com/Lithuania/Nacionaline-Krepsinio-Lyga.aspx"
+  ]
+ },
+ {
+  "eid": "sr:match:75110038",
+  "fx": "Plunges Olimpas v Alytaus Patriotai",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NKL. Plunges Olimpas 4-6 v Alytaus Patriotai 4-6; last H2H 76-87 Alytus.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "coin-flip ML",
+  "confidence": 0.1,
+  "sources": [
+   "https://infolaikas.lt/krepsinis/nkl/",
+   "https://nkl.lt/turnyro-lentele/"
+  ]
+ },
+ {
+  "eid": "sr:match:75110040",
+  "fx": "Vilniaus Stekas v KK Vilkaviskio Perlas",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "NKL. Stekas 5-5 v Vilkaviskio Perlas 4-6; last H2H 74-97 Perlas.",
+  "news": "no news found",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Perlas ML p 0.635 < 0.75",
+  "confidence": 0.1,
+  "sources": [
+   "https://infolaikas.lt/krepsinis/nkl/",
+   "https://nkl.lt/turnyro-lentele/"
+  ]
+ },
+ {
+  "eid": "sr:match:75110036",
+  "fx": "VILNIUS RYTAS-2 v BC Zalgiris Kaunas II",
+  "sport": "basketball",
+  "absences": "n/a (reserve sides)",
+  "context": "NKL. Both teams are RESERVE sides (Rytas-2, Zalgiris-2), both 2-8 in last 10; rosters depend on first-team call-ups.",
+  "news": "reserve fixture; no news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "all result markets (reserves); avoid",
+  "confidence": 0.1,
+  "sources": [
+   "https://infolaikas.lt/krepsinis/nkl/",
+   "https://nkl.lt/turnyro-lentele/"
+  ]
+ },
+ {
+  "eid": "sr:match:74267064",
+  "fx": "Nova Gorica Mladi v KD Ilirija",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Slovenia 1. SKL (Liga OTP banka). The local listing shows 'Gorica v Perspektiva Ilirija' 3 Dec 19:00 CET (=18:00 UTC, matches board). 'Mladi' = young/development side. Ilirija last-10 5-5, Gorica 4-5.",
+  "news": "schedule confirmed; no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Ilirija ML 1.22 (away, young-side opponent, mixed form): skip",
+  "confidence": 0.15,
+  "sources": [
+   "https://dogodki-slovenija.si/dogodki/nova-gorica/"
+  ]
+ },
+ {
+  "eid": "sr:match:73263222",
+  "fx": "Hapoel Tel-Aviv v Olimpia Milano",
+  "sport": "basketball",
+  "absences": "Milano: Devin Booker OUT (thigh tendon, months), Alec Peters OUT (psoas); Bolmaro back; new signing Ze'Rik Onyema may debut. Hapoel: Tyler Ennis out (Achilles, near return); reports name Blayzer/Palatin out, Caboclo limited/unclear; official report not filed.",
+  "context": "Euroleague R15. Hapoel 'home' game at a NEUTRAL venue in Sofia/Botevgrad (season arrangement, already priced). Hapoel lost 5 of last 6; Milan on 3 straight wins. 19:45 CET tip matches board 18:45 UTC.",
+  "news": "Hapoel slumping 1-5; Milan without Booker and Peters; Hapoel injury report conflicting",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Hapoel ML p 0.72 (neutral floor, 1-5 slump); Milan +7.5 coin-flip with frontcourt out",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
+   "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-injury-report-round-15-fantasy/",
+   "https://www.pianetabasket.com/euroleague/olimpia-milano-le-ultime-verso-lhapoel-due-assenze-un-recupero-e-lesordio-di-onyema",
+   "https://realolimpiamilano.com/2026/12/03/hapoel-tel-aviv-olimpia-milano-presentazione-euroleague-26-27/"
+  ]
+ },
+ {
+  "eid": "sr:match:73263224",
+  "fx": "Bayern Munich v Paris Basketball",
+  "sport": "basketball",
+  "absences": "Bayern: Justus Hollatz OUT; Niels Giffey and Vladimir Lucic absent in R14 (status unclear). Paris: TJ Warren OUT; Terry Tarpey missed R13-14.",
+  "context": "Euroleague R15 at SAP Garden, 20:00 CET (matches board 19:00 UTC). Paris 9-1 last 10 (100 ppg).",
+  "news": "Hollatz (Bayern) and Warren (Paris) out; official reports not yet filed",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "near pick'em ML/handicap",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
+   "https://basketballsphere.com/en/bayern-vs-paris-prediction-odds-euroleague-december-3-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:72677060",
+  "fx": "Anwil Wloclawek v Slask Wroclaw",
+  "sport": "basketball",
+  "absences": "none found",
+  "context": "Polish PLK (Orlen Basket Liga) classic. 3 Dec 2026, 20:00 local (matches board 19:00 UTC). Both teams 5-5 in last 10.",
+  "news": "fixture/broadcast confirmed; no team news",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "Slask ML p 0.61 away < 0.75",
+  "confidence": 0.1,
+  "sources": [
+   "https://pilkarskiswiat.com/koszykowka-orlen-basket-liga-anwil-wloclawek-slask-wroclaw-gdzie-obejrzec-w-tv-i-online-03-12-2026/"
+  ]
+ },
+ {
+  "eid": "sr:match:73263226",
+  "fx": "Real Madrid v FC Barcelona",
+  "sport": "basketball",
+  "absences": "Real Madrid: Campazzo RETURNS (hamstring, not fully fit); Theo Maledon and Alberto Abalde OUT (official report says questionable); Deck, Garuba and Jantunen OUT. Barcelona: Josh Nebo OUT (patellar tendon, to ~March), Kevin Punter OUT (ankle, ~3 wks), Makoundou OUT (knee relapse); Umoja Gibson and Tosan Evbuomwan DOUBTFUL.",
+  "context": "Euroleague R15 El Clasico at Movistar Arena, 20:45 CET (matches 19:45 UTC). Both 8-6. Big-club derby, so no result-side by rule.",
+  "news": "Both sides heavily depleted; Barca missing its top C and its scorer",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "ALL result-sides (derby rule): Madrid -8.5 and Barca +catch; Madrid ML 1.27 despite p 0.77",
+  "confidence": 0.2,
+  "sources": [
+   "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
+   "https://www.eurohoops.net/en/euroleague/2043717/facundo-campazzo-killian-hayes-theo-maledon-alberto-abalde-updates-real-madrid-versus-barcelona-euroleague/",
+   "https://www.talkbasket.net/231540-facundo-campazzo-returns-for-real-madrid-barcelona-clash"
+  ]
+ },
+ {
+  "eid": "sr:match:73263234",
+  "fx": "Baskonia Vitoria-Gasteiz v Maccabi Tel-Aviv",
+  "sport": "basketball",
+  "absences": "Baskonia: Kenneth Faried OUT (adductor, back ~Dec 7), Rodions Kurucs OUT/doubtful (virus), Sedekerskis out (thigh); Marcio Santos back. Maccabi: Iffe Lundberg OUT (knee, long-term), Shane Hunter out; TJ Leaf, Will Rayman and Amit Ebo doubtful.",
+  "context": "Euroleague R15 at Buesa Arena, 21:00 CET (matches 20:00 UTC). Baskonia 3-7 last 10, near the bottom; Maccabi 4-6.",
+  "news": "Both depleted; reports conflict on Lundberg's injury type",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [],
+  "avoid": "pick'em ML/handicaps",
+  "confidence": 0.15,
+  "sources": [
+   "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-injury-report-round-15-fantasy/",
+   "https://www.gasteizhoy.com/baskonia-maccabi-euroliga-2026/",
+   "https://www.noticiasdealava.eus/baskonia/2026/12/03/baskonia-busca-impulso-costa-maccabi-euroliga-buesa-11822023.html"
+  ]
+ },
+ {
+  "eid": "sr:match:73263236",
+  "fx": "Virtus Bologna v KK Partizan Belgrade",
+  "sport": "basketball",
+  "absences": "Virtus: Bobi Klintman and Davide Casarin OUT. Partizan: Lamar Stevens OUT (calf); Luca Vildoza, Ethan Thompson and Derek Willis all RETURN available.",
+  "context": "Euroleague R15, 21:00 CET (matches 20:00 UTC); last Virtus game at PalaDozza before moving to Unipol Hall. Partizan 7-3 last 10 (allows 76.8).",
+  "news": "Partizan gets three rotation players back; Virtus missing two",
+  "veto": false,
+  "veto_reason": "",
+  "picks": [
+   {
+    "mid": "223",
+    "spec": "hcp=-7.5",
+    "desc": "Away (+7.5)",
+    "odds": 1.4,
+    "p": 0.695959,
+    "why": "Credible receiver: Partizan 7-3 last 10, conceding 77; Vildoza/Thompson/Willis back while Virtus lacks Klintman and Casarin. Est p 0.73 vs 0.696 (below the 8.5 line, justified as a credible receiver)."
+   }
+  ],
+  "avoid": "Virtus ML",
+  "confidence": 0.3,
+  "sources": [
+   "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-injury-report-round-15-fantasy/",
+   "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
+   "https://www.ilrestodelcarlino.it/bologna/sport/virtus/virtus-bologna-eurolega-partizan-c8049b41"
+  ]
+ }
+]
