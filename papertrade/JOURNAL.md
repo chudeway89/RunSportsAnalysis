@@ -2002,3 +2002,23 @@ Graded outcomes to date: 274308
 | baseball | 256 | 113 | 0.6355 | 0.6158 | +0.0197 | 1 | -1.000 | collecting |
 | baseball | 251 | 78 | 0.6696 | 0.6685 | +0.0012 | 0 | +0.000 | collecting |
 
+## Day 105 — 2026-12-03 22:44 UTC
+Run: FAILED | snapshot 0 outcomes / 0 events | failed steps: ['TIMEOUT python3 board.py 30', 'python3 tape_store.py cache/board_2026-12-03.json', 'python3 sr_football.py cache/board_2026-12-03.json', 'python3 sr_scores.py cache/board_2026-12-03.json', 'python3 live_counts.py cache/board_2026-12-03.json', 'python3 live_sr_counts.py cache/board_2026-12-03.json', 'python3 live_sports.py cache/board_2026-12-03.json']
+Pipeline steps: daily FAILED, tape_harvest, form_research, tape_grade, tape_report, learn, settle_tickets | **FAILED: daily (timeout after 5400s)**
+Graded outcomes to date: 275024
+
+| Sport | Market | n | Model LL | House LL | Δ (neg = model better) | EV picks | Picks ROI | Verdict |
+|---|---|---|---|---|---|---|---|---|
+| basketball | 225 | 122144 | 0.6506 | 0.6506 | -0.0001 | 1 | +1.950 | **PASS** |
+| basketball | 223 | 58809 | 0.6483 | 0.6479 | +0.0004 | 522 | +0.074 | FAIL (house better) |
+| basketball | 227 | 30318 | 0.6877 | 0.6879 | -0.0001 | 0 | +0.000 | FAIL (picks lose) |
+| basketball | 228 | 23450 | 0.6856 | 0.6855 | +0.0001 | 0 | +0.000 | FAIL (house better) |
+| football | 900300 | 14994 | 0.6356 | 0.6246 | +0.0110 | 2359 | -0.026 | FAIL (house better) |
+| football | 166 | 11501 | 0.6521 | 0.6491 | +0.0030 | 529 | -0.109 | FAIL (house better) |
+| basketball | 219 | 5039 | 0.6489 | 0.6498 | -0.0009 | 9 | -0.684 | FAIL (picks lose) |
+| football | 900301 | 4823 | 0.6519 | 0.6271 | +0.0248 | 751 | -0.055 | FAIL (house better) |
+| football | 139 | 3635 | 0.6229 | 0.6039 | +0.0190 | 674 | -0.059 | FAIL (house better) |
+| baseball | 258 | 120 | 0.6618 | 0.6592 | +0.0026 | 6 | +0.157 | collecting |
+| baseball | 256 | 113 | 0.6355 | 0.6158 | +0.0197 | 1 | -1.000 | collecting |
+| baseball | 251 | 78 | 0.6696 | 0.6685 | +0.0012 | 0 | +0.000 | collecting |
+

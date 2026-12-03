@@ -1,27 +1,27 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-03 13:24 UTC. Totals: 22 won · 285 dead · 5 alive · 0 expired before settling · 92 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-03 22:44 UTC. Totals: 22 won · 294 dead · 1 alive · 0 expired before settling · 87 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 53 | 12 | 53 | 23.9 | -55% |
-| 8-12 legs | 35 | 3 | 35 | 25.7 | -27% |
-| 13+ legs | 212 | 0 | 212 | 0.0 | -100% |
+| 1-7 legs | 54 | 12 | 54 | 23.9 | -56% |
+| 8-12 legs | 39 | 3 | 39 | 25.7 | -34% |
+| 13+ legs | 216 | 0 | 216 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
 | 2026-10-11 | UR8QZ6 | v5 T500 | 19 | 1W/1L/0V/17P | DEAD | Skenderbeu Korce v FK Vora — Home Team or Over 2.5 Yes (0:0) |
 | 2026-10-11 | RLSKXV | v5 T5000 | 12 | 4W/2L/0V/6P | DEAD | KS Burreli v Flamurtari Vlore — 1X2 Draw (0:3); Orange Sport FSI v Mustaqbal Sport — 1X2 Draw (1:0) |
 | 2026-10-12 | PQJDEG | core 5-leg | – | – | N/A |  |
-| 2026-10-12 | TQZZS5 | T50 | – | – | N/A |  |
+| 2026-10-12 | TQZZS5 | T50 | 11 | 9W/2L/0V/0P | DEAD | Real Avila CF v Getafe — 1X2 Away (1:0); Tottenham v Fulham — 1X2 Home (1:1) |
 | 2026-10-12 | HCJF3K | NKZMHS core | 16 | 12W/4L/0V/0P | DEAD | Young Boys Bern v Basel — GG/NG Yes (4:0); Brighton & Hove Albion U21 v PSV Eindhoven U21 — GG/NG Yes (2:0); Arosa SC v Celta — 1X2 - 2UP Away (1:0); CF Rayo Majadahonda v Mallorca — 1X2 - 1UP Away (5:4) |
 | 2026-10-12 | JFVGDN | NKZMHS edit | 14 | 10W/4L/0V/0P | DEAD | Almeria v Granada — Over/Under Over 2.5 (0:2); FC Wil 1900 v FC Luzern — Over/Under Over 3.5 (2:1); Sunderland U21 v RSC Anderlecht — Over/Under Over 1.5 (0:1); Brighton & Hove Albion U21 v PSV Eindhoven U21 — Over/Under Over 2.5 (2:0) |
-| 2026-10-12 | SD3NA6 | NKZMHS rm-5 | – | – | N/A |  |
-| 2026-10-12 | T46P50 | NKZMHS rm-10 | – | – | N/A |  |
-| 2026-10-12 | P1WVMV | overnight T50 | – | – | N/A |  |
-| 2026-10-13 | ME7N2R | v8 T500 | – | – | N/A |  |
+| 2026-10-12 | SD3NA6 | NKZMHS rm-5 | 11 | 8W/3L/0V/0P | DEAD | Real Avila CF v Getafe — 1X2 - 1UP Away (1:0); Tottenham v Fulham — 1X2 - 1UP Home (1:1); Hapoel Be`er Sheva FC v Bnei Sakhnin FC — 1X2 - 1UP Home (0:0) |
+| 2026-10-12 | T46P50 | NKZMHS rm-10 | 2 | 1W/1L/0V/0P | DEAD | Real Avila CF v Getafe — Correct Score 2:3 (1:0) |
+| 2026-10-12 | P1WVMV | overnight T50 | 40 | 0W/0L/0V/40P | ALIVE |  |
+| 2026-10-13 | ME7N2R | v8 T500 | 12 | 8W/4L/0V/0P | DEAD | Tottenham v Fulham — 1st Goal Home (1:1); Lyngby BK v Nordsjaelland — 4th Goal Away (4:0); Neuchatel Xamax v Servette Geneva — 4th Goal Away (0:3); CF Gazte Berriak v CD Cortes Navarre — 2nd Goal None (1:1) |
 | 2026-10-13 | H4L82L | v8 T5000 | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-10-13 | XASL5K | v8 T50000 | – | – | N/A |  |
 | 2026-10-14 | U5Q1RC | H25EVX rm-2 | – | – | N/A |  |
@@ -402,11 +402,11 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-02 | S088QM | V5B2Z0 trim rm10 (29 legs) - trims have never won | 29 | 1W/2L/0V/26P | DEAD | Sporting Lagos FC v Rivers United FC — Over/Under Over 1.5 (0:1); Skenderbeu Korce v FK Vora — Home Team or Over 2.5 Yes (0:0) |
 | 2026-12-02 | H1HUAS | V5B2Z0 trim rm15 (24 legs) - trims have never won | 24 | 14W/2L/8V/0P | DEAD | Brighton & Hove Albion U21 v PSV Eindhoven U21 — Over/Under Over 2.5 (2:0); Bournemouth v Brighton — Over/Under Over 2 (0:0) |
 | 2026-12-02 | P0NY8W | Wed night core (5 legs, 2.77x, 1-in-3.4) | 5 | 4W/1L/0V/0P | DEAD | Saint Louis City SC v Los Angeles FC — Over/Under Over 1.5 (1:0) |
-| 2026-12-03 | TP5HQX | Thu 50x lottery (10 legs, 55.6x, 1-in-94) | 10 | 0W/0L/0V/10P | ALIVE |  |
-| 2026-12-03 | V0F2VS | Thu 500x lottery (15 legs, 523x, 1-in-1339; shares 2 legs with TP5HQX) | 15 | 0W/0L/0V/15P | ALIVE |  |
-| 2026-12-03 | X1L2VD | KN8P2W trim rm-5 (31 legs; trims have never won) | 31 | 0W/0L/0V/31P | ALIVE |  |
-| 2026-12-03 | ZVNGK0 | KN8P2W trim rm-10 (26 legs; trims have never won) | 26 | 0W/0L/0V/26P | ALIVE |  |
-| 2026-12-03 | GH67SF | KN8P2W trim rm-15 (21 legs; trims have never won) | 21 | 0W/0L/0V/21P | ALIVE |  |
+| 2026-12-03 | TP5HQX | Thu 50x lottery (10 legs, 55.6x, 1-in-94) | 10 | 8W/1L/1V/0P | DEAD | Real Jaen CF v Valencia — Over/Under Over 2.5 (0:2) |
+| 2026-12-03 | V0F2VS | Thu 500x lottery (15 legs, 523x, 1-in-1339; shares 2 legs with TP5HQX) | 15 | 10W/3L/2V/0P | DEAD | Aris Limassol v Als Omonia — 1X2 & Over/Under 1.5 Home & Over 1.5 (1:0); Al Ahli Doha SC v Al Sadd SC — 1X2 & Over/Under 1.5 Away & Over 1.5 (2:2); Af Elbasani v KF Tirana — Draw No Bet Home (0:1) |
+| 2026-12-03 | X1L2VD | KN8P2W trim rm-5 (31 legs; trims have never won) | 31 | 19W/8L/2V/2P | DEAD | Tottenham v Fulham — Home Team or Over 2.5 Yes (1:1); Al-Ahli SC Manama v Al-Najma Manama — Home Team or Over 2.5 Yes (1:1); Aris Limassol v Als Omonia — 2nd Half - Double Chance Home or Away (1:0); AC Omonia Nicosia v Pafos FC — Over/Under Over 2 (0:0); Lyngby BK v Nordsjaelland — Away Team to Win Either Half Yes (4:0); Fanja v Al-Seeb — Over/Under Over 1.5 (0:0); Bruk-Bet Termalica Nieciecza v Jagiellonia Bialystok — Asian Handicap 1 Home (+1.0) (0:3); Real Avila CF v Getafe — To Qualify Away (1:0) |
+| 2026-12-03 | ZVNGK0 | KN8P2W trim rm-10 (26 legs; trims have never won) | 26 | 15W/7L/2V/2P | DEAD | Tottenham v Fulham — Home Team or Over 2.5 Yes (1:1); Al-Ahli SC Manama v Al-Najma Manama — Home Team or Over 2.5 Yes (1:1); Aris Limassol v Als Omonia — 2nd Half - Double Chance Home or Away (1:0); AC Omonia Nicosia v Pafos FC — Over/Under Over 2 (0:0); Lyngby BK v Nordsjaelland — Away Team to Win Either Half Yes (4:0); Fanja v Al-Seeb — Over/Under Over 1.5 (0:0); Real Avila CF v Getafe — To Qualify Away (1:0) |
+| 2026-12-03 | GH67SF | KN8P2W trim rm-15 (21 legs; trims have never won) | 21 | 13W/6L/0V/2P | DEAD | Tottenham v Fulham — Home Team or Over 2.5 Yes (1:1); Al-Ahli SC Manama v Al-Najma Manama — Home Team or Over 2.5 Yes (1:1); Aris Limassol v Als Omonia — 2nd Half - Double Chance Home or Away (1:0); Lyngby BK v Nordsjaelland — Away Team to Win Either Half Yes (4:0); Fanja v Al-Seeb — Over/Under Over 1.5 (0:0); Real Avila CF v Getafe — To Qualify Away (1:0) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
