@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-02 17:19 UTC. Totals: 21 won · 275 dead · 7 alive · 0 expired before settling · 95 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-03 08:15 UTC. Totals: 21 won · 285 dead · 0 alive · 0 expired before settling · 93 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 50 | 11 | 50 | 22.1 | -56% |
-| 8-12 legs | 33 | 3 | 33 | 25.7 | -22% |
-| 13+ legs | 206 | 0 | 206 | 0.0 | -100% |
+| 1-7 legs | 52 | 11 | 52 | 22.1 | -58% |
+| 8-12 legs | 35 | 3 | 35 | 25.7 | -27% |
+| 13+ legs | 212 | 0 | 212 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -16,8 +16,8 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-10-11 | RLSKXV | v5 T5000 | 12 | 4W/2L/0V/6P | DEAD | KS Burreli v Flamurtari Vlore — 1X2 Draw (0:3); Orange Sport FSI v Mustaqbal Sport — 1X2 Draw (1:0) |
 | 2026-10-12 | PQJDEG | core 5-leg | – | – | N/A |  |
 | 2026-10-12 | TQZZS5 | T50 | – | – | N/A |  |
-| 2026-10-12 | HCJF3K | NKZMHS core | – | – | N/A |  |
-| 2026-10-12 | JFVGDN | NKZMHS edit | – | – | N/A |  |
+| 2026-10-12 | HCJF3K | NKZMHS core | 16 | 12W/4L/0V/0P | DEAD | Young Boys Bern v Basel — GG/NG Yes (4:0); Brighton & Hove Albion U21 v PSV Eindhoven U21 — GG/NG Yes (2:0); Arosa SC v Celta — 1X2 - 2UP Away (1:0); CF Rayo Majadahonda v Mallorca — 1X2 - 1UP Away (5:4) |
+| 2026-10-12 | JFVGDN | NKZMHS edit | 14 | 10W/4L/0V/0P | DEAD | Almeria v Granada — Over/Under Over 2.5 (0:2); FC Wil 1900 v FC Luzern — Over/Under Over 3.5 (2:1); Sunderland U21 v RSC Anderlecht — Over/Under Over 1.5 (0:1); Brighton & Hove Albion U21 v PSV Eindhoven U21 — Over/Under Over 2.5 (2:0) |
 | 2026-10-12 | SD3NA6 | NKZMHS rm-5 | – | – | N/A |  |
 | 2026-10-12 | T46P50 | NKZMHS rm-10 | – | – | N/A |  |
 | 2026-10-12 | P1WVMV | overnight T50 | – | – | N/A |  |
@@ -392,15 +392,16 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-01 | WMGRW4 | XF0Z0L trim rm-10 (29 legs, 3,295x, 1 in 12,632; trims have never won) | 29 | 15W/2L/2V/10P | DEAD | Finland v Italy — Over/Under Over 1.5 (0:1); AEK Larnaca v AEL Limassol — Home Team or Over 2.5 Yes (1:1) |
 | 2026-12-01 | Y31Z86 | XF0Z0L trim rm-15 (24 legs, 648x, 1 in 1,973; trims have never won) | 24 | 11W/2L/2V/9P | DEAD | Finland v Italy — Over/Under Over 1.5 (0:1); AEK Larnaca v AEL Limassol — Home Team or Over 2.5 Yes (1:1) |
 | 2026-12-01 | PBNV9T | 500 LOTTERY (panel order, includes rejected legs) (29 legs, 550.7x, 1 in 1,798) | 29 | 11W/1L/0V/17P | DEAD | Karabuk Idmanyurdu Spor v Konyaspor — Asian Handicap 1.5 Home (+1.5) (0:2) |
-| 2026-12-02 | UTPSX9 | Wed 50x lottery 21 legs (WITHDRAWN: user asked for <=12 legs, replaced by Z0W7A7) | 21 | 2W/0L/1V/18P | ALIVE |  |
-| 2026-12-02 | Y2FHAL | Wed 500x lottery 33 legs (WITHDRAWN: replaced by JCT824) | 33 | 7W/0L/1V/25P | ALIVE |  |
-| 2026-12-02 | Z0W7A7 | Wed 50x lottery v2 (12 legs, 1-in-112) | 12 | 1W/0L/0V/11P | ALIVE |  |
-| 2026-12-02 | JCT824 | Wed 500x lottery v2 (17 legs, contains Z0W7A7, 1-in-1573) | 17 | 1W/0L/0V/16P | ALIVE |  |
-| 2026-12-02 | M4E73T | V5B2Z0 conversion edit (12 of 39 legs, 14.7x) | 12 | 1W/0L/0V/11P | ALIVE |  |
-| 2026-12-02 | M9AMU9 | V5B2Z0 core (5 legs, 2.9x) | 5 | 1W/0L/0V/4P | ALIVE |  |
+| 2026-12-02 | UTPSX9 | Wed 50x lottery 21 legs (WITHDRAWN: user asked for <=12 legs, replaced by Z0W7A7) | 21 | 18W/2L/1V/0P | DEAD | Fortuna Sittard v FC Twente Enschede — To Qualify Away (1:0); FC Zlin v Viktoria Plzen — Draw No Bet Away (3:0) |
+| 2026-12-02 | Y2FHAL | Wed 500x lottery 33 legs (WITHDRAWN: replaced by JCT824) | 33 | 30W/2L/1V/0P | DEAD | Fortuna Sittard v FC Twente Enschede — To Qualify Away (1:0); FC Zlin v Viktoria Plzen — Draw No Bet Away (3:0) |
+| 2026-12-02 | Z0W7A7 | Wed 50x lottery v2 (12 legs, 1-in-112) | 12 | 9W/3L/0V/0P | DEAD | FC Zlin v Viktoria Plzen — Double Chance & Over/Under 1.5 Draw/Away & Over 1.5 (3:0); Savo Volley v Hurrikaani Loimaa — Point handicap Away (-9.5) (0:3); HC TWK Innsbruck v EC Graz 99Ers — 1X2 Away (2:3) |
+| 2026-12-02 | JCT824 | Wed 500x lottery v2 (17 legs, contains Z0W7A7, 1-in-1573) | 17 | 13W/4L/0V/0P | DEAD | FC Zlin v Viktoria Plzen — Double Chance & Over/Under 1.5 Draw/Away & Over 1.5 (3:0); Savo Volley v Hurrikaani Loimaa — Point handicap Away (-9.5) (0:3); HC TWK Innsbruck v EC Graz 99Ers — 1X2 Away (2:3); CSKA Moscow v Severstal Cherepovets — Over/Under Over 4.5 (2:1) |
+| 2026-12-02 | M4E73T | V5B2Z0 conversion edit (12 of 39 legs, 14.7x) | 12 | 9W/2L/1V/0P | DEAD | FC Wil 1900 v FC Luzern — Draw No Bet Away (2:1); Fortuna Sittard v FC Twente Enschede — To Qualify Away (1:0) |
+| 2026-12-02 | M9AMU9 | V5B2Z0 core (5 legs, 2.9x) | 5 | 4W/1L/0V/0P | DEAD | Fortuna Sittard v FC Twente Enschede — To Qualify Away (1:0) |
 | 2026-12-02 | Y0M4GJ | V5B2Z0 trim rm5 (34 legs) - trims have never won | 34 | 1W/2L/0V/31P | DEAD | Sporting Lagos FC v Rivers United FC — Over/Under Over 1.5 (0:1); Skenderbeu Korce v FK Vora — Home Team or Over 2.5 Yes (0:0) |
 | 2026-12-02 | S088QM | V5B2Z0 trim rm10 (29 legs) - trims have never won | 29 | 1W/2L/0V/26P | DEAD | Sporting Lagos FC v Rivers United FC — Over/Under Over 1.5 (0:1); Skenderbeu Korce v FK Vora — Home Team or Over 2.5 Yes (0:0) |
-| 2026-12-02 | H1HUAS | V5B2Z0 trim rm15 (24 legs) - trims have never won | 24 | 0W/0L/0V/24P | ALIVE |  |
+| 2026-12-02 | H1HUAS | V5B2Z0 trim rm15 (24 legs) - trims have never won | 24 | 14W/2L/8V/0P | DEAD | Brighton & Hove Albion U21 v PSV Eindhoven U21 — Over/Under Over 2.5 (2:0); Bournemouth v Brighton — Over/Under Over 2 (0:0) |
+| 2026-12-02 | P0NY8W | Wed night core (5 legs, 2.77x, 1-in-3.4) | 5 | 4W/1L/0V/0P | DEAD | Saint Louis City SC v Los Angeles FC — Over/Under Over 1.5 (1:0) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
