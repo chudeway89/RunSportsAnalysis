@@ -2,7 +2,15 @@
 # Usage: python3 board.py [HOURS=30]  -> cache/board_<UTCdate>.json
 import json,time,datetime,sys,os
 from concurrent.futures import ThreadPoolExecutor
-from post_lib import curl_get,SID
+from post_lib import curl_get as _cg,SID
+PACE=float(os.environ.get('BOARD_PACE','0.25')); THREADS=int(os.environ.get('BOARD_THREADS','4'))
+def curl_get(u):
+    # pace requests and back off on SportyBet's rate-limit reply (bizCode 19411) instead of returning empty
+    for k in range(6):
+        time.sleep(PACE); d=_cg(u)
+        if str(d.get('bizCode'))!='19411': return d
+        print('rate limited, backing off',60*(k+1),'s',file=sys.stderr); time.sleep(60*(k+1))
+    return d
 H=float(sys.argv[1]) if len(sys.argv)>1 else 30
 now=time.time()*1000; end=now+H*3600*1000
 JUNK=('srl','simulated','women','u19','u20','u21','u23','youth','reserve','esoccer','ebasketball','virtual','2k')
@@ -33,6 +41,6 @@ def f(e):
             try: mk.append({'mid':str(m['id']),'spec':m.get('specifier'),'mdesc':m.get('desc',''),'desc':o.get('desc'),'odds':float(o['odds']),'p':float(o.get('probability') or 0),'oid':o['id']})
             except Exception: pass
     return dict(e,ko=datetime.datetime.utcfromtimestamp(e['start']/1000).strftime('%m-%d %H:%M'),fx=e['home']+' v '+e['away'],mk=mk)
-with ThreadPoolExecutor(12) as ex: R=list(ex.map(f,ev))
+with ThreadPoolExecutor(THREADS) as ex: R=list(ex.map(f,ev))
 fn=os.path.join('cache','board_%s.json'%datetime.datetime.utcnow().strftime('%Y-%m-%d'))
 json.dump(R,open(fn,'w')); print(fn,len(R),'events',sum(len(r['mk']) for r in R),'outcomes')
