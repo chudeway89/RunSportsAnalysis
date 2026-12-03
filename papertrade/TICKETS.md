@@ -1,12 +1,12 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-03 08:15 UTC. Totals: 21 won · 285 dead · 0 alive · 0 expired before settling · 93 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-03 13:24 UTC. Totals: 22 won · 285 dead · 5 alive · 0 expired before settling · 92 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 52 | 11 | 52 | 22.1 | -58% |
+| 1-7 legs | 53 | 12 | 53 | 23.9 | -55% |
 | 8-12 legs | 35 | 3 | 35 | 25.7 | -27% |
 | 13+ legs | 212 | 0 | 212 | 0.0 | -100% |
 
@@ -22,7 +22,7 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-10-12 | T46P50 | NKZMHS rm-10 | – | – | N/A |  |
 | 2026-10-12 | P1WVMV | overnight T50 | – | – | N/A |  |
 | 2026-10-13 | ME7N2R | v8 T500 | – | – | N/A |  |
-| 2026-10-13 | H4L82L | v8 T5000 | – | – | N/A |  |
+| 2026-10-13 | H4L82L | v8 T5000 | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-10-13 | XASL5K | v8 T50000 | – | – | N/A |  |
 | 2026-10-14 | U5Q1RC | H25EVX rm-2 | – | – | N/A |  |
 | 2026-10-14 | UG3R90 | H25EVX rm-5 | – | – | N/A |  |
@@ -402,6 +402,11 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-02 | S088QM | V5B2Z0 trim rm10 (29 legs) - trims have never won | 29 | 1W/2L/0V/26P | DEAD | Sporting Lagos FC v Rivers United FC — Over/Under Over 1.5 (0:1); Skenderbeu Korce v FK Vora — Home Team or Over 2.5 Yes (0:0) |
 | 2026-12-02 | H1HUAS | V5B2Z0 trim rm15 (24 legs) - trims have never won | 24 | 14W/2L/8V/0P | DEAD | Brighton & Hove Albion U21 v PSV Eindhoven U21 — Over/Under Over 2.5 (2:0); Bournemouth v Brighton — Over/Under Over 2 (0:0) |
 | 2026-12-02 | P0NY8W | Wed night core (5 legs, 2.77x, 1-in-3.4) | 5 | 4W/1L/0V/0P | DEAD | Saint Louis City SC v Los Angeles FC — Over/Under Over 1.5 (1:0) |
+| 2026-12-03 | TP5HQX | Thu 50x lottery (10 legs, 55.6x, 1-in-94) | 10 | 0W/0L/0V/10P | ALIVE |  |
+| 2026-12-03 | V0F2VS | Thu 500x lottery (15 legs, 523x, 1-in-1339; shares 2 legs with TP5HQX) | 15 | 0W/0L/0V/15P | ALIVE |  |
+| 2026-12-03 | X1L2VD | KN8P2W trim rm-5 (31 legs; trims have never won) | 31 | 0W/0L/0V/31P | ALIVE |  |
+| 2026-12-03 | ZVNGK0 | KN8P2W trim rm-10 (26 legs; trims have never won) | 26 | 0W/0L/0V/26P | ALIVE |  |
+| 2026-12-03 | GH67SF | KN8P2W trim rm-15 (21 legs; trims have never won) | 21 | 0W/0L/0V/21P | ALIVE |  |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |

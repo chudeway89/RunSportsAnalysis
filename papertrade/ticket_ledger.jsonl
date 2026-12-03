@@ -205,7 +205,7 @@
 {"code": "T46P50", "day": "2026-10-12", "label": "NKZMHS rm-10", "legs": 0, "W": 0, "L": 0, "V": 0, "P": 0, "status": "N/A", "lost": "", "ret": null, "source": "never seen live"}
 {"code": "P1WVMV", "day": "2026-10-12", "label": "overnight T50", "legs": 0, "W": 0, "L": 0, "V": 0, "P": 0, "status": "N/A", "lost": "", "ret": null, "source": "never seen live"}
 {"code": "ME7N2R", "day": "2026-10-13", "label": "v8 T500", "legs": 0, "W": 0, "L": 0, "V": 0, "P": 0, "status": "N/A", "lost": "", "ret": null, "source": "never seen live"}
-{"code": "H4L82L", "day": "2026-10-13", "label": "v8 T5000", "legs": 0, "W": 0, "L": 0, "V": 0, "P": 0, "status": "N/A", "lost": "", "ret": null, "source": "never seen live"}
+{"code": "H4L82L", "day": "2026-10-13", "label": "v8 T5000", "legs": 1, "W": 1, "L": 0, "V": 0, "P": 0, "status": "WON", "lost": "", "ret": 1.85, "source": "live"}
 {"code": "XASL5K", "day": "2026-10-13", "label": "v8 T50000", "legs": 0, "W": 0, "L": 0, "V": 0, "P": 0, "status": "N/A", "lost": "", "ret": null, "source": "never seen live"}
 {"code": "U5Q1RC", "day": "2026-10-14", "label": "H25EVX rm-2", "legs": 0, "W": 0, "L": 0, "V": 0, "P": 0, "status": "N/A", "lost": "", "ret": null, "source": "never seen live"}
 {"code": "UG3R90", "day": "2026-10-14", "label": "H25EVX rm-5", "legs": 0, "W": 0, "L": 0, "V": 0, "P": 0, "status": "N/A", "lost": "", "ret": null, "source": "never seen live"}
@@ -397,3 +397,8 @@
 {"code": "S088QM", "day": "2026-12-02", "label": "V5B2Z0 trim rm10 (29 legs) - trims have never won", "legs": 29, "W": 1, "L": 2, "V": 0, "P": 26, "status": "DEAD", "lost": "Sporting Lagos FC v Rivers United FC \u2014 Over/Under Over 1.5 (0:1); Skenderbeu Korce v FK Vora \u2014 Home Team or Over 2.5 Yes (0:0)", "ret": 0.0, "source": "live"}
 {"code": "H1HUAS", "day": "2026-12-02", "label": "V5B2Z0 trim rm15 (24 legs) - trims have never won", "legs": 24, "W": 14, "L": 2, "V": 8, "P": 0, "status": "DEAD", "lost": "Brighton & Hove Albion U21 v PSV Eindhoven U21 \u2014 Over/Under Over 2.5 (2:0); Bournemouth v Brighton \u2014 Over/Under Over 2 (0:0)", "ret": 0.0, "source": "live"}
 {"code": "P0NY8W", "day": "2026-12-02", "label": "Wed night core (5 legs, 2.77x, 1-in-3.4)", "legs": 5, "W": 4, "L": 1, "V": 0, "P": 0, "status": "DEAD", "lost": "Saint Louis City SC v Los Angeles FC \u2014 Over/Under Over 1.5 (1:0)", "ret": 0.0, "source": "live"}
+{"code": "TP5HQX", "day": "2026-12-03", "label": "Thu 50x lottery (10 legs, 55.6x, 1-in-94)", "legs": 10, "W": 0, "L": 0, "V": 0, "P": 10, "status": "ALIVE", "lost": "", "ret": null, "source": "live"}
+{"code": "V0F2VS", "day": "2026-12-03", "label": "Thu 500x lottery (15 legs, 523x, 1-in-1339; shares 2 legs with TP5HQX)", "legs": 15, "W": 0, "L": 0, "V": 0, "P": 15, "status": "ALIVE", "lost": "", "ret": null, "source": "live"}
+{"code": "X1L2VD", "day": "2026-12-03", "label": "KN8P2W trim rm-5 (31 legs; trims have never won)", "legs": 31, "W": 0, "L": 0, "V": 0, "P": 31, "status": "ALIVE", "lost": "", "ret": null, "source": "live"}
+{"code": "ZVNGK0", "day": "2026-12-03", "label": "KN8P2W trim rm-10 (26 legs; trims have never won)", "legs": 26, "W": 0, "L": 0, "V": 0, "P": 26, "status": "ALIVE", "lost": "", "ret": null, "source": "live"}
+{"code": "GH67SF", "day": "2026-12-03", "label": "KN8P2W trim rm-15 (21 legs; trims have never won)", "legs": 21, "W": 0, "L": 0, "V": 0, "P": 21, "status": "ALIVE", "lost": "", "ret": null, "source": "live"}
