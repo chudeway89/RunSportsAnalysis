@@ -1,10 +1,10 @@
 {
- "as_of": "2026-12-03 22:44 UTC",
- "outcomes": 5254514,
+ "as_of": "2026-12-04 12:21 UTC",
+ "outcomes": 5256842,
  "first": "2026-10-12",
- "last": "2026-12-03",
+ "last": "2026-12-04",
  "calibration": {
-  "football|14|Handicap 0:1|Draw level|4.00+": 0.0136,
+  "football|14|Handicap 0:1|Draw level|4.00+": 0.0135,
   "football|26|Odd/Even|Odd|1.60-2.19": 0.0123,
   "football|26|Odd/Even|Even|1.60-2.19": -0.0123,
   "football|37|1X2 & Over/Under 3.5|other|2.20-3.99": 0.0134,
@@ -15,11 +15,11 @@
   "football|68|1st Half - Over/Under|Over|4.00+": -0.0127,
   "football|68|1st Half - Over/Under|Under|<1.30": 0.015,
   "football|900301|Away Team Total Corners|Under|4.00+": 0.0168,
-  "football|900301|Away Team Total Corners|Over|1.30-1.59": -0.0233,
-  "football|900301|Away Team Total Corners|Under|2.20-3.99": 0.0221,
+  "football|900301|Away Team Total Corners|Over|1.30-1.59": -0.0231,
+  "football|900301|Away Team Total Corners|Under|2.20-3.99": 0.022,
   "football|15|Winning Margin|other|2.20-3.99": 0.017,
   "football|854|Home Team or Over 2.5|No|4.00+": -0.017,
-  "football|97|2nd Half - Away Team Clean Sheet|Yes|1.60-2.19": 0.017,
+  "football|97|2nd Half - Away Team Clean Sheet|Yes|1.60-2.19": 0.0171,
   "football|14|Handicap 0:1|Draw level|2.20-3.99": 0.0186,
   "football|29|GG/NG|Yes|2.20-3.99": 0.0203,
   "football|29|GG/NG|No|1.30-1.59": -0.0192,
@@ -28,11 +28,11 @@
  "slices_tested": 1314,
  "form": {
   "football": {
-   "b": -0.0045,
-   "se": 0.0225,
-   "z": -0.2,
-   "n": 132466,
-   "fixtures": 3654,
+   "b": -0.0042,
+   "se": 0.0224,
+   "z": -0.19,
+   "n": 132633,
+   "fixtures": 3659,
    "use": 0.0
   },
   "american football": {
@@ -44,11 +44,11 @@
    "use": 0.0
   },
   "basketball": {
-   "b": 0.0817,
+   "b": 0.0822,
    "se": 0.0478,
-   "z": 1.71,
-   "n": 92978,
-   "fixtures": 1418,
+   "z": 1.72,
+   "n": 93087,
+   "fixtures": 1421,
    "use": 0.0
   },
   "volleyball": {
@@ -76,30 +76,30 @@
    "use": 0.0
   },
   "cricket": {
-   "b": 0.3399,
+   "b": 0.3435,
    "se": 0.4083,
-   "z": 0.83,
-   "n": 201,
-   "fixtures": 102,
+   "z": 0.84,
+   "n": 203,
+   "fixtures": 103,
    "use": 0.0
   }
  },
  "research": {
   "vetoed fixtures: short-priced main markets": {
-   "n": 7897,
-   "fx": 517,
-   "resid": 0.001540793643902747,
-   "se": 0.004137820039102901,
-   "z": 0.3723684523111349,
-   "roi": -0.06773078384196535
+   "n": 7962,
+   "fx": 521,
+   "resid": 0.0016808064191283585,
+   "se": 0.004106033550088408,
+   "z": 0.40935038611464064,
+   "roi": -0.06759105752323541
   },
   "researched, not vetoed: same markets": {
-   "n": 115758,
-   "fx": 5941,
-   "resid": -0.0003334251256941228,
-   "se": 0.0013176105389734328,
-   "z": -0.2530528679240063,
-   "roi": -0.062376768776239565
+   "n": 115803,
+   "fx": 5944,
+   "resid": -0.0003088395464115806,
+   "se": 0.0013172748362612978,
+   "z": -0.23445338657506884,
+   "roi": -0.06233957669490377
   },
   "research picks": {
    "n": 2484,

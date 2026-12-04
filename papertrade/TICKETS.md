@@ -1,12 +1,12 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-03 22:44 UTC. Totals: 22 won · 294 dead · 1 alive · 0 expired before settling · 87 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-04 12:21 UTC. Totals: 22 won · 295 dead · 3 alive · 0 expired before settling · 87 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 54 | 12 | 54 | 23.9 | -56% |
+| 1-7 legs | 55 | 12 | 55 | 23.9 | -57% |
 | 8-12 legs | 39 | 3 | 39 | 25.7 | -34% |
 | 13+ legs | 216 | 0 | 216 | 0.0 | -100% |
 
@@ -407,6 +407,9 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-03 | X1L2VD | KN8P2W trim rm-5 (31 legs; trims have never won) | 31 | 19W/8L/2V/2P | DEAD | Tottenham v Fulham — Home Team or Over 2.5 Yes (1:1); Al-Ahli SC Manama v Al-Najma Manama — Home Team or Over 2.5 Yes (1:1); Aris Limassol v Als Omonia — 2nd Half - Double Chance Home or Away (1:0); AC Omonia Nicosia v Pafos FC — Over/Under Over 2 (0:0); Lyngby BK v Nordsjaelland — Away Team to Win Either Half Yes (4:0); Fanja v Al-Seeb — Over/Under Over 1.5 (0:0); Bruk-Bet Termalica Nieciecza v Jagiellonia Bialystok — Asian Handicap 1 Home (+1.0) (0:3); Real Avila CF v Getafe — To Qualify Away (1:0) |
 | 2026-12-03 | ZVNGK0 | KN8P2W trim rm-10 (26 legs; trims have never won) | 26 | 15W/7L/2V/2P | DEAD | Tottenham v Fulham — Home Team or Over 2.5 Yes (1:1); Al-Ahli SC Manama v Al-Najma Manama — Home Team or Over 2.5 Yes (1:1); Aris Limassol v Als Omonia — 2nd Half - Double Chance Home or Away (1:0); AC Omonia Nicosia v Pafos FC — Over/Under Over 2 (0:0); Lyngby BK v Nordsjaelland — Away Team to Win Either Half Yes (4:0); Fanja v Al-Seeb — Over/Under Over 1.5 (0:0); Real Avila CF v Getafe — To Qualify Away (1:0) |
 | 2026-12-03 | GH67SF | KN8P2W trim rm-15 (21 legs; trims have never won) | 21 | 13W/6L/0V/2P | DEAD | Tottenham v Fulham — Home Team or Over 2.5 Yes (1:1); Al-Ahli SC Manama v Al-Najma Manama — Home Team or Over 2.5 Yes (1:1); Aris Limassol v Als Omonia — 2nd Half - Double Chance Home or Away (1:0); Lyngby BK v Nordsjaelland — Away Team to Win Either Half Yes (4:0); Fanja v Al-Seeb — Over/Under Over 1.5 (0:0); Real Avila CF v Getafe — To Qualify Away (1:0) |
+| 2026-12-03 | PZ3X4J | Thu night 10x value (7 legs, 9.8x, 1-in-13) | 7 | 4W/3L/0V/0P | DEAD | Carolina Hurricanes v Columbus Blue Jackets — Winner (incl. overtime and penalties) Home (2:3); Seattle Kraken v Dallas Stars — Double Chance Draw or Away (4:3); Detroit Red Wings v Colorado Avalanche — Over/Under Over 4.5 (0:4) |
+| 2026-12-04 | UKC4XQ | Fri 500x lottery (18 legs, 500x, 1-in-1022) | 18 | 0W/0L/0V/18P | ALIVE |  |
+| 2026-12-04 | V5BRTX | Fri 5000x lottery (22 legs, 5375x, 1-in-14017; 6 legs shared with UKC4XQ) | 22 | 0W/0L/0V/22P | ALIVE |  |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |

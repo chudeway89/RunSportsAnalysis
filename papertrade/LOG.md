@@ -51,3 +51,4 @@
 - 2026-12-01: snapshot 4881 outcomes / 110 events; graded total 263766 (+770 new)   [2026-12-01 10:15 UTC]
 - 2026-12-02: snapshot 9231 outcomes / 216 events; graded total 267891 (+258 new)   [2026-12-02 17:06 UTC]
 - 2026-12-03: snapshot 0 outcomes / 0 events; graded total 275024 (+716 new)   [2026-12-03 22:02 UTC]
+- 2026-12-04: snapshot 0 outcomes / 0 events; graded total 275492 (+468 new)   [2026-12-04 11:40 UTC]
