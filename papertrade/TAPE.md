@@ -1,22 +1,22 @@
 # Market tape — every market on every fixture (no selection)
 
-5,414,867 settled outcomes on 21,303 fixtures (kick-offs 2026-10-12 to 2026-12-03), priced at the earliest pre-match price we stored. Flat 1-unit stake on every outcome. ROI = return per unit staked; SE clustered by fixture. Voids return the stake. Halves split after 2026-11-07.
+5,417,221 settled outcomes on 21,313 fixtures (kick-offs 2026-10-12 to 2026-12-04), priced at the earliest pre-match price we stored. Flat 1-unit stake on every outcome. ROI = return per unit staked; SE clustered by fixture. Voids return the stake. Halves split after 2026-11-07.
 
 
 ## 1. Does the house probability match reality? (all outcomes)
 
 | Sport | Odds band | n | Fixtures | House p | Actual win % | ROI | SE |
 |---|---|---|---|---|---|---|---|
-| football | <1.30 | 625,831 | 13,082 | 0.826 | 0.829 | -0.042 | 0.001 |
-| football | 1.30-1.59 | 498,174 | 13,070 | 0.648 | 0.650 | -0.067 | 0.002 |
-| football | 1.60-2.19 | 592,097 | 13,172 | 0.495 | 0.496 | -0.084 | 0.001 |
-| football | 2.20-3.99 | 892,672 | 13,202 | 0.301 | 0.300 | -0.125 | 0.002 |
-| football | 4.00+ | 2,354,536 | 13,091 | 0.074 | 0.073 | -0.277 | 0.005 |
-| basketball | <1.30 | 17,503 | 2,809 | 0.802 | 0.792 | -0.041 | 0.006 |
-| basketball | 1.30-1.59 | 62,133 | 4,334 | 0.647 | 0.641 | -0.061 | 0.004 |
-| basketball | 1.60-2.19 | 164,735 | 4,480 | 0.503 | 0.503 | -0.073 | 0.001 |
-| basketball | 2.20-3.99 | 75,749 | 4,178 | 0.348 | 0.353 | -0.078 | 0.009 |
-| basketball | 4.00+ | 10,961 | 2,626 | 0.168 | 0.180 | -0.103 | 0.029 |
+| football | <1.30 | 626,058 | 13,087 | 0.826 | 0.829 | -0.042 | 0.001 |
+| football | 1.30-1.59 | 498,400 | 13,075 | 0.648 | 0.650 | -0.067 | 0.002 |
+| football | 1.60-2.19 | 592,342 | 13,177 | 0.495 | 0.496 | -0.084 | 0.001 |
+| football | 2.20-3.99 | 893,051 | 13,207 | 0.301 | 0.300 | -0.125 | 0.002 |
+| football | 4.00+ | 2,355,685 | 13,096 | 0.074 | 0.073 | -0.277 | 0.005 |
+| basketball | <1.30 | 17,506 | 2,812 | 0.802 | 0.792 | -0.041 | 0.006 |
+| basketball | 1.30-1.59 | 62,137 | 4,337 | 0.647 | 0.641 | -0.061 | 0.004 |
+| basketball | 1.60-2.19 | 164,831 | 4,483 | 0.503 | 0.503 | -0.073 | 0.001 |
+| basketball | 2.20-3.99 | 75,757 | 4,181 | 0.348 | 0.353 | -0.078 | 0.009 |
+| basketball | 4.00+ | 10,964 | 2,629 | 0.168 | 0.180 | -0.103 | 0.030 |
 
 ## 2. Candidates: ROI positive by >1.5 SE AND positive in both halves (0 of 674 slices)
 
@@ -63,23 +63,23 @@
 
 | Sport | Market | Side | n | Fixtures | Avg odds | House p | Actual | ROI | SE | Early half | Late half |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| football | HT/FT & O/U | Home/Away & Over | 27,252 | 6,813 | 55.39 | 0.017 | 0.016 | -0.373 | 0.059 | -0.301 | -0.469 |
-| volleyball | 199 | 0:3 | 770 | 770 | 12.34 | 0.187 | 0.175 | -0.375 | 0.067 | +0.000 | -0.375 |
-| football | HT/FT & O/U | Draw/Draw & Over | 27,252 | 6,813 | 45.48 | 0.032 | 0.031 | -0.378 | 0.043 | -0.367 | -0.393 |
-| football | HT/FT & 1H O/U | Away/Draw & Over | 20,436 | 6,812 | 58.22 | 0.024 | 0.020 | -0.393 | 0.057 | -0.418 | -0.360 |
-| football | HT/FT & 1H O/U | Draw/Draw & Over | 20,436 | 6,812 | 76.99 | 0.028 | 0.026 | -0.394 | 0.050 | -0.381 | -0.411 |
-| football | Multigoals | 4-6 | 7,059 | 7,059 | 2.15 | 0.307 | 0.294 | -0.399 | 0.011 | -0.395 | -0.405 |
+| football | HT/FT & O/U | Home/Away & Over | 27,268 | 6,817 | 55.39 | 0.017 | 0.016 | -0.373 | 0.059 | -0.301 | -0.469 |
+| volleyball | 199 | 0:3 | 771 | 771 | 12.36 | 0.187 | 0.175 | -0.376 | 0.067 | +0.000 | -0.376 |
+| football | HT/FT & O/U | Draw/Draw & Over | 27,268 | 6,817 | 45.48 | 0.032 | 0.031 | -0.378 | 0.043 | -0.367 | -0.394 |
+| football | HT/FT & 1H O/U | Away/Draw & Over | 20,448 | 6,816 | 58.22 | 0.024 | 0.020 | -0.394 | 0.057 | -0.418 | -0.361 |
+| football | HT/FT & 1H O/U | Draw/Draw & Over | 20,448 | 6,816 | 76.99 | 0.028 | 0.026 | -0.394 | 0.050 | -0.381 | -0.412 |
+| football | Multigoals | 4-6 | 7,063 | 7,063 | 2.15 | 0.307 | 0.294 | -0.399 | 0.011 | -0.395 | -0.405 |
 | rugby | 1X2 | Draw | 70 | 70 | 26.46 | 0.034 | 0.014 | -0.400 | 0.581 | +0.000 | -0.400 |
-| football | 1H Multigoals | 4+ | 6,812 | 6,812 | 18.77 | 0.048 | 0.040 | -0.402 | 0.039 | -0.382 | -0.429 |
-| football | HT/FT & O/U | Away/Draw & Over | 27,252 | 6,813 | 46.83 | 0.025 | 0.022 | -0.407 | 0.046 | -0.433 | -0.372 |
+| football | 1H Multigoals | 4+ | 6,816 | 6,816 | 18.77 | 0.048 | 0.040 | -0.403 | 0.039 | -0.382 | -0.429 |
+| football | HT/FT & O/U | Away/Draw & Over | 27,268 | 6,817 | 46.83 | 0.025 | 0.022 | -0.407 | 0.046 | -0.433 | -0.373 |
 | football | 1H Euro Hcp | Home (0:2) | 3,007 | 3,007 | 23.01 | 0.042 | 0.038 | -0.415 | 0.062 | -0.429 | -0.397 |
-| football | Multigoals | 4-5 | 7,059 | 7,059 | 2.43 | 0.257 | 0.247 | -0.422 | 0.012 | -0.418 | -0.429 |
-| football | Goal Bounds | 0 | 12,463 | 12,463 | 8.75 | 0.067 | 0.068 | -0.452 | 0.018 | -0.458 | -0.445 |
-| football | Multigoals | 5-6 | 7,059 | 7,059 | 4.18 | 0.145 | 0.144 | -0.463 | 0.016 | -0.455 | -0.475 |
+| football | Multigoals | 4-5 | 7,063 | 7,063 | 2.43 | 0.257 | 0.247 | -0.422 | 0.012 | -0.418 | -0.429 |
+| football | Goal Bounds | 0 | 12,468 | 12,468 | 8.75 | 0.067 | 0.068 | -0.452 | 0.018 | -0.458 | -0.446 |
+| football | Multigoals | 5-6 | 7,063 | 7,063 | 4.18 | 0.145 | 0.144 | -0.463 | 0.016 | -0.455 | -0.474 |
 | football | Euro Handicap | Home (0:4) | 811 | 811 | 22.53 | 0.052 | 0.040 | -0.492 | 0.107 | -0.499 | -0.483 |
-| football | Multigoals | No goal | 7,059 | 7,059 | 9.62 | 0.063 | 0.063 | -0.515 | 0.024 | -0.536 | -0.489 |
+| football | Multigoals | No goal | 7,063 | 7,063 | 9.62 | 0.063 | 0.063 | -0.516 | 0.024 | -0.536 | -0.489 |
 | football | Euro Handicap | Draw (0:5) | 194 | 194 | 14.54 | 0.049 | 0.036 | -0.560 | 0.171 | -0.472 | -0.653 |
-| football | Multigoals | 7+ | 7,059 | 7,059 | 21.53 | 0.036 | 0.033 | -0.595 | 0.031 | -0.548 | -0.655 |
+| football | Multigoals | 7+ | 7,063 | 7,063 | 21.54 | 0.036 | 0.033 | -0.595 | 0.030 | -0.548 | -0.656 |
 | rugby | 1H 1X2 | Draw | 64 | 64 | 12.36 | 0.073 | 0.047 | -0.631 | 0.208 | +0.000 | -0.631 |
 | football | Euro Handicap | Home (0:5) | 194 | 194 | 24.29 | 0.039 | 0.021 | -0.766 | 0.162 | -0.636 | -0.901 |
 | football | Euro Handicap | Draw (5:0) | 68 | 68 | 15.20 | 0.045 | 0.000 | -1.000 | 0.000 | -1.000 | -1.000 |
