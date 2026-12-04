@@ -1,6 +1,6 @@
-# What the engine has learned (auto, 2026-12-04 12:21 UTC)
+# What the engine has learned (auto, 2026-12-04 19:52 UTC)
 
-Rebuilt every night by `engine/learn.py` from **5,256,842 settled outcomes** on every market of every fixture (2026-10-12 to 2026-12-04). Read by `build_tickets.py`. A number is only "learned" when it holds in both halves of the period, clears 3 standard errors (clustered by fixture) and survives shrinkage by sample size.
+Rebuilt every night by `engine/learn.py` from **5,256,958 settled outcomes** on every market of every fixture (2026-10-12 to 2026-12-04). Read by `build_tickets.py`. A number is only "learned" when it holds in both halves of the period, clears 3 standard errors (clustered by fixture) and survives shrinkage by sample size.
 
 ## 1. Where the house probability misses (20 of 1314 slices; chance alone would give about 3.5)
 
@@ -22,9 +22,9 @@ Rebuilt every night by `engine/learn.py` from **5,256,842 settled outcomes** on 
 | football | Handicap 0:1 | Draw level | 4.00+ | 5,733 | +1.7pp | +3.2 | +0.9pp / +2.7pp | -8.4% | +1.4pp |
 | football | Away Team Total Corners | Under | 4.00+ | 938 | +4.4pp | +3.2 | +1.6pp / +8.3pp | +4.5% | +1.7pp |
 | football | Half Time/Full Time Correct Score | other | 4.00+ | 6,738 | +0.0pp | +3.1 | +0.0pp / +0.1pp | -35.3% | +0.0pp |
-| football | Odd/Even | Even | 1.60-2.19 | 12,635 | -1.4pp | -3.1 | -0.9pp / -1.9pp | -9.8% | -1.2pp |
-| football | Odd/Even | Odd | 1.60-2.19 | 12,635 | +1.4pp | +3.1 | +0.9pp / +1.9pp | -5.1% | +1.2pp |
-| football | GG/NG | No | 1.30-1.59 | 992 | -4.8pp | -3.1 | -2.4pp / -7.4pp | -14.6% | -1.9pp |
+| football | GG/NG | No | 1.30-1.59 | 993 | -4.9pp | -3.1 | -2.4pp / -7.5pp | -14.7% | -1.9pp |
+| football | Odd/Even | Even | 1.60-2.19 | 12,636 | -1.4pp | -3.1 | -0.9pp / -1.9pp | -9.8% | -1.2pp |
+| football | Odd/Even | Odd | 1.60-2.19 | 12,636 | +1.4pp | +3.1 | +0.9pp / +1.9pp | -5.1% | +1.2pp |
 | football | 2nd Half - Away Team Clean Sheet | Yes | 1.60-2.19 | 4,355 | +2.3pp | +3.1 | +2.5pp / +2.1pp | -5.0% | +1.7pp |
 
 ## 2. Did the automated form research beat the price?
@@ -33,7 +33,7 @@ Each night the last-10 trend of both teams is stored for every market *before* k
 
 | Sport | Outcomes | Fixtures | b | SE | z | Weight used |
 |---|---|---|---|---|---|---|
-| football | 132,633 | 3,659 | -0.004 | 0.022 | -0.2 | 0.000 |
+| football | 132,647 | 3,660 | -0.004 | 0.022 | -0.2 | 0.000 |
 | basketball | 93,087 | 1,421 | +0.082 | 0.048 | +1.7 | 0.000 |
 | ice hockey | 23,823 | 1,011 | +0.030 | 0.083 | +0.4 | 0.000 |
 | american football | 3,503 | 161 | -0.052 | 0.186 | -0.3 | 0.000 |
@@ -43,11 +43,11 @@ Each night the last-10 trend of both teams is stored for every market *before* k
 
 | Sport | Form v price | Outcomes | Fixtures | Actual − house | z | Flat ROI |
 |---|---|---|---|---|---|---|
-| all sports | form 15pp+ above price | 34,992 | 5,666 | +0.7pp | +1.3 | -7.4% |
-| all sports | form 15pp+ below price | 33,145 | 5,540 | -0.9pp | -1.4 | -8.5% |
-| all sports | form 5-15pp above | 56,266 | 6,333 | +0.5pp | +1.3 | -6.9% |
-| all sports | form 5-15pp below | 55,772 | 6,363 | -0.3pp | -0.8 | -8.1% |
-| all sports | form within 5pp | 76,056 | 6,088 | +0.0pp | +0.5 | -7.4% |
+| all sports | form 15pp+ above price | 34,996 | 5,667 | +0.7pp | +1.2 | -7.4% |
+| all sports | form 15pp+ below price | 33,147 | 5,541 | -0.9pp | -1.4 | -8.5% |
+| all sports | form 5-15pp above | 56,269 | 6,334 | +0.5pp | +1.3 | -6.9% |
+| all sports | form 5-15pp below | 55,775 | 6,364 | -0.3pp | -0.8 | -8.1% |
+| all sports | form within 5pp | 76,058 | 6,089 | +0.0pp | +0.5 | -7.4% |
 | american football | form 15pp+ above price | 449 | 122 | +0.7pp | +0.2 | -5.6% |
 | american football | form 15pp+ below price | 452 | 123 | -1.1pp | -0.2 | -8.5% |
 | american football | form 5-15pp above | 743 | 154 | -2.2pp | -0.7 | -11.5% |
@@ -61,11 +61,11 @@ Each night the last-10 trend of both teams is stored for every market *before* k
 | cricket | form 5-15pp above | 37 | 37 | +2.9pp | +0.4 | -6.3% |
 | cricket | form 5-15pp below | 46 | 46 | -4.9pp | -0.7 | -17.6% |
 | cricket | form within 5pp | 75 | 43 | -0.7pp | -0.3 | -9.3% |
-| football | form 15pp+ above price | 19,497 | 3,425 | +0.1pp | +0.1 | -9.5% |
-| football | form 15pp+ below price | 17,456 | 3,243 | -0.4pp | -0.6 | -7.3% |
-| football | form 5-15pp above | 28,738 | 3,565 | -0.0pp | -0.1 | -8.5% |
-| football | form 5-15pp below | 28,327 | 3,573 | +0.4pp | +1.0 | -7.0% |
-| football | form within 5pp | 38,615 | 3,481 | +0.1pp | +0.9 | -7.8% |
+| football | form 15pp+ above price | 19,501 | 3,426 | +0.1pp | +0.1 | -9.5% |
+| football | form 15pp+ below price | 17,458 | 3,244 | -0.4pp | -0.5 | -7.3% |
+| football | form 5-15pp above | 28,741 | 3,566 | -0.0pp | -0.1 | -8.5% |
+| football | form 5-15pp below | 28,330 | 3,574 | +0.4pp | +1.0 | -7.0% |
+| football | form within 5pp | 38,617 | 3,482 | +0.1pp | +0.9 | -7.8% |
 | ice hockey | form 15pp+ above price | 1,889 | 664 | +1.1pp | +0.6 | -4.7% |
 | ice hockey | form 15pp+ below price | 1,972 | 676 | -1.2pp | -0.6 | -7.6% |
 | ice hockey | form 5-15pp above | 5,776 | 961 | -0.1pp | -0.1 | -7.3% |

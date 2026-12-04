@@ -1,17 +1,17 @@
 # Market tape — every market on every fixture (no selection)
 
-5,417,221 settled outcomes on 21,313 fixtures (kick-offs 2026-10-12 to 2026-12-04), priced at the earliest pre-match price we stored. Flat 1-unit stake on every outcome. ROI = return per unit staked; SE clustered by fixture. Voids return the stake. Halves split after 2026-11-07.
+5,417,337 settled outcomes on 21,314 fixtures (kick-offs 2026-10-12 to 2026-12-04), priced at the earliest pre-match price we stored. Flat 1-unit stake on every outcome. ROI = return per unit staked; SE clustered by fixture. Voids return the stake. Halves split after 2026-11-07.
 
 
 ## 1. Does the house probability match reality? (all outcomes)
 
 | Sport | Odds band | n | Fixtures | House p | Actual win % | ROI | SE |
 |---|---|---|---|---|---|---|---|
-| football | <1.30 | 626,058 | 13,087 | 0.826 | 0.829 | -0.042 | 0.001 |
-| football | 1.30-1.59 | 498,400 | 13,075 | 0.648 | 0.650 | -0.067 | 0.002 |
-| football | 1.60-2.19 | 592,342 | 13,177 | 0.495 | 0.496 | -0.084 | 0.001 |
-| football | 2.20-3.99 | 893,051 | 13,207 | 0.301 | 0.300 | -0.125 | 0.002 |
-| football | 4.00+ | 2,355,685 | 13,096 | 0.074 | 0.073 | -0.277 | 0.005 |
+| football | <1.30 | 626,081 | 13,088 | 0.826 | 0.829 | -0.042 | 0.001 |
+| football | 1.30-1.59 | 498,410 | 13,076 | 0.648 | 0.650 | -0.067 | 0.002 |
+| football | 1.60-2.19 | 592,363 | 13,178 | 0.495 | 0.496 | -0.084 | 0.001 |
+| football | 2.20-3.99 | 893,071 | 13,208 | 0.301 | 0.300 | -0.125 | 0.002 |
+| football | 4.00+ | 2,355,727 | 13,097 | 0.074 | 0.073 | -0.277 | 0.005 |
 | basketball | <1.30 | 17,506 | 2,812 | 0.802 | 0.792 | -0.041 | 0.006 |
 | basketball | 1.30-1.59 | 62,137 | 4,337 | 0.647 | 0.641 | -0.061 | 0.004 |
 | basketball | 1.60-2.19 | 164,831 | 4,483 | 0.503 | 0.503 | -0.073 | 0.001 |
@@ -74,7 +74,7 @@
 | football | HT/FT & O/U | Away/Draw & Over | 27,268 | 6,817 | 46.83 | 0.025 | 0.022 | -0.407 | 0.046 | -0.433 | -0.373 |
 | football | 1H Euro Hcp | Home (0:2) | 3,007 | 3,007 | 23.01 | 0.042 | 0.038 | -0.415 | 0.062 | -0.429 | -0.397 |
 | football | Multigoals | 4-5 | 7,063 | 7,063 | 2.43 | 0.257 | 0.247 | -0.422 | 0.012 | -0.418 | -0.429 |
-| football | Goal Bounds | 0 | 12,468 | 12,468 | 8.75 | 0.067 | 0.068 | -0.452 | 0.018 | -0.458 | -0.446 |
+| football | Goal Bounds | 0 | 12,469 | 12,469 | 8.75 | 0.067 | 0.068 | -0.452 | 0.018 | -0.458 | -0.446 |
 | football | Multigoals | 5-6 | 7,063 | 7,063 | 4.18 | 0.145 | 0.144 | -0.463 | 0.016 | -0.455 | -0.474 |
 | football | Euro Handicap | Home (0:4) | 811 | 811 | 22.53 | 0.052 | 0.040 | -0.492 | 0.107 | -0.499 | -0.483 |
 | football | Multigoals | No goal | 7,063 | 7,063 | 9.62 | 0.063 | 0.063 | -0.516 | 0.024 | -0.536 | -0.489 |
