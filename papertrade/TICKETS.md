@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-04 19:52 UTC. Totals: 22 won · 298 dead · 2 alive · 0 expired before settling · 86 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-05 04:36 UTC. Totals: 22 won · 302 dead · 7 alive · 0 expired before settling · 85 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 56 | 12 | 56 | 23.9 | -57% |
-| 8-12 legs | 39 | 3 | 39 | 25.7 | -34% |
-| 13+ legs | 218 | 0 | 218 | 0.0 | -100% |
+| 1-7 legs | 58 | 12 | 58 | 23.9 | -59% |
+| 8-12 legs | 40 | 3 | 40 | 25.7 | -36% |
+| 13+ legs | 219 | 0 | 219 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -20,13 +20,13 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-10-12 | JFVGDN | NKZMHS edit | 14 | 10W/4L/0V/0P | DEAD | Almeria v Granada — Over/Under Over 2.5 (0:2); FC Wil 1900 v FC Luzern — Over/Under Over 3.5 (2:1); Sunderland U21 v RSC Anderlecht — Over/Under Over 1.5 (0:1); Brighton & Hove Albion U21 v PSV Eindhoven U21 — Over/Under Over 2.5 (2:0) |
 | 2026-10-12 | SD3NA6 | NKZMHS rm-5 | 11 | 8W/3L/0V/0P | DEAD | Real Avila CF v Getafe — 1X2 - 1UP Away (1:0); Tottenham v Fulham — 1X2 - 1UP Home (1:1); Hapoel Be`er Sheva FC v Bnei Sakhnin FC — 1X2 - 1UP Home (0:0) |
 | 2026-10-12 | T46P50 | NKZMHS rm-10 | 2 | 1W/1L/0V/0P | DEAD | Real Avila CF v Getafe — Correct Score 2:3 (1:0) |
-| 2026-10-12 | P1WVMV | overnight T50 | 40 | 2W/0L/0V/38P | ALIVE |  |
+| 2026-10-12 | P1WVMV | overnight T50 | 40 | 4W/4L/0V/32P | DEAD | Bologna v Roma — Away Team or GG Yes (1:0); Leixoes SC v CD Feirense — Home Team or GG Yes (0:1); Zaglebie Lubin v Wisla Krakow — Away Team or GG Yes (1:0); Club Brugge v KV Waasland-Beveren — 1X2 Home (1:2) |
 | 2026-10-13 | ME7N2R | v8 T500 | 12 | 8W/4L/0V/0P | DEAD | Tottenham v Fulham — 1st Goal Home (1:1); Lyngby BK v Nordsjaelland — 4th Goal Away (4:0); Neuchatel Xamax v Servette Geneva — 4th Goal Away (0:3); CF Gazte Berriak v CD Cortes Navarre — 2nd Goal None (1:1) |
 | 2026-10-13 | H4L82L | v8 T5000 | 1 | 1W/0L/0V/0P | **WON** |  |
-| 2026-10-13 | XASL5K | v8 T50000 | 7 | 0W/0L/0V/7P | ALIVE |  |
+| 2026-10-13 | XASL5K | v8 T50000 | 7 | 6W/1L/0V/0P | DEAD | Bologna v Roma — Roma Over/Under Over 0.5 (1:0) |
 | 2026-10-14 | U5Q1RC | H25EVX rm-2 | – | – | N/A |  |
 | 2026-10-14 | UG3R90 | H25EVX rm-5 | – | – | N/A |  |
-| 2026-10-14 | M5NTNA | v8.2 T600 | – | – | N/A |  |
+| 2026-10-14 | M5NTNA | v8.2 T600 | 3 | 1W/2L/0V/0P | DEAD | Argentina v Uruguay — Over/Under Over 3.5 (2:1); Artesanos Metepec FC II v Dragones Toluca — Over/Under Over 2.5 (2:0) |
 | 2026-10-14 | QG8Y4S | v8.2 T5000 | – | – | N/A |  |
 | 2026-10-14 | WT8MDM | v8.2 T50000 | – | – | N/A |  |
 | 2026-10-14 | PPBN7R | PXA1NK rm-3 | – | – | N/A |  |
@@ -411,6 +411,14 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-04 | UKC4XQ | Fri 500x lottery (18 legs, 500x, 1-in-1022) | 18 | 3W/2L/0V/13P | DEAD | Al Nassr Club v Al Qadsiah — Over/Under Over 2.5 (1:0); Igokea Aleksandrovac v KK Cibona — Draw No Bet Home (90:92) |
 | 2026-12-04 | V5BRTX | Fri 5000x lottery (22 legs, 5375x, 1-in-14017; 6 legs shared with UKC4XQ) | 22 | 5W/3L/1V/13P | DEAD | Wieczysta Krakow v Korona Kielce — Draw No Bet Home (2:3); Pogon Siedlce v Miedz Legnica — Over/Under Over 2.5 (0:2); Aarhus Fremad v AB Gladsaxe — Over/Under Over 2.5 (1:1) |
 | 2026-12-04 | Z13ZAF | PBPVCS core (5 legs, 3.53x, 1-in-4.5) | 5 | 3W/1L/0V/1P | DEAD | FC Liefering v SKU Amstetten — Over/Under Over 2.5 (0:1) |
+| 2026-12-04 | VLV5YW | Fri overnight core (4 legs, 2.7x, 1-in-3.1) | 4 | 2W/0L/0V/2P | ALIVE |  |
+| 2026-12-04 | KHZN7Z | Fri overnight 50x lottery (10 legs, 48.9x, 1-in-69) | 10 | 2W/1L/0V/7P | DEAD | New York Islanders v San Jose Sharks — Winner (incl. overtime and penalties) Home (2:3) |
+| 2026-12-05 | SZAQVT | Sat 500x lottery (16 legs, 516x, 1-in-928) | 16 | 0W/0L/0V/16P | ALIVE |  |
+| 2026-12-05 | P1XA5S | Sat 5000x lottery (28 legs, 5255x, 1-in-13796) | 28 | 0W/0L/0V/28P | ALIVE |  |
+| 2026-12-05 | H25NYR | Weekend 500x lottery (16 legs, 517x, 1-in-906) | 16 | 0W/0L/0V/16P | ALIVE |  |
+| 2026-12-05 | YMFH29 | Weekend 5000x lottery (28 legs, 5049x, 1-in-12963) | 28 | 0W/0L/0V/28P | ALIVE |  |
+| 2026-12-05 | TVA5XA | Weekend basketball 500x lottery (20 legs, 523x, 1-in-1011) | 20 | 0W/0L/0V/20P | ALIVE |  |
+| 2026-12-05 | WFE2ZA | Weekend basketball 5000x lottery (23 legs, 5261x, 1-in-12331) | 23 | 0W/0L/0V/23P | ALIVE |  |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
