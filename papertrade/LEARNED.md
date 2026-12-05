@@ -1,4 +1,4 @@
-# What the engine has learned (auto, 2026-12-05 04:36 UTC)
+# What the engine has learned (auto, 2026-12-05 19:21 UTC)
 
 Rebuilt every night by `engine/learn.py` from **5,256,958 settled outcomes** on every market of every fixture (2026-10-12 to 2026-12-05). Read by `build_tickets.py`. A number is only "learned" when it holds in both halves of the period, clears 3 standard errors (clustered by fixture) and survives shrinkage by sample size.
 
