@@ -1,0 +1,327 @@
+[
+ {
+  "eid": "sr:match:73451910",
+  "fx": "Bayern Munich v Baskets Bonn",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [
+   "big_club",
+   "rotation_risk"
+  ],
+  "absences": [
+   "MarJon Beauchamp (Bayern, thumb surgery, out indefinitely)",
+   "Johannes Voigtmann (Bayern, back, doubtful, missed Paris game)",
+   "Justus Hollatz (Bayern, knee, out since mid-Nov, targeting return)"
+  ],
+  "notes": "Top BBL clash: Bayern 9-1 leader v Bonn 7-3 (4th), Sun 18:00 CET at BMW Park matches pack. Bayern come off EuroLeague week (lost to Paris) with three rotation pieces out or doubtful. Bonn in form (5 straight wins in Nov incl. BCL). No pace data found. Bayern ML is the only defensible side; no handicap.",
+  "lean": [
+   "Home ML only if p>=0.75; no handicap, no totals"
+  ],
+  "conf": 0.25,
+  "sources": [
+   "https://sportando.basketball/en/bayerns-voigtmann-misses-paris-game-with-back-problems-hopes-to-face-bonn/",
+   "https://www.eurohoops.net/en/euroleague/2044664/marjon-beauchamp-injury-update-bayern-euroleague/",
+   "https://www.telekom-baskets-bonn.de/presse/newsarchiv"
+  ]
+ },
+ {
+  "eid": "sr:match:74750508",
+  "fx": "PAOK BC v Promitheas Patras BC",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [],
+  "absences": [],
+  "notes": "GBL round 9, Sat 16:00 Greek (14:00 UTC) at PAOK Sports Arena, confirmed by referee appointments. No injury news found for either side. Mid-table Greek game with no named mechanism.",
+  "lean": [
+   "none"
+  ],
+  "conf": 0.2,
+  "sources": [
+   "https://www.sport-fm.gr/article/5165414",
+   "https://basketa.gr/diaitites-komisarioi-stoiximan-gbl-9i-agonistiki-5-6-12/"
+  ]
+ },
+ {
+  "eid": "sr:match:74750510",
+  "fx": "BC AEK Athens v BC Kolossos Rhodes",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [],
+  "absences": [],
+  "notes": "GBL round 9, Sat 17:00 Greek (15:00 UTC), on SKAI TV. Time matches pack. No absences found. AEK has the stronger squad (BCL participant, possible midweek load), Kolossos a lower-table side. No named mechanism beyond the quality gap.",
+  "lean": [
+   "Home ML only if p>=0.75"
+  ],
+  "conf": 0.2,
+  "sources": [
+   "https://www.sport-fm.gr/article/5165414",
+   "https://www.sport24.gr/basket/aek-to-programma-tis-enosis-sti-stoiximan-gbl/"
+  ]
+ },
+ {
+  "eid": "sr:match:74750512",
+  "fx": "BC Maroussi Athens v Iraklis 2022",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [],
+  "absences": [],
+  "notes": "Sat 5/12 17:00 Greek (15:00 UTC) at Agiou Thoma, confirmed by the referee announcement (Poursanidis/Tziopanos/Teftikis). Flashscore showed 06.12, but the official and referee sources agree on Saturday, so this is a minor listing error, not a veto. No absences found. Two lower-table sides.",
+  "lean": [
+   "none"
+  ],
+  "conf": 0.2,
+  "sources": [
+   "https://basketa.gr/diaitites-komisarioi-stoiximan-gbl-9i-agonistiki-5-6-12/",
+   "https://www.flashscore.com/basketball/greece/basket-league/"
+  ]
+ },
+ {
+  "eid": "sr:match:74750514",
+  "fx": "Peristeri Athens v AS Karditsas",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [],
+  "absences": [],
+  "notes": "Sat 17:00 Greek (15:00 UTC) at A. Papandreou, confirmed by the referee announcement. Flashscore's 06.12 listing conflicts with the official sources, which agree on Saturday. No absences found. Peristeri (FIBA Europe competitions) may carry midweek load. No mechanism.",
+  "lean": [
+   "none"
+  ],
+  "conf": 0.2,
+  "sources": [
+   "https://basketa.gr/diaitites-komisarioi-stoiximan-gbl-9i-agonistiki-5-6-12/",
+   "https://www.flashscore.com/basketball/greece/basket-league/"
+  ]
+ },
+ {
+  "eid": "sr:match:74750516",
+  "fx": "BC Aris Thessaloniki v Vikos Falcon BC",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [],
+  "absences": [],
+  "notes": "Sat 17:30 Greek (15:30 UTC) at Alexandreio, confirmed by the referee announcement. Vikos Falcons is a newly promoted, weaker side. No absences found. Aris is home favourite. No named absences, so the house price stands.",
+  "lean": [
+   "Home ML only if p>=0.75"
+  ],
+  "conf": 0.2,
+  "sources": [
+   "https://basketa.gr/diaitites-komisarioi-stoiximan-gbl-9i-agonistiki-5-6-12/",
+   "https://www.esake.gr/en/action/EsakeResults"
+  ]
+ },
+ {
+  "eid": "sr:match:74750518",
+  "fx": "AO Mykonoy v Panathinaikos BC",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [
+   "big_club",
+   "rotation_risk"
+  ],
+  "absences": [
+   "Konstantinos Mitoglou (PAO, out per EuroLeague R15 report)",
+   "Lefteris Mantzoukas (PAO, out per EuroLeague R15 report)"
+  ],
+  "notes": "Sun 14:00 Greek (12:00 UTC) at Ano Mera, matching the pack. PAO 7-1 v Mykonos 2-6. PAO played at Besiktas (EuroLeague) on Fri 4 Dec, so this is a roughly 44h turnaround with travel: expect rotation and minutes management. The class gap holds, but blowout margins are uncertain.",
+  "lean": [
+   "Away ML (class gap 7-1 v 2-6); avoid big away handicap given rotation"
+  ],
+  "conf": 0.3,
+  "sources": [
+   "https://euroleaguebasketball.net/en/euroleague/news/euroleague-injury-report-round-15-fantasy",
+   "https://athlosnews.gr/1100051/gbl-anakoinothikan-oi-diaitites-tis-9is-agonistikis-poioi-sfyrizoun-sto-doxa-olybiakos-kai-mykonos-pao/",
+   "https://www.gazzetta.gr/basketball/basket-league/2592287/gbl-oi-orismoi-ton-diaititon-gia-tin-9i-agonistiki"
+  ]
+ },
+ {
+  "eid": "sr:match:74750520",
+  "fx": "AE Doxa Lefkadas v BC Olympiakos Piraeus",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [
+   "big_club",
+   "rotation_risk"
+  ],
+  "absences": [],
+  "notes": "Sun 6/12 17:30 Greek (15:30 UTC) in Lefkada, sold out. Time matches pack. Olympiacos 7-1 v Doxa 3-5. Olympiacos had EuroLeague R15 this week, so rotation is likely and a hostile island crowd can tighten the margin. No named absences found.",
+  "lean": [
+   "Away ML; no big handicap"
+  ],
+  "conf": 0.3,
+  "sources": [
+   "https://www.allstarbasket.gr/ellada/greek-basketball-league/doksa-lefkadas-sold-out-o-agonas-me-ton-olympiako-pic",
+   "https://www.protothema.gr/sports/article/1921106/sold-out-o-agonas-tis-doxas-leukadas-me-ton-olubiako-gia-ti-stoiximan-gbl/",
+   "https://dafnostefanomenos.com/game/6409/doxa-leukadas-vs-olumpiakos"
+  ]
+ },
+ {
+  "eid": "sr:match:74131798",
+  "fx": "Buducnost Podgorica v KK Krka Novo Mesto",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [],
+  "absences": [],
+  "notes": "ABA R10, Sat 17:00 CET (16:00 UTC), matching the official calendar. Preseason preview tips Buducnost (EuroCup) as Final Four level. Krka won the Slovenian Super Cup. No injury news found. Home favourite in Podgorica, but there is no named mechanism.",
+  "lean": [
+   "Home ML only if p>=0.75"
+  ],
+  "conf": 0.2,
+  "sources": [
+   "https://www.aba-liga.com/calendar/",
+   "https://twowayhoops.substack.com/p/aaba-league-2026-27-preview"
+  ]
+ },
+ {
+  "eid": "sr:match:74131796",
+  "fx": "HKK Siroki v KK FMP Belgrade",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [],
+  "absences": [],
+  "notes": "ABA R10, Sat 18:00 CET (17:00 UTC), matching the official calendar. Siroki is the promoted ABA2 champion. No absences found. Lower-half matchup with no mechanism.",
+  "lean": [
+   "none"
+  ],
+  "conf": 0.2,
+  "sources": [
+   "https://www.aba-liga.com/calendar/",
+   "https://twowayhoops.substack.com/p/aaba-league-2026-27-preview"
+  ]
+ },
+ {
+  "eid": "sr:match:74131990",
+  "fx": "KD Ilirija v KK Partizan Belgrade",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [
+   "big_club",
+   "rotation_risk"
+  ],
+  "absences": [
+   "Luka Vildoza (Partizan, hand, re-aggravated)",
+   "Lamar Stevens (Partizan, out)",
+   "Tonye Jekiri (Partizan, rested, did not travel)",
+   "Nikola Tanaskovic (Partizan, rested, did not travel)"
+  ],
+  "notes": "Official ABA calendar and Sportklub (today) confirm Sat 20:00 CET (19:00 UTC) in Ljubljana. Proballers lists Dec 7, but that is an outlier. Partizan, a EuroLeague side, is resting Jekiri and Tanaskovic and is without Vildoza and Stevens. Ilirija is the weakest-tier ABA side. Partizan still has a deep roster, but resting starters cuts the margin.",
+  "lean": [
+   "Away ML; avoid large away handicap (rested bigs)"
+  ],
+  "conf": 0.3,
+  "sources": [
+   "https://sportklub.rs/kosarka/aba-league/partizan-ilirija-tanskovic-jekiri-vildoza-nece-igrati/",
+   "https://www.aba-liga.com/calendar/",
+   "https://www.proballers.com/basketball/league/182/adriatic-liga-aba/schedule"
+  ]
+ },
+ {
+  "eid": "sr:match:74131800",
+  "fx": "KK Cedevita Olimpija Ljubljana v KK Crvena zvezda Belgrade",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [
+   "big_club",
+   "rotation_risk"
+  ],
+  "absences": [
+   "Nikola Djurisic (Zvezda, quad, ~1 month)",
+   "Stefan Miljenovic (Zvezda, ankle surgery)",
+   "Patrick Baldwin / Ebuka Izundu (Zvezda, off R14 roster, status unclear)"
+  ],
+  "notes": "Zvezda played at Fenerbahce on Thu 3 Dec, then travels to Ljubljana. Olimpija beat Zvezda 87-86 at home last season. Zvezda is short-handed in the backcourt. Close-game profile, so no result-side.",
+  "lean": [
+   "none"
+  ],
+  "conf": 0.25,
+  "sources": [
+   "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
+   "https://www.aba-liga.com/news/53590/cedevita-olimpija-claim-a-massive-win-vs-crvena-zvezda-meridianbet-in-dramatic-finish/"
+  ]
+ },
+ {
+  "eid": "sr:match:74131986",
+  "fx": "Spartak Subotica v Dubai Basketball",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [
+   "rotation_risk"
+  ],
+  "absences": [],
+  "notes": "ABA R10 return fixture in Subotica on 6 Dec (official site). Dubai is unbeaten in ABA 2026-27 and beat Spartak 93-75 on 15 Nov (Blossomgame 13). Dubai also plays EuroLeague, so it carries midweek load and long travel. The class gap and H2H margin support Dubai.",
+  "lean": [
+   "Away ML (unbeaten, +18 in reverse fixture)"
+  ],
+  "conf": 0.3,
+  "sources": [
+   "https://www.urdupoint.com/en/middle-east/dubai-basketball-extend-unbeaten-aba-league-r-2290680.html",
+   "https://www.aba-liga.com/match/77/26/1/Boxscore/q1/1/home/dubai-basketball-spartak-office-shoes/"
+  ]
+ },
+ {
+  "eid": "sr:match:74131984",
+  "fx": "KK Bosna Royal Sarajevo v FC Universitatea Cluj",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [],
+  "absences": [],
+  "notes": "No current 2026-27 sources were found for either team (form, injuries or date). U-BT Cluj plays EuroCup, so it carries midweek load and travel. There is no evidence to support a lean, and coverage is thin.",
+  "lean": [
+   "none"
+  ],
+  "conf": 0.2,
+  "sources": [
+   "https://www.aba-liga.com/calendar/"
+  ]
+ },
+ {
+  "eid": "sr:match:74527814",
+  "fx": "Ironi Ness Ziona v Hapoel Tel-Aviv",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [
+   "big_club",
+   "rotation_risk"
+  ],
+  "absences": [],
+  "notes": "BetExplorer shows Sat 5 Dec 18:15 (CET display), which is 17:15 UTC and matches the pack, at Lev Hamoshava. Hapoel TA (EuroLeague) is the heavy favourite with midweek EuroLeague load. No injury news found.",
+  "lean": [
+   "Away ML only if p>=0.75"
+  ],
+  "conf": 0.2,
+  "sources": [
+   "https://www.betexplorer.com/basketball/israel/super-league/"
+  ]
+ },
+ {
+  "eid": "sr:match:74527818",
+  "fx": "Maccabi Ironi Ramat Gan v Hapoel Holon BC",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [],
+  "absences": [],
+  "notes": "BetExplorer shows 5 Dec 19:15 (CET display), which is 18:15 UTC and matches the pack. No 2026-27 injury or form news found. Holon plays BCL midweek. No mechanism.",
+  "lean": [
+   "none"
+  ],
+  "conf": 0.2,
+  "sources": [
+   "https://www.betexplorer.com/basketball/israel/super-league/"
+  ]
+ },
+ {
+  "eid": "sr:match:74527810",
+  "fx": "Hapoel Galil Elyon v Hapoel Haemek",
+  "veto": false,
+  "veto_reason": "",
+  "flags": [],
+  "absences": [],
+  "notes": "BetExplorer shows 6 Dec 18:00 (CET display), which is 17:00 UTC and matches the pack. No current form or injury data found. No lean.",
+  "lean": [
+   "none"
+  ],
+  "conf": 0.2,
+  "sources": [
+   "https://www.betexplorer.com/basketball/israel/super-league/"
+  ]
+ }
+]
