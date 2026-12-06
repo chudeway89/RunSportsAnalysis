@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-05 19:21 UTC. Totals: 22 won · 318 dead · 2 alive · 0 expired before settling · 75 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-06 04:17 UTC. Totals: 22 won · 320 dead · 7 alive · 0 expired before settling · 75 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 60 | 12 | 60 | 23.9 | -60% |
+| 1-7 legs | 61 | 12 | 61 | 23.9 | -61% |
 | 8-12 legs | 42 | 3 | 42 | 25.7 | -39% |
-| 13+ legs | 231 | 0 | 231 | 0.0 | -100% |
+| 13+ legs | 232 | 0 | 232 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -418,8 +418,15 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-05 | H25NYR | Weekend 500x lottery (16 legs, 517x, 1-in-906) | 16 | 4W/2L/1V/9P | DEAD | Amed Sportif Faaliyetler v Alanyaspor — Over/Under Over 2.5 (1:1); Union Berlin v Hamburger SV — Draw No Bet Home (1:2) |
 | 2026-12-05 | YMFH29 | Weekend 5000x lottery (28 legs, 5049x, 1-in-12963) | 28 | 9W/4L/0V/15P | DEAD | Middlesbrough FC v Derby County — 1X2 Home (1:1); Willem II Tilburg v Feyenoord — Over/Under Over 2.5 (1:0); Motherwell FC v Kilmarnock FC — Draw No Bet Home (0:1); Charlton Athletic v Birmingham City — Draw No Bet Away (2:1) |
 | 2026-12-05 | TVA5XA | Weekend basketball 500x lottery (20 legs, 523x, 1-in-1011) | 20 | 6W/2L/0V/12P | DEAD | Merkezefendi Belediyesi Denizli Basket v Bursaspor — Over/Under (incl. overtime) 177.5 Under 177.5 (96:94); Saint Quentin v Nanterre 92 — Over/Under (incl. overtime) 185.5 Under 185.5 (77:113) |
-| 2026-12-05 | WFE2ZA | Weekend basketball 5000x lottery (23 legs, 5261x, 1-in-12331) | 23 | 7W/0L/0V/16P | ALIVE |  |
-| 2026-12-05 | WZSE53 | P5L8UC core (5 legs, 3.38x, 1-in-4.2) | 5 | 2W/0L/1V/2P | ALIVE |  |
+| 2026-12-05 | WFE2ZA | Weekend basketball 5000x lottery (23 legs, 5261x, 1-in-12331) | 23 | 13W/3L/0V/7P | DEAD | BCM Gravelines Dunkerque v Elan Chalon — Winner (incl. overtime) Away (83:79); Reyer Venezia v Derthona Basket — Derthona Basket Over/Under (incl. overtime) 83.5 Over 83.5 (92:73); Rasta Vechta v Hamburg Towers — Hamburg Towers Over/Under (incl. overtime) 88.5 Under 88.5 (110:102) |
+| 2026-12-05 | WZSE53 | P5L8UC core (5 legs, 3.38x, 1-in-4.2) | 5 | 3W/1L/1V/0P | DEAD | Brentford v Man City — Away or Over 2.5 Yes (1:1) |
+| 2026-12-05 | LLQEPY | Sat night 80%-legs ticket (6 legs, 2.9x, 1-in-3.4) | 6 | 2W/0L/0V/4P | ALIVE |  |
+| 2026-12-05 | R1V4ER | Sat night 10x (6 legs, 9.7x, 1-in-12) | 6 | 2W/0L/0V/4P | ALIVE |  |
+| 2026-12-05 | HY5HQ4 | Sat night 50x lottery (9 legs, 49.4x, 1-in-70) | 9 | 3W/0L/0V/6P | ALIVE |  |
+| 2026-12-06 | RL79YH | Sun 500x lottery (16 legs, 466x, 1-in-874) | 16 | 0W/0L/0V/16P | ALIVE |  |
+| 2026-12-06 | XAT95X | Sun 5000x lottery (22 legs, 6058x, 1-in-13808) | 22 | 0W/0L/0V/22P | ALIVE |  |
+| 2026-12-06 | J17JW1 | Sun 50000x lottery (24 legs, 86500x, 1-in-235173) | 24 | 0W/0L/0V/24P | ALIVE |  |
+| 2026-12-06 | P99GRN | Sun basketball 5000x lottery (19 legs, 9140x, 1-in-19973) | 19 | 0W/0L/0V/19P | ALIVE |  |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
