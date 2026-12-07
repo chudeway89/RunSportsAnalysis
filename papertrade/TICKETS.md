@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-06 04:17 UTC. Totals: 22 won · 320 dead · 7 alive · 0 expired before settling · 75 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-07 04:25 UTC. Totals: 23 won · 333 dead · 0 alive · 0 expired before settling · 73 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 61 | 12 | 61 | 23.9 | -61% |
-| 8-12 legs | 42 | 3 | 42 | 25.7 | -39% |
-| 13+ legs | 232 | 0 | 232 | 0.0 | -100% |
+| 1-7 legs | 64 | 13 | 64 | 27.3 | -57% |
+| 8-12 legs | 43 | 3 | 43 | 25.7 | -40% |
+| 13+ legs | 242 | 0 | 242 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -35,8 +35,8 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-10-14 | QDTV85 | HPKLPH rm-15 | 13 | 5W/8L/0V/0P | DEAD | Middlesbrough FC v Derby County — 1X2 Away (1:1); Chelsea v Liverpool — 1X2 Draw (3:0); Watford v Millwall FC — 1X2 Home (1:2); Rodina Moscow v CSKA Moscow — 1X2 Draw (7:3); Inkilap Fsk v Beykoz Anadolu Spor AS — 1X2 Draw (3:1); OFC Nesebar v PFC Montana 1921 — 1X2 Draw (1:2); Stjarnan v Víkingur — 1X2 Home (2:2); Young Lions Reserve v Lion City Sailors FC Reserve — 1X2 Draw (1:0) |
 | 2026-10-15 | MZU7Z8 | v8.3 T500 | 17 | 7W/2L/0V/8P | DEAD | Willem II Tilburg v Feyenoord — Feyenoord Rotterdam Over/Under Over 1.5 (1:0); FC Vaduz v Young Boys Bern — Young Boys Bern Over/Under Over 1.5 (0:1) |
 | 2026-10-15 | K129QM | v8.3 T5000 | 11 | 9W/2L/0V/0P | DEAD | FC CSKA 1948 v FC Lokomotiv 1929 Sofia — 4th Goal None (2:3); Gudja United v Attard FC — 2nd Goal None (1:1) |
-| 2026-10-15 | Y2H7T6 | v8.3 T50000 | – | – | N/A |  |
-| 2026-10-15 | Q2TSRV | KPHAGP rm-3 | – | – | N/A |  |
+| 2026-10-15 | Y2H7T6 | v8.3 T50000 | 21 | 11W/7L/0V/3P | DEAD | Tromsoe IL v IK Start — Over/Under Under 3.5 (5:0); Kristiansund BK v Lillestroem SK — Over/Under Under 3.5 (4:0); Sarpsborg 08 v SK Brann — Over/Under Under 4.5 (3:2); Athletic Bilbao v Real Madrid — Real Madrid Over/Under Over 1.5 (1:1); Newcastle v Sunderland AFC — Over/Under Over 1.5 (0:1); Rennes v Brest — Over/Under Under 4.5 (4:3); Schalke v Borussia Dortmund — Borussia Dortmund Over/Under Over 1.5 (0:1) |
+| 2026-10-15 | Q2TSRV | KPHAGP rm-3 | 15 | 11W/2L/1V/1P | DEAD | Go Ahead Eagles v FC Twente Enschede — 1X2 Away (3:2); SV 07 Elversberg v Stuttgart — 1X2 - 1UP Away (5:2) |
 | 2026-10-17 | S6N0KG | v8.4 T500 | – | – | N/A |  |
 | 2026-10-17 | RL8HMU | v8.4 T5000 | – | – | N/A |  |
 | 2026-10-17 | XMV4RQ | v8.4 T50000 | – | – | N/A |  |
@@ -420,13 +420,18 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-05 | TVA5XA | Weekend basketball 500x lottery (20 legs, 523x, 1-in-1011) | 20 | 6W/2L/0V/12P | DEAD | Merkezefendi Belediyesi Denizli Basket v Bursaspor — Over/Under (incl. overtime) 177.5 Under 177.5 (96:94); Saint Quentin v Nanterre 92 — Over/Under (incl. overtime) 185.5 Under 185.5 (77:113) |
 | 2026-12-05 | WFE2ZA | Weekend basketball 5000x lottery (23 legs, 5261x, 1-in-12331) | 23 | 13W/3L/0V/7P | DEAD | BCM Gravelines Dunkerque v Elan Chalon — Winner (incl. overtime) Away (83:79); Reyer Venezia v Derthona Basket — Derthona Basket Over/Under (incl. overtime) 83.5 Over 83.5 (92:73); Rasta Vechta v Hamburg Towers — Hamburg Towers Over/Under (incl. overtime) 88.5 Under 88.5 (110:102) |
 | 2026-12-05 | WZSE53 | P5L8UC core (5 legs, 3.38x, 1-in-4.2) | 5 | 3W/1L/1V/0P | DEAD | Brentford v Man City — Away or Over 2.5 Yes (1:1) |
-| 2026-12-05 | LLQEPY | Sat night 80%-legs ticket (6 legs, 2.9x, 1-in-3.4) | 6 | 2W/0L/0V/4P | ALIVE |  |
-| 2026-12-05 | R1V4ER | Sat night 10x (6 legs, 9.7x, 1-in-12) | 6 | 2W/0L/0V/4P | ALIVE |  |
-| 2026-12-05 | HY5HQ4 | Sat night 50x lottery (9 legs, 49.4x, 1-in-70) | 9 | 3W/0L/0V/6P | ALIVE |  |
-| 2026-12-06 | RL79YH | Sun 500x lottery (16 legs, 466x, 1-in-874) | 16 | 0W/0L/0V/16P | ALIVE |  |
-| 2026-12-06 | XAT95X | Sun 5000x lottery (22 legs, 6058x, 1-in-13808) | 22 | 0W/0L/0V/22P | ALIVE |  |
-| 2026-12-06 | J17JW1 | Sun 50000x lottery (24 legs, 86500x, 1-in-235173) | 24 | 0W/0L/0V/24P | ALIVE |  |
-| 2026-12-06 | P99GRN | Sun basketball 5000x lottery (19 legs, 9140x, 1-in-19973) | 19 | 0W/0L/0V/19P | ALIVE |  |
+| 2026-12-05 | LLQEPY | Sat night 80%-legs ticket (6 legs, 2.9x, 1-in-3.4) | 6 | 3W/3L/0V/0P | DEAD | Portland Trail Blazers v Memphis Grizzlies — Handicap (incl. overtime) 8.5 Home (+8.5) (88:102); Sanfrecce Hiroshima v Vissel Kobe — Over/Under Over 1.5 (0:1); Gamba Osaka v Yokohama F Marinos — Over/Under Over 1.5 (0:0) |
+| 2026-12-05 | R1V4ER | Sat night 10x (6 legs, 9.7x, 1-in-12) | 6 | 3W/3L/0V/0P | DEAD | Portland Trail Blazers v Memphis Grizzlies — Winner (incl. overtime) Home (88:102); Sanfrecce Hiroshima v Vissel Kobe — Over/Under Over 2.5 (0:1); Gamba Osaka v Yokohama F Marinos — Over/Under Over 2.5 (0:0) |
+| 2026-12-05 | HY5HQ4 | Sat night 50x lottery (9 legs, 49.4x, 1-in-70) | 9 | 5W/3L/1V/0P | DEAD | Portland Trail Blazers v Memphis Grizzlies — Winner (incl. overtime) Home (88:102); Sanfrecce Hiroshima v Vissel Kobe — Over/Under Over 2.5 (0:1); Gamba Osaka v Yokohama F Marinos — Over/Under Over 2.5 (0:0) |
+| 2026-12-06 | RL79YH | Sun 500x lottery (16 legs, 466x, 1-in-874) | 16 | 7W/5L/3V/1P | DEAD | Go Ahead Eagles v FC Twente Enschede — Draw No Bet Away (3:2); Genclerbirligi SK v Eyupspor — Over/Under Over 1.5 (0:0); Nordsjaelland v Lyngby BK — Over/Under Over 2.5 (0:0); PAE PS Kalamata v APO Levadiakos FC — Draw No Bet Away (3:1); Asteras Tripolis v AE Kifisia FC — Draw No Bet Home (1:4) |
+| 2026-12-06 | XAT95X | Sun 5000x lottery (22 legs, 6058x, 1-in-13808) | 22 | 10W/6L/2V/4P | DEAD | Go Ahead Eagles v FC Twente Enschede — Draw No Bet Away (3:2); Genclerbirligi SK v Eyupspor — 1X2 Home (0:0); Nordsjaelland v Lyngby BK — Over/Under Over 2.5 (0:0); Basel v Servette Geneva — Over/Under Over 2.5 (1:1); Basquet Girona v FC Barcelona — FC Barcelona Over/Under (incl. overtime) 93.5 Over 93.5 (91:84); Mitteldeutscher BC v Alba Berlin — Mitteldeutscher BC Over/Under (incl. overtime) 80.5 Over 80.5 (71:79) |
+| 2026-12-06 | J17JW1 | Sun 50000x lottery (24 legs, 86500x, 1-in-235173) | 24 | 10W/9L/1V/4P | DEAD | Basel v Servette Geneva — Over/Under Over 2.5 (1:1); Asteras Tripolis v AE Kifisia FC — Draw No Bet Home (1:4); Korfez Basket v Cayirova Belediyesi — Korfez Basket Over/Under (incl. overtime) 87.5 Under 87.5 (94:89); Basketball Lowen Braunschweig v Skyliners Frankfurt — Over/Under (incl. overtime) 180.5 Under 180.5 (87:100); CB San Pablo Burgos v Club Joventut Badalona — 1st Half - Over/Under Over 84.5 (86:78); Pallacanestro Reggiana v Maxima Roma — Pallacanestro Reggiana Over/Under (incl. overtime) 88.5 Under 88.5 (89:90); Bayern Munich v Baskets Bonn — Baskets Bonn Over/Under (incl. overtime) 75.5 Over 75.5 (78:72); BC Roma Spqr v Aquila Basket Trento — 1st Half - Over/Under Under 92.5 (106:102); Elan Bearnais Pau-Lacq-Orthez v Paris Basketball — 1st Half - Over/Under Over 86.5 (61:60) |
+| 2026-12-06 | P99GRN | Sun basketball 5000x lottery (19 legs, 9140x, 1-in-19973) | 19 | 10W/5L/0V/4P | DEAD | Napoli Basket v Scaligera Basket Verona — Scaligera Basket Verona Over/Under (incl. overtime) 87.5 Under 87.5 (93:90); Baskets Oldenburg v Gladiators Trier — 1st Half - Over/Under Over 83.5 (77:101); Pallacanestro Cantu v Pallacanestro Varese — Pallacanestro Varese Over/Under (incl. overtime) 87.5 Under 87.5 (86:91); CB San Pablo Burgos v Club Joventut Badalona — Over/Under (incl. overtime) 174.5 Over 174.5 (86:78); Bayern Munich v Baskets Bonn — 1st quarter - Over/Under Under 44.5 (78:72) |
+| 2026-12-06 | J53ABK | Sun 50x (13 legs, 49.7x, 1-in-75) | 13 | 4W/4L/1V/4P | DEAD | Go Ahead Eagles v FC Twente Enschede — Draw No Bet Away (3:2); Genclerbirligi SK v Eyupspor — 1X2 Home (0:0); Nordsjaelland v Lyngby BK — Over/Under Over 2.5 (0:0); Bayern Munich v Baskets Bonn — Bayern Munich Over/Under (incl. overtime) 88.5 Over 88.5 (78:72) |
+| 2026-12-06 | VTLR8Z | VJ7PWP core (5 legs, 3.49x, 1-in-4.2) | 5 | 5W/0L/0V/0P | **WON** |  |
+| 2026-12-06 | HZD9R7 | VJ7PWP trim rm-5 (36 legs; trims have never won) | 36 | 21W/4L/2V/9P | DEAD | Tottenham v Arsenal — Away or Over 2.5 Yes (1:1); FK Krasnodar v FK Rubin Kazan — Over/Under Over 1.5 (1:0); US Avellino v FC Sudtirol Bolzano — Double Chance Home or Away (1:1); NAC Breda v FC Volendam — Over/Under Over 2.5 (0:1) |
+| 2026-12-06 | R7CJ41 | VJ7PWP trim rm-10 (31 legs; trims have never won) | 31 | 17W/4L/1V/9P | DEAD | Tottenham v Arsenal — Away or Over 2.5 Yes (1:1); FK Krasnodar v FK Rubin Kazan — Over/Under Over 1.5 (1:0); US Avellino v FC Sudtirol Bolzano — Double Chance Home or Away (1:1); NAC Breda v FC Volendam — Over/Under Over 2.5 (0:1) |
+| 2026-12-06 | M20PJR | VJ7PWP trim rm-15 (26 legs; trims have never won) | 26 | 16W/3L/0V/7P | DEAD | FK Krasnodar v FK Rubin Kazan — Over/Under Over 1.5 (1:0); US Avellino v FC Sudtirol Bolzano — Double Chance Home or Away (1:1); NAC Breda v FC Volendam — Over/Under Over 2.5 (0:1) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
