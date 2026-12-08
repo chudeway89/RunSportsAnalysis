@@ -1,6 +1,6 @@
 # Leg-class scorecard (auto)
 
-From `papertrade/legs.jsonl` (4405 unique legs). Expected = house probability at first sighting. A class whose actual win rate sits well below expected over 30+ decided legs is a candidate pick.py gate.
+From `papertrade/legs.jsonl` (4423 unique legs). Expected = house probability at first sighting. A class whose actual win rate sits well below expected over 30+ decided legs is a candidate pick.py gate.
 
 | Class | Split | Decided | W | L | V | Win % | Expected % | Gap (pp) |
 |---|---|---|---|---|---|---|---|---|
@@ -13,9 +13,9 @@ From `papertrade/legs.jsonl` (4405 unique legs). Expected = house probability at
 | Under | all | 177 | 123 | 54 | 0 | 69 | 79 | -10 |
 | Over integer | all | 176 | 114 | 62 | 71 | 65 | 57 | +8 |
 | Double Chance | all | 167 | 133 | 34 | 2 | 80 | 77 | +3 |
-| AH catch +0.5-1 | all | 160 | 120 | 40 | 20 | 75 | 68 | +7 |
+| AH catch +0.5-1 | all | 160 | 120 | 40 | 21 | 75 | 68 | +7 |
 | AH catch +1.5 | all | 159 | 113 | 46 | 0 | 71 | 64 | +7 |
-| DNB | all | 156 | 116 | 40 | 54 | 74 | 75 | -0 |
+| DNB | all | 157 | 117 | 40 | 54 | 75 | 75 | -0 |
 | Under (bball) | all | 139 | 98 | 41 | 0 | 71 | 62 | +8 |
 | bball AH catch +2+ | weekday | 119 | 76 | 43 | 0 | 64 | 59 | +5 |
 | 1X2 Home | weekend | 110 | 88 | 22 | 0 | 80 | 74 | +6 |
@@ -33,21 +33,21 @@ From `papertrade/legs.jsonl` (4405 unique legs). Expected = house probability at
 | AH catch +0.5-1 | weekend | 86 | 59 | 27 | 9 | 69 | 66 | +2 |
 | Over (bball) | all | 85 | 63 | 22 | 0 | 74 | 68 | +6 |
 | 1X2 Home | weekday | 74 | 60 | 14 | 0 | 81 | 77 | +4 |
-| AH catch +0.5-1 | weekday | 74 | 61 | 13 | 11 | 82 | 70 | +13 |
-| other m858 | all | 72 | 53 | 19 | 1 | 74 | 73 | +1 |
+| AH catch +0.5-1 | weekday | 74 | 61 | 13 | 12 | 82 | 70 | +13 |
+| other m858 | all | 73 | 54 | 19 | 1 | 74 | 73 | +1 |
 | corners | all | 71 | 50 | 21 | 0 | 70 | 62 | +9 |
 | Under (bball) | weekday | 70 | 52 | 18 | 0 | 74 | 65 | +9 |
 | Under (bball) | weekend | 69 | 46 | 23 | 0 | 67 | 60 | +7 |
 | AH catch +1.5 | weekday | 68 | 46 | 22 | 0 | 68 | 64 | +3 |
-| DNB | weekday | 67 | 52 | 15 | 25 | 78 | 70 | +8 |
+| DNB | weekday | 68 | 53 | 15 | 25 | 78 | 71 | +7 |
 | GG/BTTS | all | 67 | 45 | 22 | 0 | 67 | 71 | -4 |
 | Double Chance | weekend | 65 | 48 | 17 | 1 | 74 | 71 | +2 |
 | AH catch +2+ | all | 53 | 43 | 10 | 7 | 81 | 70 | +12 |
 | bball ML | weekday | 53 | 35 | 18 | 0 | 66 | 73 | -7 |
 | other m29 | all | 52 | 30 | 22 | 1 | 58 | 43 | +15 |
+| other m854 | all | 52 | 37 | 15 | 0 | 71 | 73 | -2 |
 | Over (bball) | weekend | 51 | 43 | 8 | 0 | 84 | 73 | +11 |
 | corners | weekend | 51 | 39 | 12 | 0 | 76 | 62 | +14 |
-| other m854 | all | 51 | 36 | 15 | 0 | 71 | 73 | -3 |
 | Goal Bounds | all | 48 | 32 | 16 | 0 | 67 | 64 | +3 |
 | other m59 | all | 47 | 32 | 15 | 2 | 68 | 72 | -3 |
 | bball ML | weekend | 43 | 30 | 13 | 0 | 70 | 74 | -5 |
@@ -59,7 +59,7 @@ From `papertrade/legs.jsonl` (4405 unique legs). Expected = house probability at
 | other m90 | weekend | 35 | 25 | 10 | 14 | 71 | 78 | -6 |
 | Over (bball) | weekday | 34 | 20 | 14 | 0 | 59 | 61 | -2 |
 | other m68 | all | 34 | 22 | 12 | 0 | 65 | 63 | +2 |
-| other m858 | weekday | 32 | 26 | 6 | 1 | 81 | 74 | +7 |
+| other m858 | weekday | 33 | 27 | 6 | 1 | 82 | 74 | +8 |
 | other m854 | weekend | 29 | 24 | 5 | 0 | 83 | 75 | +8 |
 | Under integer | all | 28 | 26 | 2 | 2 | 93 | 83 | +9 |
 | other m29 | weekday | 28 | 18 | 10 | 1 | 64 | 46 | +18 |
@@ -72,9 +72,9 @@ From `papertrade/legs.jsonl` (4405 unique legs). Expected = house probability at
 | other m29 | weekend | 24 | 12 | 12 | 0 | 50 | 40 | +10 |
 | Goal Bounds | weekend | 23 | 17 | 6 | 0 | 74 | 68 | +6 |
 | other m8 | all | 23 | 17 | 6 | 0 | 74 | 72 | +2 |
+| other m854 | weekday | 23 | 13 | 10 | 0 | 57 | 72 | -15 |
 | team Under | all | 23 | 17 | 6 | 0 | 74 | 86 | -12 |
 | bball AH catch +1.5 | all | 22 | 14 | 8 | 0 | 64 | 62 | +1 |
-| other m854 | weekday | 22 | 12 | 10 | 0 | 55 | 72 | -17 |
 | other m227 | all | 21 | 14 | 7 | 0 | 67 | 57 | +10 |
 | AH give -1 | weekend | 20 | 18 | 2 | 10 | 90 | 72 | +18 |
 | corners | weekday | 20 | 11 | 9 | 0 | 55 | 61 | -6 |
