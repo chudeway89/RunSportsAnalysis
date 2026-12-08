@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-08 08:49 UTC. Totals: 25 won · 335 dead · 0 alive · 0 expired before settling · 73 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-08 22:27 UTC. Totals: 26 won · 340 dead · 0 alive · 0 expired before settling · 71 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 67 | 15 | 67 | 29.0 | -57% |
+| 1-7 legs | 69 | 16 | 69 | 31.6 | -54% |
 | 8-12 legs | 44 | 3 | 44 | 25.7 | -42% |
-| 13+ legs | 242 | 0 | 242 | 0.0 | -100% |
+| 13+ legs | 246 | 0 | 246 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -42,9 +42,9 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-10-17 | XMV4RQ | v8.4 T50000 | – | – | N/A |  |
 | 2026-10-17 | RPXBYX | v8.4 MAX (50 legs) | – | – | N/A |  |
 | 2026-10-17 | YBQJVV | P80 (every leg >=0.80) | – | – | N/A |  |
-| 2026-10-17 | JUSQ3Z | basketball-only | – | – | N/A |  |
+| 2026-10-17 | JUSQ3Z | basketball-only | 16 | 14W/2L/0V/0P | DEAD | Wigan Athletic v Doncaster Rovers — Wigan Athletic Over/Under Over 0.5 (0:2); Larne FC v Dungannon Swifts — Over/Under Over 2.5 (1:1) |
 | 2026-10-18 | KUF2S8 | T500 v8.5 full-board | – | – | N/A |  |
-| 2026-10-18 | HG9RQF | T5000 v8.5 | – | – | N/A |  |
+| 2026-10-18 | HG9RQF | T5000 v8.5 | 7 | 4W/3L/0V/0P | DEAD | Queens Park Rangers v Wolves — 1X2 Draw (0:1); Millwall FC v Sheffield United — 1X2 Home (2:2); West Bromwich Albion v Cardiff City — 1X2 Home (1:1) |
 | 2026-10-18 | Z1L3R9 | T50000 v8.5 | – | – | N/A |  |
 | 2026-10-18 | ZG9F1Z | MAX 50-leg v8.5 | – | – | N/A |  |
 | 2026-10-18 | VDZKGD | user code 40 legs (original) | – | – | N/A |  |
@@ -436,6 +436,10 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-07 | WLYJ0G | Mon night core (3 legs, 2.12x, 1-in-2.3) | 3 | 3W/0L/0V/0P | **WON** |  |
 | 2026-12-07 | SZBXR4 | Mon night 10x (6 legs, 9.7x, 1-in-11) | 6 | 5W/1L/0V/0P | DEAD | Chicago Bulls v Brooklyn Nets — Winner (incl. overtime) Home (91:118) |
 | 2026-12-07 | MZV1K1 | Mon night 50x lottery (9 legs, 47.6x, 1-in-70) | 9 | 7W/2L/0V/0P | DEAD | Chicago Bulls v Brooklyn Nets — Winner (incl. overtime) Home (91:118); Lamar Cardinals v Texas A&M–Commerce Lions — Handicap (incl. overtime) -12.5 Away (+12.5) (90:74) |
+| 2026-12-08 | SA3H5X | XNFBFF core (4 legs, 2.74x, 1-in-3.2) | 4 | 4W/0L/0V/0P | **WON** |  |
+| 2026-12-08 | SJNUEJ | XNFBFF trim rm-5 (27 legs; trims have never won) | 27 | 20W/6L/1V/0P | DEAD | AEK Athens v Galatasaray Istanbul — Double Chance Home or Away (3:3); Man Utd v RB Leipzig — Over/Under Over 3 (1:1); Walton and Hersham FC v Folkestone Invicta — Over/Under Over 2.5 (1:1); Fleetwood Town U21 v Wolverhampton Wanderers U21 — Away Team to Win Either Half Yes (2:2); CR Granada v CD Huetor Vega — CD Huetor Vega Over/Under Over 0.5 (1:0); Roma v Sporting — Home Team to Win Either Half Yes (0:0) |
+| 2026-12-08 | UDPR89 | XNFBFF trim rm-10 (23 legs; trims have never won) | 23 | 17W/5L/1V/0P | DEAD | AEK Athens v Galatasaray Istanbul — Double Chance Home or Away (3:3); Man Utd v RB Leipzig — Over/Under Over 3 (1:1); Walton and Hersham FC v Folkestone Invicta — Over/Under Over 2.5 (1:1); Fleetwood Town U21 v Wolverhampton Wanderers U21 — Away Team to Win Either Half Yes (2:2); Roma v Sporting — Home Team to Win Either Half Yes (0:0) |
+| 2026-12-08 | W05CYN | XNFBFF trim rm-15 (20 legs; trims have never won) | 20 | 15W/5L/0V/0P | DEAD | AEK Athens v Galatasaray Istanbul — Double Chance Home or Away (3:3); Man Utd v RB Leipzig — Over/Under Over 3 (1:1); Walton and Hersham FC v Folkestone Invicta — Over/Under Over 2.5 (1:1); Fleetwood Town U21 v Wolverhampton Wanderers U21 — Away Team to Win Either Half Yes (2:2); Roma v Sporting — Home Team to Win Either Half Yes (0:0) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
