@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-09 07:40 UTC. Totals: 27 won · 342 dead · 0 alive · 0 expired before settling · 71 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-10 01:34 UTC. Totals: 28 won · 357 dead · 0 alive · 0 expired before settling · 64 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 71 | 17 | 71 | 32.7 | -54% |
-| 8-12 legs | 45 | 3 | 45 | 25.7 | -43% |
-| 13+ legs | 246 | 0 | 246 | 0.0 | -100% |
+| 1-7 legs | 75 | 17 | 75 | 32.7 | -56% |
+| 8-12 legs | 49 | 4 | 49 | 33.2 | -32% |
+| 13+ legs | 254 | 0 | 254 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -37,18 +37,18 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-10-15 | K129QM | v8.3 T5000 | 11 | 9W/2L/0V/0P | DEAD | FC CSKA 1948 v FC Lokomotiv 1929 Sofia — 4th Goal None (2:3); Gudja United v Attard FC — 2nd Goal None (1:1) |
 | 2026-10-15 | Y2H7T6 | v8.3 T50000 | 21 | 11W/7L/0V/3P | DEAD | Tromsoe IL v IK Start — Over/Under Under 3.5 (5:0); Kristiansund BK v Lillestroem SK — Over/Under Under 3.5 (4:0); Sarpsborg 08 v SK Brann — Over/Under Under 4.5 (3:2); Athletic Bilbao v Real Madrid — Real Madrid Over/Under Over 1.5 (1:1); Newcastle v Sunderland AFC — Over/Under Over 1.5 (0:1); Rennes v Brest — Over/Under Under 4.5 (4:3); Schalke v Borussia Dortmund — Borussia Dortmund Over/Under Over 1.5 (0:1) |
 | 2026-10-15 | Q2TSRV | KPHAGP rm-3 | 15 | 11W/2L/1V/1P | DEAD | Go Ahead Eagles v FC Twente Enschede — 1X2 Away (3:2); SV 07 Elversberg v Stuttgart — 1X2 - 1UP Away (5:2) |
-| 2026-10-17 | S6N0KG | v8.4 T500 | – | – | N/A |  |
-| 2026-10-17 | RL8HMU | v8.4 T5000 | – | – | N/A |  |
-| 2026-10-17 | XMV4RQ | v8.4 T50000 | – | – | N/A |  |
-| 2026-10-17 | RPXBYX | v8.4 MAX (50 legs) | – | – | N/A |  |
-| 2026-10-17 | YBQJVV | P80 (every leg >=0.80) | – | – | N/A |  |
+| 2026-10-17 | S6N0KG | v8.4 T500 | 31 | 19W/7L/0V/5P | DEAD | Borussia Dortmund v Inter — Inter Over/Under Over 1.5 (2:1); Borussia Dortmund v Inter — 1X2 Away (2:1); Liverpool v Porto — Liverpool Over/Under Over 1.5 (1:2); Stuttgart v Lille — GG/NG Yes (0:1); Southampton v Burnley — 1X2 Home (1:1); Lincoln City v Stoke City — 1X2 Away (2:0); Derby County v Bristol City — GG/NG Yes (3:0) |
+| 2026-10-17 | RL8HMU | v8.4 T5000 | 10 | 4W/6L/0V/0P | DEAD | Liverpool v Porto — 1X2 Home (1:2); PSV Eindhoven v Atletico Madrid — 1X2 Away (1:1); Stuttgart v Lille — GG/NG Yes (0:1); Lens v Bodoe/Glimt — GG/NG Yes (4:0); LASK Linz v Fenerbahce Istanbul — 1X2 Away (2:2); Betis v Como 1907 — Over/Under Over 2.5 (0:0) |
+| 2026-10-17 | XMV4RQ | v8.4 T50000 | 16 | 9W/1L/0V/6P | DEAD | LASK Linz v Fenerbahce Istanbul — 1X2 - 1UP Home (2:2) |
+| 2026-10-17 | RPXBYX | v8.4 MAX (50 legs) | 15 | 10W/5L/0V/0P | DEAD | Osadchyi, Oleksandr v Skhabitskiy, Sergii — 1st game - total points Over 17.5 (2:3); Zharskyi, Vitalii v Krokhmal, Vitalii — 1st game - total points Over 17.5 (3:1); Kotiash, Andrii v Solomko, Serhii — 1st game - total points Over 17.5 (3:1); Kuzyshyn, Oleh v Efimenko, Ivan — 1st game - total points Over 17.5 (3:0); Kaganovych, Vitalii v Lifanov, Andrii — 1st game - total points Over 17.5 (3:2) |
+| 2026-10-17 | YBQJVV | P80 (every leg >=0.80) | 7 | 2W/5L/0V/0P | DEAD | PSV Eindhoven v Atletico Madrid — 1X2 - 2UP Away (1:1); Stuttgart v Lille — 1X2 - 2UP Home (0:1); Lens v Bodoe/Glimt — 1X2 - 2UP Away (4:0); LASK Linz v Fenerbahce Istanbul — 1X2 - 2UP Away (2:2); Arsenal v Real Madrid — Over/Under Under 3.5 (2:4) |
 | 2026-10-17 | JUSQ3Z | basketball-only | 16 | 14W/2L/0V/0P | DEAD | Wigan Athletic v Doncaster Rovers — Wigan Athletic Over/Under Over 0.5 (0:2); Larne FC v Dungannon Swifts — Over/Under Over 2.5 (1:1) |
-| 2026-10-18 | KUF2S8 | T500 v8.5 full-board | – | – | N/A |  |
+| 2026-10-18 | KUF2S8 | T500 v8.5 full-board | 13 | 8W/4L/1V/0P | DEAD | Stuttgart v Lille — Over/Under Over 2.5 (0:1); Gornik Zabrze v Avia Swidnik — Over/Under Over 2.5 (2:1); Huddersfield Town (R) v Birmingham City U21 — Over/Under Over 2.5 (2:0); Holywell Town v Llandudno FC — Over/Under Over 2.5 (1:1) |
 | 2026-10-18 | HG9RQF | T5000 v8.5 | 7 | 4W/3L/0V/0P | DEAD | Queens Park Rangers v Wolves — 1X2 Draw (0:1); Millwall FC v Sheffield United — 1X2 Home (2:2); West Bromwich Albion v Cardiff City — 1X2 Home (1:1) |
 | 2026-10-18 | Z1L3R9 | T50000 v8.5 | – | – | N/A |  |
 | 2026-10-18 | ZG9F1Z | MAX 50-leg v8.5 | – | – | N/A |  |
 | 2026-10-18 | VDZKGD | user code 40 legs (original) | – | – | N/A |  |
-| 2026-10-18 | GHVCZS | VDZKGD remove-5 | – | – | N/A |  |
+| 2026-10-18 | GHVCZS | VDZKGD remove-5 | 9 | 9W/0L/0V/0P | **WON** |  |
 | 2026-10-18 | PWB8PH | VDZKGD remove-10 | – | – | N/A |  |
 | 2026-10-18 | R3R3Y4 | VDZKGD remove-15 | – | – | N/A |  |
 | 2026-10-19 | VF7HDM | CORE 6 legs 3.75x | – | – | N/A |  |
@@ -443,6 +443,15 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-08 | GAHQ3M | Tue night core (3 legs, 1.83x, 1-in-2.1) | 3 | 2W/0L/1V/0P | **WON** |  |
 | 2026-12-08 | W0SDW9 | Tue night 10x (5 legs, 9.7x, 1-in-12) | 5 | 3W/1L/0V/1P | DEAD | Millonarios FC v Deportivo Cali — 1X2 Home (2:2) |
 | 2026-12-08 | N91K1K | Tue night 50x lottery (9 legs, 46.9x, 1-in-79) | 9 | 4W/4L/0V/1P | DEAD | Ball State Cardinals v Evansville Purple Aces — Handicap (incl. overtime) -1.5 Home (-1.5) (67:76); Monmouth Hawks v La Salle Explorers — Over/Under (incl. overtime) 141.5 Over 141.5 (68:73); UAB Blazers v Belmont Bruins — Over/Under (incl. overtime) 140.5 Over 140.5 (62:68); Virginia Cavaliers v Bethune Cookman Wildcats — Over/Under (incl. overtime) 148.5 Over 148.5 (70:42) |
+| 2026-12-09 | JX846V | Wed core (5 legs, 3.07x, 1-in-3.6) | 5 | 3W/1L/1V/0P | DEAD | CB San Pablo Burgos v BC Aris Thessaloniki — Winner (incl. overtime) Away (100:73) |
+| 2026-12-09 | LAYTBZ | Wed 50x lottery (9 legs, 51x, 1-in-72) | 9 | 4W/3L/0V/2P | DEAD | Palermo FC v US Cremonese — 1X2 Home (2:2); Tofas SK Bursa v JL Bourg Basket — Draw No Bet Home (72:77); Lowen Frankfurt v Augsburger Panther — Winner (incl. overtime and penalties) Away (5:4) |
+| 2026-12-09 | HVRJMB | Wed 500x lottery (15 legs, 526x, 1-in-1015) | 15 | 5W/8L/0V/2P | DEAD | Eisbaren Berlin v Iserlohn Roosters — Eisbaren Berlin Over/Under Over 2.5 (3:2); CB San Pablo Burgos v BC Aris Thessaloniki — Handicap (incl. overtime) 4.5 Away (-4.5) (100:73); Southampton v Burnley — 1X2 Home (1:1); Palermo FC v US Cremonese — 1X2 Home (2:2); Granada v Tenerife CD — Draw No Bet Home (0:2); Gornik Zabrze v Avia Swidnik — Gornik Zabrze Over/Under Over 2.5 (2:1); Tofas SK Bursa v JL Bourg Basket — Winner (incl. overtime) Home (72:77); Lowen Frankfurt v Augsburger Panther — Winner (incl. overtime and penalties) Away (5:4) |
+| 2026-12-09 | R8M948 | WG2M80 core (3 legs, 2.92x, 1-in-3.3) | 3 | 1W/2L/0V/0P | DEAD | Lincoln City v Stoke City — Draw No Bet Away (2:0); Lens v Bodoe/Glimt — GG/NG Yes (4:0) |
+| 2026-12-09 | GW3GHG | WG2M80 trim rm-5 (29 legs; trims have never won) | 29 | 20W/9L/0V/0P | DEAD | Lincoln City v Stoke City — Draw No Bet Away (2:0); AL-Khaldiya SC v Kuwait SC — Double Chance Home or Away (0:0); Racing Club v San Luis FC — 1X2 Home (1:2); Yeovil Town v Wealdstone FC — Both Halves Under 1.5 No (1:1); Slovan Bratislava v Shakhtar D — Corners - Over/Under Over 7.5 (0:3); Lens v Bodoe/Glimt — GG/NG Yes (4:0); Stuttgart v Lille — Over/Under Over 2.5 (0:1); St Patricks Athletic v Tallinna FC Flora — Away or Over 2.5 Yes (3:4); SS Arezzo v Cesena FC — Double Chance Draw or Away (2:1) |
+| 2026-12-09 | V60QR6 | WG2M80 trim rm-10 (25 legs; trims have never won) | 25 | 16W/9L/0V/0P | DEAD | Lincoln City v Stoke City — Draw No Bet Away (2:0); AL-Khaldiya SC v Kuwait SC — Double Chance Home or Away (0:0); Racing Club v San Luis FC — 1X2 Home (1:2); Yeovil Town v Wealdstone FC — Both Halves Under 1.5 No (1:1); Slovan Bratislava v Shakhtar D — Corners - Over/Under Over 7.5 (0:3); Lens v Bodoe/Glimt — GG/NG Yes (4:0); Stuttgart v Lille — Over/Under Over 2.5 (0:1); St Patricks Athletic v Tallinna FC Flora — Away or Over 2.5 Yes (3:4); SS Arezzo v Cesena FC — Double Chance Draw or Away (2:1) |
+| 2026-12-09 | Y675LU | WG2M80 trim rm-15 (21 legs; trims have never won) | 21 | 14W/7L/0V/0P | DEAD | AL-Khaldiya SC v Kuwait SC — Double Chance Home or Away (0:0); Racing Club v San Luis FC — 1X2 Home (1:2); Yeovil Town v Wealdstone FC — Both Halves Under 1.5 No (1:1); Slovan Bratislava v Shakhtar D — Corners - Over/Under Over 7.5 (0:3); Lens v Bodoe/Glimt — GG/NG Yes (4:0); Stuttgart v Lille — Over/Under Over 2.5 (0:1); SS Arezzo v Cesena FC — Double Chance Draw or Away (2:1) |
+| 2026-12-09 | Q28C54 | Wed night 10x (5 legs, 9.6x, 1-in-13) | 5 | 0W/1L/0V/4P | DEAD | Kansas City Roos v Eastern Illinois Panthers — Over/Under (incl. overtime) 146.5 Under 146.5 (82:69) |
+| 2026-12-09 | WXZTFW | Wed night 50x lottery (9 legs, 47.5x, 1-in-79) | 9 | 0W/2L/0V/7P | DEAD | Pittsburgh Panthers v West Virginia Mountaineers — Handicap (incl. overtime) 5.5 Home (+5.5) (59:93); Kansas City Roos v Eastern Illinois Panthers — Over/Under (incl. overtime) 146.5 Under 146.5 (82:69) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
