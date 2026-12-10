@@ -1,6 +1,6 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-10 01:34 UTC. Totals: 28 won · 357 dead · 0 alive · 0 expired before settling · 64 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-10 11:29 UTC. Totals: 28 won · 357 dead · 1 alive · 0 expired before settling · 63 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
@@ -45,7 +45,7 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-10-17 | JUSQ3Z | basketball-only | 16 | 14W/2L/0V/0P | DEAD | Wigan Athletic v Doncaster Rovers — Wigan Athletic Over/Under Over 0.5 (0:2); Larne FC v Dungannon Swifts — Over/Under Over 2.5 (1:1) |
 | 2026-10-18 | KUF2S8 | T500 v8.5 full-board | 13 | 8W/4L/1V/0P | DEAD | Stuttgart v Lille — Over/Under Over 2.5 (0:1); Gornik Zabrze v Avia Swidnik — Over/Under Over 2.5 (2:1); Huddersfield Town (R) v Birmingham City U21 — Over/Under Over 2.5 (2:0); Holywell Town v Llandudno FC — Over/Under Over 2.5 (1:1) |
 | 2026-10-18 | HG9RQF | T5000 v8.5 | 7 | 4W/3L/0V/0P | DEAD | Queens Park Rangers v Wolves — 1X2 Draw (0:1); Millwall FC v Sheffield United — 1X2 Home (2:2); West Bromwich Albion v Cardiff City — 1X2 Home (1:1) |
-| 2026-10-18 | Z1L3R9 | T50000 v8.5 | – | – | N/A |  |
+| 2026-10-18 | Z1L3R9 | T50000 v8.5 | 16 | 0W/0L/0V/16P | ALIVE |  |
 | 2026-10-18 | ZG9F1Z | MAX 50-leg v8.5 | – | – | N/A |  |
 | 2026-10-18 | VDZKGD | user code 40 legs (original) | – | – | N/A |  |
 | 2026-10-18 | GHVCZS | VDZKGD remove-5 | 9 | 9W/0L/0V/0P | **WON** |  |
