@@ -1,12 +1,12 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-11 04:27 UTC. Totals: 29 won · 366 dead · 1 alive · 0 expired before settling · 61 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-11 12:40 UTC. Totals: 30 won · 366 dead · 1 alive · 0 expired before settling · 60 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 78 | 18 | 78 | 35.8 | -54% |
+| 1-7 legs | 79 | 19 | 79 | 37.2 | -53% |
 | 8-12 legs | 50 | 4 | 50 | 33.2 | -34% |
 | 13+ legs | 260 | 0 | 260 | 0.0 | -100% |
 
@@ -57,7 +57,7 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-10-19 | U4JW7E | ZPMR5Q edit 18 legs | – | – | N/A |  |
 | 2026-10-19 | PWRN1Q | ZPMR5Q remove-5 | – | – | N/A |  |
 | 2026-10-19 | PB5W5S | ZPMR5Q remove-10 | – | – | N/A |  |
-| 2026-10-19 | NDJWE0 | ZPMR5Q remove-15 | – | – | N/A |  |
+| 2026-10-19 | NDJWE0 | ZPMR5Q remove-15 | 11 | 1W/0L/0V/10P | ALIVE |  |
 | 2026-10-19 | R1XC8N | MAIN 5 legs 2.9x (UCL catches + Wolves O1.5) | 5 | 4W/1L/0V/0P | DEAD | PSG v Barcelona — Asian Handicap -1.5 Away (+1.5) (4:2) |
 | 2026-10-19 | RN3XSC | T500 v8.5 22 legs | 22 | 15W/6L/1V/0P | DEAD | Huddersfield v Peterborough United — Asian Handicap -2 Away (+2.0) (4:1); Rostock Seawolves v BC Aris Thessaloniki — Handicap (incl. overtime) 15.5 Home (+15.5) (79:110); Talaea El Gaish v Pyramids FC — Asian Handicap 2 Home (+2.0) (1:4); Al-Taawoun FC v Al Qadsiah — Al-Taawoun FC Over/Under Over 0.5 (0:1); AD Pasto v Alianza FC Valledupar — Over/Under Over 1.5 (0:1); Londrina EC PR v Cuiaba EC MT — Over/Under Over 1.5 (1:0) |
 | 2026-10-19 | HP1G13 | T5000 29 legs | 29 | 18W/10L/1V/0P | DEAD | Huddersfield v Peterborough United — Asian Handicap -2 Away (+2.0) (4:1); Rostock Seawolves v BC Aris Thessaloniki — Handicap (incl. overtime) 15.5 Home (+15.5) (79:110); Talaea El Gaish v Pyramids FC — Asian Handicap 2 Home (+2.0) (1:4); Al-Taawoun FC v Al Qadsiah — Al-Taawoun FC Over/Under Over 0.5 (0:1); AD Pasto v Alianza FC Valledupar — Over/Under Over 1.5 (0:1); Londrina EC PR v Cuiaba EC MT — Over/Under Over 1.5 (1:0); Real Cartagena FC v Boyaca Patriotas — Asian Handicap -1.5 Away (+1.5) (3:0); Atletico FC Cali v Deportes Quindio — Over/Under Over 1.5 (0:1); Antigua GFC v CSD Xelaju MC — Asian Handicap -1.5 Away (+1.5) (3:0); Turk Telekom v BC Siauliai — Handicap (incl. overtime) -9.5 Home (-9.5) (84:94) |
@@ -459,7 +459,7 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-10 | MXMLKJ | ZJ3U3C trim rm-5 (34 legs; trims have never won) | 34 | 22W/11L/1V/0P | DEAD | Alkmaar v Sturm Graz — Alkmaar Over/Under Over 1.5 (1:0); Marseille v Celta — Home Team to Win Either Half Yes (1:1); RSC Anderlecht v Hoffenheim — Asian Handicap 1 Home (+1.0) (1:4); KKS Lech Poznan v Ferencvarosi Budapest — Away Team to Win Either Half Yes (2:1); Salzburg v Sparta Prague — Both Halves Under 1.5 No (1:0); FC Iberia 1999 v Crvena Zvezda — Over/Under Over 2 (0:1); SK Brann v Braga — Over/Under Over 2.5 (1:0); AGF Aarhus v FC Twente Enschede — Away or Over 2.5 Yes (1:0); St. Truidense VV v Ajax — Over/Under Over 2.5 (2:0); Zawisza Bydgoszcz v GKS Tychy — Asian Handicap 1 Home (+1.0) (0:2); Bournemouth v Viktoria Plzen — Asian Handicap -1 Home (-1.0) (2:3) |
 | 2026-12-10 | Y6U9F4 | ZJ3U3C trim rm-10 (29 legs; trims have never won) | 29 | 19W/9L/1V/0P | DEAD | Alkmaar v Sturm Graz — Alkmaar Over/Under Over 1.5 (1:0); RSC Anderlecht v Hoffenheim — Asian Handicap 1 Home (+1.0) (1:4); Salzburg v Sparta Prague — Both Halves Under 1.5 No (1:0); FC Iberia 1999 v Crvena Zvezda — Over/Under Over 2 (0:1); SK Brann v Braga — Over/Under Over 2.5 (1:0); AGF Aarhus v FC Twente Enschede — Away or Over 2.5 Yes (1:0); St. Truidense VV v Ajax — Over/Under Over 2.5 (2:0); Zawisza Bydgoszcz v GKS Tychy — Asian Handicap 1 Home (+1.0) (0:2); Bournemouth v Viktoria Plzen — Asian Handicap -1 Home (-1.0) (2:3) |
 | 2026-12-10 | Q0LYDV | ZJ3U3C trim rm-15 (24 legs; trims have never won) | 24 | 17W/7L/0V/0P | DEAD | Alkmaar v Sturm Graz — Alkmaar Over/Under Over 1.5 (1:0); RSC Anderlecht v Hoffenheim — Asian Handicap 1 Home (+1.0) (1:4); Salzburg v Sparta Prague — Both Halves Under 1.5 No (1:0); FC Iberia 1999 v Crvena Zvezda — Over/Under Over 2 (0:1); AGF Aarhus v FC Twente Enschede — Away or Over 2.5 Yes (1:0); Zawisza Bydgoszcz v GKS Tychy — Asian Handicap 1 Home (+1.0) (0:2); Bournemouth v Viktoria Plzen — Asian Handicap -1 Home (-1.0) (2:3) |
-| 2026-12-10 | GZ62N9 | NBA night double Rockets ML + HOR-NYK O194.5 | 2 | 1W/0L/0V/1P | ALIVE |  |
+| 2026-12-10 | GZ62N9 | NBA night double Rockets ML + HOR-NYK O194.5 | 2 | 2W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
