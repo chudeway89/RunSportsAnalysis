@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-10 11:29 UTC. Totals: 28 won · 357 dead · 1 alive · 0 expired before settling · 63 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-11 04:27 UTC. Totals: 29 won · 366 dead · 1 alive · 0 expired before settling · 61 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 75 | 17 | 75 | 32.7 | -56% |
-| 8-12 legs | 49 | 4 | 49 | 33.2 | -32% |
-| 13+ legs | 254 | 0 | 254 | 0.0 | -100% |
+| 1-7 legs | 78 | 18 | 78 | 35.8 | -54% |
+| 8-12 legs | 50 | 4 | 50 | 33.2 | -34% |
+| 13+ legs | 260 | 0 | 260 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -45,9 +45,9 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-10-17 | JUSQ3Z | basketball-only | 16 | 14W/2L/0V/0P | DEAD | Wigan Athletic v Doncaster Rovers — Wigan Athletic Over/Under Over 0.5 (0:2); Larne FC v Dungannon Swifts — Over/Under Over 2.5 (1:1) |
 | 2026-10-18 | KUF2S8 | T500 v8.5 full-board | 13 | 8W/4L/1V/0P | DEAD | Stuttgart v Lille — Over/Under Over 2.5 (0:1); Gornik Zabrze v Avia Swidnik — Over/Under Over 2.5 (2:1); Huddersfield Town (R) v Birmingham City U21 — Over/Under Over 2.5 (2:0); Holywell Town v Llandudno FC — Over/Under Over 2.5 (1:1) |
 | 2026-10-18 | HG9RQF | T5000 v8.5 | 7 | 4W/3L/0V/0P | DEAD | Queens Park Rangers v Wolves — 1X2 Draw (0:1); Millwall FC v Sheffield United — 1X2 Home (2:2); West Bromwich Albion v Cardiff City — 1X2 Home (1:1) |
-| 2026-10-18 | Z1L3R9 | T50000 v8.5 | 16 | 0W/0L/0V/16P | ALIVE |  |
-| 2026-10-18 | ZG9F1Z | MAX 50-leg v8.5 | – | – | N/A |  |
-| 2026-10-18 | VDZKGD | user code 40 legs (original) | – | – | N/A |  |
+| 2026-10-18 | Z1L3R9 | T50000 v8.5 | 16 | 13W/3L/0V/0P | DEAD | Marseille v Celta — 1X2 Home (1:1); Bayer Leverkusen v Besiktas Istanbul — GG/NG Yes (4:0); Kerala Blasters FC v Sporting Club Delhi — 1X2 Home (1:1) |
+| 2026-10-18 | ZG9F1Z | MAX 50-leg v8.5 | 19 | 15W/4L/0V/0P | DEAD | Jagiellonia Bialystok v Crystal Palace — 1X2 Away (2:2); Bournemouth v Viktoria Plzen — 1X2 Home (2:3); MC Alger v ES Setif — 1X2 Home (1:1); Vipers SC v Kampala Capital City Authority FC — Over/Under Over 1.5 (0:0) |
+| 2026-10-18 | VDZKGD | user code 40 legs (original) | 7 | 6W/1L/0V/0P | DEAD | Bournemouth v Viktoria Plzen — 1X2 Home (2:3) |
 | 2026-10-18 | GHVCZS | VDZKGD remove-5 | 9 | 9W/0L/0V/0P | **WON** |  |
 | 2026-10-18 | PWB8PH | VDZKGD remove-10 | – | – | N/A |  |
 | 2026-10-18 | R3R3Y4 | VDZKGD remove-15 | – | – | N/A |  |
@@ -452,6 +452,14 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-09 | Y675LU | WG2M80 trim rm-15 (21 legs; trims have never won) | 21 | 14W/7L/0V/0P | DEAD | AL-Khaldiya SC v Kuwait SC — Double Chance Home or Away (0:0); Racing Club v San Luis FC — 1X2 Home (1:2); Yeovil Town v Wealdstone FC — Both Halves Under 1.5 No (1:1); Slovan Bratislava v Shakhtar D — Corners - Over/Under Over 7.5 (0:3); Lens v Bodoe/Glimt — GG/NG Yes (4:0); Stuttgart v Lille — Over/Under Over 2.5 (0:1); SS Arezzo v Cesena FC — Double Chance Draw or Away (2:1) |
 | 2026-12-09 | Q28C54 | Wed night 10x (5 legs, 9.6x, 1-in-13) | 5 | 0W/1L/0V/4P | DEAD | Kansas City Roos v Eastern Illinois Panthers — Over/Under (incl. overtime) 146.5 Under 146.5 (82:69) |
 | 2026-12-09 | WXZTFW | Wed night 50x lottery (9 legs, 47.5x, 1-in-79) | 9 | 0W/2L/0V/7P | DEAD | Pittsburgh Panthers v West Virginia Mountaineers — Handicap (incl. overtime) 5.5 Home (+5.5) (59:93); Kansas City Roos v Eastern Illinois Panthers — Over/Under (incl. overtime) 146.5 Under 146.5 (82:69) |
+| 2026-12-10 | PVHLVV | Thu core (4 legs, 2.32x, 1-in-2.7) | 4 | 2W/1L/0V/1P | DEAD | Valencia Basket v KK Crvena zvezda Belgrade — Winner (incl. overtime) Home (104:117) |
+| 2026-12-10 | QJS6C5 | Thu 50x lottery (11 legs, 57.8x, 1-in-75) | 11 | 6W/3L/0V/2P | DEAD | Philadelphia 76ers v Detroit Pistons — Winner (incl. overtime) Home (93:110); Bournemouth v Viktoria Plzen — 1X2 Home (2:3); Valencia Basket v KK Crvena zvezda Belgrade — Handicap (incl. overtime) -3.5 Home (-3.5) (104:117) |
+| 2026-12-10 | LHQ0L1 | Thu 500x lottery (16 legs, 513x, 1-in-889) | 16 | 12W/2L/1V/1P | DEAD | SK Brann v Braga — Draw No Bet Away (1:0); NK Celje v Olympiacos — 1X2 Away (1:1) |
+| 2026-12-10 | VH8GDN | ZJ3U3C core (4 legs, 2.73x, 1-in-3.1) | 4 | 4W/0L/0V/0P | **WON** |  |
+| 2026-12-10 | MXMLKJ | ZJ3U3C trim rm-5 (34 legs; trims have never won) | 34 | 22W/11L/1V/0P | DEAD | Alkmaar v Sturm Graz — Alkmaar Over/Under Over 1.5 (1:0); Marseille v Celta — Home Team to Win Either Half Yes (1:1); RSC Anderlecht v Hoffenheim — Asian Handicap 1 Home (+1.0) (1:4); KKS Lech Poznan v Ferencvarosi Budapest — Away Team to Win Either Half Yes (2:1); Salzburg v Sparta Prague — Both Halves Under 1.5 No (1:0); FC Iberia 1999 v Crvena Zvezda — Over/Under Over 2 (0:1); SK Brann v Braga — Over/Under Over 2.5 (1:0); AGF Aarhus v FC Twente Enschede — Away or Over 2.5 Yes (1:0); St. Truidense VV v Ajax — Over/Under Over 2.5 (2:0); Zawisza Bydgoszcz v GKS Tychy — Asian Handicap 1 Home (+1.0) (0:2); Bournemouth v Viktoria Plzen — Asian Handicap -1 Home (-1.0) (2:3) |
+| 2026-12-10 | Y6U9F4 | ZJ3U3C trim rm-10 (29 legs; trims have never won) | 29 | 19W/9L/1V/0P | DEAD | Alkmaar v Sturm Graz — Alkmaar Over/Under Over 1.5 (1:0); RSC Anderlecht v Hoffenheim — Asian Handicap 1 Home (+1.0) (1:4); Salzburg v Sparta Prague — Both Halves Under 1.5 No (1:0); FC Iberia 1999 v Crvena Zvezda — Over/Under Over 2 (0:1); SK Brann v Braga — Over/Under Over 2.5 (1:0); AGF Aarhus v FC Twente Enschede — Away or Over 2.5 Yes (1:0); St. Truidense VV v Ajax — Over/Under Over 2.5 (2:0); Zawisza Bydgoszcz v GKS Tychy — Asian Handicap 1 Home (+1.0) (0:2); Bournemouth v Viktoria Plzen — Asian Handicap -1 Home (-1.0) (2:3) |
+| 2026-12-10 | Q0LYDV | ZJ3U3C trim rm-15 (24 legs; trims have never won) | 24 | 17W/7L/0V/0P | DEAD | Alkmaar v Sturm Graz — Alkmaar Over/Under Over 1.5 (1:0); RSC Anderlecht v Hoffenheim — Asian Handicap 1 Home (+1.0) (1:4); Salzburg v Sparta Prague — Both Halves Under 1.5 No (1:0); FC Iberia 1999 v Crvena Zvezda — Over/Under Over 2 (0:1); AGF Aarhus v FC Twente Enschede — Away or Over 2.5 Yes (1:0); Zawisza Bydgoszcz v GKS Tychy — Asian Handicap 1 Home (+1.0) (0:2); Bournemouth v Viktoria Plzen — Asian Handicap -1 Home (-1.0) (2:3) |
+| 2026-12-10 | GZ62N9 | NBA night double Rockets ML + HOR-NYK O194.5 | 2 | 1W/0L/0V/1P | ALIVE |  |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |

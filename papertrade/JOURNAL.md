@@ -2282,3 +2282,23 @@ Graded outcomes to date: 275492
 | baseball | 256 | 113 | 0.6355 | 0.6158 | +0.0197 | 1 | -1.000 | collecting |
 | baseball | 251 | 78 | 0.6696 | 0.6685 | +0.0012 | 0 | +0.000 | collecting |
 
+## Day 119 — 2026-12-11 04:27 UTC
+Run: FAILED | snapshot 0 outcomes / 0 events | failed steps: ['TIMEOUT python3 board.py 30', 'python3 tape_store.py cache/board_2026-12-10.json', 'python3 sr_football.py cache/board_2026-12-10.json', 'python3 sr_scores.py cache/board_2026-12-10.json', 'python3 live_counts.py cache/board_2026-12-10.json', 'python3 live_sr_counts.py cache/board_2026-12-10.json', 'python3 live_sports.py cache/board_2026-12-10.json']
+Pipeline steps: grade, tape_harvest, form_research, tape_grade, tape_report, learn, settle_tickets
+Graded outcomes to date: 275492
+
+| Sport | Market | n | Model LL | House LL | Δ (neg = model better) | EV picks | Picks ROI | Verdict |
+|---|---|---|---|---|---|---|---|---|
+| basketball | 225 | 122280 | 0.6506 | 0.6507 | -0.0001 | 1 | +1.950 | **PASS** |
+| basketball | 223 | 58905 | 0.6484 | 0.6480 | +0.0004 | 524 | +0.077 | FAIL (house better) |
+| basketball | 227 | 30418 | 0.6876 | 0.6878 | -0.0001 | 0 | +0.000 | FAIL (picks lose) |
+| basketball | 228 | 23532 | 0.6856 | 0.6856 | +0.0001 | 0 | +0.000 | FAIL (house better) |
+| football | 900300 | 15010 | 0.6354 | 0.6245 | +0.0109 | 2365 | -0.024 | FAIL (house better) |
+| football | 166 | 11507 | 0.6521 | 0.6491 | +0.0029 | 532 | -0.103 | FAIL (house better) |
+| basketball | 219 | 5055 | 0.6485 | 0.6494 | -0.0009 | 9 | -0.684 | FAIL (picks lose) |
+| football | 900301 | 4831 | 0.6527 | 0.6278 | +0.0250 | 752 | -0.056 | FAIL (house better) |
+| football | 139 | 3643 | 0.6224 | 0.6036 | +0.0189 | 674 | -0.059 | FAIL (house better) |
+| baseball | 258 | 120 | 0.6618 | 0.6592 | +0.0026 | 6 | +0.157 | collecting |
+| baseball | 256 | 113 | 0.6355 | 0.6158 | +0.0197 | 1 | -1.000 | collecting |
+| baseball | 251 | 78 | 0.6696 | 0.6685 | +0.0012 | 0 | +0.000 | collecting |
+

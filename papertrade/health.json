@@ -1,16 +1,16 @@
 {
- "started": "2026-12-10 09:57",
+ "started": "2026-12-11 04:16",
  "steps": {
-  "daily": {
-   "ok": false,
-   "rc": 124,
-   "seconds": 5400.0,
-   "error": "timeout after 5400s"
+  "grade": {
+   "ok": true,
+   "rc": 0,
+   "seconds": 532.6,
+   "error": ""
   },
   "tape_harvest": {
    "ok": true,
    "rc": 0,
-   "seconds": 0.8,
+   "seconds": 0.5,
    "error": ""
   },
   "form_research": {
@@ -22,25 +22,25 @@
   "tape_grade": {
    "ok": true,
    "rc": 0,
-   "seconds": 1.8,
+   "seconds": 2.0,
    "error": ""
   },
   "tape_report": {
    "ok": true,
    "rc": 0,
-   "seconds": 36.8,
+   "seconds": 46.4,
    "error": ""
   },
   "learn": {
    "ok": true,
    "rc": 0,
-   "seconds": 26.5,
+   "seconds": 31.4,
    "error": ""
   },
   "settle_tickets": {
    "ok": true,
    "rc": 0,
-   "seconds": 11.0,
+   "seconds": 15.5,
    "error": ""
   },
   "journal": {

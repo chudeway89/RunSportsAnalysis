@@ -1,6 +1,6 @@
 # Market tape — every market on every fixture (no selection)
 
-5,417,337 settled outcomes on 21,314 fixtures (kick-offs 2026-10-12 to 2026-12-10), priced at the earliest pre-match price we stored. Flat 1-unit stake on every outcome. ROI = return per unit staked; SE clustered by fixture. Voids return the stake. Halves split after 2026-11-07.
+5,417,337 settled outcomes on 21,314 fixtures (kick-offs 2026-10-12 to 2026-12-11), priced at the earliest pre-match price we stored. Flat 1-unit stake on every outcome. ROI = return per unit staked; SE clustered by fixture. Voids return the stake. Halves split after 2026-11-07.
 
 
 ## 1. Does the house probability match reality? (all outcomes)
