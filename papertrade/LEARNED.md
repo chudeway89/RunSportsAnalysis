@@ -1,32 +1,33 @@
-# What the engine has learned (auto, 2026-12-11 12:40 UTC)
+# What the engine has learned (auto, 2026-12-12 04:10 UTC)
 
-Rebuilt every night by `engine/learn.py` from **5,256,958 settled outcomes** on every market of every fixture (2026-10-12 to 2026-12-11). Read by `build_tickets.py`. A number is only "learned" when it holds in both halves of the period, clears 3 standard errors (clustered by fixture) and survives shrinkage by sample size.
+Rebuilt every night by `engine/learn.py` from **5,256,958 settled outcomes** on every market of every fixture (2026-10-12 to 2026-12-12). Read by `build_tickets.py`. A number is only "learned" when it holds in both halves of the period, clears 3 standard errors (clustered by fixture) and survives shrinkage by sample size.
 
-## 1. Where the house probability misses (21 of 1314 slices; chance alone would give about 3.5)
+## 1. Where the house probability misses (22 of 1314 slices; chance alone would give about 3.5)
 
 | Sport | Market | Side | Odds | Fixtures | Actual − house | z | Early / late | Flat ROI | Correction applied |
 |---|---|---|---|---|---|---|---|---|---|
 | football | 1X2 & Over/Under 3.5 | other | 4.00+ | 6,933 | -0.6pp | -4.8 | -0.6pp / -0.6pp | -23.6% | -0.5pp |
 | football | 1X2 & Over/Under 3.5 | other | 2.20-3.99 | 6,606 | +1.6pp | +4.6 | +1.7pp / +1.5pp | -9.2% | +1.3pp |
-| football | 1st Half - Over/Under | Under | <1.30 | 6,676 | +1.8pp | +4.5 | +1.6pp / +2.3pp | -1.3% | +1.5pp |
-| football | Home Team or Over 2.5 | No | 4.00+ | 1,158 | -3.9pp | -4.2 | -4.2pp / -3.5pp | -43.5% | -1.7pp |
+| football | 1st Half - Over/Under | Under | <1.30 | 6,676 | +1.8pp | +4.5 | +1.5pp / +2.4pp | -1.3% | +1.5pp |
+| football | Home Team or Over 2.5 | No | 4.00+ | 1,158 | -3.9pp | -4.2 | -4.2pp / -3.4pp | -43.5% | -1.7pp |
 | football | Winning Margin | other | 2.20-3.99 | 3,806 | +2.4pp | +3.8 | +2.9pp / +1.6pp | -4.2% | +1.7pp |
-| football | 1st Half - Over/Under | Over | 4.00+ | 6,336 | -1.6pp | -3.8 | -1.3pp / -2.1pp | -34.5% | -1.3pp |
-| football | Handicap 0:1 | Draw level | 2.20-3.99 | 4,483 | +2.5pp | +3.8 | +3.3pp / +1.4pp | -4.3% | +1.9pp |
-| football | Away Team Total Corners | Over | 1.30-1.59 | 2,128 | -3.9pp | -3.8 | -3.8pp / -4.3pp | -10.4% | -2.3pp |
-| football | Away Team Total Corners | Under | 2.20-3.99 | 2,517 | +3.5pp | +3.7 | +3.7pp / +3.1pp | -0.3% | +2.2pp |
-| football | 1st Half - Multigoals | other | 4.00+ | 6,728 | -0.8pp | -3.5 | -0.7pp / -1.1pp | -40.7% | -0.7pp |
-| football | GG/NG | Yes | 2.20-3.99 | 782 | +5.9pp | +3.3 | +4.2pp / +8.1pp | +2.9% | +2.0pp |
+| football | 1st Half - Over/Under | Over | 4.00+ | 6,336 | -1.6pp | -3.8 | -1.2pp / -2.1pp | -34.5% | -1.3pp |
+| football | Handicap 0:1 | Draw level | 2.20-3.99 | 4,483 | +2.5pp | +3.8 | +3.2pp / +1.5pp | -4.3% | +1.9pp |
+| football | Away Team Total Corners | Over | 1.30-1.59 | 2,128 | -3.9pp | -3.8 | -3.8pp / -4.2pp | -10.4% | -2.3pp |
+| football | Away Team Total Corners | Under | 2.20-3.99 | 2,517 | +3.5pp | +3.7 | +3.8pp / +3.1pp | -0.3% | +2.2pp |
+| football | 1st Half - Multigoals | other | 4.00+ | 6,728 | -0.8pp | -3.5 | -0.6pp / -1.2pp | -40.7% | -0.7pp |
+| football | GG/NG | Yes | 2.20-3.99 | 782 | +5.9pp | +3.3 | +4.2pp / +8.2pp | +2.9% | +2.0pp |
 | football | 1X2 & Over/Under 4.5 | other | 4.00+ | 6,920 | -0.4pp | -3.3 | -0.4pp / -0.5pp | -28.6% | -0.4pp |
-| football | Teams to Score | Both teams | 2.20-3.99 | 760 | +6.0pp | +3.3 | +4.3pp / +8.2pp | +3.6% | +2.0pp |
+| football | Teams to Score | Both teams | 2.20-3.99 | 760 | +6.0pp | +3.3 | +4.2pp / +8.5pp | +3.6% | +2.0pp |
 | football | Handicap 0:1 | Draw level | 4.00+ | 5,733 | +1.7pp | +3.2 | +0.9pp / +2.9pp | -8.4% | +1.4pp |
 | football | Away Team Total Corners | Under | 4.00+ | 938 | +4.4pp | +3.2 | +2.6pp / +7.5pp | +4.5% | +1.7pp |
 | football | Half Time/Full Time Correct Score | other | 4.00+ | 6,738 | +0.0pp | +3.1 | +0.0pp / +0.1pp | -35.3% | +0.0pp |
 | football | GG/NG | No | 1.30-1.59 | 993 | -4.9pp | -3.1 | -2.6pp / -7.8pp | -14.7% | -1.9pp |
-| football | Odd/Even | Even | 1.60-2.19 | 12,636 | -1.4pp | -3.1 | -0.9pp / -2.0pp | -9.8% | -1.2pp |
-| football | Odd/Even | Odd | 1.60-2.19 | 12,636 | +1.4pp | +3.1 | +0.9pp / +2.0pp | -5.1% | +1.2pp |
-| football | 2nd Half - Away Team Clean Sheet | Yes | 1.60-2.19 | 4,355 | +2.3pp | +3.1 | +2.5pp / +2.0pp | -5.0% | +1.7pp |
-| ice hockey | Asian Handicap -0.5 | Away receiving | 1.30-1.59 | 264 | +8.3pp | +3.0 | +11.1pp / +8.1pp | +8.3% | +1.2pp |
+| ice hockey | Handicap 1:0 | Away level | 2.20-3.99 | 619 | +6.0pp | +3.1 | +2.8pp / +6.2pp | +6.6% | +1.7pp |
+| football | Odd/Even | Even | 1.60-2.19 | 12,636 | -1.4pp | -3.1 | -0.9pp / -2.1pp | -9.8% | -1.2pp |
+| football | Odd/Even | Odd | 1.60-2.19 | 12,636 | +1.4pp | +3.1 | +0.9pp / +2.1pp | -5.1% | +1.2pp |
+| football | 2nd Half - Away Team Clean Sheet | Yes | 1.60-2.19 | 4,355 | +2.3pp | +3.1 | +2.4pp / +2.1pp | -5.0% | +1.7pp |
+| ice hockey | Asian Handicap -0.5 | Away receiving | 1.30-1.59 | 264 | +8.3pp | +3.0 | +11.7pp / +7.8pp | +8.3% | +1.2pp |
 
 ## 2. Did the automated form research beat the price?
 
