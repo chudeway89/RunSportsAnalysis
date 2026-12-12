@@ -48,7 +48,7 @@ def fixtures(hours, now=None, log=print, saved=None):
             return
         for page in range(1, 80):
             yield _page(page, log)
-            time.sleep(1.0)
+            time.sleep(3.0)
     for d in replies():
         tournaments = (d.get('data') or {}).get('tournaments') or []
         if not tournaments:
