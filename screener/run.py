@@ -95,9 +95,42 @@ def main():
     log = lambda *x: print(*x, file=sys.stderr)
 
     news = json.load(open(a.news)) if os.path.exists(a.news) else {}
-    fixtures = feeds.fixtures(a.hours, log=log, saved=a.saved)                                   # step 1
+    if a.source == 'sportradar':                                                  # step 1, fallback source
+        fixtures = feeds.fixtures_sportradar(a.hours, log=log)
+    else:
+        fixtures = feeds.fixtures(a.hours, log=log, saved=a.saved)                # step 1
     for fx in fixtures:
         fx['news'] = news.get(fx['eid']) or news.get(f"{fx['home']} v {fx['away']}")
+    priced_note = ''
+    if a.source == 'sportradar':
+        # No prices yet: score on statistics alone, then price only the strongest fixtures, slowly.
+        blank = {s: (1.0, 0.0, '', '', '') for s in score.SELECTIONS}
+        with ThreadPoolExecutor(a.threads) as ex:
+            pre = list(ex.map(research, [dict(fx, prices=blank) for fx in fixtures]))
+        best_pre = sorted(((max(r['score'] for r in rows), fx['eid']) for fx, rows, _ in pre
+                           if rows and all(r['form'] is not None and r['venue'] is not None for r in rows)),
+                          reverse=True)
+        log(f'fixtures with enough data: {len(best_pre)}')
+        by_id = {fx['eid']: fx for fx in fixtures}
+        priced, tried, fails = [], 0, 0
+        for _, eid in best_pre:
+            if len(priced) >= a.price_top or fails >= 2:
+                break
+            tried += 1
+            p = feeds.event_prices(eid, log)
+            if p is None:
+                fails += 1
+                continue
+            fails = 0
+            if p:
+                by_id[eid]['prices'] = p
+                priced.append(by_id[eid])
+                log(f'priced {len(priced)}: {by_id[eid]["home"]} v {by_id[eid]["away"]}')
+            time.sleep(a.price_pace)
+        priced_note = (f'Fixture list from Sportradar ({len(fixtures)} fixtures, {len(best_pre)} with enough data). '
+                       f'Prices fetched for the {len(priced)} strongest by statistics ({tried} tried'
+                       + (', stopped by the rate limit' if fails >= 2 else '') + ').')
+        fixtures = priced
     with ThreadPoolExecutor(a.threads) as ex:                                     # steps 2-7
         done = list(ex.map(research, fixtures))
     scored = [r for _, rows, _ in done for r in rows]
