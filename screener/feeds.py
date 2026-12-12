@@ -1,0 +1,172 @@
+"""Data feeds for the standalone screener. Standard library only; nothing is imported from engine/.
+
+SportyBet  -> the fixture list with 1X2, Over/Under and GG/NG prices (step 1 and step 10).
+Sportradar -> each team's recent matches, head-to-head meetings and league tables (steps 2-6).
+Every Sportradar reply is cached on disk under screener/cache/ (not committed).
+"""
+import hashlib, json, os, subprocess, time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+CACHE = os.path.join(HERE, 'cache')
+SPORTY = 'https://www.sportybet.com/api/ng/factsCenter/pcUpcomingEvents'
+GISMO = 'https://stats.fn.sportradar.com/betradar/en/Europe:Berlin/gismo/'
+UA = 'Mozilla/5.0 (Linux; Android 12; SM-G991B)'
+VIRTUAL = ('srl', 'simulated', 'esoccer', 'virtual', 'cyber', 'ebasket')
+
+
+def _curl(url, timeout=30):
+    r = subprocess.run(['curl', '-s', '-L', '-m', str(timeout), '-A', UA, url], capture_output=True, text=True)
+    return json.JSONDecoder().raw_decode(r.stdout)[0]      # SportyBet appends trailing data
+
+
+def fixtures(hours, now=None, log=print):
+    """Every real football fixture kicking off in the next `hours` hours, with its prices."""
+    now = now or time.time()
+    lo, hi = (now + 10 * 60) * 1000, (now + hours * 3600) * 1000
+    out, seen = [], set()
+    for page in range(1, 80):
+        url = f'{SPORTY}?sportId=sr:sport:1&marketId=1,18,29&pageSize=100&pageNum={page}'
+        d = None
+        for attempt in range(6):
+            try:
+                d = _curl(url)
+            except Exception:
+                d = None
+            if d and str(d.get('bizCode')) == '10000':
+                break
+            wait = 60 * (attempt + 1)                      # SportyBet lengthens the ban if we keep asking
+            log(f'page {page}: {(d or {}).get("message", "no reply")}; waiting {wait}s')
+            time.sleep(wait)
+        else:
+            raise RuntimeError(f'SportyBet fixture page {page} failed; the list would be incomplete')
+        tournaments = (d.get('data') or {}).get('tournaments') or []
+        if not tournaments:
+            break
+        for t in tournaments:
+            for e in t.get('events', []):
+                st = e.get('estimateStartTime', 0)
+                if e['eventId'] in seen or not lo <= st <= hi or e.get('status', 0) != 0:
+                    continue
+                seen.add(e['eventId'])
+                cat = ((e.get('sport') or {}).get('category') or {})
+                tour = cat.get('tournament') or {}
+                league = f"{cat.get('name', '')} / {tour.get('name', t.get('name', ''))}"
+                text = f"{league} {e['homeTeamName']} {e['awayTeamName']}".lower()
+                if any(v in text for v in VIRTUAL):
+                    continue                               # simulated matches are not real teams
+                out.append(dict(eid=e['eventId'], start=st // 1000, league=league,
+                                utid=str(tour.get('id', '')).split(':')[-1],
+                                home=e['homeTeamName'], away=e['awayTeamName'],
+                                hid=str(e.get('homeTeamId', '')).split(':')[-1],
+                                aid=str(e.get('awayTeamId', '')).split(':')[-1],
+                                prices=_prices(e.get('markets') or [])))
+        time.sleep(1.0)
+    log(f'fixtures collected: {len(out)}')
+    return out
+
+
+def _prices(markets):
+    """{selection: (odds, house probability, marketId, specifier, outcomeId)} for the six selections scored."""
+    want = {('1', None, 'Home'): 'HOME', ('1', None, 'Away'): 'AWAY',
+            ('18', 'total=1.5', 'Over 1.5'): 'O15', ('18', 'total=2.5', 'Over 2.5'): 'O25',
+            ('18', 'total=2.5', 'Under 2.5'): 'U25', ('29', None, 'Yes'): 'BTTS'}
+    out = {}
+    for m in markets:
+        if m.get('status', 0) != 0:
+            continue
+        for o in m.get('outcomes') or []:
+            sel = want.get((str(m['id']), m.get('specifier') or None, o.get('desc')))
+            if sel and o.get('isActive', 1):
+                try:
+                    out[sel] = (float(o['odds']), float(o.get('probability') or 0), str(m['id']),
+                                m.get('specifier') or '', str(o['id']))
+                except (TypeError, ValueError):
+                    pass
+    return out
+
+
+def gismo(endpoint, maxage=12 * 3600):
+    os.makedirs(CACHE, exist_ok=True)
+    fn = os.path.join(CACHE, hashlib.md5(endpoint.encode()).hexdigest() + '.json')
+    if os.path.exists(fn) and time.time() - os.path.getmtime(fn) < maxage:
+        try:
+            return json.load(open(fn))
+        except Exception:
+            pass
+    for attempt in range(3):
+        try:
+            doc = _curl(GISMO + endpoint, 25)['doc'][0]
+            if doc.get('event') == 'exception':
+                return None
+            json.dump(doc.get('data'), open(fn, 'w'))
+            return doc.get('data')
+        except Exception:
+            time.sleep(1 + attempt)
+    return None
+
+
+def _score(m):
+    """90-minute score of a finished match as (home goals, away goals), else None."""
+    if m.get('canceled') or m.get('postponed') or m.get('walkover'):
+        return None
+    ft = (m.get('periods') or {}).get('ft') or {}
+    r = m.get('result') or {}
+    h, a = (ft.get('home'), ft.get('away')) if ft.get('home') is not None else (r.get('home'), r.get('away'))
+    if h is None or a is None:
+        return None
+    if ft.get('home') is None and r.get('period') in ('ot', 'ap'):
+        return None                                        # only an after-extra-time score is known
+    return int(h), int(a)
+
+
+def _uid(team):
+    return str(team.get('uid') or team.get('_id') or '')
+
+
+def team_games(uid, before, n=20):
+    """A team's finished matches before `before` (unix seconds), newest first, from its own point of view."""
+    out = []
+    for m in (gismo(f'stats_team_lastx/{uid}/{n}') or {}).get('matches') or []:
+        sc = _score(m)
+        uts = (m.get('time') or {}).get('uts') or 0
+        if sc is None or not uts or uts >= before:
+            continue
+        home = _uid((m.get('teams') or {}).get('home') or {}) == str(uid)
+        out.append(dict(uts=uts, home=home, gf=sc[0] if home else sc[1], ga=sc[1] if home else sc[0],
+                        utid=str(m.get('_utid', '')), season=str(m.get('_seasonid', ''))))
+    out.sort(key=lambda g: -g['uts'])
+    return out
+
+
+def h2h_games(hid, aid, before, n=6):
+    """The last `n` meetings of the two teams, from the point of view of the team `hid`."""
+    out = []
+    for m in (gismo(f'stats_team_versusrecent/{hid}/{aid}', 24 * 3600) or {}).get('matches') or []:
+        sc = _score(m)
+        uts = (m.get('time') or {}).get('uts') or 0
+        if sc is None or not uts or uts >= before:
+            continue
+        home = _uid((m.get('teams') or {}).get('home') or {}) == str(hid)
+        out.append(dict(uts=uts, home=home, gf=sc[0] if home else sc[1], ga=sc[1] if home else sc[0]))
+    out.sort(key=lambda g: -g['uts'])
+    return out[:n]
+
+
+def table_rows(season, hid, aid):
+    """League-table rows of both teams (same table), or (None, None)."""
+    if not season:
+        return None, None
+    for t in (gismo(f'stats_season_tables/{season}', 6 * 3600) or {}).get('tables') or []:
+        rows = {_uid(r.get('team') or {}): r for r in t.get('tablerows') or []}
+        if str(hid) in rows and str(aid) in rows:
+            return rows[str(hid)], rows[str(aid)]
+    return None, None
+
+
+def result(eid):
+    """90-minute score of a played fixture ('sr:match:N'), or None while it is unsettled."""
+    m = (gismo(f"match_info/{eid.split(':')[-1]}", 1800) or {}).get('match') or {}
+    st = (m.get('status') or {}).get('name')
+    if st not in ('Ended', 'AET', 'AP'):
+        return None
+    return _score(m)
