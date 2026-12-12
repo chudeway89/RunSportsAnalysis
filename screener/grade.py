@@ -30,12 +30,15 @@ def line(name, rows):
 
 def main():
     out = os.path.join(feeds.HERE, 'out')
-    picks = []
+    picks, res = [], []
     for fn in sorted(glob.glob(os.path.join(out, '*', 'picks.json'))):
         day = os.path.basename(os.path.dirname(fn))
-        picks += [dict(p, day=day) for p in json.load(open(fn))['picks']]
-    with ThreadPoolExecutor(12) as ex:
-        res = list(ex.map(settle, picks))
+        doc = json.load(open(fn))
+        feeds.INCL_OT = doc.get('sport') == 'basketball'      # basketball settles including overtime
+        batch = [dict(p, day=day) for p in doc['picks']]
+        with ThreadPoolExecutor(12) as ex:
+            res += list(ex.map(settle, batch))
+        picks += batch
     done = [dict(p, won=w) for p, w in zip(picks, res) if w is not None]
     head = '| Group | Settled | Won | Win rate | Price implied | Mean score | Flat-stake return |\n|---|---|---|---|---|---|---|'
     rep = ['# Screener results', '', f'{len(done)} of {len(picks)} ranked selections settled.', '', '## By stage', '', head]

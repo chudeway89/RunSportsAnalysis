@@ -38,6 +38,14 @@ class T(unittest.TestCase):
         s2, _ = score.combine(dict(form=60, venue=60, h2h=None, table=None, goals=60), 10)
         self.assertAlmostEqual(s2 - s, 10 * 0.05 / 0.70)
 
+    def test_basketball(self):
+        p = score.model_probs(90, 78, 'basketball')
+        self.assertAlmostEqual(p['HOME'] + p['AWAY'], 1.0)
+        self.assertAlmostEqual(p['HOME'], 0.8413, places=3)      # one standard deviation ahead
+        H = [g(90, 80)] * 10; A = [g(70, 85, False)] * 10
+        c = score.criteria('HOME', H, A, H, A, [], None, None, 'basketball')
+        self.assertEqual(c['form'], 100); self.assertGreater(c['goals'], 80)
+
     def test_rest(self):
         k = 20 * 86400
         fresh, tired = [g(1, 0, uts=k - 7 * 86400)], [g(1, 0, uts=k - 2 * 86400)]

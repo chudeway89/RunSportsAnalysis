@@ -11,6 +11,7 @@ CACHE = os.path.join(HERE, 'cache')
 SPORTY = 'https://www.sportybet.com/api/ng/factsCenter/pcUpcomingEvents'
 GISMO = 'https://stats.fn.sportradar.com/betradar/en/Europe:Berlin/gismo/'
 UA = 'Mozilla/5.0 (Linux; Android 12; SM-G991B)'
+INCL_OT = False        # True for basketball: results and prices include overtime
 VIRTUAL = ('srl', 'simulated', 'esoccer', 'virtual', 'cyber', 'ebasket')
 
 
@@ -75,7 +76,7 @@ def fixtures(hours, now=None, log=print, saved=None):
     return out
 
 
-def fixtures_sportradar(hours, now=None, log=print):
+def fixtures_sportradar(hours, now=None, log=print, sport_id=1):
     """The same fixture list from Sportradar's daily schedule, without prices (used when SportyBet's list is
     rate-limited). Prices are added later, per fixture, with event_prices()."""
     import datetime
@@ -85,7 +86,7 @@ def fixtures_sportradar(hours, now=None, log=print):
     day = datetime.datetime.fromtimestamp(lo, datetime.timezone.utc).date()
     last = datetime.datetime.fromtimestamp(hi, datetime.timezone.utc).date()
     while day <= last + datetime.timedelta(days=1):         # the feed's days are Berlin days
-        data = gismo(f'sport_matches/1/{day.isoformat()}', 1800) or {}
+        data = gismo(f'sport_matches/{sport_id}/{day.isoformat()}', 1800) or {}
         for cat in (data.get('sport') or {}).get('realcategories') or []:
             for tour in cat.get('tournaments') or []:
                 league = f"{cat.get('name', '')} / {tour.get('name', '')}"
@@ -132,6 +133,8 @@ def _prices(markets):
     want = {('1', None, 'Home'): 'HOME', ('1', None, 'Away'): 'AWAY',
             ('18', 'total=1.5', 'Over 1.5'): 'O15', ('18', 'total=2.5', 'Over 2.5'): 'O25',
             ('18', 'total=2.5', 'Under 2.5'): 'U25', ('29', None, 'Yes'): 'BTTS'}
+    if INCL_OT:
+        want = {('219', None, 'Home'): 'HOME', ('219', None, 'Away'): 'AWAY'}
     out = {}
     for m in markets:
         if m.get('status', 0) != 0:
@@ -171,8 +174,10 @@ def _score(m):
     """90-minute score of a finished match as (home goals, away goals), else None."""
     if m.get('canceled') or m.get('postponed') or m.get('walkover'):
         return None
-    ft = (m.get('periods') or {}).get('ft') or {}
+    ft = {} if INCL_OT else (m.get('periods') or {}).get('ft') or {}
     r = m.get('result') or {}
+    if INCL_OT and r.get('home') is not None:
+        return int(r['home']), int(r['away'])
     h, a = (ft.get('home'), ft.get('away')) if ft.get('home') is not None else (r.get('home'), r.get('away'))
     if h is None or a is None:
         return None

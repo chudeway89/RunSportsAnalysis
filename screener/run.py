@@ -12,6 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import feeds, score
 
+SPORT = 'football'
 LABEL = dict(HOME='Home win', AWAY='Away win', O15='Over 1.5', O25='Over 2.5', U25='Under 2.5', BTTS='Both teams score')
 CRIT = ('form', 'venue', 'h2h', 'table', 'goals', 'avail')
 COLS = ['ko_utc', 'league', 'fixture', 'pick', 'odds', 'house_p', 'score', 'score_minus_price', *CRIT,
@@ -31,7 +32,7 @@ def research(fx):
     HH, AA = [g for g in H if g['home']], [g for g in A if not g['home']]
     rows = []
     for sel, (odds, p, mid, spec, oid) in fx['prices'].items():
-        c = score.criteria(sel, H, A, HH, AA, X, row_h, row_a)
+        c = score.criteria(sel, H, A, HH, AA, X, row_h, row_a, SPORT)
         news = fx.get('news') or {}
         adj = score.rest_adjust(sel, H, A, fx['start']) + float((news.get('adj') or {}).get(sel, 0))
         s, c = score.combine(c, adj)
@@ -90,21 +91,31 @@ def main():
     ap.add_argument('--source', choices=('sportybet', 'sportradar'), default='sportybet')
     ap.add_argument('--price-top', type=int, default=60)
     ap.add_argument('--price-pace', type=float, default=5)
+    ap.add_argument('--sport', choices=('football', 'basketball'), default='football')
+    ap.add_argument('--tag', default='', help='suffix of the output folder, e.g. -basketball')
+    ap.add_argument('--exclude', nargs='*', default=[], help='picks.json files whose final-list fixtures are skipped')
     ap.add_argument('--saved', nargs='*', help='saved raw replies of the fixture list, instead of calling SportyBet')
     a = ap.parse_args()
+    global SPORT
+    SPORT = a.sport
+    if SPORT == 'basketball':
+        feeds.INCL_OT = True
+        a.source = 'sportradar'                   # the SportyBet list path is football only
     log = lambda *x: print(*x, file=sys.stderr)
 
     news = json.load(open(a.news)) if os.path.exists(a.news) else {}
     if a.source == 'sportradar':                                                  # step 1, fallback source
-        fixtures = feeds.fixtures_sportradar(a.hours, log=log)
+        fixtures = feeds.fixtures_sportradar(a.hours, log=log, sport_id=2 if SPORT == 'basketball' else 1)
     else:
         fixtures = feeds.fixtures(a.hours, log=log, saved=a.saved)                # step 1
+    skip = {p['eid'] for fn in a.exclude for p in json.load(open(fn))['picks'] if p['stage'] == 'final'}
+    fixtures = [fx for fx in fixtures if fx['eid'] not in skip]
     for fx in fixtures:
         fx['news'] = news.get(fx['eid']) or news.get(f"{fx['home']} v {fx['away']}")
     priced_note, collected = '', len(fixtures)
     if a.source == 'sportradar':
         # No prices yet: score on statistics alone, then price only the strongest fixtures, slowly.
-        blank = {s: (1.0, 0.0, '', '', '') for s in score.SELECTIONS}
+        blank = {s: (1.0, 0.0, '', '', '') for s in (score.BASKETBALL if SPORT == 'basketball' else score.SELECTIONS)}
         with ThreadPoolExecutor(a.threads) as ex:
             pre = list(ex.map(research, [dict(fx, prices=blank) for fx in fixtures]))
         best_pre = sorted(((max(r['score'] for r in rows), fx['eid']) for fx, rows, _ in pre
@@ -153,7 +164,7 @@ def main():
     shortlist, final = ranked[:a.shortlist], ranked[:a.final]
 
     day = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d')
-    out = os.path.join(a.out, day)
+    out = os.path.join(a.out, day + a.tag)
     os.makedirs(out, exist_ok=True)
     def write(fn, rows, opener=open):
         with opener(os.path.join(out, fn), 'wt', newline='') as f:
@@ -166,13 +177,13 @@ def main():
     picks = [dict({k: r[k] for k in COLS}, stage=stage.get(r['eid'] + r['sel'], 'shortlist' if r in shortlist else 'ranked'))
              for r in ranked]
     json.dump(dict(run_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),
-                   args=vars(a), picks=picks), open(os.path.join(out, 'picks.json'), 'w'), indent=0)
+                   args=vars(a), sport=SPORT, picks=picks), open(os.path.join(out, 'picks.json'), 'w'), indent=0)
 
     joint = 1.0
     for r in final:
         joint *= r['house_p'] / 100
     mean = lambda k, rows: sum(r[k] for r in rows) / len(rows) if rows else 0
-    rep = [f'# Screen of {day} (next {a.hours:g} hours)', '', priced_note, '',
+    rep = [f'# {SPORT.capitalize()} screen of {day} (next {a.hours:g} hours)', '', priced_note, '',
            '## Funnel', '',
            '| Step | Count |', '|---|---|',
            f'| 1. Fixtures collected | {collected} |',

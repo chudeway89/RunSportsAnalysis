@@ -52,7 +52,19 @@ def _mean(xs):
     return sum(xs) / len(xs) if xs else None
 
 
-def criteria(sel, H, A, HH, AA, X, row_h, row_a):
+BASKETBALL = ('HOME', 'AWAY')          # winner including overtime
+MARGIN_SD = 12.0                       # spread of a basketball winning margin around its expectation, in points
+
+
+def model_probs(lh, la, sport='football'):
+    """Probability of each selection from the expected scores of the home and away team."""
+    if sport == 'basketball':
+        p = 0.5 * (1 + math.erf((lh - la) / MARGIN_SD / math.sqrt(2)))
+        return dict(HOME=p, AWAY=1 - p)
+    return poisson_probs(max(lh, 0.05), max(la, 0.05))
+
+
+def criteria(sel, H, A, HH, AA, X, row_h, row_a, sport='football'):
     """The five statistical criteria (0-100, None when there is no data).
     H, A: last matches of the home and away team (newest first). HH: the home team's home matches.
     AA: the away team's away matches. X: head-to-head meetings from the home team's point of view."""
@@ -84,14 +96,14 @@ def criteria(sel, H, A, HH, AA, X, row_h, row_a):
             gh, ga = row_h['total'], row_a['total']
             lh = (row_h['goalsForTotal'] / gh + row_a['goalsAgainstTotal'] / ga) / 2
             la = (row_a['goalsForTotal'] / ga + row_h['goalsAgainstTotal'] / gh) / 2
-        c['table'] = 100 * poisson_probs(max(lh, 0.05), max(la, 0.05))[sel]
+        c['table'] = 100 * model_probs(lh, la, sport)[sel]
     # goals: scoring and conceding averages of the last 10
     c['goals'] = None
     if len(H) >= 6 and len(A) >= 6:
         h10, a10 = H[:10], A[:10]
         lh = (_mean([g['gf'] for g in h10]) + _mean([g['ga'] for g in a10])) / 2
         la = (_mean([g['gf'] for g in a10]) + _mean([g['ga'] for g in h10])) / 2
-        c['goals'] = 100 * poisson_probs(max(lh, 0.05), max(la, 0.05))[sel]
+        c['goals'] = 100 * model_probs(lh, la, sport)[sel]
     return c
 
 
