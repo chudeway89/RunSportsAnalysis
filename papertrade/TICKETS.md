@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-11 12:40 UTC. Totals: 30 won · 366 dead · 1 alive · 0 expired before settling · 60 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-12 13:02 UTC. Totals: 31 won · 379 dead · 4 alive · 0 expired before settling · 55 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 79 | 19 | 79 | 37.2 | -53% |
-| 8-12 legs | 50 | 4 | 50 | 33.2 | -34% |
-| 13+ legs | 260 | 0 | 260 | 0.0 | -100% |
+| 1-7 legs | 81 | 20 | 81 | 38.7 | -52% |
+| 8-12 legs | 54 | 4 | 54 | 33.2 | -39% |
+| 13+ legs | 268 | 0 | 268 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -51,13 +51,13 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-10-18 | GHVCZS | VDZKGD remove-5 | 9 | 9W/0L/0V/0P | **WON** |  |
 | 2026-10-18 | PWB8PH | VDZKGD remove-10 | – | – | N/A |  |
 | 2026-10-18 | R3R3Y4 | VDZKGD remove-15 | – | – | N/A |  |
-| 2026-10-19 | VF7HDM | CORE 6 legs 3.75x | – | – | N/A |  |
-| 2026-10-19 | W8RRS5 | 20-50x request 14 legs 27.9x | – | – | N/A |  |
-| 2026-10-19 | ZPMR5Q | user code 39 legs (original) | – | – | N/A |  |
-| 2026-10-19 | U4JW7E | ZPMR5Q edit 18 legs | – | – | N/A |  |
-| 2026-10-19 | PWRN1Q | ZPMR5Q remove-5 | – | – | N/A |  |
+| 2026-10-19 | VF7HDM | CORE 6 legs 3.75x | 37 | 7W/3L/0V/27P | DEAD | Hamburger SV v Schalke — Both Teams to Receive 2+ Cards No (1:3); Arminia Bielefeld v 1 FC Kaiserslautern — Both Teams to Receive 2+ Cards No (2:2); Al-Ittihad Club v Al Ahli Saudi FC — Both Teams to Receive 2+ Cards No (1:1) |
+| 2026-10-19 | W8RRS5 | 20-50x request 14 legs 27.9x | 10 | 5W/5L/0V/0P | DEAD | Corum FK v Amed Sportif Faaliyetler — 1st Half - 1X2 Draw (0:4); USM Alger v MC Oran — 1st Half - 1X2 Draw (2:0); Entebbe UPPC FC v Kitara FC — 1st Half - 1X2 Draw (3:0); CF Rayo Majadahonda v SD Huesca — 1st Half - 1X2 Draw (2:0); US Boulogne v Rodez Aveyron Football — 1st Half - 1X2 Draw (3:2) |
+| 2026-10-19 | ZPMR5Q | user code 39 legs (original) | 24 | 2W/2L/0V/20P | DEAD | Gamba Osaka v Tokyo Verdy — Over/Under Over 1.5 (1:0); CD Feirense v UD Leiria — Over/Under Over 1.5 (0:0) |
+| 2026-10-19 | U4JW7E | ZPMR5Q edit 18 legs | 14 | 0W/1L/0V/13P | DEAD | Elche CF v Sevilla — 1X2 Away (0:0) |
+| 2026-10-19 | PWRN1Q | ZPMR5Q remove-5 | 16 | 8W/8L/0V/0P | DEAD | CF Rayo Majadahonda v SD Huesca — Over/Under Under 1.5 (2:0); Wydad Temara v FUS Rabat — Over/Under Under 1.5 (3:3); Aali v Al-Ahli SC Manama — Over/Under Under 1.5 (1:2); USM Alger v MC Oran — Over/Under Under 1.5 (2:0); Entebbe UPPC FC v Kitara FC — Over/Under Under 1.5 (3:0); Legia Warszawa v Pogon Szczecin — Over/Under Under 1.5 (1:1); Academico de Viseu FC v FC Arouca — Over/Under Under 1.5 (1:1); CA Talleres de Cordoba v Boca Juniors — Over/Under Under 1.5 (1:1) |
 | 2026-10-19 | PB5W5S | ZPMR5Q remove-10 | – | – | N/A |  |
-| 2026-10-19 | NDJWE0 | ZPMR5Q remove-15 | 11 | 1W/0L/0V/10P | ALIVE |  |
+| 2026-10-19 | NDJWE0 | ZPMR5Q remove-15 | 11 | 2W/9L/0V/0P | DEAD | Empoli FC U20 v Torino FC — 1X2 Home (0:4); Posta Rangers FC v Kakamega Homeboyz — 1X2 Away (1:0); ACS Kids Tampa Brasov v Cso Teleajenul Valeni de Munte — 1X2 Away (4:4); CS Electrosid Titu v ACS Progresul Draganesti — 1X2 Draw (2:1); CSM Deva v ACS Cil Blaj — Over/Under Over 3.5 (1:0); FC Dinamo Bucuresti 1948 2 v ACS Inter Ilfov — 1X2 Away (2:1); Unirea Bascov v CS Universitatea Craiova II — 1X2 Draw (4:2); Ismaily SC v Kahrabaa Ismailia — 1X2 Draw (1:2); La Viena FC v El Mansurah — 1X2 Draw (1:0) |
 | 2026-10-19 | R1XC8N | MAIN 5 legs 2.9x (UCL catches + Wolves O1.5) | 5 | 4W/1L/0V/0P | DEAD | PSG v Barcelona — Asian Handicap -1.5 Away (+1.5) (4:2) |
 | 2026-10-19 | RN3XSC | T500 v8.5 22 legs | 22 | 15W/6L/1V/0P | DEAD | Huddersfield v Peterborough United — Asian Handicap -2 Away (+2.0) (4:1); Rostock Seawolves v BC Aris Thessaloniki — Handicap (incl. overtime) 15.5 Home (+15.5) (79:110); Talaea El Gaish v Pyramids FC — Asian Handicap 2 Home (+2.0) (1:4); Al-Taawoun FC v Al Qadsiah — Al-Taawoun FC Over/Under Over 0.5 (0:1); AD Pasto v Alianza FC Valledupar — Over/Under Over 1.5 (0:1); Londrina EC PR v Cuiaba EC MT — Over/Under Over 1.5 (1:0) |
 | 2026-10-19 | HP1G13 | T5000 29 legs | 29 | 18W/10L/1V/0P | DEAD | Huddersfield v Peterborough United — Asian Handicap -2 Away (+2.0) (4:1); Rostock Seawolves v BC Aris Thessaloniki — Handicap (incl. overtime) 15.5 Home (+15.5) (79:110); Talaea El Gaish v Pyramids FC — Asian Handicap 2 Home (+2.0) (1:4); Al-Taawoun FC v Al Qadsiah — Al-Taawoun FC Over/Under Over 0.5 (0:1); AD Pasto v Alianza FC Valledupar — Over/Under Over 1.5 (0:1); Londrina EC PR v Cuiaba EC MT — Over/Under Over 1.5 (1:0); Real Cartagena FC v Boyaca Patriotas — Asian Handicap -1.5 Away (+1.5) (3:0); Atletico FC Cali v Deportes Quindio — Over/Under Over 1.5 (0:1); Antigua GFC v CSD Xelaju MC — Asian Handicap -1.5 Away (+1.5) (3:0); Turk Telekom v BC Siauliai — Handicap (incl. overtime) -9.5 Home (-9.5) (84:94) |
@@ -460,6 +460,18 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-10 | Y6U9F4 | ZJ3U3C trim rm-10 (29 legs; trims have never won) | 29 | 19W/9L/1V/0P | DEAD | Alkmaar v Sturm Graz — Alkmaar Over/Under Over 1.5 (1:0); RSC Anderlecht v Hoffenheim — Asian Handicap 1 Home (+1.0) (1:4); Salzburg v Sparta Prague — Both Halves Under 1.5 No (1:0); FC Iberia 1999 v Crvena Zvezda — Over/Under Over 2 (0:1); SK Brann v Braga — Over/Under Over 2.5 (1:0); AGF Aarhus v FC Twente Enschede — Away or Over 2.5 Yes (1:0); St. Truidense VV v Ajax — Over/Under Over 2.5 (2:0); Zawisza Bydgoszcz v GKS Tychy — Asian Handicap 1 Home (+1.0) (0:2); Bournemouth v Viktoria Plzen — Asian Handicap -1 Home (-1.0) (2:3) |
 | 2026-12-10 | Q0LYDV | ZJ3U3C trim rm-15 (24 legs; trims have never won) | 24 | 17W/7L/0V/0P | DEAD | Alkmaar v Sturm Graz — Alkmaar Over/Under Over 1.5 (1:0); RSC Anderlecht v Hoffenheim — Asian Handicap 1 Home (+1.0) (1:4); Salzburg v Sparta Prague — Both Halves Under 1.5 No (1:0); FC Iberia 1999 v Crvena Zvezda — Over/Under Over 2 (0:1); AGF Aarhus v FC Twente Enschede — Away or Over 2.5 Yes (1:0); Zawisza Bydgoszcz v GKS Tychy — Asian Handicap 1 Home (+1.0) (0:2); Bournemouth v Viktoria Plzen — Asian Handicap -1 Home (-1.0) (2:3) |
 | 2026-12-10 | GZ62N9 | NBA night double Rockets ML + HOR-NYK O194.5 | 2 | 2W/0L/0V/0P | **WON** |  |
+| 2026-12-11 | HJ51J5 | 10x researched (10 legs) | 10 | 3W/3L/4V/0P | DEAD | Al-Kholood v Al Hilal SFC — 1X2 Away (2:2); FC Viktoria Cologne v Fortuna D — Over/Under Over 1.5 (1:0); ASK Voitsberg v Blau-Weiss Linz — Draw No Bet Away (2:1) |
+| 2026-12-11 | G68Y84 | core 5 legs 2.8x | 5 | 1W/3L/1V/0P | DEAD | Al-Kholood v Al Hilal SFC — 1X2 Away (2:2); FC Viktoria Cologne v Fortuna D — Over/Under Over 1.5 (1:0); ASK Voitsberg v Blau-Weiss Linz — Draw No Bet Away (2:1) |
+| 2026-12-11 | L8JBGZ | PT2RJ8 core 3 legs | 3 | 2W/0L/1V/0P | **WON** |  |
+| 2026-12-11 | H1MDCQ | PT2RJ8 rm-5 | 34 | 17W/14L/3V/0P | DEAD | FSV Zwickau v Chemnitzer FC — 2nd Half - Double Chance Home or Away (0:0); Cape Town City FC v Highbury FC — Highbury FC Over/Under Over 0.5 (1:0); Arminia Bielefeld v 1 FC Kaiserslautern — Corners - Over/Under Over 8.5 (2:2); FC Arda Kardzhali v FK Hebar Pazardzhik — Over/Under Over 2.5 (1:0); FC Emmen v Jong PSV Eindhoven — Asian Handicap -1 Away (+1.0) (4:1); FC Kafr Qasim v Hapoel Kfar Shalem FC — Double Chance Home or Away (1:1); 1. FC Magdeburg v 1 FC Nuremberg — Corners - Over/Under Over 8.5 (1:1); Bangor FC v Linfield FC — 1X2 Away (1:1); Al-Ittihad Club v Al Ahli Saudi FC — Away or Over 2.5 Yes (1:1); Elche CF v Sevilla — Away or Over 2.5 Yes (0:0); Al Baqaa v Al Hussein Irbid — Away or Over 2.5 Yes (1:1); GC Mascara v ASM Oran — Goal Bounds - Home 1-3+ (0:1); Bolton Wanderers v Wrexham AFC — Corners - Over/Under Over 7.5 (1:0); Vitesse Arnhem v Helmond Sport — Helmond Sport Over/Under Over 0.5 (4:0) |
+| 2026-12-11 | HPN9CD | PT2RJ8 rm-10 | 29 | 15W/12L/2V/0P | DEAD | Arminia Bielefeld v 1 FC Kaiserslautern — Corners - Over/Under Over 8.5 (2:2); FC Arda Kardzhali v FK Hebar Pazardzhik — Over/Under Over 2.5 (1:0); FC Emmen v Jong PSV Eindhoven — Asian Handicap -1 Away (+1.0) (4:1); FC Kafr Qasim v Hapoel Kfar Shalem FC — Double Chance Home or Away (1:1); 1. FC Magdeburg v 1 FC Nuremberg — Corners - Over/Under Over 8.5 (1:1); Bangor FC v Linfield FC — 1X2 Away (1:1); Al-Ittihad Club v Al Ahli Saudi FC — Away or Over 2.5 Yes (1:1); Elche CF v Sevilla — Away or Over 2.5 Yes (0:0); Al Baqaa v Al Hussein Irbid — Away or Over 2.5 Yes (1:1); GC Mascara v ASM Oran — Goal Bounds - Home 1-3+ (0:1); Bolton Wanderers v Wrexham AFC — Corners - Over/Under Over 7.5 (1:0); Vitesse Arnhem v Helmond Sport — Helmond Sport Over/Under Over 0.5 (4:0) |
+| 2026-12-11 | P69E6K | PT2RJ8 rm-15 | 24 | 10W/12L/2V/0P | DEAD | Arminia Bielefeld v 1 FC Kaiserslautern — Corners - Over/Under Over 8.5 (2:2); FC Arda Kardzhali v FK Hebar Pazardzhik — Over/Under Over 2.5 (1:0); FC Emmen v Jong PSV Eindhoven — Asian Handicap -1 Away (+1.0) (4:1); FC Kafr Qasim v Hapoel Kfar Shalem FC — Double Chance Home or Away (1:1); 1. FC Magdeburg v 1 FC Nuremberg — Corners - Over/Under Over 8.5 (1:1); Bangor FC v Linfield FC — 1X2 Away (1:1); Al-Ittihad Club v Al Ahli Saudi FC — Away or Over 2.5 Yes (1:1); Elche CF v Sevilla — Away or Over 2.5 Yes (0:0); Al Baqaa v Al Hussein Irbid — Away or Over 2.5 Yes (1:1); GC Mascara v ASM Oran — Goal Bounds - Home 1-3+ (0:1); Bolton Wanderers v Wrexham AFC — Corners - Over/Under Over 7.5 (1:0); Vitesse Arnhem v Helmond Sport — Helmond Sport Over/Under Over 0.5 (4:0) |
+| 2026-12-12 | LUR37X | overnight 10x (10 legs) | 10 | 6W/3L/1V/0P | DEAD | Ibaraki Robots v Kawasaki Brave Thunders — Winner (incl. overtime) Home (63:80); Alvark Tokyo v Levanga Hokkaido — Over/Under (incl. overtime) 172.5 Over 172.5 (78:87); Central Coast Mariners v Brisbane Roar FC — Over/Under Over 1.5 (0:1) |
+| 2026-12-12 | RU7XJ0 | overnight 500x lottery (19 legs) | 19 | 12W/6L/1V/0P | DEAD | Ibaraki Robots v Kawasaki Brave Thunders — Winner (incl. overtime) Home (63:80); Alvark Tokyo v Levanga Hokkaido — Over/Under (incl. overtime) 172.5 Over 172.5 (78:87); Cairns Taipans v Brisbane Bullets — Winner (incl. overtime) Home (104:107); Shimizu S-Pulse v Vissel Kobe — Draw No Bet Away (3:2); Auckland FC v Sydney FC — Over/Under Over 1.5 (0:1); Akita Northern Happinets v Chiba Jets Funabashi — Winner (incl. overtime) Away (91:90) |
+| 2026-12-12 | TE2RYB | Sat 500x (21 legs) | 21 | 0W/0L/0V/21P | ALIVE |  |
+| 2026-12-12 | JTLA82 | Sat 5000x (31 legs) | 31 | 0W/0L/0V/31P | ALIVE |  |
+| 2026-12-12 | VX4MRG | Sat 50000x (42 legs) | 42 | 0W/0L/0V/42P | ALIVE |  |
+| 2026-12-12 | R8N6AR | Sat basketball max (32 legs) | 32 | 0W/0L/0V/32P | ALIVE |  |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
