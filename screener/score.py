@@ -87,16 +87,19 @@ def criteria(sel, H, A, HH, AA, X, row_h, row_a, sport='football'):
         c['h2h'] = None
     # league table: goals per game, home/away split when each side has 3+ such games
     c['table'] = None
-    if row_h and row_a and row_h.get('total', 0) >= 5 and row_a.get('total', 0) >= 5:
-        if row_h.get('home', 0) >= 3 and row_a.get('away', 0) >= 3:
-            gh, ga = row_h['home'], row_a['away']
-            lh = (row_h['goalsForHome'] / gh + row_a['goalsAgainstAway'] / ga) / 2
-            la = (row_a['goalsForAway'] / ga + row_h['goalsAgainstHome'] / gh) / 2
-        else:
-            gh, ga = row_h['total'], row_a['total']
-            lh = (row_h['goalsForTotal'] / gh + row_a['goalsAgainstTotal'] / ga) / 2
-            la = (row_a['goalsForTotal'] / ga + row_h['goalsAgainstTotal'] / gh) / 2
-        c['table'] = 100 * model_probs(lh, la, sport)[sel]
+    try:                                                  # some tables carry no goals or points columns
+        if row_h and row_a and row_h.get('total', 0) >= 5 and row_a.get('total', 0) >= 5:
+            if row_h.get('home', 0) >= 3 and row_a.get('away', 0) >= 3:
+                gh, ga = row_h['home'], row_a['away']
+                lh = (row_h['goalsForHome'] / gh + row_a['goalsAgainstAway'] / ga) / 2
+                la = (row_a['goalsForAway'] / ga + row_h['goalsAgainstHome'] / gh) / 2
+            else:
+                gh, ga = row_h['total'], row_a['total']
+                lh = (row_h['goalsForTotal'] / gh + row_a['goalsAgainstTotal'] / ga) / 2
+                la = (row_a['goalsForTotal'] / ga + row_h['goalsAgainstTotal'] / gh) / 2
+            c['table'] = 100 * model_probs(lh, la, sport)[sel]
+    except (KeyError, TypeError, ZeroDivisionError):
+        c['table'] = None
     # goals: scoring and conceding averages of the last 10
     c['goals'] = None
     if len(H) >= 6 and len(A) >= 6:
