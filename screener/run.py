@@ -101,7 +101,7 @@ def main():
         fixtures = feeds.fixtures(a.hours, log=log, saved=a.saved)                # step 1
     for fx in fixtures:
         fx['news'] = news.get(fx['eid']) or news.get(f"{fx['home']} v {fx['away']}")
-    priced_note = ''
+    priced_note, collected = '', len(fixtures)
     if a.source == 'sportradar':
         # No prices yet: score on statistics alone, then price only the strongest fixtures, slowly.
         blank = {s: (1.0, 0.0, '', '', '') for s in score.SELECTIONS}
@@ -175,7 +175,7 @@ def main():
     rep = [f'# Screen of {day} (next {a.hours:g} hours)', '', priced_note, '',
            '## Funnel', '',
            '| Step | Count |', '|---|---|',
-           f'| 1. Fixtures collected | {len(fixtures)} |',
+           f'| 1. Fixtures collected | {collected} |',
            f'| 2–7. Fixtures with data, selections scored | {sum(1 for _, rows, _ in done if rows)} fixtures, {len(scored)} selections |',
            f'| 8. Selections left after elimination | {len(kept)} on {len(best)} fixtures |',
            f'| 8. Shortlist (best selection per fixture) | {len(shortlist)} |',
