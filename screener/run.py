@@ -1,7 +1,7 @@
 """Run the ten-step screen on SportyBet's football fixtures. Standalone: uses only feeds.py and score.py.
 
   python3 screener/run.py [--hours 48] [--min-odds 1.20] [--max-odds 0] [--shortlist 40] [--final 20]
-                          [--news screener/news.json] [--out screener/out]
+                          [--news screener/news.json] [--out screener/out] [--saved page1.json ...]
 
 Writes screener/out/<UTC date>/: report.md, final.csv, shortlist.csv, all_scored.csv.gz and picks.json
 (picks.json is what grade.py settles afterwards).
@@ -87,11 +87,12 @@ def main():
     ap.add_argument('--news', default=os.path.join(feeds.HERE, 'news.json'))
     ap.add_argument('--out', default=os.path.join(feeds.HERE, 'out'))
     ap.add_argument('--threads', type=int, default=12)
+    ap.add_argument('--saved', nargs='*', help='saved raw replies of the fixture list, instead of calling SportyBet')
     a = ap.parse_args()
     log = lambda *x: print(*x, file=sys.stderr)
 
     news = json.load(open(a.news)) if os.path.exists(a.news) else {}
-    fixtures = feeds.fixtures(a.hours, log=log)                                   # step 1
+    fixtures = feeds.fixtures(a.hours, log=log, saved=a.saved)                                   # step 1
     for fx in fixtures:
         fx['news'] = news.get(fx['eid']) or news.get(f"{fx['home']} v {fx['away']}")
     with ThreadPoolExecutor(a.threads) as ex:                                     # steps 2-7

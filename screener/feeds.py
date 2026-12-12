@@ -19,26 +19,37 @@ def _curl(url, timeout=30):
     return json.JSONDecoder().raw_decode(r.stdout)[0]      # SportyBet appends trailing data
 
 
-def fixtures(hours, now=None, log=print):
-    """Every real football fixture kicking off in the next `hours` hours, with its prices."""
+def _page(page, log):
+    """One page of SportyBet's upcoming football list. Waits long on a rate limit: asking again lengthens the ban."""
+    url = f'{SPORTY}?sportId=sr:sport:1&marketId=1,18,29&pageSize=100&pageNum={page}'
+    for wait in (120, 300, 600, 900, 0):
+        try:
+            d = _curl(url)
+        except Exception:
+            d = None
+        if d and str(d.get('bizCode')) == '10000':
+            return d
+        if wait:
+            log(f'page {page}: {(d or {}).get("message", "no reply")}; waiting {wait}s')
+            time.sleep(wait)
+    raise RuntimeError(f'SportyBet fixture page {page} failed; the list would be incomplete')
+
+
+def fixtures(hours, now=None, log=print, saved=None):
+    """Every real football fixture kicking off in the next `hours` hours, with its prices.
+    `saved`: files holding raw replies of the list endpoint, read instead of calling SportyBet."""
     now = now or time.time()
     lo, hi = (now + 10 * 60) * 1000, (now + hours * 3600) * 1000
     out, seen = [], set()
-    for page in range(1, 80):
-        url = f'{SPORTY}?sportId=sr:sport:1&marketId=1,18,29&pageSize=100&pageNum={page}'
-        d = None
-        for attempt in range(6):
-            try:
-                d = _curl(url)
-            except Exception:
-                d = None
-            if d and str(d.get('bizCode')) == '10000':
-                break
-            wait = 60 * (attempt + 1)                      # SportyBet lengthens the ban if we keep asking
-            log(f'page {page}: {(d or {}).get("message", "no reply")}; waiting {wait}s')
-            time.sleep(wait)
-        else:
-            raise RuntimeError(f'SportyBet fixture page {page} failed; the list would be incomplete')
+    def replies():
+        if saved:
+            for fn in saved:
+                yield json.JSONDecoder().raw_decode(open(fn).read())[0]
+            return
+        for page in range(1, 80):
+            yield _page(page, log)
+            time.sleep(1.0)
+    for d in replies():
         tournaments = (d.get('data') or {}).get('tournaments') or []
         if not tournaments:
             break
@@ -60,7 +71,6 @@ def fixtures(hours, now=None, log=print):
                                 hid=str(e.get('homeTeamId', '')).split(':')[-1],
                                 aid=str(e.get('awayTeamId', '')).split(':')[-1],
                                 prices=_prices(e.get('markets') or [])))
-        time.sleep(1.0)
     log(f'fixtures collected: {len(out)}')
     return out
 
