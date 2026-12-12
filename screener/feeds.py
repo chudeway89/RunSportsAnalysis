@@ -75,6 +75,58 @@ def fixtures(hours, now=None, log=print, saved=None):
     return out
 
 
+def fixtures_sportradar(hours, now=None, log=print):
+    """The same fixture list from Sportradar's daily schedule, without prices (used when SportyBet's list is
+    rate-limited). Prices are added later, per fixture, with event_prices()."""
+    import datetime
+    now = now or time.time()
+    lo, hi = now + 10 * 60, now + hours * 3600
+    out, seen = [], set()
+    day = datetime.datetime.fromtimestamp(lo, datetime.timezone.utc).date()
+    last = datetime.datetime.fromtimestamp(hi, datetime.timezone.utc).date()
+    while day <= last + datetime.timedelta(days=1):         # the feed's days are Berlin days
+        data = gismo(f'sport_matches/1/{day.isoformat()}', 1800) or {}
+        for cat in (data.get('sport') or {}).get('realcategories') or []:
+            for tour in cat.get('tournaments') or []:
+                league = f"{cat.get('name', '')} / {tour.get('name', '')}"
+                for m in tour.get('matches') or []:
+                    uts = (m.get('_dt') or {}).get('uts') or 0
+                    t = m.get('teams') or {}
+                    h, a = t.get('home') or {}, t.get('away') or {}
+                    if m['_id'] in seen or not lo <= uts <= hi or (m.get('status') or {}).get('_id', 0) != 0:
+                        continue
+                    if m.get('postponed') or m.get('canceled') or any(v in league.lower() for v in VIRTUAL):
+                        continue
+                    seen.add(m['_id'])
+                    out.append(dict(eid=f"sr:match:{m['_id']}", start=uts, league=league,
+                                    utid=str(m.get('_utid', '')), season=str(m.get('_seasonid') or ''),
+                                    home=h.get('name', ''), away=a.get('name', ''), hid=_uid(h), aid=_uid(a),
+                                    prices={}))
+        day += datetime.timedelta(days=1)
+    log(f'fixtures collected (Sportradar schedule): {len(out)}')
+    return out
+
+
+def event_prices(eid, log=print):
+    """Prices of one fixture from SportyBet's event endpoint: {} when it is not offered, None when rate-limited."""
+    url = f'https://www.sportybet.com/api/ng/factsCenter/event?eventId={eid}&productId=3'
+    for wait in (90, 240, 0):
+        try:
+            d = _curl(url, 60)
+        except Exception:
+            d = None
+        code = str((d or {}).get('bizCode'))
+        if code == '10000':
+            data = d.get('data') or {}
+            return _prices(data.get('markets') or []) if data.get('status', 0) == 0 else {}
+        if code != '19411' and d is not None:
+            return {}                                       # SportyBet does not list this fixture
+        if wait:
+            log(f'{eid}: rate-limited; waiting {wait}s')
+            time.sleep(wait)
+    return None
+
+
 def _prices(markets):
     """{selection: (odds, house probability, marketId, specifier, outcomeId)} for the six selections scored."""
     want = {('1', None, 'Home'): 'HOME', ('1', None, 'Away'): 'AWAY',

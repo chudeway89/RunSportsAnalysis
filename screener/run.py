@@ -6,7 +6,7 @@
 Writes screener/out/<UTC date>/: report.md, final.csv, shortlist.csv, all_scored.csv.gz and picks.json
 (picks.json is what grade.py settles afterwards).
 """
-import argparse, csv, datetime, gzip, json, os, sys
+import argparse, csv, datetime, gzip, json, os, sys, time
 from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -24,7 +24,7 @@ def research(fx):
         H = feeds.team_games(fx['hid'], fx['start'])
         A = feeds.team_games(fx['aid'], fx['start'])
         X = feeds.h2h_games(fx['hid'], fx['aid'], fx['start'])
-        season = next((g['season'] for g in H if g['utid'] == fx['utid'] and g['season']), None)
+        season = fx.get('season') or next((g['season'] for g in H if g['utid'] == fx['utid'] and g['season']), None)
         row_h, row_a = feeds.table_rows(season, fx['hid'], fx['aid'])
     except Exception as x:
         return fx, [], f'data error: {x}'
@@ -87,6 +87,9 @@ def main():
     ap.add_argument('--news', default=os.path.join(feeds.HERE, 'news.json'))
     ap.add_argument('--out', default=os.path.join(feeds.HERE, 'out'))
     ap.add_argument('--threads', type=int, default=12)
+    ap.add_argument('--source', choices=('sportybet', 'sportradar'), default='sportybet')
+    ap.add_argument('--price-top', type=int, default=60)
+    ap.add_argument('--price-pace', type=float, default=5)
     ap.add_argument('--saved', nargs='*', help='saved raw replies of the fixture list, instead of calling SportyBet')
     a = ap.parse_args()
     log = lambda *x: print(*x, file=sys.stderr)
@@ -136,7 +139,7 @@ def main():
     for r in final:
         joint *= r['house_p'] / 100
     mean = lambda k, rows: sum(r[k] for r in rows) / len(rows) if rows else 0
-    rep = [f'# Screen of {day} (next {a.hours:g} hours)', '',
+    rep = [f'# Screen of {day} (next {a.hours:g} hours)', '', priced_note, '',
            '## Funnel', '',
            '| Step | Count |', '|---|---|',
            f'| 1. Fixtures collected | {len(fixtures)} |',
