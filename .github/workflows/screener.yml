@@ -1,0 +1,39 @@
+# Standalone ten-step screener: screen the next 24 hours of football and basketball, settle every past screen and
+# ticket, and learn from the settled history. It posts no tickets. GitHub runs schedules only from the default
+# branch, so this file does nothing until it is merged there; "Run workflow" works on any branch that has it.
+name: screener
+on:
+  schedule:
+    - cron: '20 5 * * *'     # 06:20 Africa/Lagos: the day's fixtures
+    - cron: '20 16 * * *'    # 17:20 Africa/Lagos: the evening and overnight fixtures
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: screener, cancel-in-progress: false}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Tests
+        run: python3 -m unittest discover -s screener/tests
+      - name: Screen football
+        run: python3 screener/run.py --sport football --hours 24 --tag=-ci
+      - name: Screen basketball
+        run: python3 screener/run.py --sport basketball --hours 24 --tag=-ci
+      - name: Settle and learn
+        run: |
+          python3 screener/grade.py > /dev/null
+          python3 screener/learn.py > /dev/null
+      - name: Commit
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add screener/out screener/learned.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "screener: automated run $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 15; done
+          exit 1

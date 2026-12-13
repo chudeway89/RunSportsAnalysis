@@ -46,6 +46,30 @@ class T(unittest.TestCase):
         c = score.criteria('HOME', H, A, H, A, [], None, None, 'basketball')
         self.assertEqual(c['form'], 100); self.assertGreater(c['goals'], 80)
 
+    def test_absences(self):
+        self.assertEqual(score.absence_adjust('HOME', 1, 4), 6)      # the away side misses three more
+        self.assertEqual(score.absence_adjust('AWAY', 1, 4), -6)
+        self.assertEqual(score.absence_adjust('HOME', 9, 0), -10)    # capped
+        self.assertEqual(score.absence_adjust('O25', 0, 9), 0)
+
+    def test_caps(self):
+        rows = [dict(eid=str(i), sel='O15', league=f'L{i % 6}', score=90 - i) for i in range(12)]
+        rows += [dict(eid=str(100 + i), sel='HOME', league=f'M{i}', score=60 - i) for i in range(12)]
+        rows.append(dict(eid='0', sel='HOME', league='L0', score=99))            # same fixture as the first row
+        got = score.pick_capped(rows, 10, lambda r: r['score'], 0.4, 2)
+        self.assertEqual(len(got), 8)                                            # two types, 40% each
+        self.assertEqual(sum(r['sel'] == 'O15' for r in got), 4)
+        self.assertEqual(sum(r['sel'] == 'HOME' for r in got), 4)
+        self.assertEqual(got[0]['sel'], 'HOME')                                  # fixture 0 enters once, by its best
+        self.assertEqual(len({r['eid'] for r in got}), 8)
+        self.assertEqual(len(score.pick_capped(rows, 10, lambda r: r['score'], 0, 2)), 10)
+
+    def test_learned_p(self):
+        c = dict(form=80, venue=None)
+        self.assertEqual(score.learned_p(70, c, 'football', 'O15', {}), 70)
+        L = dict(football=dict(b=dict(form=0.2, venue=0.5), **{'class': dict(O15=-2.0)}))
+        self.assertAlmostEqual(score.learned_p(70, c, 'football', 'O15', L), 70 + 0.2 * 10 - 2.0)
+
     def test_rest(self):
         k = 20 * 86400
         fresh, tired = [g(1, 0, uts=k - 7 * 86400)], [g(1, 0, uts=k - 2 * 86400)]

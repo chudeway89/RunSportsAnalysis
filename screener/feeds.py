@@ -20,10 +20,10 @@ def _curl(url, timeout=30):
     return json.JSONDecoder().raw_decode(r.stdout)[0]      # SportyBet appends trailing data
 
 
-def _page(page, log):
+def _page(page, log, waits=(120, 300, 600, 900)):
     """One page of SportyBet's upcoming football list. Waits long on a rate limit: asking again lengthens the ban."""
     url = f'{SPORTY}?sportId=sr:sport:1&marketId=1,18,29&pageSize=100&pageNum={page}'
-    for wait in (120, 300, 600, 900, 0):
+    for wait in (*waits, 0):
         try:
             d = _curl(url)
         except Exception:
@@ -36,7 +36,7 @@ def _page(page, log):
     raise RuntimeError(f'SportyBet fixture page {page} failed; the list would be incomplete')
 
 
-def fixtures(hours, now=None, log=print, saved=None):
+def fixtures(hours, now=None, log=print, saved=None, waits=(120, 300, 600, 900)):
     """Every real football fixture kicking off in the next `hours` hours, with its prices.
     `saved`: files holding raw replies of the list endpoint, read instead of calling SportyBet."""
     now = now or time.time()
@@ -48,7 +48,7 @@ def fixtures(hours, now=None, log=print, saved=None):
                 yield json.JSONDecoder().raw_decode(open(fn).read())[0]
             return
         for page in range(1, 80):
-            yield _page(page, log)
+            yield _page(page, log, waits)
             time.sleep(3.0)
     for d in replies():
         tournaments = (d.get('data') or {}).get('tournaments') or []
@@ -237,3 +237,49 @@ def result(eid):
     if st not in ('Ended', 'AET', 'AP'):
         return None
     return _score(m)
+
+
+def missing_players(eid, hid, aid):
+    """Injured and suspended players from Sportradar: (home out, away out, covered).
+    A player listed as missing counts 1, a doubtful one 0.5. Only the larger leagues are covered."""
+    d = gismo(f"match_missingplayers/{eid.split(':')[-1]}", 3 * 3600)
+    if not isinstance(d, dict):
+        return 0.0, 0.0, False
+    out = {str(hid): 0.0, str(aid): 0.0}
+    for p in d.get('players') or []:
+        team = str((p.get('uniqueteam') or {}).get('_id', ''))
+        st = p.get('status') or {}
+        if team in out:
+            out[team] += 1.0 if st.get('missing') else 0.5 if st.get('doubtful') else 0.0
+    return out[str(hid)], out[str(aid)], True
+
+
+RESULTS = os.path.join(HERE, 'out', 'results.json')
+
+
+def load_results():
+    """Final scores already seen, {event id: [home, away]}: kept on disk so that settling never depends on the
+    feed still serving an old match."""
+    try:
+        return json.load(open(RESULTS))
+    except Exception:
+        return {}
+
+
+def settle_all(eids, incl_ot=False, threads=12):
+    """Scores for the given events, from the store first and the feed for the rest; saves what is new."""
+    global INCL_OT
+    from concurrent.futures import ThreadPoolExecutor
+    store = load_results()
+    todo = sorted({e for e in eids if e not in store})
+    before, INCL_OT = INCL_OT, incl_ot
+    try:
+        with ThreadPoolExecutor(threads) as ex:
+            for eid, r in zip(todo, ex.map(result, todo)):
+                if r is not None:
+                    store[eid] = list(r)
+    finally:
+        INCL_OT = before
+    os.makedirs(os.path.dirname(RESULTS), exist_ok=True)
+    json.dump(store, open(RESULTS, 'w'), sort_keys=True)
+    return {e: store[e] for e in eids if e in store}

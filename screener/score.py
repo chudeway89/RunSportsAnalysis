@@ -5,7 +5,8 @@
   h2h       15%  hit rate in the last six meetings, shrunk towards form when meetings are few (step 2)
   table     15%  league table: goals for and against per game, home and away splits (step 3)
   goals     15%  recent scoring and conceding averages of the last 10 matches (step 6)
-  avail      5%  rest days and fixture congestion, plus optional manual team news (step 7)
+  avail      5%  rest days, fixture congestion, injuries and suspensions where the feed has them,
+                 plus optional manual team news (step 7)
 
 Selections scored: HOME win, AWAY win, Over 1.5 (O15), Over 2.5 (O25), Under 2.5 (U25), both teams to score (BTTS).
 Pure functions, no network.
@@ -110,6 +111,15 @@ def criteria(sel, H, A, HH, AA, X, row_h, row_a, sport='football'):
     return c
 
 
+def absence_adjust(sel, out_home, out_away):
+    """Points added to the availability criterion from injuries and suspensions (result selections only, +-10):
+    two points for each player the backed side is missing fewer than its opponent."""
+    if sel not in ('HOME', 'AWAY'):
+        return 0.0
+    adj = 2 * (out_away - out_home)
+    return max(-10.0, min(10.0, adj if sel == 'HOME' else -adj))
+
+
 def rest_adjust(sel, H, A, kickoff):
     """Points added to the availability criterion from rest and congestion (result selections only, +-10)."""
     if sel not in ('HOME', 'AWAY') or not H or not A:
@@ -133,3 +143,37 @@ def combine(c, avail_adjust=0.0):
     c = dict(c, avail=max(0.0, min(100.0, base + avail_adjust)))
     total = sum(WEIGHTS[k] for k in have) + WEIGHTS['avail']
     return (sum(WEIGHTS[k] * v for k, v in have.items()) + WEIGHTS['avail'] * c['avail']) / total, c
+
+
+CRITERIA = ('form', 'venue', 'h2h', 'table', 'goals')
+
+
+def learned_p(house_p, c, sport, sel, learned):
+    """The bookmaker's probability (0-100) moved by what learn.py found to hold: for each criterion a share `b`
+    of its gap to the price, plus a correction for the selection type. With nothing learned it is the price."""
+    L = (learned or {}).get(sport) or {}
+    p = house_p
+    for k, b in (L.get('b') or {}).items():
+        if c.get(k) is not None:
+            p += b * (c[k] - house_p)
+    p += (L.get('class') or {}).get(sel, 0.0)
+    return max(1.0, min(99.0, p))
+
+
+def pick_capped(rows, size, key, max_type_share=0.4, max_per_league=2):
+    """Greedy selection of `size` rows by `key` (highest first): one selection per fixture, at most
+    `max_type_share` of the list from one selection type, at most `max_per_league` from one league."""
+    cap = max(1, int(round(max_type_share * size))) if max_type_share else size
+    out, fixtures, types, leagues = [], set(), {}, {}
+    for r in sorted(rows, key=key, reverse=True):
+        if len(out) >= size:
+            break
+        if r['eid'] in fixtures or types.get(r['sel'], 0) >= cap:
+            continue
+        if max_per_league and leagues.get(r['league'], 0) >= max_per_league:
+            continue
+        out.append(r)
+        fixtures.add(r['eid'])
+        types[r['sel']] = types.get(r['sel'], 0) + 1
+        leagues[r['league']] = leagues.get(r['league'], 0) + 1
+    return out
