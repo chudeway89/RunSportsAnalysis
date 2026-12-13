@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-13 02:47 UTC. Totals: 31 won · 387 dead · 4 alive · 0 expired before settling · 55 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-13 10:49 UTC. Totals: 32 won · 390 dead · 0 alive · 0 expired before settling · 55 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 82 | 20 | 82 | 38.7 | -53% |
+| 1-7 legs | 84 | 21 | 84 | 41.2 | -51% |
 | 8-12 legs | 54 | 4 | 54 | 33.2 | -39% |
-| 13+ legs | 275 | 0 | 275 | 0.0 | -100% |
+| 13+ legs | 277 | 0 | 277 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -476,10 +476,10 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-12 | SZDNU9 | NXQHDM rm-10 | 29 | 16W/13L/0V/0P | DEAD | Fulham v Brentford — Asian Handicap 1 Home (+1.0) (0:2); Cologne v RB Leipzig — Away Team to Win Either Half Yes (4:1); Estoril Praia v Santa Clara Azores — Santa Clara Azores Over/Under Over 0.5 (2:0); Blackburn Rovers v Derby County — Blackburn Rovers Over/Under Over 0.5 (0:1); Cesena FC v Palermo FC — Over/Under Over 2 (0:1); Maccabi Tel Aviv FC v Hapoel Jerusalem FC — Over/Under Over 2.5 (0:0); WKS Slask Wroclaw v Gornik Zabrze — Away or Over 2.5 Yes (1:1); Haverfordwest County AFC v The New Saints FC — Over/Under Over 2.5 (0:2); Huddersfield v Leyton Orient London — Over/Under Over 2 (1:0); Luton v Wigan Athletic — Home Team to Win Either Half Yes (1:3); SK Sturm Graz II v Austria Salzburg — Over/Under Over 2 (1:0); Young Violets Wien v Wacker Innsbruck — Away or Over 2.5 Yes (0:0); Royal Francs Borains v Patro Eisden Maasmechelen — Over/Under Over 1.5 (0:1) |
 | 2026-12-12 | ZHHVLZ | NXQHDM rm-15 | 24 | 13W/11L/0V/0P | DEAD | Fulham v Brentford — Asian Handicap 1 Home (+1.0) (0:2); Estoril Praia v Santa Clara Azores — Santa Clara Azores Over/Under Over 0.5 (2:0); Blackburn Rovers v Derby County — Blackburn Rovers Over/Under Over 0.5 (0:1); Cesena FC v Palermo FC — Over/Under Over 2 (0:1); Maccabi Tel Aviv FC v Hapoel Jerusalem FC — Over/Under Over 2.5 (0:0); WKS Slask Wroclaw v Gornik Zabrze — Away or Over 2.5 Yes (1:1); Haverfordwest County AFC v The New Saints FC — Over/Under Over 2.5 (0:2); Huddersfield v Leyton Orient London — Over/Under Over 2 (1:0); Luton v Wigan Athletic — Home Team to Win Either Half Yes (1:3); Young Violets Wien v Wacker Innsbruck — Away or Over 2.5 Yes (0:0); Royal Francs Borains v Patro Eisden Maasmechelen — Over/Under Over 1.5 (0:1) |
 | 2026-12-12 | QGYLYJ | NXQHDM core 3 legs | 3 | 1W/2L/0V/0P | DEAD | Fulham v Brentford — Asian Handicap 1 Home (+1.0) (0:2); Royal Francs Borains v Patro Eisden Maasmechelen — Over/Under Over 1.5 (0:1) |
-| 2026-12-12 | Y3TBE3 | NBA night treble 1.92x | 3 | 1W/0L/0V/2P | ALIVE |  |
-| 2026-12-12 | ZRGLAS | night 7 legs 4.76x | 7 | 2W/0L/0V/5P | ALIVE |  |
-| 2026-12-13 | PNTW5R | Sun 50000x (48 legs) | 48 | 0W/0L/0V/48P | ALIVE |  |
-| 2026-12-13 | JYH7XB | Sun basketball max (40 legs) | 40 | 0W/0L/0V/40P | ALIVE |  |
+| 2026-12-12 | Y3TBE3 | NBA night treble 1.92x | 3 | 3W/0L/0V/0P | **WON** |  |
+| 2026-12-12 | ZRGLAS | night 7 legs 4.76x | 6 | 5W/1L/0V/0P | DEAD | Philadelphia 76ers v Orlando Magic — Handicap (incl. overtime) 8.5 Home (+8.5) (100:118) |
+| 2026-12-13 | PNTW5R | Sun 50000x (48 legs) | 48 | 6W/1L/0V/41P | DEAD | Yokohama F Marinos v V-Varen Nagasaki — Over/Under Over 1.5 (1:0) |
+| 2026-12-13 | JYH7XB | Sun basketball max (40 legs) | 40 | 8W/7L/0V/25P | DEAD | Adelaide 36ers v Sydney Kings — Over/Under (incl. overtime) 172.5 Over 172.5 (62:83); Nagoya Diamond Dolphins v Saga Ballooners — Over/Under (incl. overtime) 158.5 Over 158.5 (79:62); Shinshu Brave Warriors v Osaka Evessa — Over/Under (incl. overtime) 148.5 Over 148.5 (66:72); Kyoto Hannaryz v Kobe Storks — Over/Under (incl. overtime) 152.5 Over 152.5 (72:65); San-En Neophoenix v Gunma Crane Thunders — Over/Under (incl. overtime) 152.5 Over 152.5 (69:79); Utsunomiya Brex v Sun Rockers Shibuya — Over/Under (incl. overtime) 156.5 Over 156.5 (72:82); Nagasaki Velca v Shiga Lakestars — Over/Under (incl. overtime) 157.5 Over 157.5 (89:68) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
