@@ -1,19 +1,19 @@
 # Screener results
 
-156 of 160 listed selections settled.
+167 of 200 listed selections settled.
 
 ## Basketball selections by stage
 
 | Group | Settled | Won | Win rate | Price implied | Mean score | Flat-stake return |
 |---|---|---|---|---|---|---|
 | final | 20 | 14 | 70.0% | 68.2% | 69.4 | -0.9% |
-| shortlist | 19 | 8 | 42.1% | 49.7% | 54.9 | -33.4% |
+| shortlist | 20 | 8 | 40.0% | 49.6% | 55.1 | -36.7% |
 
 ## Basketball selections by score band
 
 | Group | Settled | Won | Win rate | Price implied | Mean score | Flat-stake return |
 |---|---|---|---|---|---|---|
-| 0–60 | 16 | 6 | 37.5% | 47.0% | 53.9 | -39.1% |
+| 0–60 | 17 | 6 | 35.3% | 47.1% | 54.2 | -42.7% |
 | 60–70 | 14 | 10 | 71.4% | 64.4% | 64.1 | +4.1% |
 | 70–80 | 8 | 6 | 75.0% | 72.2% | 73.9 | +1.9% |
 | 80–90 | 1 | 0 | 0.0% | 77.1% | 80.1 | -100.0% |
@@ -29,17 +29,17 @@
 
 | Group | Settled | Won | Win rate | Price implied | Mean score | Flat-stake return |
 |---|---|---|---|---|---|---|
-| final | 60 | 44 | 73.3% | 76.4% | 83.4 | -7.2% |
-| shortlist | 57 | 43 | 75.4% | 71.2% | 74.2 | +0.7% |
+| final | 64 | 47 | 73.4% | 75.9% | 82.9 | -6.2% |
+| shortlist | 63 | 46 | 73.0% | 70.5% | 73.9 | -2.6% |
 
 ## Football selections by score band
 
 | Group | Settled | Won | Win rate | Price implied | Mean score | Flat-stake return |
 |---|---|---|---|---|---|---|
-| 0–60 | 0 | – | – | – | – | – |
-| 60–70 | 13 | 6 | 46.2% | 65.2% | 68.5 | -31.5% |
-| 70–80 | 47 | 37 | 78.7% | 72.1% | 74.8 | +5.6% |
-| 80–90 | 54 | 41 | 75.9% | 77.3% | 84.3 | -5.9% |
+| 0–60 | 2 | 0 | 0.0% | 46.6% | 55.0 | -100.0% |
+| 60–70 | 14 | 7 | 50.0% | 64.4% | 68.0 | -24.1% |
+| 70–80 | 51 | 40 | 78.4% | 72.1% | 74.9 | +5.2% |
+| 80–90 | 57 | 43 | 75.4% | 77.2% | 84.3 | -6.3% |
 | 90–100 | 3 | 3 | 100.0% | 76.7% | 91.5 | +25.0% |
 
 ## Football final lists by screen
@@ -49,6 +49,7 @@
 | 2026-12-12 | 20 | 16 | 80.0% | 75.7% | 84.3 | +3.0% |
 | 2026-12-12-night | 20 | 12 | 60.0% | 76.2% | 80.7 | -23.1% |
 | 2026-12-13-sunday | 20 | 16 | 80.0% | 77.3% | 85.2 | -1.4% |
+| 2026-12-13_2038_football | 4 | 3 | 75.0% | 68.5% | 74.9 | +8.7% |
 
 ## Tickets
 
