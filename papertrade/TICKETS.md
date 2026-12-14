@@ -1,13 +1,13 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-13 10:49 UTC. Totals: 32 won · 390 dead · 0 alive · 0 expired before settling · 55 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-14 02:34 UTC. Totals: 32 won · 391 dead · 1 alive · 0 expired before settling · 55 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
 | 1-7 legs | 84 | 21 | 84 | 41.2 | -51% |
-| 8-12 legs | 54 | 4 | 54 | 33.2 | -39% |
+| 8-12 legs | 55 | 4 | 55 | 33.2 | -40% |
 | 13+ legs | 277 | 0 | 277 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
@@ -480,6 +480,8 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-12 | ZRGLAS | night 7 legs 4.76x | 6 | 5W/1L/0V/0P | DEAD | Philadelphia 76ers v Orlando Magic — Handicap (incl. overtime) 8.5 Home (+8.5) (100:118) |
 | 2026-12-13 | PNTW5R | Sun 50000x (48 legs) | 48 | 6W/1L/0V/41P | DEAD | Yokohama F Marinos v V-Varen Nagasaki — Over/Under Over 1.5 (1:0) |
 | 2026-12-13 | JYH7XB | Sun basketball max (40 legs) | 40 | 8W/7L/0V/25P | DEAD | Adelaide 36ers v Sydney Kings — Over/Under (incl. overtime) 172.5 Over 172.5 (62:83); Nagoya Diamond Dolphins v Saga Ballooners — Over/Under (incl. overtime) 158.5 Over 158.5 (79:62); Shinshu Brave Warriors v Osaka Evessa — Over/Under (incl. overtime) 148.5 Over 148.5 (66:72); Kyoto Hannaryz v Kobe Storks — Over/Under (incl. overtime) 152.5 Over 152.5 (72:65); San-En Neophoenix v Gunma Crane Thunders — Over/Under (incl. overtime) 152.5 Over 152.5 (69:79); Utsunomiya Brex v Sun Rockers Shibuya — Over/Under (incl. overtime) 156.5 Over 156.5 (72:82); Nagasaki Velca v Shiga Lakestars — Over/Under (incl. overtime) 157.5 Over 157.5 (89:68) |
+| 2026-12-13 | UHETBZ | Sun night 10x (9 legs 11.55x) | 9 | 3W/3L/0V/3P | DEAD | Chicago Bulls v Houston Rockets — Winner (incl. overtime) Away (115:107); Independiente Santa Fe v CA Bucaramanga — Draw No Bet Home (0:2); Alianza Lima v Universitario de Deportes — Over/Under Over 1.5 (6:6) |
+| 2026-12-13 | YK3WT3 | user 7-draw card rebook (4430x) | 7 | 1W/0L/0V/6P | ALIVE |  |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
