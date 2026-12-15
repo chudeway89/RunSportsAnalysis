@@ -10,7 +10,7 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
 
 ## 1. Day protocol (status check + full ticket set in ONE session, token-lean)
 1. **Status (≤3 commands):** work ONLY on `claude/sports-accumulator-analysis-8su67` (the default branch, where CI runs; single branch since Nov 9). If the session started on another branch, `git checkout claude/sports-accumulator-analysis-8su67`. `git pull` first (on conflicts in generated files, take theirs).
-   - Read `papertrade/status.json`, the last `## Day` block of `papertrade/JOURNAL.md`, and the top of `papertrade/TICKETS.md`.
+   - Read `papertrade/status.json`, the last `## Day` block of `papertrade/JOURNAL.md`, the top of `papertrade/TICKETS.md`, and `papertrade/SCORECARD.md` (verdict, t and stake per odds band).
    - **Then run `cd engine && python3 settle_tickets.py` locally** (see §8).
    - Report: last run, ok flag, graded total, markets passing, last tickets and results.
 2. **Prep (no LLM tokens):** `cd engine && ./daypack.sh <tag> [endHourUTC]`. This runs:
@@ -147,6 +147,11 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
    - Fresh fixture evidence beats regime patterns.
 6. **Trims of user spray-codes have never won (0 for ~40).** Every user-code win came from a pulled core or a full conversion edit: GDUEQL, W0G4PD, XREM4T, Y1UUTT, TTY0X8, ZHY132, TYVR3E, XKGCXS, SQWZVZ, VE2ZFT, T5M0KD, L712D2, LVJ6ZZ, Q9T3U1.
 7. **Paper trade** (125k graded outcomes): only team corners home (900300) passes, at +4% ROI on 1,396 picks, and only just (model log-loss = house). Basketball handicaps slipped to FAIL. Corners 166, cards and away corners fail.
+8. **Scorecard, Dec 15** (`SCORECARD.md`; 3,286 cleanly priced decided legs, errors clustered by day):
+   - Result minus price paid, per leg: +1.4pp under 1.30 (t 1.3), +3.6pp at 1.30–1.59 (t 2.1), +7.2pp at 1.60–2.19 (t 2.8). **No band clears t ≥ 3, so every band is a LEAD, not proof.** Evidence level 2 of 4.
+   - The edge is shrinking: +8.6pp in October, +5.6pp in November, +5.0pp in December.
+   - Legs under 1.30 need about 5,600 legs to prove; they are the weakest value and the main padding of long tickets.
+   - The same legs staked alone grow a bankroll in the replay; the 423 settled tickets as actually played won 26 times and returned −81% per unit staked.
 
 ## 5. Binding rules (each has repeated ledger evidence; history in docs/HISTORY.md)
 **Shape and money**
@@ -164,6 +169,16 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
   - Max ONE Under per core.
   - No more than 3 home-favourite 1X2s from one European night.
 - **S4 Honesty:** always give the true joint probability. Never call a ticket "sure" (the "sure 10" KE0C1H died 9/10). Largest stake on the shortest ticket.
+
+**Proof and sizing (Dec 15, from the statistics guide; measured nightly in `SCORECARD.md`)**
+- **P1 Judge by result minus price, never by win rate.** Winning 87% at 1.19 is break-even plus 1pp. A band, class or rule is PROVEN only at t ≥ 3 (errors clustered by day) and positive in both halves; below that it is a LEAD.
+- **P2 Count every idea.** Add each new rule, market or model to `papertrade/IDEAS.md` before looking at its result. No new rule from fewer than the "legs needed" the scorecard shows for an edge of that size.
+- **P3 Name the number.** Every leg gets our probability and a one-line reason before posting (`forecast_log`). Start from the house probability (the base rate) and move it only for a named piece of evidence; a move of more than 15pp is a skip (R5).
+- **P4 Edge must beat cost plus error.** Take a leg only when our p − house p exceeds its margin (about 3pp) plus our own error. With research p good to about ±5pp, a research edge under 8pp is noise: use the leg for its price, not for the "edge".
+- **P5 Stake by evidence.** PROVEN band: a quarter of Kelly at the shrunk edge, at most 2% per single. LEAD: at most 0.5% per single. Anything else: none. At most 15% of the bankroll on one day (one day's slate is one theme). An accumulator counts as one bet at its joint probability; Kelly on a 20-leg ticket is a fraction of 1%.
+- **P6 Prefer the middle of the range.** Legs at 1.30–2.19 carry the measured edge; legs under 1.30 are padding with a large rare loss (many small wins, one big loss). No ticket may be more than half legs under 1.30 (`build_tickets.py` enforces it).
+- **P7 Closing line value.** `settle_tickets.py` stores the last price before kick-off. Prices moving our way after posting is the earliest sign a selection method works; moving against us for a month is the earliest sign it has stopped.
+- **P8 Do not size up on weak evidence.** Stakes rise only when a band reaches evidence level 3 (t ≥ 3), and again at level 4 (holds in the later half with positive closing line value).
 
 **Regime and research**
 - **R1 Regime gate:** classify the board first.
@@ -219,7 +234,7 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
 
 ## 6. Open experiments (grade weekly in JOURNAL/CLASSES; promote or drop on data only)
 - **E1 Singles sheet:** daily legs passing §5 at 1.20–2.2, staked 1% flat as singles; logged in `papertrade/singles.txt` (create on first use) and settled like tickets.
-  - Pass: ≥300 singles, ROI > 0 by ≥2 SE, positive in both halves.
+  - Pass: ≥300 singles, result minus price at t ≥ 3 (P1), positive in both halves. Stake per P5 while it is a LEAD.
   - Fail (ROI < −5% after 300): drop, and accept that no format beats the margin.
 - **E2 Team corners home (900300) singles at model EV ≥ 1.2,** one per event, with a news veto.
 - **E3 Doubles** of two E1 singles (~2.5–5x) as the "real odds" product, versus the 4–6 leg core.
@@ -249,3 +264,4 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
 5. Measure money, not tickets: ROI by format on first-seen odds is the scoreboard. Hit rate and "wins" mislead.
 6. The user's own short-priced selections have been our best raw material. Edit and convert them; don't trim them.
 7. Ask for the honest answer when the user wants huge odds: state the 1-in-X, build it clean, keep it ≤5% of stake.
+8. A win rate means nothing without the price paid. The scorecard's result-minus-price, its t and its "legs needed" decide what is proven; nothing was at t ≥ 3 on Dec 15.

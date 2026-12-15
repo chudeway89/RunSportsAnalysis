@@ -1,6 +1,6 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-15 20:53 UTC. Totals: 33 won · 397 dead · 1 alive · 0 expired before settling · 55 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-15 21:07 UTC. Totals: 33 won · 397 dead · 1 alive · 0 expired before settling · 55 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 

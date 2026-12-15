@@ -73,6 +73,7 @@ def build(cands,target,used,ctry_cap=4,max_unders=1,over_frac=0.4,sport_cap=None
         if l['kind'] in 'OU' and lt[(l['lg'],l['kind'])]>=2: continue
         n=len(T)+len(B)
         if l['kind']=='O' and n>=5 and sum(x['kind']=='O' for x in T+B)+1>over_frac*(n+1): continue
+        if l['odds']<1.3 and n>=3 and sum(x['odds']<1.3 for x in T+B)+1>0.5*(n+1): continue      # P6: at most half the legs under 1.30
         T.append(l);o*=l['odds'];cc[l['ctry']]+=1;sc[l['sport']]+=1;u+=l['kind']=='U';o15+=is_o15(l)
         if l['kind'] in 'OU': lt[(l['lg'],l['kind'])]+=1
     return T

@@ -99,6 +99,13 @@ class Learning(unittest.TestCase):
         q,adj=build_tickets.adjust(l,L,'Over'); self.assertAlmostEqual(q,0.82); self.assertEqual(adj,0.02)
         q,adj=build_tickets.adjust(l,{},'Over'); self.assertEqual((q,adj),(0.80,0.0))
 
+class Builder(unittest.TestCase):
+    def test_at_most_half_the_legs_are_under_1_30(self):     # P6: short prices are padding with a rare large loss
+        mk=lambda i,o:dict(eid=f'e{i}',ctry=f'c{i}',sport='football',kind='R',lg=f'l{i}',odds=o,cost=i,mid='1',desc='Home',spec='')
+        cands=[mk(i,1.2) for i in range(12)]+[mk(20+i,1.5) for i in range(12)]
+        T=build_tickets.build(cands,50,set())
+        self.assertLessEqual(sum(l['odds']<1.3 for l in T),len(T)/2+1e-9); self.assertGreater(len(T),6)
+
 class Scorecard(unittest.TestCase):
     def _rows(self):
         rows=[]
@@ -116,7 +123,21 @@ class Scorecard(unittest.TestCase):
         self.assertAlmostEqual(b['edge'],0.04); self.assertAlmostEqual(b['need'],1/1.25-0.76); self.assertAlmostEqual(b['roi'],0.0)
         self.assertLess(b['shrunk'],b['edge']); self.assertGreater(b['shrunk'],0)
         self.assertEqual(sc.verdict(0.04,0.004,0.03,0.04,0.04),'PROVEN'); self.assertEqual(sc.verdict(0.04,0.02,0.03,0.05,0.03),'LEAD')
+        self.assertEqual(sc.verdict(0.04,0.004,0.03,0.04,0.04,bar=3),'LEAD')        # 2.5 standard errors clears 2 but not 3
         self.assertEqual(sc.verdict(-0.02,0.01,0.03,0,0),'LOSING'); self.assertEqual(sc.verdict(0.02,0.02,0.03,0,0),'NOT SHOWN')
+    def test_proof_and_sizing(self):
+        import scorecard as sc
+        self.assertAlmostEqual(sc.t_bar(1),1.645,2); self.assertAlmostEqual(sc.t_bar(100),3.29,2)
+        self.assertAlmostEqual(sc.legs_needed(0.05,0.45),440,-1); self.assertEqual(sc.legs_needed(0,0.45),float('inf'))   # the guide's table
+        self.assertAlmostEqual(sc.kelly(0.55,2.0),0.10); self.assertEqual(sc.kelly(0.50,2.0),0.0)
+        self.assertAlmostEqual(sc.kelly(0.48,1/0.40),(0.48-0.40)/(1-0.40))                                               # = (p-c)/(1-c)
+        b=sc.score(self._rows())['bands']['<1.30']
+        self.assertEqual(b['stake'],0.0); self.assertEqual(b['level'],1)            # 80% winners at 1.25 only breaks even: no stake
+    def test_simulation_is_repeatable_and_respects_the_day_cap(self):
+        import scorecard as sc
+        rows=self._rows(); a=sc.simulate(rows,lambda l:0.05); b=sc.simulate(rows,lambda l:0.05)
+        self.assertEqual(a,b); self.assertAlmostEqual(a['median'],1.0,2)             # zero-edge record ends where it started
+        self.assertIsNone(sc.simulate(rows[:30],lambda l:0.01))                      # under 10 days: no simulation
     def test_brier_skill_of_our_forecasts(self):
         import scorecard as sc
         rows=self._rows(); F={l['key']:dict(p=0.80) for l in rows}

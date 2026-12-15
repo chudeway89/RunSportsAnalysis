@@ -10,7 +10,7 @@ T,M='../papertrade/tickets.txt','../papertrade/TICKETS.md'
 # Persistent leg ledger: share codes expire after ~10 days, so every leg is kept in papertrade/legs.jsonl with the odds and
 # house probability first seen (= posting price; later fetches show drifted odds, L47) and its result once settled.
 LJ='../papertrade/legs.jsonl'
-LEGS={}
+LEGS={}; NOWMS=int(dt.datetime.now(dt.timezone.utc).timestamp()*1000)
 if os.path.exists(LJ):
     for l in open(LJ): r=json.loads(l); LEGS[r['key']]=r
 def leg_class(sport,mid,spec,desc):
@@ -68,10 +68,17 @@ for line in itertools.chain(open(T),open('../papertrade/singles.txt') if os.path
     for o in d.get('outcomes',[]):
         mk=o['markets'][0]; oc=mk['outcomes'][0]; w=oc.get('isWinning'); rf=float(oc.get('refundFactor') or 0)
         key=f"{o['eventId']}|{mk['id']}|{mk.get('specifier') or ''}|{oc['id']}"
+        isnew=key not in LEGS
         r=LEGS.setdefault(key,dict(key=key,first_code=code,posted=day,ko=o.get('estimateStartTime'),sport=(o.get('sport') or {}).get('id'),
             lg=((o.get('sport') or {}).get('category') or {}).get('name','')+' / '+(((o.get('sport') or {}).get('category') or {}).get('tournament') or {}).get('name',''),
             fx=f"{o['homeTeamName']} v {o['awayTeamName']}",mid=str(mk['id']),spec=mk.get('specifier') or '',pick=oc.get('desc'),
             odds=float(oc.get('odds') or 0),hp=float(oc.get('probability') or 0),res=None))
+        # Closing line value: the last price seen before kick-off on a later fetch than the first.  If prices keep moving
+        # towards our side after we took them, the market agrees with us; that shows up far sooner than profit does.
+        co=float(oc.get('odds') or 0); cp=float(oc.get('probability') or 0)
+        if isnew: r['seen_at']=NOWMS
+        elif w is None and (o.get('estimateStartTime') or 0)>NOWMS and mk.get('status')==0 and co>1 and 0.88<=cp*co<=1.0:
+            r.update(close_odds=co,close_hp=cp,close_at=NOWMS)
         if w is not None: r['score']=o.get('setScore')
         if w==1: r['res']='W'; W+=1; ret*=r['odds']
         elif w==0 and rf>0: r['res']='V'; V+=1
