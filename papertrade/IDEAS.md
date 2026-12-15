@@ -18,3 +18,4 @@ the outcome later. Never delete a failed idea.
 | 10 | Trims of user codes (remove 5/10/15) | Oct 2026 | 0 wins in about 45 | – |
 | 11 | Draw accumulators | Nov 2026 | 13% hit rate against 31% priced | – |
 | 12 | 82 hand-written leg rules (L1–L82) | Jun–Nov 2026 | Most were reactions to variance; survivors are in CLAUDE.md §5 | 1–2 |
+| 13 | NHL legs on tickets (favourite incl. OT, regulation win-or-draw, +1.5, Over 4.5), picked on goalie and rest news | 15 Dec 2026 | Open: first ticket G4GC1V | 1 |
