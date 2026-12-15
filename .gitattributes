@@ -4,3 +4,4 @@ papertrade/LOG.md merge=union
 papertrade/tape/*.csv.gz binary
 papertrade/singles.txt merge=union
 papertrade/learning_log.jsonl merge=union
+papertrade/forecasts.jsonl merge=union

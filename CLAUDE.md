@@ -36,6 +36,8 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
    - each ticket (code, legs, odds, honest 1-in-X);
    - the key research with sources;
    - the staking line (§7).
+- **Forecast log (Dec 15):** before posting, give every leg your own probability `mp` and a one-line reason, and write them with `forecast_log.log(legs, code, date)` (→ `papertrade/forecasts.jsonl`; `build_tickets.py --post` does it itself). A leg with no number and no reason is not a pick. `scorecard.py` grades these against the house.
+- **Edge test per leg:** a leg pays only if (our p − house p) is larger than the margin in its price (1/odds − house p, about 3pp) plus our own error. The scorecard's shrunk edge per odds band is the most we may assume.
 - **Budget:** about 12 extended searches and about 25 tool calls for a full Saturday. Never post before reviewing the dry run.
 
 ## 2. SportyBet API (confirmed)
@@ -112,6 +114,7 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
   - `tape_grade.py 6`: settles the last 6 kick-off days (and any day with no partition) → `engine/cache/tape_graded/`. `tape_grade.py all` rebuilds everything.
   - `tape_report.py` → `TAPE.md`; `learn.py` → `LEARNED.md`, `learned.json`, `learning_log.jsonl`.
   - `settle_tickets.py` → `ticket_ledger.jsonl` (permanent), `TICKETS.md`, `CLASSES.md`, `legs.jsonl`; `journal.py` → `JOURNAL.md`.
+  - `scorecard.py` → `SCORECARD.md`, `scorecard.json`: Brier and log loss, calibration bins, and edge against the margin per odds band (shrunk by sample size, error clustered by day). Read it at every status check.
 - **Ticket builder:** `build_tickets.py --board <board.json> --research '<glob>' --targets 50,500 [--nest] [--sport basketball] [--exclude file] [--post]`. It applies the §5 gates, re-prices live, drops legs that drifted, ranks by house probability plus the learned correction, posts, verifies every leg's identity and appends the code to `tickets.txt`. Do not write a new dated build script.
 - **Checks:** `cd engine && python3 -m unittest discover -s tests` (also run by `ci.yml` on every push).
 

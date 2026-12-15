@@ -99,4 +99,34 @@ class Learning(unittest.TestCase):
         q,adj=build_tickets.adjust(l,L,'Over'); self.assertAlmostEqual(q,0.82); self.assertEqual(adj,0.02)
         q,adj=build_tickets.adjust(l,{},'Over'); self.assertEqual((q,adj),(0.80,0.0))
 
+class Scorecard(unittest.TestCase):
+    def _rows(self):
+        rows=[]
+        for d in range(20):
+            for i in range(10):
+                rows.append(dict(key=f'k{d}_{i}',posted=f'2026-11-{d+1:02d}',odds=1.25,hp=0.76,y=1.0 if i<8 else 0.0,res='W' if i<8 else 'L'))
+        return rows
+    def test_bad_price_rows_are_excluded(self):
+        import scorecard as sc
+        self.assertTrue(sc.clean(dict(res='W',odds=1.25,hp=0.76))); self.assertFalse(sc.clean(dict(res='W',odds=1.25,hp=0.40)))
+        self.assertFalse(sc.clean(dict(res='V',odds=1.25,hp=0.76)))
+    def test_edge_need_and_shrinkage(self):
+        import scorecard as sc
+        b=sc.score(self._rows())['bands']['<1.30']
+        self.assertAlmostEqual(b['edge'],0.04); self.assertAlmostEqual(b['need'],1/1.25-0.76); self.assertAlmostEqual(b['roi'],0.0)
+        self.assertLess(b['shrunk'],b['edge']); self.assertGreater(b['shrunk'],0)
+        self.assertEqual(sc.verdict(0.04,0.004,0.03,0.04,0.04),'PROVEN'); self.assertEqual(sc.verdict(0.04,0.02,0.03,0.05,0.03),'LEAD')
+        self.assertEqual(sc.verdict(-0.02,0.01,0.03,0,0),'LOSING'); self.assertEqual(sc.verdict(0.02,0.02,0.03,0,0),'NOT SHOWN')
+    def test_brier_skill_of_our_forecasts(self):
+        import scorecard as sc
+        rows=self._rows(); F={l['key']:dict(p=0.80) for l in rows}
+        u=sc.score(rows,F)['ours']; self.assertGreater(u['skill'],0); self.assertAlmostEqual(u['brier_ours'],0.16)
+    def test_forecast_log_writes_once_and_never_after_kickoff(self):
+        import forecast_log as fl,time
+        with tempfile.TemporaryDirectory() as d:
+            p=os.path.join(d,'f.jsonl'); now=time.time()*1000
+            legs=[dict(eid='sr:match:1',mid='18',spec='total=1.5',oid='12',mp=0.8,ko=now+3.6e6),dict(eid='sr:match:2',mid='1',spec='',oid='1',mp=0.7,ko=now-1)]
+            self.assertEqual(fl.log(legs,'AAAAAA','2026-12-16',p),1); self.assertEqual(fl.log(legs,'BBBBBB','2026-12-16',p),0)
+            self.assertEqual(len(open(p).readlines()),1)
+
 if __name__=='__main__': unittest.main()

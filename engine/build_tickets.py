@@ -188,6 +188,8 @@ def main():
             if code and ok:
                 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','papertrade','tickets.txt'),'a') as f:
                     f.write(f"{code}  {a.date}  {a.label} {t:g}x ({len(T)} legs, 1 in {1/P:,.0f})\n")
+                from forecast_log import log as flog      # our probability, on file before kick-off, graded later by scorecard.py
+                flog([dict(eid=l['eid'],mid=l['mid'],spec=l.get('spec'),oid=l['oid'],mp=l.get('mp',l['q']),hp=l['p'],odds=l['odds'],ko=l.get('start')) for l in T],code,a.date)
         out.append(rec)
     json.dump(out,open('cache/tickets_last.json','w'),indent=1)
 

@@ -37,6 +37,9 @@ if os.path.exists(TL):
         if l.strip(): r=json.loads(l); LED[r['code']]=r
 CODE=re.compile(r'^[A-Z0-9]{4,10}$')
 rows,tot=[],collections.Counter()
+def fresh(day,days=16):
+    try: return (dt.datetime.utcnow().date()-dt.date.fromisoformat(day)).days<=days
+    except Exception: return False
 def row(t):
     res=f"{t['W']}W/{t['L']}L/{t['V']}V/{t['P']}P" if t.get('legs') else '–'
     st={'WON':'**WON**'}.get(t['status'],t['status'])
@@ -47,7 +50,9 @@ for line in itertools.chain(open(T),open('../papertrade/singles.txt') if os.path
     code,*rest=line.split(); day=rest[0] if rest else '?'; lab=' '.join(rest[1:])  # tolerate a bare code (Oct 28 bug)
     if not CODE.match(code): print('skipping malformed code',repr(code)[:20]); continue   # codes go into a URL
     t=LED.get(code)
-    if t and t['status'] in ('WON','DEAD'):
+    # A dead ticket is still fetched while it has unsettled legs and its code is alive (about 2 weeks): otherwise every leg
+    # that was pending when the first loss came in stays unsettled for ever and is lost to the scorecard (636 legs by Dec 15).
+    if t and (t['status']=='WON' or (t['status']=='DEAD' and not (t.get('P') and fresh(day)))):
         t.update(day=day,label=lab); rows.append(row(t)); tot[t['status']]+=1; continue
     resp=curl_get(f'https://www.sportybet.com/api/ng/orders/share/{code}')
     d=(resp or {}).get('data')
