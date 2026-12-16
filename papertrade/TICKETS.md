@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-16 11:09 UTC. Totals: 33 won · 399 dead · 0 alive · 0 expired before settling · 55 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-16 20:25 UTC. Totals: 34 won · 404 dead · 2 alive · 0 expired before settling · 53 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 86 | 22 | 86 | 42.5 | -51% |
-| 8-12 legs | 58 | 4 | 58 | 33.2 | -43% |
-| 13+ legs | 281 | 0 | 281 | 0.0 | -100% |
+| 1-7 legs | 88 | 23 | 88 | 44.1 | -50% |
+| 8-12 legs | 59 | 4 | 59 | 33.2 | -44% |
+| 13+ legs | 284 | 0 | 284 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -67,8 +67,8 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-10-24 | U1JNV8 | T5000 27 legs 6,673x | 27 | 21W/4L/2V/0P | DEAD | Trabzonspor Basketbol v Esenler Erokspor — Over/Under (incl. overtime) 171.5 Under 171.5 (90:93); Como 1907 v Sassuolo — Over/Under Over 2.5 (2:0); Gil Vicente Barcelos v Porto — Over/Under Over 1.5 (0:1); Al-Riyadh SC v Al-Taawoun FC — Asian Handicap -0.5 Away (+0.5) (2:1) |
 | 2026-10-24 | LGJK18 | T50000 34 legs 60,973x | 34 | 26W/6L/2V/0P | DEAD | Trabzonspor Basketbol v Esenler Erokspor — Over/Under (incl. overtime) 171.5 Under 171.5 (90:93); Como 1907 v Sassuolo — Over/Under Over 2.5 (2:0); Gil Vicente Barcelos v Porto — Over/Under Over 1.5 (0:1); Al-Riyadh SC v Al-Taawoun FC — Asian Handicap -0.5 Away (+0.5) (2:1); Asteras Tripolis v APO Levadiakos FC — Over/Under Over 1.5 (0:0); POT Iraklis v AE Kifisia FC — AE Kifisia FC Over/Under Under 1.5 (2:3) |
 | 2026-10-24 | LJCZ26 | MAX 48 legs 4,902,874x | 48 | 35W/11L/2V/0P | DEAD | Trabzonspor Basketbol v Esenler Erokspor — Over/Under (incl. overtime) 171.5 Under 171.5 (90:93); Como 1907 v Sassuolo — Over/Under Over 2.5 (2:0); Gil Vicente Barcelos v Porto — Over/Under Over 1.5 (0:1); Al-Riyadh SC v Al-Taawoun FC — Asian Handicap -0.5 Away (+0.5) (2:1); Asteras Tripolis v APO Levadiakos FC — Over/Under Over 1.5 (0:0); POT Iraklis v AE Kifisia FC — AE Kifisia FC Over/Under Under 1.5 (2:3); Dundee United v Aberdeen — Over/Under Under 3.5 (3:2); BSC Young Boys v FC St. Gallen — Asian Handicap -1.5 Away (+1.5) (None); FC Zbrojovka Brno v Bohemians Prague 1905 — Over/Under Under 3.5 (2:2); Falkirk FC v Kilmarnock FC — Asian Handicap -1.5 Away (+1.5) (3:0); Slavia Prague v FK Mlada Boleslav — Over/Under Over 2.5 (1:1) |
-| 2026-10-24 | PNV5EK | JQ5V5T edit 20 legs 109x | – | – | N/A |  |
-| 2026-10-24 | NQEGVF | JQ5V5T core 5 legs 3.2x | – | – | N/A |  |
+| 2026-10-24 | PNV5EK | JQ5V5T edit 20 legs 109x | 1 | 1W/0L/0V/0P | **WON** |  |
+| 2026-10-24 | NQEGVF | JQ5V5T core 5 legs 3.2x | 10 | 3W/1L/0V/6P | DEAD | Girona v Alaves — GG/NG Yes (0:3) |
 | 2026-10-24 | U9H9YB | JQ5V5T remove-5 34 legs | – | – | N/A |  |
 | 2026-10-24 | VVYYUH | JQ5V5T remove-10 29 legs | – | – | N/A |  |
 | 2026-10-24 | SKZL6Q | JQ5V5T remove-15 24 legs | – | – | N/A |  |
@@ -490,6 +490,12 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-15 | NVXBQB | MJMTMC rm10 (30 legs) | 30 | 22W/7L/0V/1P | DEAD | Real Zaragoza v Barcelona — Over/Under Over 3.5 (0:3); Barnsley FC v Milton Keynes Dons — Away or Over 2.5 Yes (1:1); FC Penafiel v Torreense — Double Chance Home or Away (1:1); Bologna v Palermo FC — Home Team or Over 2.5 Yes (3:2); Peterborough United U21 v Barnsley U21 — 2nd Half - Double Chance Home or Away (2:3); Express FC v URA FC — Goal Bounds - Away 1-3+ (1:0); Academico Viseu v Rio Ave — Double Chance Home or Away (1:1) |
 | 2026-12-15 | U1J9L0 | MJMTMC rm15 (25 legs) | 25 | 17W/7L/0V/1P | DEAD | Real Zaragoza v Barcelona — Over/Under Over 3.5 (0:3); Barnsley FC v Milton Keynes Dons — Away or Over 2.5 Yes (1:1); FC Penafiel v Torreense — Double Chance Home or Away (1:1); Bologna v Palermo FC — Home Team or Over 2.5 Yes (3:2); Peterborough United U21 v Barnsley U21 — 2nd Half - Double Chance Home or Away (2:3); Express FC v URA FC — Goal Bounds - Away 1-3+ (1:0); Academico Viseu v Rio Ave — Double Chance Home or Away (1:1) |
 | 2026-12-15 | G4GC1V | Tue night 10x NHL+NBA (8 legs 9.87x) | 8 | 6W/2L/0V/0P | DEAD | New Jersey Devils v New York Rangers — Winner (incl. overtime and penalties) Home (2:3); Nashville Predators v Seattle Kraken — Double Chance Home or Draw (2:8) |
+| 2026-12-16 | R72B7S | Wed 10x (9 legs 10.15x) | 9 | 2W/0L/0V/7P | ALIVE |  |
+| 2026-12-16 | U71TWA | Wed extended lottery (14 legs 56x) | 14 | 3W/0L/0V/11P | ALIVE |  |
+| 2026-12-16 | XBHX8Q | RR7LNT core (6 legs 4.28x) | 6 | 1W/1L/0V/4P | DEAD | PSG v Mamelodi Sundowns — Over/Under Over 2.5 (2:0) |
+| 2026-12-16 | J6UQFJ | RR7LNT rm5 (36 legs) | 36 | 13W/4L/1V/18P | DEAD | PSG v Mamelodi Sundowns — Over/Under Over 3 (2:0); ACF Fiorentina v Bologna FC — Double Chance Home or Away (1:1); Malaga CF v FC Alhendin Balompie — Over/Under Over 2.5 (0:1); Villarreal CF v CF Valencia — GG/NG Yes (0:1) |
+| 2026-12-16 | Q0P8TQ | RR7LNT rm10 (31 legs) | 31 | 11W/4L/1V/15P | DEAD | PSG v Mamelodi Sundowns — Over/Under Over 3 (2:0); ACF Fiorentina v Bologna FC — Double Chance Home or Away (1:1); Malaga CF v FC Alhendin Balompie — Over/Under Over 2.5 (0:1); Villarreal CF v CF Valencia — GG/NG Yes (0:1) |
+| 2026-12-16 | KJ453X | RR7LNT rm15 (26 legs) | 26 | 10W/2L/1V/13P | DEAD | PSG v Mamelodi Sundowns — Over/Under Over 3 (2:0); ACF Fiorentina v Bologna FC — Double Chance Home or Away (1:1) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
