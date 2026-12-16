@@ -30,7 +30,7 @@ def band(o):
         if lo<=o<hi: return n
 def clean(l):
     """A decided leg with a price and a house probability that agree with each other."""
-    return l.get('res') in ('W','L') and l.get('odds') and l.get('hp') and 0.88<=l['hp']*l['odds']<=1.0
+    return l.get('res') in ('W','L') and l.get('odds') and l.get('hp') and not l.get('late') and 0.88<=l['hp']*l['odds']<=1.0
 def brier(rows,f): return sum((f(l)-l['y'])**2 for l in rows)/len(rows)
 def logloss(rows,f):
     t=0.0
