@@ -7,7 +7,7 @@ From `papertrade/legs.jsonl` (5224 unique legs). Expected = house probability at
 | Over | all | 910 | 647 | 263 | 7 | 71 | 59 | +12 |
 | Over | weekend | 483 | 345 | 138 | 3 | 71 | 60 | +11 |
 | Over | weekday | 427 | 302 | 125 | 4 | 71 | 58 | +13 |
-| bball AH catch +2+ | all | 267 | 177 | 90 | 0 | 66 | 63 | +3 |
+| bball AH catch +2+ | all | 268 | 178 | 90 | 0 | 66 | 63 | +3 |
 | Double Chance | all | 242 | 189 | 53 | 2 | 78 | 76 | +2 |
 | team Over | all | 232 | 168 | 64 | 1 | 72 | 52 | +20 |
 | 1X2 Home | all | 229 | 174 | 55 | 0 | 76 | 72 | +4 |
@@ -17,7 +17,7 @@ From `papertrade/legs.jsonl` (5224 unique legs). Expected = house probability at
 | AH catch +0.5-1 | all | 176 | 131 | 45 | 23 | 74 | 68 | +7 |
 | AH catch +1.5 | all | 159 | 113 | 46 | 0 | 71 | 64 | +7 |
 | Under (bball) | all | 159 | 112 | 47 | 1 | 70 | 63 | +7 |
-| bball AH catch +2+ | weekday | 142 | 94 | 48 | 0 | 66 | 61 | +5 |
+| bball AH catch +2+ | weekday | 143 | 95 | 48 | 0 | 66 | 61 | +6 |
 | 1X2 Home | weekend | 130 | 100 | 30 | 0 | 77 | 73 | +4 |
 | Double Chance | weekday | 130 | 105 | 25 | 1 | 81 | 78 | +2 |
 | bball ML | all | 129 | 86 | 43 | 0 | 67 | 71 | -4 |
