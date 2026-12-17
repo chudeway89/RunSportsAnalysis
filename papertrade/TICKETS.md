@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-17 04:14 UTC. Totals: 34 won · 408 dead · 2 alive · 0 expired before settling · 50 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-17 17:19 UTC. Totals: 34 won · 410 dead · 5 alive · 0 expired before settling · 49 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 89 | 23 | 89 | 44.1 | -50% |
+| 1-7 legs | 90 | 23 | 90 | 44.1 | -51% |
 | 8-12 legs | 61 | 4 | 61 | 33.2 | -46% |
-| 13+ legs | 285 | 0 | 285 | 0.0 | -100% |
+| 13+ legs | 286 | 0 | 286 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -69,10 +69,10 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-10-24 | LJCZ26 | MAX 48 legs 4,902,874x | 48 | 35W/11L/2V/0P | DEAD | Trabzonspor Basketbol v Esenler Erokspor — Over/Under (incl. overtime) 171.5 Under 171.5 (90:93); Como 1907 v Sassuolo — Over/Under Over 2.5 (2:0); Gil Vicente Barcelos v Porto — Over/Under Over 1.5 (0:1); Al-Riyadh SC v Al-Taawoun FC — Asian Handicap -0.5 Away (+0.5) (2:1); Asteras Tripolis v APO Levadiakos FC — Over/Under Over 1.5 (0:0); POT Iraklis v AE Kifisia FC — AE Kifisia FC Over/Under Under 1.5 (2:3); Dundee United v Aberdeen — Over/Under Under 3.5 (3:2); BSC Young Boys v FC St. Gallen — Asian Handicap -1.5 Away (+1.5) (None); FC Zbrojovka Brno v Bohemians Prague 1905 — Over/Under Under 3.5 (2:2); Falkirk FC v Kilmarnock FC — Asian Handicap -1.5 Away (+1.5) (3:0); Slavia Prague v FK Mlada Boleslav — Over/Under Over 2.5 (1:1) |
 | 2026-10-24 | PNV5EK | JQ5V5T edit 20 legs 109x | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-10-24 | NQEGVF | JQ5V5T core 5 legs 3.2x | 10 | 3W/1L/0V/6P | DEAD | Girona v Alaves — GG/NG Yes (0:3) |
-| 2026-10-24 | U9H9YB | JQ5V5T remove-5 34 legs | 14 | 0W/0L/0V/14P | ALIVE |  |
-| 2026-10-24 | VVYYUH | JQ5V5T remove-10 29 legs | – | – | N/A |  |
+| 2026-10-24 | U9H9YB | JQ5V5T remove-5 34 legs | 14 | 7W/7L/0V/0P | DEAD | Kasem Bundit University FC v Police Tero FC — Double Chance Home or Away (6:5); Mumbai City v Mohun Bagan Super Giant — Double Chance Home or Away (2:2); Portugal SRL v Germany SRL — Double Chance Home or Away (1:1); PKR Svay Rieng v Lion City Sailors FC — Double Chance Home or Away (2:2); Serbia SRL v Wales SRL — Double Chance Home or Away (1:1); Ntugasaze FC v Lugazi Municipal FC — Double Chance Home or Away (0:0); Mardin 1969 Spor v Sariyer SK — Double Chance Home or Away (1:1) |
+| 2026-10-24 | VVYYUH | JQ5V5T remove-10 29 legs | 1 | 0W/1L/0V/0P | DEAD | Netherlands (Icecold) v Morocco (alosdvxl) — Over/Under Under 5.5 (4:9) |
 | 2026-10-24 | SKZL6Q | JQ5V5T remove-15 24 legs | 11 | 6W/2L/0V/3P | DEAD | Toronto Raptors v San Antonio Spurs — San Antonio Spurs Over/Under (incl. overtime) 107.5 Over 107.5 (93:106); Oklahoma City Thunder v Sacramento Kings — Sacramento Kings Over/Under (incl. overtime) 102.5 Over 102.5 (113:102) |
-| 2026-10-24 | J6849M | overnight 50x+ 14 legs 60x | 36 | 0W/0L/0V/36P | ALIVE |  |
+| 2026-10-24 | J6849M | overnight 50x+ 14 legs 60x | 36 | 3W/0L/0V/33P | ALIVE |  |
 | 2026-10-25 | PMMXXJ | MAIN 5 legs 3x | – | – | N/A |  |
 | 2026-10-25 | RWRCZE | T500 20 legs 681x | – | – | N/A |  |
 | 2026-10-25 | U4M83P | T5000 27 legs 5,913x | – | – | N/A |  |
@@ -490,13 +490,17 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-15 | NVXBQB | MJMTMC rm10 (30 legs) | 30 | 22W/7L/0V/1P | DEAD | Real Zaragoza v Barcelona — Over/Under Over 3.5 (0:3); Barnsley FC v Milton Keynes Dons — Away or Over 2.5 Yes (1:1); FC Penafiel v Torreense — Double Chance Home or Away (1:1); Bologna v Palermo FC — Home Team or Over 2.5 Yes (3:2); Peterborough United U21 v Barnsley U21 — 2nd Half - Double Chance Home or Away (2:3); Express FC v URA FC — Goal Bounds - Away 1-3+ (1:0); Academico Viseu v Rio Ave — Double Chance Home or Away (1:1) |
 | 2026-12-15 | U1J9L0 | MJMTMC rm15 (25 legs) | 25 | 17W/7L/0V/1P | DEAD | Real Zaragoza v Barcelona — Over/Under Over 3.5 (0:3); Barnsley FC v Milton Keynes Dons — Away or Over 2.5 Yes (1:1); FC Penafiel v Torreense — Double Chance Home or Away (1:1); Bologna v Palermo FC — Home Team or Over 2.5 Yes (3:2); Peterborough United U21 v Barnsley U21 — 2nd Half - Double Chance Home or Away (2:3); Express FC v URA FC — Goal Bounds - Away 1-3+ (1:0); Academico Viseu v Rio Ave — Double Chance Home or Away (1:1) |
 | 2026-12-15 | G4GC1V | Tue night 10x NHL+NBA (8 legs 9.87x) | 8 | 6W/2L/0V/0P | DEAD | New Jersey Devils v New York Rangers — Winner (incl. overtime and penalties) Home (2:3); Nashville Predators v Seattle Kraken — Double Chance Home or Draw (2:8) |
-| 2026-12-16 | R72B7S | Wed 10x (9 legs 10.15x) | 9 | 6W/1L/0V/2P | DEAD | Boston Celtics v Washington Wizards — Handicap (incl. overtime) -5.5 Home (-5.5) (119:114) |
-| 2026-12-16 | U71TWA | Wed extended lottery (14 legs 56x) | 14 | 9W/2L/0V/3P | DEAD | Boston Celtics v Washington Wizards — Handicap (incl. overtime) -5.5 Home (-5.5) (119:114); Detroit Pistons v Phoenix Suns — Winner (incl. overtime) Home (108:120) |
+| 2026-12-16 | R72B7S | Wed 10x (9 legs 10.15x) | 9 | 8W/1L/0V/0P | DEAD | Boston Celtics v Washington Wizards — Handicap (incl. overtime) -5.5 Home (-5.5) (119:114) |
+| 2026-12-16 | U71TWA | Wed extended lottery (14 legs 56x) | 14 | 12W/2L/0V/0P | DEAD | Boston Celtics v Washington Wizards — Handicap (incl. overtime) -5.5 Home (-5.5) (119:114); Detroit Pistons v Phoenix Suns — Winner (incl. overtime) Home (108:120) |
 | 2026-12-16 | XBHX8Q | RR7LNT core (6 legs 4.28x) | 6 | 1W/1L/0V/4P | DEAD | PSG v Mamelodi Sundowns — Over/Under Over 2.5 (2:0) |
 | 2026-12-16 | J6UQFJ | RR7LNT rm5 (36 legs) | 36 | 22W/7L/3V/4P | DEAD | PSG v Mamelodi Sundowns — Over/Under Over 3 (2:0); Paris Saint-Germain W v Juventus Turin W — Juventus Turin W Over/Under Over 0.5 (1:0); Servette Geneva W v Paris FC W — Over/Under Over 2.5 (0:1); ACF Fiorentina v Bologna FC — Double Chance Home or Away (1:1); Jagiellonia Bialystok v Pogon Szczecin — Over/Under Over 2 (1:0); Malaga CF v FC Alhendin Balompie — Over/Under Over 2.5 (0:1); Villarreal CF v CF Valencia — GG/NG Yes (0:1) |
 | 2026-12-16 | Q0P8TQ | RR7LNT rm10 (31 legs) | 31 | 18W/6L/3V/4P | DEAD | PSG v Mamelodi Sundowns — Over/Under Over 3 (2:0); Servette Geneva W v Paris FC W — Over/Under Over 2.5 (0:1); ACF Fiorentina v Bologna FC — Double Chance Home or Away (1:1); Jagiellonia Bialystok v Pogon Szczecin — Over/Under Over 2 (1:0); Malaga CF v FC Alhendin Balompie — Over/Under Over 2.5 (0:1); Villarreal CF v CF Valencia — GG/NG Yes (0:1) |
 | 2026-12-16 | KJ453X | RR7LNT rm15 (26 legs) | 26 | 16W/4L/2V/4P | DEAD | PSG v Mamelodi Sundowns — Over/Under Over 3 (2:0); Servette Geneva W v Paris FC W — Over/Under Over 2.5 (0:1); ACF Fiorentina v Bologna FC — Double Chance Home or Away (1:1); Jagiellonia Bialystok v Pogon Szczecin — Over/Under Over 2 (1:0) |
 | 2026-12-16 | QP49UC | Wed night 3x (4 legs 3.01x) | 4 | 3W/1L/0V/0P | DEAD | Toronto Raptors v San Antonio Spurs — Handicap (incl. overtime) 6.5 Home (+6.5) (93:106) |
+| 2026-12-17 | XNJLZE | Thu 10x (8 legs 10.32x) | 8 | 0W/0L/0V/8P | ALIVE |  |
+| 2026-12-17 | NMZF10 | Thu 50x (13 legs 48.3x) | 13 | 0W/0L/0V/13P | ALIVE |  |
+| 2026-12-17 | YDMS9B | MK971A core (3 legs 1.94x) | 3 | 0W/0L/0V/3P | ALIVE |  |
+| 2026-12-17 | MBXPFP | MK971A rm5 rebook of unstarted legs (21 legs 448x) | 21 | 0W/0L/0V/21P | ALIVE |  |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
