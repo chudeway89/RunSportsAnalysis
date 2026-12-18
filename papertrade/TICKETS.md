@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-18 16:47 UTC. Totals: 35 won · 421 dead · 7 alive · 0 expired before settling · 41 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-18 21:01 UTC. Totals: 35 won · 426 dead · 4 alive · 0 expired before settling · 39 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 93 | 24 | 93 | 46.0 | -50% |
+| 1-7 legs | 94 | 24 | 94 | 46.0 | -51% |
 | 8-12 legs | 64 | 4 | 64 | 33.2 | -48% |
-| 13+ legs | 292 | 0 | 292 | 0.0 | -100% |
+| 13+ legs | 296 | 0 | 296 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -73,17 +73,17 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-10-24 | VVYYUH | JQ5V5T remove-10 29 legs | 1 | 0W/1L/0V/0P | DEAD | Netherlands (Icecold) v Morocco (alosdvxl) — Over/Under Under 5.5 (4:9) |
 | 2026-10-24 | SKZL6Q | JQ5V5T remove-15 24 legs | 11 | 6W/2L/0V/3P | DEAD | Toronto Raptors v San Antonio Spurs — San Antonio Spurs Over/Under (incl. overtime) 107.5 Over 107.5 (93:106); Oklahoma City Thunder v Sacramento Kings — Sacramento Kings Over/Under (incl. overtime) 102.5 Over 102.5 (113:102) |
 | 2026-10-24 | J6849M | overnight 50x+ 14 legs 60x | 36 | 7W/1L/0V/28P | DEAD | FC Midtjylland v HNK Hajduk Split — 1X2 Home (0:0) |
-| 2026-10-25 | PMMXXJ | MAIN 5 legs 3x | 17 | 0W/0L/0V/17P | ALIVE |  |
+| 2026-10-25 | PMMXXJ | MAIN 5 legs 3x | 17 | 1W/0L/0V/16P | ALIVE |  |
 | 2026-10-25 | RWRCZE | T500 20 legs 681x | 12 | 0W/0L/0V/12P | ALIVE |  |
 | 2026-10-25 | U4M83P | T5000 27 legs 5,913x | 8 | 2W/1L/0V/5P | DEAD | Dibba Al-Hisn SC v AL Arabi (UAE) — Any Team To Score 3 or More Goals in a Row No (0:3) |
-| 2026-10-25 | YT3UDF | T50000 35 legs 70,447x | – | – | N/A |  |
+| 2026-10-25 | YT3UDF | T50000 35 legs 70,447x | 12 | 0W/0L/0V/12P | ALIVE |  |
 | 2026-10-25 | SXM9LY | MAX 47 legs 3,731,770x | – | – | N/A |  |
-| 2026-10-25 | XXR5Y9 | all-legs>=1.5 11 legs 98x | – | – | N/A |  |
+| 2026-10-25 | XXR5Y9 | all-legs>=1.5 11 legs 98x | 33 | 19W/5L/0V/9P | DEAD | Energie Cottbus v Holstein Kiel — Over/Under Over 2.5 (1:0); Estoril Praia v SL Benfica — Over/Under Over 2.5 (0:0); FC Wil 1900 v Stade Lausanne Ouchy — Over/Under Over 2.5 (1:1); Helmond Sport v Jong AZ Alkmaar — Over/Under Over 2.5 (1:0); NAC Breda v Roda JC Kerkrade — Over/Under Over 2.5 (2:0) |
 | 2026-10-25 | JRU0YS | KWCP0M edit 24 legs 318x | 10 | 7W/3L/0V/0P | DEAD | Ajax v Getafe — Ajax Over/Under Over 1.5 (1:2); Panathinaikos v Brighton — Brighton Over/Under Over 1.5 (1:1); FC Midtjylland v HNK Hajduk Split — Over/Under Over 1.5 (0:0) |
 | 2026-10-25 | PLEFJY | KWCP0M core 6 legs 4.9x | 1 | 0W/1L/0V/0P | DEAD | FC Jerusalem v Holon Yermiyahu FC — 1X2 - 1UP Draw (2:0) |
-| 2026-10-25 | Q7UMFS | KWCP0M remove-5 34 legs | 7 | 0W/0L/0V/7P | ALIVE |  |
+| 2026-10-25 | Q7UMFS | KWCP0M remove-5 34 legs | 7 | 4W/3L/0V/0P | DEAD | PTG Sokol Lancut v Wkk Wroclaw — Wkk Wroclaw Over/Under (incl. overtime) 85.5 Over 85.5 (89:76); BC Beroe SZ v Balkan Botevgrad — Balkan Botevgrad Over/Under (incl. overtime) 93.5 Over 93.5 (69:78); Anorthosis Famagusta v Apoel Nicosia — Apoel Nicosia Over/Under (incl. overtime) 85.5 Over 85.5 (None) |
 | 2026-10-25 | R7GX14 | KWCP0M remove-10 29 legs | 20 | 1W/1L/0V/18P | DEAD | Al-Taawoun FC v Al-Faisaly FC — Over/Under Over 2.5 (2:0) |
-| 2026-10-25 | PM18X5 | KWCP0M remove-15 24 legs | 21 | 1W/0L/0V/20P | ALIVE |  |
+| 2026-10-25 | PM18X5 | KWCP0M remove-15 24 legs | 21 | 11W/4L/1V/5P | DEAD | JS Saoura v CR Temouchent — Asian Handicap -1 Away (+1.0) (4:1); Helmond Sport v Jong AZ Alkmaar — Over/Under Over 2.5 (1:0); Estoril Praia v SL Benfica — Over/Under Over 2.5 (0:0); Bursaspor v Umraniyespor — Both Halves Under 1.5 No (2:0) |
 | 2026-10-26 | SQWZVZ | GYUUUZ edit | – | – | N/A |  |
 | 2026-10-26 | VE2ZFT | GYUUUZ core | – | – | N/A |  |
 | 2026-10-26 | J6VJYC | GYUUUZ rm-5 | – | – | N/A |  |
@@ -502,11 +502,11 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-17 | YDMS9B | MK971A core (3 legs 1.94x) | 3 | 3W/0L/0V/0P | **WON** |  |
 | 2026-12-17 | MBXPFP | MK971A rm5 rebook of unstarted legs (21 legs 448x) | 21 | 12W/7L/2V/0P | DEAD | FC Midtjylland v HNK Hajduk Split — Home Team to Win Either Half Yes (0:0); Inter Club de Escaldes v AGF Aarhus — Away Team to Win Either Half Yes (0:0); Lugano v St. Truidense VV — Asian Handicap -1 Away (+1.0) (2:0); Kongsvinger IL Toppfotball v HamKam — Away or Over 2.5 Yes (1:1); FC Twente Enschede v FC Kairat Almaty — Over/Under Over 2.5 (1:0); Panathinaikos v Brighton — Away or Over 2.5 Yes (1:1); Cadiz v Sporting Gijon — Double Chance Home or Away (2:4) |
 | 2026-12-17 | S7513H | Thu night 5x (4 legs 4.37x) | 4 | 3W/1L/0V/0P | DEAD | Utah Mammoth v Carolina Hurricanes — Winner (incl. overtime and penalties) Away (1:0) |
-| 2026-12-18 | X5EE8H | Fri 10x (8 legs 9.55x) | 8 | 0W/0L/0V/8P | ALIVE |  |
-| 2026-12-18 | RNSY34 | Fri 50x (13 legs 56.6x) | 13 | 0W/0L/0V/13P | ALIVE |  |
-| 2026-12-18 | MFTMFG | S9LAT4 rm5 (34 legs) | 34 | 1W/1L/0V/32P | DEAD | Bristol City U21 v Cardiff City U21 — Double Chance & Over/Under 2.5 Home/Away & Over 2.5 (1:1) |
-| 2026-12-18 | L5RR35 | S9LAT4 rm10 (29 legs) | 29 | 1W/1L/0V/27P | DEAD | Bristol City U21 v Cardiff City U21 — Double Chance & Over/Under 2.5 Home/Away & Over 2.5 (1:1) |
-| 2026-12-18 | HTDPJ9 | S9LAT4 rm15 (24 legs) | 24 | 1W/0L/0V/23P | ALIVE |  |
+| 2026-12-18 | X5EE8H | Fri 10x (8 legs 9.55x) | 8 | 1W/0L/1V/6P | ALIVE |  |
+| 2026-12-18 | RNSY34 | Fri 50x (13 legs 56.6x) | 13 | 3W/1L/1V/8P | DEAD | Energie Cottbus v Holstein Kiel — Draw No Bet Away (1:0) |
+| 2026-12-18 | MFTMFG | S9LAT4 rm5 (34 legs) | 34 | 19W/5L/3V/7P | DEAD | JS Saoura v CR Temouchent — Asian Handicap -1 Away (+1.0) (4:1); Bristol City U21 v Cardiff City U21 — Double Chance & Over/Under 2.5 Home/Away & Over 2.5 (1:1); Helmond Sport v Jong AZ Alkmaar — Over/Under Over 2.5 (1:0); Estoril Praia v SL Benfica — Over/Under Over 2.5 (0:0); Bursaspor v Umraniyespor — Both Halves Under 1.5 No (2:0) |
+| 2026-12-18 | L5RR35 | S9LAT4 rm10 (29 legs) | 29 | 14W/5L/3V/7P | DEAD | JS Saoura v CR Temouchent — Asian Handicap -1 Away (+1.0) (4:1); Bristol City U21 v Cardiff City U21 — Double Chance & Over/Under 2.5 Home/Away & Over 2.5 (1:1); Helmond Sport v Jong AZ Alkmaar — Over/Under Over 2.5 (1:0); Estoril Praia v SL Benfica — Over/Under Over 2.5 (0:0); Bursaspor v Umraniyespor — Both Halves Under 1.5 No (2:0) |
+| 2026-12-18 | HTDPJ9 | S9LAT4 rm15 (24 legs) | 24 | 12W/2L/3V/7P | DEAD | Helmond Sport v Jong AZ Alkmaar — Over/Under Over 2.5 (1:0); Bursaspor v Umraniyespor — Both Halves Under 1.5 No (2:0) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |

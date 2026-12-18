@@ -1,16 +1,16 @@
-# Forecast scorecard (auto, 2026-12-18 16:47 UTC)
+# Forecast scorecard (auto, 2026-12-18 21:01 UTC)
 
-Grades the **3,389 decided legs** we put on tickets (`legs.jsonl`). 1,208 more were left out because their stored price and house probability disagree (post-settlement or phantom prices). Errors are clustered by day: legs of one day win and lose together.
+Grades the **3,424 decided legs** we put on tickets (`legs.jsonl`). 1,226 more were left out because their stored price and house probability disagree (post-settlement or phantom prices). Errors are clustered by day: legs of one day win and lose together.
 
 ## 1. Forecast quality (lower is better)
 
 | Forecast | Brier | Log loss |
 |---|---|---|
-| House probability | 0.1581 | 0.4842 |
-| Raw price (1/odds, margin left in) | 0.1555 | 0.4763 |
-| Always the average win rate (78.3%) | 0.1700 | |
+| House probability | 0.1583 | 0.4849 |
+| Raw price (1/odds, margin left in) | 0.1557 | 0.4769 |
+| Always the average win rate (78.2%) | 0.1702 | |
 
-**Our own logged forecasts** (46 decided): Brier 0.1672 against the house's 0.1669 on the same legs; skill score -0.001 (above 0 means we beat the house probability).
+**Our own logged forecasts** (50 decided): Brier 0.1682 against the house's 0.1680 on the same legs; skill score -0.001 (above 0 means we beat the house probability).
 
 ## 2. Edge against cost, by odds band
 
@@ -18,10 +18,10 @@ A single pays only when the edge (win rate − house probability) is larger than
 
 | Odds | Legs | Days | Win | House said | Edge ± 2SE | Needed | Shrunk edge | Early / late | Singles ROI ± 2SE | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|
-| <1.30 | 1,745 | 61 | 86.6% | 82.6% | +4.1pp ± 2.2 | +3.1pp | +3.8pp | +5.6pp / +1.7pp | +1.0% ± 2.6 | LEAD |
-| 1.30-1.59 | 1,106 | 60 | 75.0% | 68.0% | +6.9pp ± 3.2 | +3.4pp | +6.4pp | +8.3pp / +5.2pp | +5.3% ± 4.6 | LEAD |
-| 1.60-2.19 | 410 | 56 | 63.2% | 52.6% | +10.5pp ± 5.2 | +3.5pp | +9.6pp | +13.0pp / +7.2pp | +12.0% ± 9.4 | LEAD |
-| 2.20-3.99 | 123 | 46 | 41.5% | 34.4% | +7.1pp ± 8.2 | +3.4pp | +5.3pp | +4.2pp / +16.8pp | +8.2% ± 21.8 | LEAD |
+| <1.30 | 1,747 | 62 | 86.7% | 82.6% | +4.1pp ± 2.2 | +3.1pp | +3.8pp | +5.5pp / +1.8pp | +1.1% ± 2.6 | LEAD |
+| 1.30-1.59 | 1,132 | 61 | 75.1% | 68.0% | +7.1pp ± 3.2 | +3.4pp | +6.5pp | +8.2pp / +5.5pp | +5.5% ± 4.5 | LEAD |
+| 1.60-2.19 | 415 | 56 | 62.9% | 52.6% | +10.3pp ± 5.1 | +3.5pp | +9.4pp | +12.8pp / +6.7pp | +11.6% ± 9.2 | LEAD |
+| 2.20-3.99 | 125 | 46 | 41.6% | 34.5% | +7.1pp ± 8.1 | +3.4pp | +5.4pp | +4.0pp / +18.6pp | +8.2% ± 21.5 | LEAD |
 
 PROVEN: edge beats the margin by the raised bar (section 3) and in both halves. LEAD: beats it on average and is positive in both halves. NOT SHOWN: cannot tell from this sample. LOSING: below the margin by 2 standard errors.
 
@@ -31,10 +31,10 @@ The test is the average of (result − price paid), never the win rate. The bar 
 
 | Odds | Result − price | t | Legs needed / have | Closing line value | Evidence level (1–4) | Full Kelly | Stake per single |
 |---|---|---|---|---|---|---|---|
-| <1.30 | +1.0pp | +0.9 | 11,789 / 1,745 | collecting (8 legs) | 2 | 8.0% | 0.5% |
-| 1.30-1.59 | +3.5pp | +2.2 | 1,258 / 1,106 | collecting (12 legs) | 2 | 11.3% | 0.5% |
-| 1.60-2.19 | +7.0pp | +2.7 | 304 / 410 | collecting (2 legs) | 2 | 14.6% | 0.5% |
-| 2.20-3.99 | +3.7pp | +0.9 | 942 / 123 | collecting (0 legs) | 2 | 4.8% | 0.5% |
+| <1.30 | +1.0pp | +0.9 | 11,244 / 1,747 | collecting (10 legs) | 2 | 8.1% | 0.5% |
+| 1.30-1.59 | +3.7pp | +2.3 | 1,154 / 1,132 | +0.36pp (t +1.4, 38 legs) | 2 | 11.7% | 0.5% |
+| 1.60-2.19 | +6.8pp | +2.7 | 317 / 415 | collecting (6 legs) | 2 | 14.1% | 0.5% |
+| 2.20-3.99 | +3.7pp | +0.9 | 936 / 125 | collecting (1 legs) | 2 | 4.8% | 0.5% |
 
 Evidence levels, weakest first: 1 win rate only · 2 profit · 3 result − price with t at the bar · 4 the same, holding in the later half, with prices moving our way before kick-off. Stake per single: PROVEN = 0.25 × Kelly at the shrunk edge, at most 2.0%; LEAD = at most 0.5%; otherwise none. At most 15.0% of the bankroll on one day. Do not raise stakes below level 3.
 
@@ -42,11 +42,11 @@ Evidence levels, weakest first: 1 win rate only · 2 profit · 3 result − pric
 
 | Staking | Days | Median bankroll | Worst 1 in 20 | Best 1 in 20 | Typical worst drawdown | Drawdown 1 in 20 | Runs ending down |
 |---|---|---|---|---|---|---|---|
-| singles at the stakes in section 3 | 61 | 1.52× | 1.28× | 1.82× | 3.3% | 6.0% | 0.0% |
-| singles, flat 1% on every leg under 2.20 | 61 | 1.60× | 1.31× | 1.95× | 4.0% | 7.6% | 0.0% |
-| the tickets as played, 1% each | 59 | 0.02× | 0.01× | 0.04× | 97.8% | 98.6% | 100.0% |
+| singles at the stakes in section 3 | 62 | 1.54× | 1.29× | 1.85× | 3.2% | 5.9% | 0.0% |
+| singles, flat 1% on every leg under 2.20 | 62 | 1.65× | 1.35× | 2.04× | 4.0% | 7.3% | 0.0% |
+| the tickets as played, 1% each | 59 | 0.02× | 0.01× | 0.04× | 97.9% | 98.7% | 100.0% |
 
-The last row is what really happened: 449 settled tickets, 28 won, return -81% per unit staked. The first two rows are the same legs, had each been staked alone.
+The last row is what really happened: 454 settled tickets, 28 won, return -82% per unit staked. The first two rows are the same legs, had each been staked alone.
 
 This assumes the future looks like the record. It does not warn of a change of regime, and the edge has been shrinking month by month.
 
@@ -56,10 +56,10 @@ This assumes the future looks like the record. It does not warn of a change of r
 |---|---|---|---|---|---|
 | 20-30% | 40 | 26.1% | 27.5% | 29.5% | +1.4pp ± 13.3 |
 | 30-40% | 64 | 36.3% | 42.2% | 42.6% | +5.9pp ± 12.5 |
-| 40-50% | 144 | 45.8% | 54.9% | 54.7% | +9.1pp ± 11.7 |
-| 50-60% | 315 | 55.4% | 67.6% | 67.4% | +12.2pp ± 6.3 |
-| 60-70% | 651 | 65.6% | 73.7% | 73.6% | +8.1pp ± 4.1 |
-| 70-80% | 1,292 | 75.3% | 78.4% | 78.3% | +3.1pp ± 2.7 |
+| 40-50% | 149 | 45.7% | 54.4% | 54.2% | +8.7pp ± 11.3 |
+| 50-60% | 317 | 55.4% | 67.5% | 67.3% | +12.1pp ± 6.2 |
+| 60-70% | 670 | 65.6% | 73.9% | 73.7% | +8.3pp ± 4.0 |
+| 70-80% | 1,301 | 75.3% | 78.5% | 78.4% | +3.2pp ± 2.7 |
 | 80-90% | 541 | 83.7% | 91.1% | 90.8% | +7.5pp ± 3.6 |
 | 90-100% | 341 | 95.2% | 98.5% | 98.0% | +3.3pp ± 1.1 |
 
