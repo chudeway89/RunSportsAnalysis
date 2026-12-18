@@ -1,6 +1,6 @@
-# Forecast scorecard (auto, 2026-12-18 16:25 UTC)
+# Forecast scorecard (auto, 2026-12-18 16:47 UTC)
 
-Grades the **3,389 decided legs** we put on tickets (`legs.jsonl`). 1,207 more were left out because their stored price and house probability disagree (post-settlement or phantom prices). Errors are clustered by day: legs of one day win and lose together.
+Grades the **3,389 decided legs** we put on tickets (`legs.jsonl`). 1,208 more were left out because their stored price and house probability disagree (post-settlement or phantom prices). Errors are clustered by day: legs of one day win and lose together.
 
 ## 1. Forecast quality (lower is better)
 
@@ -46,7 +46,7 @@ Evidence levels, weakest first: 1 win rate only · 2 profit · 3 result − pric
 | singles, flat 1% on every leg under 2.20 | 61 | 1.60× | 1.31× | 1.95× | 4.0% | 7.6% | 0.0% |
 | the tickets as played, 1% each | 59 | 0.02× | 0.01× | 0.04× | 97.8% | 98.6% | 100.0% |
 
-The last row is what really happened: 448 settled tickets, 28 won, return -81% per unit staked. The first two rows are the same legs, had each been staked alone.
+The last row is what really happened: 449 settled tickets, 28 won, return -81% per unit staked. The first two rows are the same legs, had each been staked alone.
 
 This assumes the future looks like the record. It does not warn of a change of regime, and the edge has been shrinking month by month.
 

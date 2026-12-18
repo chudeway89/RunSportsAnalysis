@@ -4,8 +4,8 @@ From `papertrade/legs.jsonl` (5511 unique legs). Expected = house probability at
 
 | Class | Split | Decided | W | L | V | Win % | Expected % | Gap (pp) |
 |---|---|---|---|---|---|---|---|---|
-| Over | all | 934 | 665 | 269 | 8 | 71 | 59 | +12 |
-| Over | weekend | 484 | 346 | 138 | 3 | 71 | 60 | +11 |
+| Over | all | 935 | 665 | 270 | 8 | 71 | 59 | +12 |
+| Over | weekend | 485 | 346 | 139 | 3 | 71 | 60 | +11 |
 | Over | weekday | 450 | 319 | 131 | 5 | 71 | 58 | +13 |
 | bball AH catch +2+ | all | 271 | 180 | 91 | 0 | 66 | 63 | +3 |
 | Double Chance | all | 269 | 206 | 63 | 2 | 77 | 76 | +1 |

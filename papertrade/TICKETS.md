@@ -1,6 +1,6 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-18 16:25 UTC. Totals: 35 won · 420 dead · 8 alive · 0 expired before settling · 41 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-18 16:47 UTC. Totals: 35 won · 421 dead · 7 alive · 0 expired before settling · 41 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
@@ -8,7 +8,7 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 |---|---|---|---|---|---|
 | 1-7 legs | 93 | 24 | 93 | 46.0 | -50% |
 | 8-12 legs | 64 | 4 | 64 | 33.2 | -48% |
-| 13+ legs | 291 | 0 | 291 | 0.0 | -100% |
+| 13+ legs | 292 | 0 | 292 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -82,7 +82,7 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-10-25 | JRU0YS | KWCP0M edit 24 legs 318x | 10 | 7W/3L/0V/0P | DEAD | Ajax v Getafe — Ajax Over/Under Over 1.5 (1:2); Panathinaikos v Brighton — Brighton Over/Under Over 1.5 (1:1); FC Midtjylland v HNK Hajduk Split — Over/Under Over 1.5 (0:0) |
 | 2026-10-25 | PLEFJY | KWCP0M core 6 legs 4.9x | 1 | 0W/1L/0V/0P | DEAD | FC Jerusalem v Holon Yermiyahu FC — 1X2 - 1UP Draw (2:0) |
 | 2026-10-25 | Q7UMFS | KWCP0M remove-5 34 legs | 7 | 0W/0L/0V/7P | ALIVE |  |
-| 2026-10-25 | R7GX14 | KWCP0M remove-10 29 legs | 20 | 1W/0L/0V/19P | ALIVE |  |
+| 2026-10-25 | R7GX14 | KWCP0M remove-10 29 legs | 20 | 1W/1L/0V/18P | DEAD | Al-Taawoun FC v Al-Faisaly FC — Over/Under Over 2.5 (2:0) |
 | 2026-10-25 | PM18X5 | KWCP0M remove-15 24 legs | 21 | 1W/0L/0V/20P | ALIVE |  |
 | 2026-10-26 | SQWZVZ | GYUUUZ edit | – | – | N/A |  |
 | 2026-10-26 | VE2ZFT | GYUUUZ core | – | – | N/A |  |
