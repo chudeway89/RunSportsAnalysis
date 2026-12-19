@@ -1,17 +1,17 @@
 # Leg-class scorecard (auto)
 
-From `papertrade/legs.jsonl` (5560 unique legs). Expected = house probability at first sighting. A class whose actual win rate sits well below expected over 30+ decided legs is a candidate pick.py gate.
+From `papertrade/legs.jsonl` (5725 unique legs). Expected = house probability at first sighting. A class whose actual win rate sits well below expected over 30+ decided legs is a candidate pick.py gate.
 
 | Class | Split | Decided | W | L | V | Win % | Expected % | Gap (pp) |
 |---|---|---|---|---|---|---|---|---|
-| Over | all | 963 | 686 | 277 | 8 | 71 | 59 | +12 |
-| Over | weekend | 513 | 367 | 146 | 3 | 72 | 61 | +11 |
+| Over | all | 964 | 687 | 277 | 8 | 71 | 59 | +12 |
+| Over | weekend | 514 | 368 | 146 | 3 | 72 | 61 | +11 |
 | Over | weekday | 450 | 319 | 131 | 5 | 71 | 58 | +13 |
+| Double Chance | all | 277 | 212 | 65 | 2 | 77 | 76 | +1 |
 | bball AH catch +2+ | all | 276 | 185 | 91 | 0 | 67 | 64 | +3 |
-| Double Chance | all | 275 | 212 | 63 | 2 | 77 | 76 | +1 |
 | team Over | all | 247 | 180 | 67 | 1 | 73 | 53 | +20 |
-| 1X2 Home | all | 233 | 177 | 56 | 0 | 76 | 72 | +4 |
-| DNB | all | 211 | 156 | 55 | 73 | 74 | 74 | -0 |
+| 1X2 Home | all | 236 | 178 | 58 | 0 | 75 | 72 | +3 |
+| DNB | all | 211 | 156 | 55 | 74 | 74 | 74 | -0 |
 | Over integer | all | 207 | 138 | 69 | 82 | 67 | 58 | +8 |
 | Under | all | 197 | 133 | 64 | 0 | 68 | 78 | -10 |
 | AH catch +0.5-1 | all | 181 | 133 | 48 | 26 | 73 | 68 | +5 |
@@ -19,13 +19,13 @@ From `papertrade/legs.jsonl` (5560 unique legs). Expected = house probability at
 | Under (bball) | all | 159 | 112 | 47 | 1 | 70 | 63 | +7 |
 | Double Chance | weekday | 156 | 122 | 34 | 1 | 78 | 78 | +1 |
 | bball AH catch +2+ | weekday | 146 | 97 | 49 | 0 | 66 | 61 | +5 |
+| 1X2 Home | weekend | 133 | 101 | 32 | 0 | 76 | 72 | +3 |
 | bball ML | all | 133 | 87 | 46 | 0 | 65 | 71 | -6 |
-| 1X2 Home | weekend | 130 | 100 | 30 | 0 | 77 | 73 | +4 |
 | bball AH catch +2+ | weekend | 130 | 88 | 42 | 0 | 68 | 66 | +1 |
 | team Over | weekday | 130 | 99 | 31 | 1 | 76 | 55 | +21 |
 | Over (bball) | all | 126 | 89 | 37 | 0 | 71 | 70 | +1 |
-| DNB | weekend | 122 | 89 | 33 | 42 | 73 | 77 | -4 |
-| Double Chance | weekend | 119 | 90 | 29 | 1 | 76 | 73 | +2 |
+| DNB | weekend | 122 | 89 | 33 | 43 | 73 | 77 | -4 |
+| Double Chance | weekend | 121 | 90 | 31 | 1 | 74 | 73 | +1 |
 | team Over | weekend | 117 | 81 | 36 | 0 | 69 | 51 | +19 |
 | Over integer | weekday | 106 | 66 | 40 | 40 | 62 | 56 | +6 |
 | Under | weekend | 104 | 69 | 35 | 0 | 66 | 76 | -10 |
