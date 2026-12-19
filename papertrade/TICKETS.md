@@ -1,13 +1,13 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-19 02:24 UTC. Totals: 35 won · 427 dead · 5 alive · 0 expired before settling · 38 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-19 05:30 UTC. Totals: 35 won · 429 dead · 3 alive · 0 expired before settling · 38 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 94 | 24 | 94 | 46.0 | -51% |
-| 8-12 legs | 65 | 4 | 65 | 33.2 | -49% |
+| 1-7 legs | 95 | 24 | 95 | 46.0 | -52% |
+| 8-12 legs | 66 | 4 | 66 | 33.2 | -50% |
 | 13+ legs | 296 | 0 | 296 | 0.0 | -100% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
@@ -86,7 +86,7 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-10-25 | PM18X5 | KWCP0M remove-15 24 legs | 21 | 11W/4L/1V/5P | DEAD | JS Saoura v CR Temouchent — Asian Handicap -1 Away (+1.0) (4:1); Helmond Sport v Jong AZ Alkmaar — Over/Under Over 2.5 (1:0); Estoril Praia v SL Benfica — Over/Under Over 2.5 (0:0); Bursaspor v Umraniyespor — Both Halves Under 1.5 No (2:0) |
 | 2026-10-26 | SQWZVZ | GYUUUZ edit | – | – | N/A |  |
 | 2026-10-26 | VE2ZFT | GYUUUZ core | – | – | N/A |  |
-| 2026-10-26 | J6VJYC | GYUUUZ rm-5 | 10 | 0W/0L/0V/10P | ALIVE |  |
+| 2026-10-26 | J6VJYC | GYUUUZ rm-5 | 10 | 6W/2L/0V/2P | DEAD | Brooklyn Nets v Orlando Magic — Lowest scoring quarter - Over/Under Over 44.5 (97:101); San Antonio Spurs v Chicago Bulls — Lowest scoring quarter - Over/Under Over 47.5 (107:111) |
 | 2026-10-26 | HJ7TYJ | GYUUUZ rm-10 | – | – | N/A |  |
 | 2026-10-26 | WEC2XW | GYUUUZ rm-15 | – | – | N/A |  |
 | 2026-10-26 | JU9V64 | overnight N50 12 legs 60x | – | – | N/A |  |
@@ -502,12 +502,12 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-17 | YDMS9B | MK971A core (3 legs 1.94x) | 3 | 3W/0L/0V/0P | **WON** |  |
 | 2026-12-17 | MBXPFP | MK971A rm5 rebook of unstarted legs (21 legs 448x) | 21 | 12W/7L/2V/0P | DEAD | FC Midtjylland v HNK Hajduk Split — Home Team to Win Either Half Yes (0:0); Inter Club de Escaldes v AGF Aarhus — Away Team to Win Either Half Yes (0:0); Lugano v St. Truidense VV — Asian Handicap -1 Away (+1.0) (2:0); Kongsvinger IL Toppfotball v HamKam — Away or Over 2.5 Yes (1:1); FC Twente Enschede v FC Kairat Almaty — Over/Under Over 2.5 (1:0); Panathinaikos v Brighton — Away or Over 2.5 Yes (1:1); Cadiz v Sporting Gijon — Double Chance Home or Away (2:4) |
 | 2026-12-17 | S7513H | Thu night 5x (4 legs 4.37x) | 4 | 3W/1L/0V/0P | DEAD | Utah Mammoth v Carolina Hurricanes — Winner (incl. overtime and penalties) Away (1:0) |
-| 2026-12-18 | X5EE8H | Fri 10x (8 legs 9.55x) | 8 | 1W/1L/1V/5P | DEAD | Bayern Munich v Werder Bremen — Over/Under Over 2.5 (2:0) |
-| 2026-12-18 | RNSY34 | Fri 50x (13 legs 56.6x) | 13 | 3W/2L/1V/7P | DEAD | Bayern Munich v Werder Bremen — Over/Under Over 2.5 (2:0); Energie Cottbus v Holstein Kiel — Draw No Bet Away (1:0) |
+| 2026-12-18 | X5EE8H | Fri 10x (8 legs 9.55x) | 8 | 4W/3L/1V/0P | DEAD | Bayern Munich v Werder Bremen — Over/Under Over 2.5 (2:0); New Orleans Pelicans v Sacramento Kings — Winner (incl. overtime) Home (112:123); San Antonio Spurs v Chicago Bulls — Handicap (incl. overtime) -5.5 Home (-5.5) (107:111) |
+| 2026-12-18 | RNSY34 | Fri 50x (13 legs 56.6x) | 13 | 8W/4L/1V/0P | DEAD | Bayern Munich v Werder Bremen — Over/Under Over 2.5 (2:0); New Orleans Pelicans v Sacramento Kings — Handicap (incl. overtime) -1.5 Home (-1.5) (112:123); San Antonio Spurs v Chicago Bulls — Handicap (incl. overtime) -5.5 Home (-5.5) (107:111); Energie Cottbus v Holstein Kiel — Draw No Bet Away (1:0) |
 | 2026-12-18 | MFTMFG | S9LAT4 rm5 (34 legs) | 34 | 23W/7L/4V/0P | DEAD | West Bromwich Albion v Sheffield United — Asian Handicap -1 Away (+1.0) (2:0); JS Saoura v CR Temouchent — Asian Handicap -1 Away (+1.0) (4:1); Avro FC v Warrington Rylands 1906 FC — Over/Under Over 2.5 (1:1); Bristol City U21 v Cardiff City U21 — Double Chance & Over/Under 2.5 Home/Away & Over 2.5 (1:1); Helmond Sport v Jong AZ Alkmaar — Over/Under Over 2.5 (1:0); Estoril Praia v SL Benfica — Over/Under Over 2.5 (0:0); Bursaspor v Umraniyespor — Both Halves Under 1.5 No (2:0) |
 | 2026-12-18 | L5RR35 | S9LAT4 rm10 (29 legs) | 29 | 18W/7L/4V/0P | DEAD | West Bromwich Albion v Sheffield United — Asian Handicap -1 Away (+1.0) (2:0); JS Saoura v CR Temouchent — Asian Handicap -1 Away (+1.0) (4:1); Avro FC v Warrington Rylands 1906 FC — Over/Under Over 2.5 (1:1); Bristol City U21 v Cardiff City U21 — Double Chance & Over/Under 2.5 Home/Away & Over 2.5 (1:1); Helmond Sport v Jong AZ Alkmaar — Over/Under Over 2.5 (1:0); Estoril Praia v SL Benfica — Over/Under Over 2.5 (0:0); Bursaspor v Umraniyespor — Both Halves Under 1.5 No (2:0) |
 | 2026-12-18 | HTDPJ9 | S9LAT4 rm15 (24 legs) | 24 | 16W/4L/4V/0P | DEAD | West Bromwich Albion v Sheffield United — Asian Handicap -1 Away (+1.0) (2:0); Avro FC v Warrington Rylands 1906 FC — Over/Under Over 2.5 (1:1); Helmond Sport v Jong AZ Alkmaar — Over/Under Over 2.5 (1:0); Bursaspor v Umraniyespor — Both Halves Under 1.5 No (2:0) |
-| 2026-12-18 | UM55KM | Fri night 10x (7 legs 8.97x) | 7 | 1W/0L/0V/6P | ALIVE |  |
+| 2026-12-18 | UM55KM | Fri night 10x (7 legs 8.97x) | 7 | 6W/1L/0V/0P | DEAD | Washington Wizards v New York Knicks — Winner (incl. overtime) Away (108:105) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
