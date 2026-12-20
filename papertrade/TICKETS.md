@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-20 06:52 UTC. Totals: 35 won · 454 dead · 1 alive · 0 expired before settling · 27 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-20 16:12 UTC. Totals: 36 won · 458 dead · 5 alive · 0 expired before settling · 22 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 98 | 24 | 98 | 46.0 | -53% |
-| 8-12 legs | 70 | 4 | 70 | 33.2 | -53% |
-| 13+ legs | 314 | 0 | 314 | 0.0 | -100% |
+| 1-7 legs | 100 | 24 | 100 | 46.0 | -54% |
+| 8-12 legs | 71 | 4 | 71 | 33.2 | -53% |
+| 13+ legs | 316 | 1 | 316 | 12.1 | -96% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -91,23 +91,23 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-10-26 | WEC2XW | GYUUUZ rm-15 | 15 | 0W/1L/0V/14P | DEAD | FC Utrecht v SC Heerenveen — Double Chance & Over/Under 1.5 Draw/Away & Over 1.5 (0:0) |
 | 2026-10-26 | JU9V64 | overnight N50 12 legs 60x | 24 | 2W/2L/0V/20P | DEAD | Sevilla v Racing Santander — Offsides Over/Under Over 2.5 (4:0); Istanbul BB v Erzurumspor FK — Shots Over/Under Over 22.5 (1:1) |
 | 2026-10-26 | MWXDSZ | overnight N500 15 legs 545x | 49 | 9W/1L/0V/39P | DEAD | Alverca Futebol v Gil Vicente Barcelos — 1st Half - Over/Under Over 0.5 (0:1) |
-| 2026-10-27 | UNDDK9 | T500 17 legs 655x | – | – | N/A |  |
+| 2026-10-27 | UNDDK9 | T500 17 legs 655x | 8 | 2W/1L/0V/5P | DEAD | Feyenoord v FC Twente Enschede — 1X2 Home (1:4) |
 | 2026-10-27 | MZKJYJ | T5000 22 legs 6,387x | 50 | 8W/5L/1V/36P | DEAD | FC Utrecht v SC Heerenveen — Over/Under Over 1.5 (0:0); Almere City FC v Vitesse Arnhem — Over/Under Over 2.5 (0:1); Osasuna v Villarreal — Over/Under Over 4.5 (1:3); RB Leipzig v Borussia Dortmund — Over/Under Over 2.5 (2:0); Altrincham FC v Boreham Wood FC — Over/Under Over 2.5 (1:0) |
 | 2026-10-27 | L347ET | T50000 27 legs 76,656x | 45 | 39W/6L/0V/0P | DEAD | Livingston FC v Dunfermline Athletic FC — Over/Under Over 2.5 (0:2); AFC Wimbledon v Oxford United — Over/Under Over 1.5 (0:1); Bromley FC v Bradford City FC — Over/Under Over 1.5 (0:1); Leyton Orient London v Notts County — Over/Under Over 1.5 (0:1); Oxford City v Spalding United — Over/Under Over 3.5 (2:1); Scarborough Athletic v Hednesford Town — Over/Under Over 2.5 (0:2) |
 | 2026-10-27 | P44BFQ | KRGZ29 EDIT 20 legs 78x | – | – | N/A |  |
-| 2026-10-27 | SFR72Z | KRGZ29 CORE 5 legs 3.1x | – | – | N/A |  |
-| 2026-10-27 | US9810 | KRGZ29 rm-5 27 legs 5,731x | – | – | N/A |  |
+| 2026-10-27 | SFR72Z | KRGZ29 CORE 5 legs 3.1x | 4 | 2W/2L/0V/0P | DEAD | Paris FC v Sochaux-Montbeliard — 1X2 Home (2:3); Lyon v Nancy-Lorraine — Double Chance Home or Away (6:3) |
+| 2026-10-27 | US9810 | KRGZ29 rm-5 27 legs 5,731x | 35 | 9W/4L/0V/22P | DEAD | NEC Nijmegen v ADO Den Haag — Handicap 0:3 Away (0:3) (3:0); Aberdeen v Celtic — Handicap 3:0 Home (3:0) (0:3); Sable FC v Rennes — Handicap 4:0 Home (4:0) (0:6); Hannover 96 v 1 FC Kaiserslautern — Handicap 0:2 Away (0:2) (3:1) |
 | 2026-10-27 | MSMWHK | KRGZ29 rm-10 22 legs 1,240x | 21 | 0W/2L/0V/19P | DEAD | Minebea Mitsumi FC v Briobecca Urayasu — 1X2 Draw (3:2); Mynavi Sendai Ladies v RB Omiya Ardija — 1X2 Draw (3:1) |
 | 2026-10-27 | GM156K | KRGZ29 rm-15 17 legs 230x | 31 | 4W/2L/0V/25P | DEAD | Africain v MC Alger — 1X2 - 1UP Home (0:1); Al Qadsiah v Al Ahli Saudi FC — 1st Half - Double Chance Home or Draw (0:2) |
-| 2026-10-27 | TN4F2Q | T500-rest-of-day 15 legs 401x | – | – | N/A |  |
+| 2026-10-27 | TN4F2Q | T500-rest-of-day 15 legs 401x | 3 | 1W/2L/0V/0P | DEAD | Persiba Balikpapan v Persipura Jayapura — 1X2 Draw (0:2); FC Adhyaksa Bekasi v PSIS Semarang — 3rd Goal None (1:2) |
 | 2026-10-27 | JTP8XW | T5000-rest-of-day 19 legs 2,016x | 4 | 2W/1L/1V/0P | DEAD | Burgos CF v Girona — 1X2 Away (3:1) |
-| 2026-10-28 | G3WZWU | MAIN 5 legs 2.75x | 13 | 9W/0L/0V/4P | ALIVE |  |
+| 2026-10-28 | G3WZWU | MAIN 5 legs 2.75x | 13 | 12W/0L/1V/0P | **WON** |  |
 | 2026-10-28 | GSJP8Z | VALUE 6 legs 9x | – | – | N/A |  |
 | 2026-10-28 | Z77HT4 | T500 18 legs 510x | – | – | N/A |  |
 | 2026-10-28 | YVL7G4 | T5000 24 legs 6,123x | – | – | N/A |  |
 | 2026-10-28 | PFK58L | JRF2A1 deadweight 35 legs | 35 | 17W/8L/10V/0P | DEAD | Borussia M´gladbach v Paderborn — 2nd Half - Over/Under Over 1 (0:0); Como 1907 v Venezia FC — 2nd Half - Over/Under Over 1 (1:0); Marseille v Toulouse — 2nd Half - Over/Under Over 1 (2:0); Macarthur FC v Western Sydney Wanderers — 2nd Half - Over/Under Over 1 (0:0); ACD Ospitaletto v AC Trento — 2nd Half - Over/Under Over 0.5 (0:0); PEC Zwolle v ADO Den Haag — 2nd Half - Over/Under Over 1 (1:0); BK Hacken v IFK Goteborg — 2nd Half - Over/Under Over 1 (1:0); IK Start v Lillestroem SK — 2nd Half - Over/Under Over 1 (0:1) |
 | 2026-10-28 | XHPWSJ | JRF2A1 rm-5 30 legs | 30 | 17W/8L/5V/0P | DEAD | Borussia M´gladbach v Paderborn — 2nd Half - Over/Under Over 1 (0:0); Como 1907 v Venezia FC — 2nd Half - Over/Under Over 1 (1:0); Marseille v Toulouse — 2nd Half - Over/Under Over 1 (2:0); Macarthur FC v Western Sydney Wanderers — 2nd Half - Over/Under Over 1 (0:0); ACD Ospitaletto v AC Trento — 2nd Half - Over/Under Over 0.5 (0:0); PEC Zwolle v ADO Den Haag — 2nd Half - Over/Under Over 1 (1:0); BK Hacken v IFK Goteborg — 2nd Half - Over/Under Over 1 (1:0); IK Start v Lillestroem SK — 2nd Half - Over/Under Over 1 (0:1) |
-| 2026-10-28 | LB34B0 | JARTNB deadweight 33 legs | – | – | N/A |  |
+| 2026-10-28 | LB34B0 | JARTNB deadweight 33 legs | 16 | 0W/0L/0V/16P | ALIVE |  |
 | 2026-10-28 | LPB7HV | JARTNB rm-5 28 legs | – | – | N/A |  |
 | 2026-10-28 | UC05KF | JARTNB rm-10 23 legs | – | – | N/A |  |
 | 2026-10-28 | VN93KJ | JARTNB rm-15 18 legs | – | – | N/A |  |
@@ -508,10 +508,10 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-18 | L5RR35 | S9LAT4 rm10 (29 legs) | 29 | 18W/7L/4V/0P | DEAD | West Bromwich Albion v Sheffield United — Asian Handicap -1 Away (+1.0) (2:0); JS Saoura v CR Temouchent — Asian Handicap -1 Away (+1.0) (4:1); Avro FC v Warrington Rylands 1906 FC — Over/Under Over 2.5 (1:1); Bristol City U21 v Cardiff City U21 — Double Chance & Over/Under 2.5 Home/Away & Over 2.5 (1:1); Helmond Sport v Jong AZ Alkmaar — Over/Under Over 2.5 (1:0); Estoril Praia v SL Benfica — Over/Under Over 2.5 (0:0); Bursaspor v Umraniyespor — Both Halves Under 1.5 No (2:0) |
 | 2026-12-18 | HTDPJ9 | S9LAT4 rm15 (24 legs) | 24 | 16W/4L/4V/0P | DEAD | West Bromwich Albion v Sheffield United — Asian Handicap -1 Away (+1.0) (2:0); Avro FC v Warrington Rylands 1906 FC — Over/Under Over 2.5 (1:1); Helmond Sport v Jong AZ Alkmaar — Over/Under Over 2.5 (1:0); Bursaspor v Umraniyespor — Both Halves Under 1.5 No (2:0) |
 | 2026-12-18 | UM55KM | Fri night 10x (7 legs 8.97x) | 7 | 6W/1L/0V/0P | DEAD | Washington Wizards v New York Knicks — Winner (incl. overtime) Away (108:105) |
-| 2026-12-19 | NL5RY6 | Weekend 50x (14 legs 54.7x) | 14 | 4W/1L/1V/8P | DEAD | RB Leipzig v Borussia Dortmund — Over/Under Over 2.5 (2:0) |
-| 2026-12-19 | HPR6M3 | Weekend 500x (20 legs 453x) | 20 | 9W/2L/1V/8P | DEAD | RB Leipzig v Borussia Dortmund — Over/Under Over 2.5 (2:0); Galatasaray Istanbul v Alanyaspor — Asian Handicap -1 Home (-1.0) (1:1) |
-| 2026-12-19 | R05JYP | Weekend 5000x (27 legs 5659x) | 27 | 10W/4L/1V/12P | DEAD | RB Leipzig v Borussia Dortmund — Over/Under Over 2.5 (2:0); Galatasaray Istanbul v Alanyaspor — Asian Handicap -1 Home (-1.0) (1:1); Bournemouth v Coventry City — 1X2 Home (1:1); Washington Capitals v St. Louis Blues — Double Chance Home or Draw (2:5) |
-| 2026-12-19 | WLFUTF | Weekend 50000x (32 legs 46737x) | 32 | 14W/5L/1V/12P | DEAD | RB Leipzig v Borussia Dortmund — Over/Under Over 2.5 (2:0); Galatasaray Istanbul v Alanyaspor — Asian Handicap -1.5 Home (-1.5) (1:1); Bournemouth v Coventry City — 1X2 Home (1:1); Washington Capitals v St. Louis Blues — Double Chance Home or Draw (2:5); Toronto Maple Leafs v Tampa Bay Lightning — Handicap (incl. overtime and penalties) Home (+2.5) (1:5) |
+| 2026-12-19 | NL5RY6 | Weekend 50x (14 legs 54.7x) | 14 | 7W/1L/1V/5P | DEAD | RB Leipzig v Borussia Dortmund — Over/Under Over 2.5 (2:0) |
+| 2026-12-19 | HPR6M3 | Weekend 500x (20 legs 453x) | 20 | 12W/2L/1V/5P | DEAD | RB Leipzig v Borussia Dortmund — Over/Under Over 2.5 (2:0); Galatasaray Istanbul v Alanyaspor — Asian Handicap -1 Home (-1.0) (1:1) |
+| 2026-12-19 | R05JYP | Weekend 5000x (27 legs 5659x) | 27 | 15W/4L/1V/7P | DEAD | RB Leipzig v Borussia Dortmund — Over/Under Over 2.5 (2:0); Galatasaray Istanbul v Alanyaspor — Asian Handicap -1 Home (-1.0) (1:1); Bournemouth v Coventry City — 1X2 Home (1:1); Washington Capitals v St. Louis Blues — Double Chance Home or Draw (2:5) |
+| 2026-12-19 | WLFUTF | Weekend 50000x (32 legs 46737x) | 32 | 19W/5L/1V/7P | DEAD | RB Leipzig v Borussia Dortmund — Over/Under Over 2.5 (2:0); Galatasaray Istanbul v Alanyaspor — Asian Handicap -1.5 Home (-1.5) (1:1); Bournemouth v Coventry City — 1X2 Home (1:1); Washington Capitals v St. Louis Blues — Double Chance Home or Draw (2:5); Toronto Maple Leafs v Tampa Bay Lightning — Handicap (incl. overtime and penalties) Home (+2.5) (1:5) |
 | 2026-12-19 | KX01US | Sat 50x (13 legs 54.6x) | 13 | 7W/2L/4V/0P | DEAD | Osasuna v Villarreal — Asian Handicap 1 Home (+1.0) (1:3); Denver Nuggets v Los Angeles Lakers — Handicap (incl. overtime) 2.5 Home (+2.5) (106:114) |
 | 2026-12-19 | VEPLPC | Sat 500x (16 legs 572x) | 16 | 10W/5L/1V/0P | DEAD | Osasuna v Villarreal — Asian Handicap 1 Home (+1.0) (1:3); SV 07 Elversberg v Hamburger SV — 1X2 Home (1:1); Istanbul BB v Erzurumspor FK — 1X2 Home (1:1); Hibernian FC v St. Johnstone FC — 1X2 Home (2:2); Denver Nuggets v Los Angeles Lakers — Winner (incl. overtime) Home (106:114) |
 | 2026-12-19 | MJ2DB8 | Sat 5000x (16 legs 4855x) | 16 | 9W/7L/0V/0P | DEAD | Osasuna v Villarreal — Double Chance Home or Draw (1:3); SV 07 Elversberg v Hamburger SV — 1X2 Home (1:1); Istanbul BB v Erzurumspor FK — 1X2 Home (1:1); Hibernian FC v St. Johnstone FC — 1X2 Home (2:2); Dundee United v Kilmarnock FC — Double Chance Draw or Away (1:0); Denver Nuggets v Los Angeles Lakers — Winner (incl. overtime) Home (106:114); Minnesota Wild v Montreal Canadiens — Winner (incl. overtime and penalties) Home (3:4) |
@@ -520,6 +520,10 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-19 | N2ELJG | WY35PE rm10 unstarted (28 legs) | 28 | 23W/5L/0V/0P | DEAD | Galatasaray Istanbul v Alanyaspor — Galatasaray Istanbul Over/Under Over 1.5 (1:1); Gillingham FC v Cheltenham Town — Over/Under Over 2 (1:0); Newport County v Oldham Athletic — Newport County Over/Under Over 0.5 (0:0); Altrincham FC v Boreham Wood FC — Away Team to Win Either Half Yes (1:0); Airdrieonians FC v Ross County FC — Over/Under Over 2 (0:1) |
 | 2026-12-19 | HKFR6U | WY35PE rm15 unstarted (23 legs) | 23 | 20W/3L/0V/0P | DEAD | Galatasaray Istanbul v Alanyaspor — Galatasaray Istanbul Over/Under Over 1.5 (1:1); Newport County v Oldham Athletic — Newport County Over/Under Over 0.5 (0:0); Airdrieonians FC v Ross County FC — Over/Under Over 2 (0:1) |
 | 2026-12-19 | UKJ78K | Sat night 10x (8 legs 10.1x) | 8 | 5W/3L/0V/0P | DEAD | Charlotte Hornets v Portland Trail Blazers — Over/Under (incl. overtime) 225.5 Under 225.5 (108:119); Denver Nuggets v Los Angeles Lakers — Winner (incl. overtime) Home (106:114); Washington Capitals v St. Louis Blues — Double Chance Home or Draw (2:5) |
+| 2026-12-20 | HRL133 | Sun CORE (5 legs 3.83x) | 5 | 2W/0L/0V/3P | ALIVE |  |
+| 2026-12-20 | SNNY0D | Sun VALUE (8 legs 9.5x) | 8 | 3W/0L/0V/5P | ALIVE |  |
+| 2026-12-20 | RK51Q2 | SLMN7E core (5 legs 3.54x) | 5 | 0W/0L/0V/5P | ALIVE |  |
+| 2026-12-20 | UQUPDS | SLMN7E value (8 legs 7.42x) | 8 | 1W/0L/0V/7P | ALIVE |  |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
