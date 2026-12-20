@@ -7,6 +7,7 @@
 import json,sys,re,collections,concurrent.futures as cf
 import sr
 B=json.load(open(sys.argv[1])); OUT=sys.argv[2]
+if not B: sys.exit('allform: the board '+sys.argv[1]+' is empty - nothing to research (the harvest failed)')   # never store an empty day as if it were researched
 def teams(eid):
     m=sr.match_info(eid.split(':')[-1],maxage=6*3600) or {}
     t=m.get('teams') or {}
@@ -116,10 +117,13 @@ if len(sys.argv)>3:
     import gzip,csv,os
     os.makedirs(os.path.dirname(os.path.abspath(sys.argv[3])),exist_ok=True)
     oid={(e['eid'],o['mid'],o.get('spec') or '',o['desc']):o.get('oid') for e in EV for o in e['mk']}
-    n=0
-    with gzip.open(sys.argv[3],'wt',newline='') as g:
+    n=0; TMP=sys.argv[3]+'.tmp'
+    with gzip.open(TMP,'wt',newline='') as g:
         w=csv.writer(g)
         for eid,v in out.items():
             for t in v.get('trends',[]):
                 w.writerow([eid,t['mid'],t.get('spec') or '',oid.get((eid,t['mid'],t.get('spec') or '',t['desc'])),t.get('odds'),t.get('p'),t['trend'],t['n']]); n+=1
+    if n: os.replace(TMP,sys.argv[3])
+    else: os.remove(TMP)             # an empty predictions file looked like a researched day (37 stubs, Dec 3-20)
     print('predictions',sys.argv[3],n)
+if not any(v.get('data') for v in out.values()): sys.exit('allform: no fixture could be researched (Sportradar unreachable?)')

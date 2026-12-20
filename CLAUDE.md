@@ -108,12 +108,13 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
   - ESPN `espn_hist.py` (NBA/WNBA/MLB closing lines).
   - football-data CSVs via `fd_fetch.sh` (needs `curl -L`).
 - **Automation:** `.github/workflows/papertrade.yml` on branch `claude/sports-accumulator-analysis-8su67`, 21:40 and 11:00 UTC. Every step runs through `health.py` (results in `papertrade/health.json`; a failed step turns the run red). In order:
-  - `daily.py` or `grade.py`: our own corners/cards/basketball/baseball models, priced and graded.
-  - `tape_harvest.py` → `tape_store.py`: every TEAM sport, every fixture and market (individual sports, esports and simulated events excluded by user directive) → `papertrade/tape/`.
+  - `tape_harvest.py` → `harvest.py` → `tape_store.py`: ONE harvest per run of every TEAM sport, every fixture and market (individual sports, esports and simulated events excluded by user directive) → `papertrade/tape/`. It also writes the football/basketball/baseball board that `daily.py` prices. An empty or partial harvest is a failed step.
+  - `daily.py` (evening) or `grade.py` (midday): our own corners/cards/basketball/baseball models, priced and graded.
   - `allform.py`: Sportradar last-10 and a trend rate per market for every harvested fixture, stored before kick-off → `papertrade/form/`.
   - `tape_grade.py 6`: settles the last 6 kick-off days (and any day with no partition) → `engine/cache/tape_graded/`. `tape_grade.py all` rebuilds everything.
   - `tape_report.py` → `TAPE.md`; `learn.py` → `LEARNED.md`, `learned.json`, `learning_log.jsonl`.
   - `settle_tickets.py` → `ticket_ledger.jsonl` (permanent), `TICKETS.md`, `CLASSES.md`, `legs.jsonl`; `journal.py` → `JOURNAL.md`.
+  - `tape_fresh.py`: fails the run when no new prices were stored for 36 hours.
   - `scorecard.py` → `SCORECARD.md`, `scorecard.json`: Brier and log loss, calibration bins, and edge against the margin per odds band (shrunk by sample size, error clustered by day). Read it at every status check.
 - **Ticket builder:** `build_tickets.py --board <board.json> --research '<glob>' --targets 50,500 [--nest] [--sport basketball] [--exclude file] [--post]`. It applies the §5 gates, re-prices live, drops legs that drifted, ranks by house probability plus the learned correction, posts, verifies every leg's identity and appends the code to `tickets.txt`. Do not write a new dated build script.
 - **Checks:** `cd engine && python3 -m unittest discover -s tests` (also run by `ci.yml` on every push).
@@ -254,6 +255,12 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
 - Tape size: ~5–7 MB/day under `papertrade/tape/` plus ~1 MB/day under `papertrade/form/`. Review in ~2 months (prune to monthly aggregates if the repo passes ~1 GB).
 - SportyBet codes expire after ~2 weeks; `legs.jsonl` keeps the legs after expiry.
 - `fixsim.py <baseline.json> [out.json] [legs.json]` refuses to run when the legs file is older than the baseline (stale-simulation bug, Nov 14–15). Run `winmodel.py price <board> <auto.json>` first.
+- **Rate limit and the Dec 3–20 outage (fixed Dec 21):** SportyBet began rate-limiting on Dec 3. Its "slow down" reply is HTTP 200 with `bizCode 19411`, which the old harvesters read as "no fixtures". Every evening run failed for 18 days and no prices were stored (the tape has a hole from Dec 3 to Dec 20 that cannot be refilled).
+  - All SportyBet calls in the pipeline now go through `engine/sporty.py`: one request at a time, a gap between requests, a bounded wait on 19411, and never "empty" on a refusal.
+  - `engine/harvest.py` reads the board with `factsCenter/sportList` (one request) and `POST factsCenter/pcEvents` (tournaments × market ids, about 60 requests per run) in place of about 2,000 per-fixture requests. Market ids per sport: `engine/data/tape_markets.json` (grown automatically by `discover`).
+  - `board.py [HOURS] [--out file]` is a thin wrapper for sessions. Do not add threads or shorten the pacing.
+  - `health.py` kills a step's whole process group on timeout, keeps the last stderr lines, and `check --expect` fails on a step that never ran.
+  - Never dispatch the workflow or rotate addresses to get round the rate limit.
 - **Nov 21 engineering review** (details in `docs/ARCHITECTURE.md`): the grading crash, the hidden step failures, the ever-cached unfinished matches, the lost ticket history and the missing learning loop are fixed. Web research still needs a session; everything else is automatic.
 
 ## 9. Memory: durable insights (panel review v7, Nov 8 2026; details in docs/REVIEW_v7.md)

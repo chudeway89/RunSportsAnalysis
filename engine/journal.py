@@ -25,7 +25,8 @@ for (sp,mid),v in sorted(by.items(),key=lambda t:-len(t[1])):
 day=sum(1 for l in open(J) if l.startswith('## Day ')) + 1 if os.path.exists(J) else 1
 now=dt.datetime.utcnow()
 out=[f'## Day {day} — {now:%Y-%m-%d %H:%M} UTC',
-     f"Run: {'OK' if st.get('ok') else 'FAILED'} | snapshot {st.get('snapshot_outcomes','?')} outcomes / {st.get('events','?')} events | failed steps: {st.get('failed_steps') or 'none'}",
+     (f"Run: {'OK' if st.get('ok') and not BAD else 'FAILED'} | snapshot {st.get('snapshot_outcomes','?')} outcomes / {st.get('events','?')} events | failed steps: {st.get('failed_steps') or 'none'}"
+      if 'daily' in HL or not HL else f"Run: {'OK' if not BAD else 'FAILED'} (grade-only run; last full run {st.get('date','?')}: {'ok' if st.get('ok') else 'FAILED'})"),
      f"Pipeline steps: {', '.join(k+('' if v.get('ok') else ' FAILED') for k,v in HL.items()) or 'n/a'}"+(f" | **FAILED: {'; '.join(BAD)}**" if BAD else ''),
      f'Graded outcomes to date: {len(A)}', '',
      '| Sport | Market | n | Model LL | House LL | Δ (neg = model better) | EV picks | Picks ROI | Verdict |',

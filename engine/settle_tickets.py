@@ -5,7 +5,7 @@
 import json,os,datetime as dt,sys,collections
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0,'.')
-from post_lib import curl_get
+import time,sporty
 T,M='../papertrade/tickets.txt','../papertrade/TICKETS.md'
 # Persistent leg ledger: share codes expire after ~10 days, so every leg is kept in papertrade/legs.jsonl with the odds and
 # house probability first seen (= posting price; later fetches show drifted odds, L47) and its result once settled.
@@ -45,6 +45,17 @@ rows,tot=[],collections.Counter()
 def fresh(day,days=16):
     try: return (dt.datetime.utcnow().date()-dt.date.fromisoformat(day)).days<=days
     except Exception: return False
+UNKNOWN=[]; ATTEMPTED=[]
+SHARE_PACER=sporty.Pacer(gap=float(os.environ.get('SHARE_PACE','1.5')))
+T_END=time.monotonic()+float(os.environ.get('SETTLE_BUDGET','600'))
+def share(code,transport=None):
+    """-> ('ok', data) | ('gone', None) the code is invalid/expired | ('unknown', None) rate limited or unreachable."""
+    if len(UNKNOWN)>=5: return 'unknown',None            # the API is refusing us: stop asking, try again next run
+    try:
+        d=sporty.call('GET',f'orders/share/{code}',deadline=T_END,tries=3,timeout=40,pacer=SHARE_PACER,transport=transport)
+        return ('ok',d['data']) if d.get('data') else ('unknown',None)
+    except (sporty.RateLimited,sporty.DeadlineExceeded): return 'unknown',None
+    except sporty.FetchFailed as ex: return ('gone' if 'bizCode 19000' in str(ex) else 'unknown'),None
 def row(t):
     res=f"{t['W']}W/{t['L']}L/{t['V']}V/{t['P']}P" if t.get('legs') else '–'
     st={'WON':'**WON**'}.get(t['status'],t['status'])
@@ -59,15 +70,23 @@ for line in itertools.chain(open(T),open('../papertrade/singles.txt') if os.path
     # that was pending when the first loss came in stays unsettled for ever and is lost to the scorecard (636 legs by Dec 15).
     if t and (t['status']=='WON' or (t['status']=='DEAD' and not (t.get('P') and fresh(day)))):
         t.update(day=day,label=lab); rows.append(row(t)); tot[t['status']]+=1; continue
-    resp=curl_get(f'https://www.sportybet.com/api/ng/orders/share/{code}')
-    d=(resp or {}).get('data')
-    if not d:
-        if t:    # seen before, now expired or unreachable: keep what we knew
-            if resp: t['status']='EXPIRED' if t['status']=='ALIVE' else t['status']
+    # Codes live about two weeks. One that is EXPIRED / never seen and older than that is not asked for again
+    # (before Dec 21 every old code was refetched on every run, for ever, with no pause between requests).
+    if t and t['status'] in ('EXPIRED','N/A') and not fresh(day):
+        t.update(day=day,label=lab); rows.append(row(t)); tot[t['status']]+=1; continue
+    ATTEMPTED.append(code); state,d=share(code)
+    if state!='ok':
+        # 'gone' = SportyBet said the code is invalid.  'unknown' = rate limited or unreachable: we learned NOTHING,
+        # so nothing is relabelled (a rate-limit reply used to turn live tickets into EXPIRED and new ones into N/A).
+        if state=='unknown': UNKNOWN.append(code)
+        if t:
+            if state=='gone': t['status']='EXPIRED' if t['status']=='ALIVE' else t['status']
             t.update(day=day,label=lab); rows.append(row(t)); tot[t['status']]+=1
-        else:
+        elif state=='gone' or not fresh(day):
             LED[code]=t=dict(code=code,day=day,label=lab,legs=0,W=0,L=0,V=0,P=0,status='N/A',lost='',ret=None,source='never seen live')
             rows.append(row(t)); tot['N/A']+=1
+        else:
+            rows.append(row(dict(code=code,day=day,label=lab,legs=0,status='not fetched (retry next run)',lost=''))); tot['PENDING FETCH']+=1
         continue
     W=L=V=P=0; lost=[]; ret=1.0
     for o in d.get('outcomes',[]):
@@ -132,3 +151,7 @@ for (cl,g),c in sorted(C.items(),key=lambda kv:(-sum(kv[1][x] for x in 'WL'),kv[
     if n<3: continue
     out.append(f"| {cl} | {g} | {n} | {c['W']} | {c['L']} | {c['V']} | {100*c['W']/n:.0f} | {100*c['exp']/n:.0f} | {100*(c['W']-c['exp'])/n:+.0f} |")
 open('../papertrade/CLASSES.md','w').write('\n'.join(out)+'\n')
+
+if UNKNOWN:
+    print(f'settle_tickets: {len(UNKNOWN)} code(s) could not be fetched (rate limited or unreachable), left unchanged: {" ".join(UNKNOWN[:10])}',file=sys.stderr)
+    if len(UNKNOWN)>=5 or len(UNKNOWN)==len(ATTEMPTED): sys.exit(1)      # the API refused us: the run must say so
