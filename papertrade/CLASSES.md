@@ -1,6 +1,6 @@
 # Leg-class scorecard (auto)
 
-From `papertrade/legs.jsonl` (5912 unique legs). Expected = house probability at first sighting. A class whose actual win rate sits well below expected over 30+ decided legs is a candidate pick.py gate.
+From `papertrade/legs.jsonl` (5914 unique legs). Expected = house probability at first sighting. A class whose actual win rate sits well below expected over 30+ decided legs is a candidate pick.py gate.
 
 | Class | Split | Decided | W | L | V | Win % | Expected % | Gap (pp) |
 |---|---|---|---|---|---|---|---|---|
@@ -128,10 +128,10 @@ From `papertrade/legs.jsonl` (5912 unique legs). Expected = house probability at
 | other m1195 | all | 8 | 6 | 2 | 0 | 75 | 51 | +24 |
 | other m1195 | weekend | 8 | 6 | 2 | 0 | 75 | 51 | +24 |
 | other m186 | all | 8 | 8 | 0 | 0 | 100 | 91 | +9 |
+| other m410 | all | 8 | 8 | 0 | 0 | 100 | 77 | +23 |
 | bball AH give -2.5 | all | 7 | 7 | 0 | 0 | 100 | 62 | +38 |
 | other m2 | all | 7 | 3 | 4 | 0 | 43 | 63 | -21 |
 | other m2 | weekday | 7 | 3 | 4 | 0 | 43 | 63 | -21 |
-| other m410 | all | 7 | 7 | 0 | 0 | 100 | 79 | +21 |
 | other m547 | weekend | 7 | 2 | 5 | 0 | 29 | 48 | -19 |
 | AH give 0 | weekday | 6 | 4 | 2 | 0 | 67 | 62 | +5 |
 | AH give 0 | weekend | 6 | 3 | 3 | 2 | 50 | 73 | -23 |
@@ -147,6 +147,7 @@ From `papertrade/legs.jsonl` (5912 unique legs). Expected = house probability at
 | AH give -0.5 | all | 5 | 4 | 1 | 0 | 80 | 54 | +26 |
 | AH give -2 | all | 5 | 3 | 2 | 0 | 60 | 58 | +2 |
 | bball AH give -1.5 | all | 5 | 3 | 2 | 0 | 60 | 59 | +1 |
+| other m410 | weekend | 5 | 5 | 0 | 0 | 100 | 74 | +26 |
 | other m63 | all | 5 | 3 | 2 | 0 | 60 | 69 | -9 |
 | other m63 | weekend | 5 | 3 | 2 | 0 | 60 | 69 | -9 |
 | other m64 | weekday | 5 | 4 | 1 | 0 | 80 | 69 | +11 |
@@ -162,7 +163,6 @@ From `papertrade/legs.jsonl` (5912 unique legs). Expected = house probability at
 | bball AH give -5.5 | weekend | 4 | 2 | 2 | 0 | 50 | 60 | -10 |
 | bball AH give -6.5 | all | 4 | 4 | 0 | 1 | 100 | 81 | +19 |
 | bball AH give -7.5 | all | 4 | 3 | 1 | 0 | 75 | 68 | +7 |
-| other m410 | weekend | 4 | 4 | 0 | 0 | 100 | 76 | +24 |
 | other m60 | weekday | 4 | 3 | 1 | 0 | 75 | 65 | +10 |
 | other m60301 | all | 4 | 3 | 1 | 0 | 75 | 23 | +52 |
 | other m60301 | weekend | 4 | 3 | 1 | 0 | 75 | 23 | +52 |
