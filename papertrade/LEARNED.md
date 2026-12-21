@@ -1,6 +1,6 @@
-# What the engine has learned (auto, 2026-12-20 16:11 UTC)
+# What the engine has learned (auto, 2026-12-21 00:22 UTC)
 
-Rebuilt every night by `engine/learn.py` from **5,256,958 settled outcomes** on every market of every fixture (2026-10-12 to 2026-12-20). Read by `build_tickets.py`. A number is only "learned" when it holds in both halves of the period, clears 3 standard errors (clustered by fixture) and survives shrinkage by sample size.
+Rebuilt every night by `engine/learn.py` from **5,256,958 settled outcomes** on every market of every fixture (2026-10-12 to 2026-12-21). Read by `build_tickets.py`. A number is only "learned" when it holds in both halves of the period, clears 3 standard errors (clustered by fixture) and survives shrinkage by sample size.
 
 ## 1. Where the house probability misses (22 of 1314 slices; chance alone would give about 3.5)
 

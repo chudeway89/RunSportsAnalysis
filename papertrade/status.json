@@ -1,18 +1,10 @@
 {
  "date": "2026-12-20",
- "started": "2026-12-20 00:00",
- "finished": "2026-12-20 01:01",
- "snapshot_outcomes": 0,
- "events": 0,
- "failed_steps": [
-  "TIMEOUT python3 board.py 30",
-  "python3 tape_store.py cache/board_2026-12-20.json",
-  "python3 sr_football.py cache/board_2026-12-20.json",
-  "python3 sr_scores.py cache/board_2026-12-20.json",
-  "python3 live_counts.py cache/board_2026-12-20.json",
-  "python3 live_sr_counts.py cache/board_2026-12-20.json",
-  "python3 live_sports.py cache/board_2026-12-20.json"
- ],
- "graded_line": "graded total 275492 (+0 new)   [2026-12-20 00:52 UTC]",
- "ok": false
+ "started": "2026-12-21 00:04",
+ "finished": "2026-12-21 00:20",
+ "snapshot_outcomes": 4017,
+ "events": 91,
+ "failed_steps": [],
+ "graded_line": "graded total 275492 (+0 new)   [2026-12-21 00:11 UTC]",
+ "ok": true
 }
