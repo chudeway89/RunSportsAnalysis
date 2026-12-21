@@ -1,4 +1,4 @@
-# Forecast scorecard (auto, 2026-12-21 00:33 UTC)
+# Forecast scorecard (auto, 2026-12-21 00:52 UTC)
 
 Grades the **3,579 decided legs** we put on tickets (`legs.jsonl`). 1,370 more were left out because their stored price and house probability disagree (post-settlement or phantom prices). Errors are clustered by day: legs of one day win and lose together.
 
