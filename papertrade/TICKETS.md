@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-21 03:10 UTC. Totals: 39 won · 461 dead · 0 alive · 0 expired before settling · 21 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-21 20:24 UTC. Totals: 39 won · 465 dead · 1 alive · 0 expired before settling · 21 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
 | 1-7 legs | 102 | 25 | 102 | 49.7 | -51% |
-| 8-12 legs | 74 | 6 | 74 | 46.9 | -37% |
-| 13+ legs | 317 | 1 | 317 | 12.1 | -96% |
+| 8-12 legs | 76 | 6 | 76 | 46.9 | -38% |
+| 13+ legs | 319 | 1 | 319 | 12.1 | -96% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -524,6 +524,11 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-20 | SNNY0D | Sun VALUE (8 legs 9.5x) | 8 | 7W/0L/1V/0P | **WON** |  |
 | 2026-12-20 | RK51Q2 | SLMN7E core (5 legs 3.54x) | 5 | 5W/0L/0V/0P | **WON** |  |
 | 2026-12-20 | UQUPDS | SLMN7E value (8 legs 7.42x) | 8 | 7W/0L/1V/0P | **WON** |  |
+| 2026-12-21 | U7QEQY | CORE 4 legs 2.94x (Benfica O2.5, Famalicao +2.0, Betis +1.5, Lakers ML) | 4 | 1W/0L/0V/3P | ALIVE |  |
+| 2026-12-21 | UMT03C | LOTTERY 9 legs 24.35x (declared lottery, 1 in ~34) | 9 | 2W/1L/0V/6P | DEAD | Ironi Ness Ziona v Hapoel Eilat — Handicap (incl. overtime) -9.5 Away (+9.5) (93:52) |
+| 2026-12-21 | TXAWEP | KHK6LN trim rm-5 (user code) | 21 | 6W/3L/1V/11P | DEAD | Bristol City WFC v Nottingham Forest Lfc — Double Chance Home or Away (1:1); Olympiakos Nicosia v Pafos FC — Away Team or Any Clean Sheet Yes (1:1); Ironi Modiin v Hapoel Kfar Saba FC — Double Chance Home or Away (1:1) |
+| 2026-12-21 | PPHTAK | KHK6LN trim rm-10 (user code) | 16 | 4W/1L/1V/10P | DEAD | Olympiakos Nicosia v Pafos FC — Away Team or Any Clean Sheet Yes (1:1) |
+| 2026-12-21 | H1RA65 | KHK6LN trim rm-15 (user code) | 11 | 3W/1L/1V/6P | DEAD | Olympiakos Nicosia v Pafos FC — Away Team or Any Clean Sheet Yes (1:1) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
