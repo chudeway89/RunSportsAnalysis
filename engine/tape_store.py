@@ -8,7 +8,9 @@ os.makedirs('../papertrade/tape',exist_ok=True)
 # (the CI run and a session) can never collide on the same binary file again (Nov 8 CI failure).
 import time
 who='ci' if os.environ.get('GITHUB_ACTIONS') else 'session'
-out=f"../papertrade/tape/{d}_{time.strftime('%H%M%S',time.gmtime())}_{who}.csv.gz"
+# Date and time both come from the clock at writing: the date used to come from the board's file name, so a run that
+# crossed midnight wrote e.g. 2026-12-20_000428 at 00:04 on Dec 21 and sorted a day too early.
+out=f"../papertrade/tape/{time.strftime('%Y-%m-%d_%H%M%S',time.gmtime())}_{who}.csv.gz"
 ev=json.load(open(f)); ev=ev if isinstance(ev,list) else ev.get('events',[])
 SKIP=re.compile(r'^(8002\d\d|80009\d|77\d|900[0-9]{3})$')
 KEEP_900={'900036','900037','900038','900052','900029','900030','900031','900032','900300','900301'}
