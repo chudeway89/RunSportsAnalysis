@@ -4,22 +4,22 @@ From `papertrade/legs.jsonl` (6046 unique legs). Expected = house probability at
 
 | Class | Split | Decided | W | L | V | Win % | Expected % | Gap (pp) |
 |---|---|---|---|---|---|---|---|---|
-| Over | all | 1053 | 761 | 292 | 11 | 72 | 60 | +13 |
+| Over | all | 1054 | 762 | 292 | 11 | 72 | 60 | +13 |
 | Over | weekend | 596 | 436 | 160 | 4 | 73 | 61 | +12 |
-| Over | weekday | 457 | 325 | 132 | 7 | 71 | 58 | +13 |
+| Over | weekday | 458 | 326 | 132 | 7 | 71 | 58 | +13 |
 | Double Chance | all | 305 | 234 | 71 | 3 | 77 | 75 | +2 |
-| bball AH catch +2+ | all | 283 | 190 | 93 | 0 | 67 | 64 | +3 |
+| bball AH catch +2+ | all | 286 | 191 | 95 | 0 | 67 | 64 | +3 |
 | team Over | all | 260 | 187 | 73 | 1 | 72 | 53 | +19 |
 | 1X2 Home | all | 254 | 190 | 64 | 0 | 75 | 72 | +3 |
 | DNB | all | 223 | 167 | 56 | 78 | 75 | 74 | +1 |
 | Over integer | all | 212 | 141 | 71 | 84 | 67 | 59 | +8 |
 | Under | all | 198 | 133 | 65 | 0 | 67 | 78 | -11 |
 | AH catch +0.5-1 | all | 189 | 140 | 49 | 28 | 74 | 68 | +6 |
+| AH catch +1.5 | all | 161 | 115 | 46 | 0 | 71 | 64 | +7 |
 | Under (bball) | all | 161 | 113 | 48 | 1 | 70 | 64 | +7 |
-| AH catch +1.5 | all | 160 | 114 | 46 | 0 | 71 | 64 | +7 |
 | Double Chance | weekday | 159 | 123 | 36 | 1 | 77 | 77 | +0 |
+| bball AH catch +2+ | weekday | 153 | 101 | 52 | 0 | 66 | 61 | +5 |
 | 1X2 Home | weekend | 150 | 112 | 38 | 0 | 75 | 71 | +3 |
-| bball AH catch +2+ | weekday | 150 | 100 | 50 | 0 | 67 | 61 | +5 |
 | Double Chance | weekend | 146 | 111 | 35 | 2 | 76 | 73 | +3 |
 | bball ML | all | 138 | 91 | 47 | 0 | 66 | 71 | -5 |
 | DNB | weekend | 133 | 99 | 34 | 46 | 74 | 76 | -2 |
@@ -44,7 +44,7 @@ From `papertrade/legs.jsonl` (6046 unique legs). Expected = house probability at
 | Under (bball) | weekday | 78 | 56 | 22 | 0 | 72 | 65 | +7 |
 | 1X2 Away | all | 77 | 53 | 24 | 1 | 69 | 64 | +5 |
 | bball ML | weekend | 72 | 50 | 22 | 0 | 69 | 73 | -3 |
-| AH catch +1.5 | weekday | 69 | 47 | 22 | 0 | 68 | 65 | +4 |
+| AH catch +1.5 | weekday | 70 | 48 | 22 | 0 | 69 | 65 | +4 |
 | other m29 | all | 69 | 41 | 28 | 1 | 59 | 44 | +16 |
 | bball ML | weekday | 66 | 41 | 25 | 0 | 62 | 69 | -7 |
 | corners | weekend | 61 | 46 | 15 | 1 | 75 | 63 | +13 |
