@@ -1,40 +1,40 @@
 {
- "started": "2026-12-23 01:44",
+ "started": "2026-12-23 17:48",
  "steps": {
   "harvest": {
    "ok": true,
    "rc": 0,
-   "seconds": 325.6,
+   "seconds": 225.0,
    "error": ""
   },
-  "daily": {
+  "grade": {
    "ok": true,
    "rc": 0,
-   "seconds": 742.8,
+   "seconds": 622.8,
    "error": ""
   },
   "form_research": {
    "ok": true,
    "rc": 0,
-   "seconds": 10.5,
+   "seconds": 28.6,
    "error": ""
   },
   "tape_grade": {
    "ok": true,
    "rc": 0,
-   "seconds": 14.0,
+   "seconds": 19.5,
    "error": ""
   },
   "tape_report": {
    "ok": true,
    "rc": 0,
-   "seconds": 60.5,
+   "seconds": 74.6,
    "error": ""
   },
   "learn": {
    "ok": true,
    "rc": 0,
-   "seconds": 40.5,
+   "seconds": 49.8,
    "error": ""
   },
   "tape_fresh": {
@@ -46,19 +46,19 @@
   "settle_tickets": {
    "ok": true,
    "rc": 0,
-   "seconds": 6.4,
+   "seconds": 3.4,
    "error": ""
   },
   "scorecard": {
    "ok": true,
    "rc": 0,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "error": ""
   },
   "journal": {
    "ok": true,
    "rc": 0,
-   "seconds": 1.6,
+   "seconds": 1.8,
    "error": ""
   }
  }

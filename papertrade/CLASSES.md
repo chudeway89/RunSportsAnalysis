@@ -4,14 +4,14 @@ From `papertrade/legs.jsonl` (6067 unique legs). Expected = house probability at
 
 | Class | Split | Decided | W | L | V | Win % | Expected % | Gap (pp) |
 |---|---|---|---|---|---|---|---|---|
-| Over | all | 1054 | 762 | 292 | 11 | 72 | 60 | +13 |
+| Over | all | 1056 | 764 | 292 | 11 | 72 | 60 | +13 |
 | Over | weekend | 596 | 436 | 160 | 4 | 73 | 61 | +12 |
-| Over | weekday | 458 | 326 | 132 | 7 | 71 | 58 | +13 |
+| Over | weekday | 460 | 328 | 132 | 7 | 71 | 58 | +13 |
 | Double Chance | all | 305 | 234 | 71 | 3 | 77 | 75 | +2 |
 | bball AH catch +2+ | all | 294 | 199 | 95 | 0 | 68 | 64 | +4 |
 | team Over | all | 260 | 187 | 73 | 1 | 72 | 53 | +19 |
-| 1X2 Home | all | 254 | 190 | 64 | 0 | 75 | 72 | +3 |
-| DNB | all | 224 | 168 | 56 | 78 | 75 | 74 | +1 |
+| 1X2 Home | all | 255 | 191 | 64 | 0 | 75 | 72 | +3 |
+| DNB | all | 224 | 168 | 56 | 79 | 75 | 74 | +1 |
 | Over integer | all | 212 | 141 | 71 | 84 | 67 | 59 | +8 |
 | Under | all | 198 | 133 | 65 | 0 | 67 | 78 | -11 |
 | AH catch +0.5-1 | all | 189 | 140 | 49 | 28 | 74 | 68 | +6 |
@@ -29,14 +29,14 @@ From `papertrade/legs.jsonl` (6067 unique legs). Expected = house probability at
 | Over (bball) | all | 126 | 89 | 37 | 0 | 71 | 70 | +1 |
 | Over integer | weekday | 106 | 66 | 40 | 40 | 62 | 56 | +6 |
 | Over integer | weekend | 106 | 75 | 31 | 44 | 71 | 61 | +10 |
+| 1X2 Home | weekday | 105 | 79 | 26 | 0 | 75 | 72 | +3 |
 | Under | weekend | 105 | 69 | 36 | 0 | 66 | 77 | -11 |
-| 1X2 Home | weekday | 104 | 78 | 26 | 0 | 75 | 72 | +3 |
 | AH catch +0.5-1 | weekend | 102 | 69 | 33 | 13 | 68 | 66 | +1 |
 | GG/BTTS | all | 97 | 64 | 33 | 0 | 66 | 70 | -4 |
 | corners | all | 96 | 71 | 25 | 1 | 74 | 63 | +11 |
 | Under | weekday | 93 | 64 | 29 | 0 | 69 | 79 | -10 |
 | AH catch +1.5 | weekend | 91 | 67 | 24 | 0 | 74 | 64 | +10 |
-| DNB | weekday | 91 | 69 | 22 | 32 | 76 | 71 | +5 |
+| DNB | weekday | 91 | 69 | 22 | 33 | 76 | 71 | +5 |
 | other m858 | all | 90 | 61 | 29 | 1 | 68 | 73 | -5 |
 | AH catch +0.5-1 | weekday | 87 | 71 | 16 | 15 | 82 | 70 | +11 |
 | Over (bball) | weekend | 87 | 67 | 20 | 0 | 77 | 75 | +2 |
