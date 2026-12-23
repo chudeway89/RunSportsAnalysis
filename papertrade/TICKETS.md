@@ -1,6 +1,6 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-22 21:15 UTC. Totals: 41 won · 466 dead · 1 alive · 0 expired before settling · 21 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-23 02:04 UTC. Totals: 41 won · 466 dead · 4 alive · 0 expired before settling · 21 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
@@ -530,8 +530,11 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-21 | PPHTAK | KHK6LN trim rm-10 (user code) | 16 | 9W/4L/3V/0P | DEAD | Chelsea v Aston Villa — Home Team or Over 2.5 Yes (0:2); Chapelton Maroons FC v Montego Bay United — Asian Handicap 1 Away (-1.0) (2:1); Nottingham Forest U21 v Borussia Dortmund II — Over/Under Over 2.5 (2:0); Olympiakos Nicosia v Pafos FC — Away Team or Any Clean Sheet Yes (1:1) |
 | 2026-12-21 | H1RA65 | KHK6LN trim rm-15 (user code) | 11 | 5W/3L/3V/0P | DEAD | Chelsea v Aston Villa — Home Team or Over 2.5 Yes (0:2); Chapelton Maroons FC v Montego Bay United — Asian Handicap 1 Away (-1.0) (2:1); Olympiakos Nicosia v Pafos FC — Away Team or Any Clean Sheet Yes (1:1) |
 | 2026-12-21 | KY8P37 | NBA 3 legs 2.42x (Nuggets -3.5, Magic -4.5, Hornets +8.5) | 3 | 3W/0L/0V/0P | **WON** |  |
-| 2026-12-22 | YW77FQ | CORE 5 legs 3.91x (Sporting -1, Virtus +10.5, ASVEL +10.5, Detroit +11.5, Dallas +12.5) | 5 | 1W/0L/0V/4P | ALIVE |  |
-| 2026-12-22 | X62RJE | LOTTERY 13 legs 50.59x (declared lottery, 1 in ~75) | 13 | 5W/2L/0V/6P | DEAD | Bayern Munich v BC Olympiakos Piraeus — Handicap (incl. overtime) 11.5 Home (+11.5) (71:94); Hapoel Tel-Aviv v KK Partizan Belgrade — Handicap (incl. overtime) -10.5 Away (+10.5) (101:90) |
+| 2026-12-22 | YW77FQ | CORE 5 legs 3.91x (Sporting -1, Virtus +10.5, ASVEL +10.5, Detroit +11.5, Dallas +12.5) | 5 | 3W/0L/0V/2P | ALIVE |  |
+| 2026-12-22 | X62RJE | LOTTERY 13 legs 50.59x (declared lottery, 1 in ~75) | 13 | 7W/2L/1V/3P | DEAD | Bayern Munich v BC Olympiakos Piraeus — Handicap (incl. overtime) 11.5 Home (+11.5) (71:94); Hapoel Tel-Aviv v KK Partizan Belgrade — Handicap (incl. overtime) -10.5 Away (+10.5) (101:90) |
+| 2026-12-22 | JLZGWC | DOUBLE night (Wizards +8.5, Drexel ML) | 2 | 1W/0L/0V/1P | ALIVE |  |
+| 2026-12-23 | M26SLV | FIVE 6 legs 5.28x | 6 | 0W/0L/0V/6P | ALIVE |  |
+| 2026-12-23 | N7Z1P2 | LOTTERY 12 legs 49.61x (declared lottery, 1 in ~70) | 12 | 0W/0L/0V/12P | ALIVE |  |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
