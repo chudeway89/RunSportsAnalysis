@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-24 11:29 UTC. Totals: 43 won · 473 dead · 0 alive · 0 expired before settling · 21 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-24 17:51 UTC. Totals: 43 won · 476 dead · 3 alive · 0 expired before settling · 21 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 108 | 29 | 108 | 60.7 | -44% |
-| 8-12 legs | 79 | 6 | 79 | 46.9 | -41% |
-| 13+ legs | 322 | 1 | 322 | 12.1 | -96% |
+| 1-7 legs | 109 | 29 | 109 | 60.7 | -44% |
+| 8-12 legs | 80 | 6 | 80 | 46.9 | -41% |
+| 13+ legs | 323 | 1 | 323 | 12.1 | -96% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -540,6 +540,12 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-23 | VFYRMW | LOTTERY basketball 14 legs 5096x | 14 | 8W/6L/0V/0P | DEAD | CA Paulistano SP v Cruzeiro Basquete — Winner (incl. overtime) Away (78:68); Brooklyn Nets v San Antonio Spurs — Handicap (incl. overtime) 10.5 Away (-10.5) (90:94); Miami Heat v Chicago Bulls — Handicap (incl. overtime) -7.5 Home (-7.5) (110:143); New Orleans Pelicans v Oklahoma City Thunder — Handicap (incl. overtime) 2.5 Home (+2.5) (98:108); Phoenix Suns v Indiana Pacers — Handicap (incl. overtime) -2.5 Home (-2.5) (82:111); Los Angeles Lakers v Denver Nuggets — Handicap (incl. overtime) -3.5 Home (-3.5) (110:132) |
 | 2026-12-23 | RXE7FD | LOTTERY all sports 11 legs 509.7x | 11 | 7W/4L/0V/0P | DEAD | Air Force Falcons v UTSA Roadrunners — Handicap (incl. overtime) -9.5 Away (+9.5) (31:7); Oregon State Beavers v Stanford Cardinal — Winner (incl. overtime) Home (35:50); New Mexico Lobos v Liberty Flames — Handicap (incl. overtime) 2.5 Away (-2.5) (34:20); Phoenix Suns v Indiana Pacers — Handicap (incl. overtime) -2.5 Home (-2.5) (82:111) |
 | 2026-12-23 | H2CRWZ | LOTTERY all sports 15 legs 5260x | 15 | 9W/6L/0V/0P | DEAD | Air Force Falcons v UTSA Roadrunners — Handicap (incl. overtime) -9.5 Away (+9.5) (31:7); Oregon State Beavers v Stanford Cardinal — Winner (incl. overtime) Home (35:50); Brooklyn Nets v San Antonio Spurs — Handicap (incl. overtime) 10.5 Away (-10.5) (90:94); Miami Heat v Chicago Bulls — Handicap (incl. overtime) -8.5 Home (-8.5) (110:143); New Orleans Pelicans v Oklahoma City Thunder — Handicap (incl. overtime) 2.5 Home (+2.5) (98:108); New Mexico Lobos v Liberty Flames — Handicap (incl. overtime) 2.5 Away (-2.5) (34:20) |
+| 2026-12-24 | HXRDJR | CORE 4 legs 3.10x | 4 | 0W/1L/0V/3P | DEAD | Goztepe Izmir v Corum FK — 1X2 Home (0:1) |
+| 2026-12-24 | GKV8ML | LOTTERY 12 legs 500x target | 12 | 4W/1L/1V/6P | DEAD | Kupol-Rodniki Izhevsk v BK Dynamo Grozny — Handicap (incl. overtime) 3.5 Away (-3.5) (82:67) |
+| 2026-12-24 | G241QE | LOTTERY 16 legs 5000x target | 16 | 4W/3L/1V/8P | DEAD | Paykan FC v Sepahan SC — 1X2 Away (0:0); Goztepe Izmir v Corum FK — Asian Handicap -1.5 Home (-1.5) (0:1); Kupol-Rodniki Izhevsk v BK Dynamo Grozny — Handicap (incl. overtime) 3.5 Away (-3.5) (82:67) |
+| 2026-12-24 | LXAS3S | R9DCKW trim rm-5 (user code) | 13 | 3W/0L/0V/10P | ALIVE |  |
+| 2026-12-24 | JG3HAV | R9DCKW trim rm-10 (user code) | 8 | 1W/0L/0V/7P | ALIVE |  |
+| 2026-12-24 | HABBMQ | R9DCKW trim rm-15 (user code) | 3 | 0W/0L/0V/3P | ALIVE |  |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
