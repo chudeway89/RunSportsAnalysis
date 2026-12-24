@@ -19,11 +19,12 @@ the outcome later. Never delete a failed idea.
 | 11 | Draw accumulators | Nov 2026 | 13% hit rate against 31% priced | – |
 | 12 | 82 hand-written leg rules (L1–L82) | Jun–Nov 2026 | Most were reactions to variance; survivors are in CLAUDE.md §5 | 1–2 |
 | 13 | NHL legs on tickets (favourite incl. OT, regulation win-or-draw, +1.5, Over 4.5), picked on goalie and rest news | 15 Dec 2026 | Open: first ticket G4GC1V | 1 |
-| 14 | Shots-on-target luck (goals minus SoT-expected goals, last 10, for and against) against the opening price: 1X2 and Over 2.5 | 24 Dec 2026 | Registered before testing; `engine/test_signals.py` | – |
-| 15 | Expected-goals luck (goals minus xG, last 10), same markets, this season only | 24 Dec 2026 | Registered before testing | – |
-| 16 | Separate home and away form (venue last-8 goal difference minus overall) against the opening price | 24 Dec 2026 | Registered before testing | – |
-| 17 | First/second-half goal shares per team for first-half and second-half totals, against what the full-match price implies | 24 Dec 2026 | Registered before testing | – |
-| 18 | Referee average and team fouls for total cards, against our team-average cards model | 24 Dec 2026 | Registered before testing | – |
+| 14 | Shots-on-target luck (goals minus SoT-expected goals, last 10, for and against) against the opening price: 1X2 and Over 2.5 | 24 Dec 2026 | Fails: z 2.0–2.2 on two past seasons (below 3), 0.3 this season; no out-of-sample gain | – |
+| 15 | Expected-goals luck (goals minus xG, last 10), same markets, this season only | 24 Dec 2026 | No signal (z ≤ 1 both halves); one season only | – |
+| 16 | Separate home and away form (venue last-8 goal difference minus overall) against the opening price | 24 Dec 2026 | Nothing (|z| ≤ 1.2) | – |
+| 17 | First/second-half goal shares per team for first-half and second-half totals, against what the full-match price implies | 24 Dec 2026 | Nothing reliable (past z 0.1–1.4) | – |
+| 18 | Referee average and team fouls for total cards, against our team-average cards model | 24 Dec 2026 | Referee z 7.0 and fouls z 4.0 improve our cards model out of sample (log loss −0.0069 ± 0.0056); not yet tested against card prices | – |
+| 19 | Whole-tape panel: 2,596 calibration slices out of sample; 44 derivative-market families against a model of the main prices; 32 slices of our own legs | 24 Dec 2026 | 0 profitable slices; 0 mispriced families; our legs +0.4pp (t 0.65). The +6pp edge of idea 8 was a filter artefact and is withdrawn | – |
 
 Pass rule for 14–18, fixed before looking: the signal needs |z| ≥ 3 on the two past seasons (standard errors clustered by day), the same
 sign this season, and a better out-of-sample log loss. For 14–16 it must also return a profit on bets chosen by the model at the average

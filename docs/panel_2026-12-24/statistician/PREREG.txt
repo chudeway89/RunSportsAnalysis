@@ -1,0 +1,53 @@
+PRE-REGISTRATION (statistician lens) - written 24 Dec 2026 BEFORE any return/win-rate number was computed by me.
+(I had seen: column list, market-id inventory, league names, fixture counts per day, TAPE.md sections 1-2-5.)
+
+Split: TRAIN = kick-off day <= 2026-11-15. TEST = kick-off day >= 2026-11-16 (16 Nov-2 Dec and 21-24 Dec).
+Outcome: win = (res=='W'); voids dropped from the win model, kept (ret=1) in returns. Return = ret-1 per unit.
+Errors: clustered by fixture (eid); day-clustered shown as a robustness check; I quote the wider one when they differ.
+
+CANDIDATE FEATURES (11 listed, 10 usable):
+ 1 sport (8 levels)
+ 2 market family (result, double chance, draw-no-bet, Asian hcp, Euro hcp, totals, team totals, BTTS, 1st-half, 2nd-half,
+   corners, cards, other two-way, exotic multi-way; basketball/NFL: moneyline, handicap, totals, team totals;
+   hockey: regulation 1X2 / incl-OT winner / totals reg / totals incl-OT / AH / team totals ...)
+ 3 side (home/away/draw, over/under, yes/no, DC type; team-total side carries the team: over_h, over_a ...)
+    + favourite/underdog relation of that side (from the fixture's main market hp)
+ 4 league tier (top / women / youth-reserve / amateur / cup-international / other)   [regex on league name]
+ 5 odds band (<1.30, 1.30-1.59, 1.60-2.19, 2.20-3.99, 4.00+)
+ 6 line (football goal-total line 0.5...5.5)
+ 7 day of week (weekend Sat/Sun UTC v weekday)
+ 8 kick-off hour UTC (0-11, 12-16, 17-20, 21-23)
+ 9 price lead time  -> NOT derivable (only one earliest price, no capture timestamp). Dropped.
+10 league average goals so far (football; mean total goals of that league's fixtures on strictly earlier days, >=10 fixtures;
+   buckets <2.5, 2.5-2.9, >2.9, unknown)
+11 fixture type: home favourite v away favourite (strong >=0.55 / mild)
+
+MODEL: ridge logistic  win ~ logit(hp) + sport*family*side + tier*side + band*family + weekend*side + hour*side
+       + lggoals*side + favtype*side + favrel*family + line*side ; fit on TRAIN only.
+  Test metrics: (i) log-loss on TEST v raw hp and v "logit(hp) slope+intercept per sport" recalibration;
+  (ii) return on TEST of all outcomes with model_p*odds > 1.00 / 1.02 / 1.05, fixture-clustered CI.
+
+SLICE SCAN (interactions): 
+ S1 sport x family x side x band          S2 = S1 x tier        S3 sport x family x side x weekend
+ S4 sport x family x side x favtype       S5 football totals/team-totals x side x line x lggoals
+ S6 sport x family x side x hour
+ A slice is tested only if it has >=150 fixtures in TRAIN and >=150 in TEST.
+ "Looks profitable in training" = TRAIN return > 0 AND fixture-clustered t >= 1.0.
+ For those: TEST return, one-sided p; Benjamini-Hochberg at 10% and Bonferroni at 5% across the train-profitable set.
+ Also: pooled TEST return of the whole train-profitable set; weighted correlation of TRAIN v TEST slice (win-hp).
+ Honest expectation written in advance: few or none survive.
+
+NAMED SUSPICIONS (each: train, test, all; win-hp and return; confirmed needs same sign in both periods and
+ Bonferroni over the 9 x sub-tests in test or |t|>=3 overall):
+ (a) Unders over-rated in some leagues - mid 18 Under, by country; includes the engine's UBIAS list
+     (Norway, Switzerland, Netherlands, Germany, Denmark, USA, China) as a pre-named group; + train->test reliability
+     of per-league Under bias.
+ (b) favourite on 1X2: home favourite v away favourite.   (c) 1X2 draw.
+ (d) first-half markets, away side, top leagues (TAPE.md sec.5: 1H away O/U Over, 1H 1X2 Away, 1H AH away level,
+     1H home clean sheet No): the TAPE finding used the whole sample, so I check train and test separately and the
+     same slices in non-top leagues.
+ (e) team-total Overs (football 19/20, basketball 227/228, hockey 19/20).
+ (f) basketball: handicap favourite-giving v underdog-receiving; totals over/under; by NBA / NCAA / Europe+intl / other.
+ (g) ice hockey: regulation (1, 18) v incl-OT (406, 412); +1.5 Asian lines.
+ (h) weekday v weekend (short-priced favourites and all <2.2).
+ (i) women / youth+reserve v men's first teams.

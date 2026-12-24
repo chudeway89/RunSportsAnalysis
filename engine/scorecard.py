@@ -29,8 +29,8 @@ def band(o):
     for lo,hi,n in BANDS:
         if lo<=o<hi: return n
 def clean(l):
-    """A decided leg with a price and a house probability that agree with each other."""
-    return l.get('res') in ('W','L') and l.get('odds') and l.get('hp') and not l.get('late') and 0.88<=l['hp']*l['odds']<=1.0
+    """A decided leg that has an INDEPENDENT price (set by load): the forecast log's posting price or the market tape."""
+    return l.get('res') in ('W','L') and bool(l.get('_src'))
 def brier(rows,f): return sum((f(l)-l['y'])**2 for l in rows)/len(rows)
 def logloss(rows,f):
     t=0.0
@@ -83,14 +83,31 @@ def simulate(rows,stake,paths=2000,seed=7):
     fin.sort(); dd.sort(); q=lambda a,x:a[min(len(a)-1,int(x*len(a)))]
     return dict(days=len(days),median=q(fin,0.5),p5=q(fin,0.05),p95=q(fin,0.95),dd_median=q(dd,0.5),dd_1in20=q(dd,0.95),below_start=sum(f<1 for f in fin)/len(fin))
 def load():
-    rows=[]; bad=0
+    """Every decided leg, priced from a source that cannot know the result.
+    Until 24 Dec 2026 this used the ledger's own first-seen price and kept a leg only when 0.88 <= hp*odds <= 1.0.
+    The ledger price was often recorded after the game (settlement runs twice a day; user codes arrive late), and a
+    loser's price then collapses and fails that test while a winner's passes: the filter removed losers (the 776 legs it
+    dropped won 50% against 71% expected) and produced a "+6pp edge" that does not exist (audit_edge.py; panel 24 Dec).
+    Now: price = forecast log at posting, else the last tape price stored before kick-off; anything else is left out
+    and counted, with its win rate printed so a selection effect would show."""
+    import audit_edge
+    L=[]
     for line in open(os.path.join(PT,'legs.jsonl')):
         try: l=json.loads(line)
         except Exception: continue
-        if l.get('res') not in ('W','L'): continue
-        if not clean(l): bad+=1; continue
+        if l.get('res') in ('W','L') and l.get('key'): L.append(l)
+    F=forecasts(); T=audit_edge.tape_prices({l['key']:l['ko'] for l in L if l.get('ko')})
+    rows=[]; out=[]
+    for l in L:
+        f=F.get(l['key'])
+        if f and f.get('odds') and f.get('hp') and not l.get('late'): l['odds'],l['hp'],l['_src']=f['odds'],f['hp'],'forecast log'
+        elif l['key'] in T: l['odds'],l['hp'],l['_src']=T[l['key']][0],T[l['key']][1],'tape'
+        else: out.append(l); continue
         l['y']=1.0 if l['res']=='W' else 0.0; rows.append(l)
-    return rows,bad
+    global UNPRICED
+    UNPRICED=dict(n=len(out),won=sum(l['res']=='W' for l in out))
+    return rows,len(out)
+UNPRICED={}
 def forecasts():
     """Our own pre-kick-off probabilities, first entry per leg key wins."""
     F={}
@@ -170,8 +187,8 @@ def main():
     json.dump(json.loads(json.dumps(R).replace('Infinity','null')),open(os.path.join(PT,'scorecard.json'),'w'),indent=1)
     pc=lambda x:f'{100*x:.1f}%'; pp=lambda x:f'{100*x:+.1f}pp'
     md=[f'# Forecast scorecard (auto, {R["as_of"]})','',
-        f'Grades the **{R["n"]:,} decided legs** we put on tickets (`legs.jsonl`). {bad:,} more were left out because their stored price and house probability disagree '
-        '(post-settlement or phantom prices). Errors are clustered by day: legs of one day win and lose together.','']
+        f'Grades the **{R["n"]:,} decided legs** we put on tickets (`legs.jsonl`). {bad:,} more have no independent pre-kick-off price (no tape that day, or a market the tape does not hold) and are left out; they won {100*UNPRICED.get("won",0)/max(UNPRICED.get("n",1),1):.0f}% on the ledger. Prices come from the forecast log or the market tape, never from the ledger (see the note in `scorecard.py`: the old filter removed losers and showed a +6pp edge that was not there). '
+        'Errors are clustered by day: legs of one day win and lose together.','']
     if R['n']:
         o=R['overall']
         md+=['## 1. Forecast quality (lower is better)','','| Forecast | Brier | Log loss |','|---|---|---|',

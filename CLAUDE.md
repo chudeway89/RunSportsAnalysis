@@ -125,12 +125,11 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
    - 54k historical matches: no simple rule beats closing prices.
    - Our own independent stat model lost to the market (v5).
    - Margin per bet: −5% under 1.30, −7% at 1.30–1.6, −8% at 1.6–2.2, −12% at 2.2–4, −26% at 4+. Short prices are the cheapest.
-2. **Our leg selection beats the house.**
-   - 1,151 cleanly priced legs (Oct 26–Nov 7): 811 won vs 738 expected (+6pp).
-   - As flat **singles**, legs priced <2.2 returned **+5%**: n = 976; <1.3: +4.7% ± 1.3; 1.3–1.6: +7.1% ± 3.1; 1.6–2.2: +7.2% ± 7.2.
-   - Legs ≥2.2 returned −25%.
-   - User-picked legs <2.2 returned +7.7% ± 2.1 (n = 574); legs I picked, +3.1% ± 2.5 (n = 402).
-   - This is two weeks of data with day-level correlation, so it is a **lead, not proof** (§6 test).
+2. **Our leg selection does NOT beat the house (corrected 24 Dec; this point used to claim +6pp).**
+   - Priced from the independent tape with no filter: 3,349 legs won 71.8% against 71.3% expected (+0.4pp, t 0.65); flat singles returned −3.0% ± 2.0; random outcomes at the same odds on the same days returned −4.1%.
+   - The old figure came from a "clean price" filter on ledger prices that were often recorded after the game. It removed losers: the 776 legs it dropped won 50% against 71% expected.
+   - Not distinguishable from zero: owner-picked legs +1.6pp (t 1.0), analyst-built +0.0pp. Only odds 1.60–2.19 (+5pp, 284 legs) and December (7 days) lean positive, and neither survives correction for the 32 slices tested.
+   - `SCORECARD.md` now prices legs from the forecast log or the tape only (`scorecard.py`, `audit_edge.py`).
 3. **Accumulators convert that edge into losses through variance and stake concentration.** Ledger Oct 26–Nov 7 (93 settled tickets, flat 1 unit each):
 
 | Legs | Tickets | Wins | ROI |
@@ -148,11 +147,17 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
    - Fresh fixture evidence beats regime patterns.
 6. **Trims of user spray-codes have never won (0 for ~40).** Every user-code win came from a pulled core or a full conversion edit: GDUEQL, W0G4PD, XREM4T, Y1UUTT, TTY0X8, ZHY132, TYVR3E, XKGCXS, SQWZVZ, VE2ZFT, T5M0KD, L712D2, LVJ6ZZ, Q9T3U1.
 7. **Paper trade** (125k graded outcomes): only team corners home (900300) passes, at +4% ROI on 1,396 picks, and only just (model log-loss = house). Basketball handicaps slipped to FAIL. Corners 166, cards and away corners fail.
-8. **Scorecard, Dec 15** (`SCORECARD.md`; 3,286 cleanly priced decided legs, errors clustered by day):
-   - Result minus price paid, per leg: +1.4pp under 1.30 (t 1.3), +3.6pp at 1.30–1.59 (t 2.1), +7.2pp at 1.60–2.19 (t 2.8). **No band clears t ≥ 3, so every band is a LEAD, not proof.** Evidence level 2 of 4.
-   - The edge is shrinking: +8.6pp in October, +5.6pp in November, +5.0pp in December.
-   - Legs under 1.30 need about 5,600 legs to prove; they are the weakest value and the main padding of long tickets.
-   - The same legs staked alone grow a bankroll in the replay; the 423 settled tickets as actually played won 26 times and returned −81% per unit staked.
+8. **Scorecard, Dec 24** (`SCORECARD.md`, independent prices): result minus price paid is −2.0pp under 1.30, −3.2pp at 1.30–1.59 and +3.0pp (t 1.2) at 1.60–2.19. Nothing is proven. The Dec 15 figures (+1.4/+3.6/+7.2pp) are withdrawn.
+9. **Panel on the full tape, Dec 24** (5.55M settled outcomes, 22,251 fixtures; four independent analyses, `docs/PANEL_2026-12-24.md`):
+   - No market, side, league, day or line is profitable. 2,596 slices tested out of sample: 0 survive. A model of house p plus features does not beat house p.
+   - The house prices every football market from one model: 3,410 of 1.97M derivative outcomes disagree with it by 3pp or more, and betting those returns −3.2%.
+   - The stated margin (1 − odds × house p) is an honest price tag. **The only lever is cost.** Cheapest: football 1X2 favourites, push lines (Asian 0/±1, O/U 2/3/4, DNB), top leagues, NBA: about −2% to −5% a bet. Dearest: correct score, HT/FT, multigoals, combos, outsiders at 4.00+, women's/youth/amateur leagues (2–4pp dearer per leg).
+   - **Same bet, cheaper instrument:** Asian +0.5 beats double chance in 94–97% of fixtures (+3–5% on the odds); 1X2 beats Asian −0.5; team total 0.5 beats clean sheet. Never use double chance.
+   - **Short legs are cheapest per bet but dearest per unit of payout.** Cost per unit of ln(payout): 0.30 at 1.05–1.15, 0.19 at 1.15–1.30, 0.15 at 1.30–1.60, 0.13 at 1.60–2.20, 0.115 at 2.20–3.00. A 50x ticket returns about 0.39 per unit from 18 legs at ~1.25, 0.55 from 7 legs at ~1.7, 0.61 from 3–4 legs at 2.2–4.0.
+   - Same-day legs are close to independent (12 same-day favourites: 0.97× the independent chance). Bad days came from one fixture on several slips.
+   - Tickets won as often as arithmetic says (43 wins v 40.2 expected). Return by leg count: 1–3 legs −14%, 4–6 −29%, 7–12 −30%, 13+ −96%; 62% of all stakes went on 13+ leg tickets.
+   - Not supported by the tape and to be retired: the UBIAS Under adjustment, "Unders need p ≥ 0.82" as a value rule, "first-half away markets in top leagues", and any stake sizing that assumes an edge.
+   - New signals tested the same night (`test_signals.py`, IDEAS 14–18): shots-on-target luck, xG luck, home/away splits and half shares add nothing to the price; referee and team fouls improve our cards model but are untested against card prices.
 
 ## 5. Binding rules (each has repeated ledger evidence; history in docs/HISTORY.md)
 **Shape and money**
@@ -176,8 +181,8 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
 - **P2 Count every idea.** Add each new rule, market or model to `papertrade/IDEAS.md` before looking at its result. No new rule from fewer than the "legs needed" the scorecard shows for an edge of that size.
 - **P3 Name the number.** Every leg gets our probability and a one-line reason before posting (`forecast_log`). Start from the house probability (the base rate) and move it only for a named piece of evidence; a move of more than 15pp is a skip (R5).
 - **P4 Edge must beat cost plus error.** Take a leg only when our p − house p exceeds its margin (about 3pp) plus our own error. With research p good to about ±5pp, a research edge under 8pp is noise: use the leg for its price, not for the "edge".
-- **P5 Stake by evidence.** PROVEN band: a quarter of Kelly at the shrunk edge, at most 2% per single. LEAD: at most 0.5% per single. Anything else: none. At most 15% of the bankroll on one day (one day's slate is one theme). An accumulator counts as one bet at its joint probability; Kelly on a 20-leg ticket is a fraction of 1%.
-- **P6 Prefer the middle of the range.** Legs at 1.30–2.19 carry the measured edge; legs under 1.30 are padding with a large rare loss (many small wins, one big loss). No ticket may be more than half legs under 1.30 (`build_tickets.py` enforces it).
+- **P5 Stake by evidence.** No band is proven and the overall edge is zero (Dec 24), so every stake is entertainment money: small, flat, never raised after losses. PROVEN band (none yet): a quarter of Kelly at the shrunk edge, at most 2% per single. LEAD: at most 0.5% per single. At most 15% of the bankroll on one day (one day's slate is one theme). An accumulator counts as one bet at its joint probability; Kelly on a 20-leg ticket is a fraction of 1%.
+- **P6 Prefer the middle of the range.** Legs under 1.30 roughly double the cost of reaching a given payout (panel, Dec 24); for large targets use the fewest legs at about 1.6–3.0. No ticket may be more than half legs under 1.30 (`build_tickets.py` enforces it).
 - **P7 Closing line value.** `settle_tickets.py` stores the last price before kick-off. Prices moving our way after posting is the earliest sign a selection method works; moving against us for a month is the earliest sign it has stopped.
 - **P8 Do not size up on weak evidence.** Stakes rise only when a band reaches evidence level 3 (t ≥ 3), and again at level 4 (holds in the later half with positive closing line value).
 
@@ -264,11 +269,12 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
 - **Nov 21 engineering review** (details in `docs/ARCHITECTURE.md`): the grading crash, the hidden step failures, the ever-cached unfinished matches, the lost ticket history and the missing learning loop are fixed. Web research still needs a session; everything else is automatic.
 
 ## 9. Memory: durable insights (panel review v7, Nov 8 2026; details in docs/REVIEW_v7.md)
-1. The house is right about probabilities; our edge is selection (+6pp on legs), and it is small.
+1. The house is right about probabilities, and we have no measured selection edge (the +6pp claim was a filtering error, corrected 24 Dec). Every bet costs its margin; choose by cost.
 2. A small edge per leg survives only in formats with few multiplications (singles, doubles, ≤6-leg cores). Every extra leg multiplies the margin and the variance.
 3. Most "bad days" were one correlated bet counted many times: nested ladders, a fixture on 3–8 slips, same-direction totals on one scoring day.
 4. Each loss used to spawn a new rule (82+). Most were variance, and real lessons were rediscovered again and again (catches, Unders, thin Overs). Rules now change only through the CLASSES.md trigger: ≥8pp below expected over ≥30 decided legs.
 5. Measure money, not tickets: ROI by format on first-seen odds is the scoreboard. Hit rate and "wins" mislead.
 6. The user's own short-priced selections have been our best raw material. Edit and convert them; don't trim them.
 7. Ask for the honest answer when the user wants huge odds: state the 1-in-X, build it clean, keep it ≤5% of stake.
-8. A win rate means nothing without the price paid. The scorecard's result-minus-price, its t and its "legs needed" decide what is proven; nothing was at t ≥ 3 on Dec 15.
+8. A win rate means nothing without the price paid, and a price means nothing unless it was recorded before the game. Never filter a record on anything the result can change.
+9. Say plainly that every ticket has a negative expected return; the honest job is to keep the cost low (few legs, cheap instruments, top leagues) and the stakes small.
