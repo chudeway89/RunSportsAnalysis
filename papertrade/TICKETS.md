@@ -1,6 +1,6 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-24 02:12 UTC. Totals: 43 won · 473 dead · 0 alive · 0 expired before settling · 21 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-24 11:29 UTC. Totals: 43 won · 473 dead · 0 alive · 0 expired before settling · 21 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
@@ -533,13 +533,13 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-22 | YW77FQ | CORE 5 legs 3.91x (Sporting -1, Virtus +10.5, ASVEL +10.5, Detroit +11.5, Dallas +12.5) | 5 | 5W/0L/0V/0P | **WON** |  |
 | 2026-12-22 | X62RJE | LOTTERY 13 legs 50.59x (declared lottery, 1 in ~75) | 13 | 10W/2L/1V/0P | DEAD | Bayern Munich v BC Olympiakos Piraeus — Handicap (incl. overtime) 11.5 Home (+11.5) (71:94); Hapoel Tel-Aviv v KK Partizan Belgrade — Handicap (incl. overtime) -10.5 Away (+10.5) (101:90) |
 | 2026-12-22 | JLZGWC | DOUBLE night (Wizards +8.5, Drexel ML) | 2 | 2W/0L/0V/0P | **WON** |  |
-| 2026-12-23 | M26SLV | FIVE 6 legs 5.28x | 6 | 2W/2L/1V/1P | DEAD | JDA Dijon Basket v Roanne Chorale — Handicap (incl. overtime) -9.5 Away (+9.5) (100:72); Stranraer FC v Annan Athletic FC — 1X2 Home (2:4) |
+| 2026-12-23 | M26SLV | FIVE 6 legs 5.28x | 6 | 3W/2L/1V/0P | DEAD | JDA Dijon Basket v Roanne Chorale — Handicap (incl. overtime) -9.5 Away (+9.5) (100:72); Stranraer FC v Annan Athletic FC — 1X2 Home (2:4) |
 | 2026-12-23 | N7Z1P2 | LOTTERY 12 legs 49.61x (declared lottery, 1 in ~70) | 12 | 10W/2L/0V/0P | DEAD | Elgin City FC v Forfar Athletic FC — 1X2 Home (0:4); Stranraer FC v Annan Athletic FC — 1X2 Home (2:4) |
 | 2026-12-23 | YXF5JC | CORE from VTSUUZ 4 legs | 4 | 3W/1L/0V/0P | DEAD | Ross County FC v Montrose FC — Over/Under Over 2.5 (0:0) |
-| 2026-12-23 | GM2QLE | LOTTERY basketball 10 legs 506.8x | 10 | 2W/1L/0V/7P | DEAD | CA Paulistano SP v Cruzeiro Basquete — Winner (incl. overtime) Away (78:68) |
-| 2026-12-23 | VFYRMW | LOTTERY basketball 14 legs 5096x | 14 | 4W/1L/0V/9P | DEAD | CA Paulistano SP v Cruzeiro Basquete — Winner (incl. overtime) Away (78:68) |
-| 2026-12-23 | RXE7FD | LOTTERY all sports 11 legs 509.7x | 11 | 2W/1L/0V/8P | DEAD | Air Force Falcons v UTSA Roadrunners — Handicap (incl. overtime) -9.5 Away (+9.5) (31:7) |
-| 2026-12-23 | H2CRWZ | LOTTERY all sports 15 legs 5260x | 15 | 3W/1L/0V/11P | DEAD | Air Force Falcons v UTSA Roadrunners — Handicap (incl. overtime) -9.5 Away (+9.5) (31:7) |
+| 2026-12-23 | GM2QLE | LOTTERY basketball 10 legs 506.8x | 10 | 7W/3L/0V/0P | DEAD | CA Paulistano SP v Cruzeiro Basquete — Winner (incl. overtime) Away (78:68); Boston Celtics v Portland Trail Blazers — Handicap (incl. overtime) -9.5 Home (-9.5) (107:104); Los Angeles Lakers v Denver Nuggets — Handicap (incl. overtime) -3.5 Home (-3.5) (110:132) |
+| 2026-12-23 | VFYRMW | LOTTERY basketball 14 legs 5096x | 14 | 8W/6L/0V/0P | DEAD | CA Paulistano SP v Cruzeiro Basquete — Winner (incl. overtime) Away (78:68); Brooklyn Nets v San Antonio Spurs — Handicap (incl. overtime) 10.5 Away (-10.5) (90:94); Miami Heat v Chicago Bulls — Handicap (incl. overtime) -7.5 Home (-7.5) (110:143); New Orleans Pelicans v Oklahoma City Thunder — Handicap (incl. overtime) 2.5 Home (+2.5) (98:108); Phoenix Suns v Indiana Pacers — Handicap (incl. overtime) -2.5 Home (-2.5) (82:111); Los Angeles Lakers v Denver Nuggets — Handicap (incl. overtime) -3.5 Home (-3.5) (110:132) |
+| 2026-12-23 | RXE7FD | LOTTERY all sports 11 legs 509.7x | 11 | 7W/4L/0V/0P | DEAD | Air Force Falcons v UTSA Roadrunners — Handicap (incl. overtime) -9.5 Away (+9.5) (31:7); Oregon State Beavers v Stanford Cardinal — Winner (incl. overtime) Home (35:50); New Mexico Lobos v Liberty Flames — Handicap (incl. overtime) 2.5 Away (-2.5) (34:20); Phoenix Suns v Indiana Pacers — Handicap (incl. overtime) -2.5 Home (-2.5) (82:111) |
+| 2026-12-23 | H2CRWZ | LOTTERY all sports 15 legs 5260x | 15 | 9W/6L/0V/0P | DEAD | Air Force Falcons v UTSA Roadrunners — Handicap (incl. overtime) -9.5 Away (+9.5) (31:7); Oregon State Beavers v Stanford Cardinal — Winner (incl. overtime) Home (35:50); Brooklyn Nets v San Antonio Spurs — Handicap (incl. overtime) 10.5 Away (-10.5) (90:94); Miami Heat v Chicago Bulls — Handicap (incl. overtime) -8.5 Home (-8.5) (110:143); New Orleans Pelicans v Oklahoma City Thunder — Handicap (incl. overtime) 2.5 Home (+2.5) (98:108); New Mexico Lobos v Liberty Flames — Handicap (incl. overtime) 2.5 Away (-2.5) (34:20) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
