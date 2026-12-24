@@ -113,9 +113,26 @@ class Scorecard(unittest.TestCase):
             for i in range(10):
                 rows.append(dict(key=f'k{d}_{i}',posted=f'2026-11-{d+1:02d}',odds=1.25,hp=0.76,y=1.0 if i<8 else 0.0,res='W' if i<8 else 'L'))
         return rows
-    def test_bad_price_rows_are_excluded(self):
-        import scorecard as sc
-        self.assertTrue(sc.clean(dict(res='W',odds=1.25,hp=0.76))); self.assertFalse(sc.clean(dict(res='W',odds=1.25,hp=0.40)))
+    def test_legs_are_priced_from_the_tape_not_the_ledger(self):
+        # The ledger price of a lost leg seen after the game is collapsed (13.0 / 0.02). The old filter dropped it and
+        # kept the winners, which showed an edge that was not there. Both legs must be kept, at the pre-kick-off price.
+        import gzip,tempfile,audit_edge,scorecard as sc
+        d=tempfile.mkdtemp(); os.makedirs(os.path.join(d,'tape')); ko=1_800_000_000_000
+        with gzip.open(os.path.join(d,'tape','2027-01-14_220000_ci.csv.gz'),'wt') as g:
+            g.write(f'sr:match:1,football,L,a v b,{ko},18,O/U,total=2.5,Over 2.5,12,1.50,0.63\n')
+            g.write(f'sr:match:2,football,L,c v d,{ko},18,O/U,total=2.5,Over 2.5,12,1.50,0.63\n')
+            g.write(f'sr:match:3,football,L,e v f,{ko-10**10},18,O/U,total=2.5,Over 2.5,12,1.50,0.63\n')     # stored after kick-off: unusable
+        legs=[dict(key='sr:match:1|18|total=2.5|12',ko=ko,posted='2027-01-15',odds=1.07,hp=0.90,res='W'),
+              dict(key='sr:match:2|18|total=2.5|12',ko=ko,posted='2027-01-15',odds=13.0,hp=0.02,res='L'),
+              dict(key='sr:match:3|18|total=2.5|12',ko=ko-10**10,posted='2027-01-15',odds=1.5,hp=0.63,res='W'),
+              dict(key='sr:match:4|18|total=2.5|12',ko=ko,posted='2027-01-15',odds=1.5,hp=0.63,res='W')]
+        open(os.path.join(d,'legs.jsonl'),'w').write(''.join(json.dumps(l)+'\n' for l in legs))
+        open(os.path.join(d,'forecasts.jsonl'),'w').write(json.dumps(dict(key='sr:match:4|18|total=2.5|12',p=.7,hp=.65,odds=1.45))+'\n')
+        old=(sc.PT,audit_edge.PT); sc.PT=audit_edge.PT=d
+        try: rows,out=sc.load()
+        finally: sc.PT,audit_edge.PT=old
+        got={r['key'][9]:(r['odds'],r['hp'],r['_src'],r['y']) for r in rows}
+        self.assertEqual(got,{'1':(1.5,0.63,'tape',1.0),'2':(1.5,0.63,'tape',0.0),'4':(1.45,0.65,'forecast log',1.0)}); self.assertEqual(out,1)
         self.assertFalse(sc.clean(dict(res='V',odds=1.25,hp=0.76)))
     def test_edge_need_and_shrinkage(self):
         import scorecard as sc
