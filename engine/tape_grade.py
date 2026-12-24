@@ -265,6 +265,8 @@ def grade(tape):
     return rows,dict(events=len(evs),with_result=done,void=voids,graded=len(rows),unsettleable=skipped)
 
 def _safe_result(eid,start):
+    if os.environ.get('TAPE_RESULTS')=='store':       # rebuild from the results kept in the repository: no network at all
+        import results_store; return results_store.lookup(eid)
     try: return result(eid,start)
     except Exception as ex:
         print('result error',eid,repr(ex)[:120],flush=True); return None

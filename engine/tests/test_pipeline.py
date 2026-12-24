@@ -218,4 +218,30 @@ class Smoke(unittest.TestCase):
             {'name':'England','tournaments':[{'id':'t','name':'PL','eventSize':2}]}]},
            {'id':'sr:sport:2','name':'Basketball','eventSize':9,'categories':[{'name':'Simulated Reality League','tournaments':[{'id':'w','name':'NBA SRL','eventSize':9}]}]}]}
         d=harvest.directory(r); self.assertEqual(len(d),1); self.assertEqual(d[0]['events'],2); self.assertEqual(d[0]['tournaments'],[('t',2,'England / PL')])
+class Results(unittest.TestCase):
+    def test_export_roundtrip_is_stable_and_feeds_the_grader(self):
+        import gzip,results_store,tape_grade
+        d=tempfile.mkdtemp(); tape=os.path.join(d,'t.csv.gz'); out=os.path.join(d,'res'); H=3600*1000; now=1_800_000_000_000
+        with gzip.open(tape,'wt') as g:
+            g.write(f'sr:match:1,football,L,a v b,{now-5*H},1,1X2,,Home,1,1.5,0.6\nsr:match:1,football,L,a v b,{now-5*H},1,1X2,,Away,3,5.0,0.2\n')
+            g.write(f'sr:match:2,football,L,c v d,{now-4*H},1,1X2,,Home,1,1.5,0.6\nsr:match:3,football,L,e v f,{now+4*H},1,1X2,,Home,1,1.5,0.6\n')
+        asked=[]
+        def res(eid,start):
+            asked.append(eid); return {'sr:match:1':dict(fh=2,fa=1,rh=2,ra=1,soccer=True,per=[(1,0),(1,1)],stats=None),'sr:match:2':None}[eid]
+        tot,new=results_store.export(res,[tape],out,now,log=lambda *a:None)
+        self.assertEqual((tot,new),(1,1)); self.assertEqual(sorted(asked),['sr:match:1','sr:match:2'])       # the future game is not asked for
+        asked.clear()
+        results_store.export(lambda e,s:'void' if e=='sr:match:2' else 1/0,[tape],out,now,log=lambda *a:None)   # stored result is not re-fetched
+        self.assertEqual(asked,[]); self.assertEqual(results_store.lookup('sr:match:2',out),'void')
+        r=results_store.lookup('sr:match:1',out); self.assertEqual((r['fh'],r['fa']),(2,1))
+        row=dict(eid='sr:match:1',sport='football',mid='1',mdesc='1X2',spec=None,desc='Home',oid='1',odds=1.5,hp=.6)
+        self.assertIs(tape_grade.settle(row,r),True)
+    def test_unchanged_day_writes_identical_bytes(self):
+        import results_store
+        p=os.path.join(tempfile.mkdtemp(),'2026-01-01.jsonl.gz'); rows={'b':dict(eid='b',start=2,r='void'),'a':dict(eid='a',start=1,r=dict(fh=1,fa=0))}
+        self.assertTrue(results_store.write_day(p,rows)); self.assertFalse(results_store.write_day(p,dict(reversed(list(rows.items())))))
+        self.assertEqual(list(results_store.read_day(p)),['a','b'])
+def glob_one(folder):
+    import glob
+    return sorted(glob.glob(os.path.join(folder,'*.jsonl.gz')))[0]
 if __name__=='__main__': unittest.main()

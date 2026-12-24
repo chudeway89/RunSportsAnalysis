@@ -70,6 +70,8 @@ jobs:
             python3 health.py skip form_research no harvested board for this run
           fi
           python3 health.py run tape_grade   --timeout 2400 -- python3 -W ignore tape_grade.py 6
+          # Final results of every fixture go into the repository, so the settled tape can be rebuilt without this cache
+          python3 health.py run results_store --timeout 900 -- python3 -W ignore results_store.py export
           python3 health.py run tape_report  --timeout 600  -- python3 -W ignore tape_report.py
           # The learning loop: calibration corrections, form-vs-price weight, research scorecard -> learned.json
           python3 health.py run learn        --timeout 600  -- python3 -W ignore learn.py
@@ -125,4 +127,4 @@ jobs:
         working-directory: engine
         run: |
           if [ "$MODE" = grade ]; then FIRST=grade; else FIRST=daily; fi
-          python3 health.py check --expect "harvest,$FIRST,form_research,tape_grade,tape_report,learn,tape_fresh,settle_tickets,scorecard,journal"
+          python3 health.py check --expect "harvest,$FIRST,form_research,tape_grade,results_store,tape_report,learn,tape_fresh,settle_tickets,scorecard,journal"

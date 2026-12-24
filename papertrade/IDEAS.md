@@ -19,3 +19,12 @@ the outcome later. Never delete a failed idea.
 | 11 | Draw accumulators | Nov 2026 | 13% hit rate against 31% priced | – |
 | 12 | 82 hand-written leg rules (L1–L82) | Jun–Nov 2026 | Most were reactions to variance; survivors are in CLAUDE.md §5 | 1–2 |
 | 13 | NHL legs on tickets (favourite incl. OT, regulation win-or-draw, +1.5, Over 4.5), picked on goalie and rest news | 15 Dec 2026 | Open: first ticket G4GC1V | 1 |
+| 14 | Shots-on-target luck (goals minus SoT-expected goals, last 10, for and against) against the opening price: 1X2 and Over 2.5 | 24 Dec 2026 | Registered before testing; `engine/test_signals.py` | – |
+| 15 | Expected-goals luck (goals minus xG, last 10), same markets, this season only | 24 Dec 2026 | Registered before testing | – |
+| 16 | Separate home and away form (venue last-8 goal difference minus overall) against the opening price | 24 Dec 2026 | Registered before testing | – |
+| 17 | First/second-half goal shares per team for first-half and second-half totals, against what the full-match price implies | 24 Dec 2026 | Registered before testing | – |
+| 18 | Referee average and team fouls for total cards, against our team-average cards model | 24 Dec 2026 | Registered before testing | – |
+
+Pass rule for 14–18, fixed before looking: the signal needs |z| ≥ 3 on the two past seasons (standard errors clustered by day), the same
+sign this season, and a better out-of-sample log loss. For 14–16 it must also return a profit on bets chosen by the model at the average
+opening price. xG (15) has one season only, so it is split at 15 November and can reach evidence level 1–2 at most.
