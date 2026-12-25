@@ -21,7 +21,7 @@ From `papertrade/legs.jsonl` (6158 unique legs). Expected = house probability at
 | Under (bball) | all | 161 | 113 | 48 | 1 | 70 | 64 | +7 |
 | 1X2 Home | weekend | 150 | 112 | 38 | 0 | 75 | 71 | +3 |
 | Double Chance | weekend | 146 | 111 | 35 | 2 | 76 | 73 | +3 |
-| bball ML | all | 143 | 94 | 49 | 0 | 66 | 71 | -5 |
+| bball ML | all | 144 | 95 | 49 | 0 | 66 | 71 | -5 |
 | DNB | weekend | 133 | 99 | 34 | 46 | 74 | 76 | -2 |
 | bball AH catch +2+ | weekend | 133 | 90 | 43 | 0 | 68 | 66 | +1 |
 | team Over | weekday | 132 | 101 | 31 | 1 | 77 | 55 | +22 |
@@ -43,7 +43,7 @@ From `papertrade/legs.jsonl` (6158 unique legs). Expected = house probability at
 | Under (bball) | weekend | 83 | 57 | 26 | 1 | 69 | 63 | +6 |
 | 1X2 Away | all | 82 | 55 | 27 | 1 | 67 | 63 | +4 |
 | Under (bball) | weekday | 78 | 56 | 22 | 0 | 72 | 65 | +7 |
-| bball ML | weekend | 72 | 50 | 22 | 0 | 69 | 73 | -3 |
+| bball ML | weekend | 73 | 51 | 22 | 0 | 70 | 73 | -3 |
 | AH catch +1.5 | weekday | 71 | 49 | 22 | 0 | 69 | 65 | +4 |
 | bball ML | weekday | 71 | 44 | 27 | 0 | 62 | 69 | -7 |
 | other m29 | all | 69 | 41 | 28 | 1 | 59 | 44 | +16 |
@@ -104,8 +104,8 @@ From `papertrade/legs.jsonl` (6158 unique legs). Expected = house probability at
 | bball AH give -5.5 | all | 15 | 8 | 7 | 1 | 53 | 55 | -2 |
 | other m247 | all | 15 | 10 | 5 | 0 | 67 | 67 | -0 |
 | other m247 | weekday | 15 | 10 | 5 | 0 | 67 | 67 | -0 |
+| other m410 | all | 15 | 14 | 1 | 0 | 93 | 75 | +19 |
 | team Under | weekday | 15 | 13 | 2 | 0 | 87 | 89 | -2 |
-| other m410 | all | 14 | 13 | 1 | 0 | 93 | 75 | +18 |
 | other m60 | all | 14 | 8 | 6 | 0 | 57 | 52 | +5 |
 | other m85 | weekend | 14 | 11 | 3 | 0 | 79 | 70 | +8 |
 | other m14 | all | 13 | 9 | 4 | 0 | 69 | 76 | -7 |
@@ -122,6 +122,7 @@ From `papertrade/legs.jsonl` (6158 unique legs). Expected = house probability at
 | bball AH give -5.5 | weekday | 11 | 6 | 5 | 1 | 55 | 53 | +2 |
 | other m60100 | weekend | 11 | 11 | 0 | 0 | 100 | 64 | +36 |
 | Under integer | weekday | 10 | 10 | 0 | 1 | 100 | 84 | +16 |
+| other m410 | weekend | 10 | 9 | 1 | 0 | 90 | 74 | +16 |
 | other m60 | weekend | 10 | 5 | 5 | 0 | 50 | 47 | +3 |
 | other m800825 | all | 10 | 7 | 3 | 0 | 70 | 67 | +3 |
 | other m800825 | weekend | 10 | 7 | 3 | 0 | 70 | 67 | +3 |
@@ -130,12 +131,12 @@ From `papertrade/legs.jsonl` (6158 unique legs). Expected = house probability at
 | bball AH give -4.5 | all | 9 | 6 | 3 | 0 | 67 | 65 | +2 |
 | other m186 | all | 9 | 9 | 0 | 0 | 100 | 88 | +12 |
 | other m228 | weekday | 9 | 6 | 3 | 0 | 67 | 60 | +7 |
-| other m410 | weekend | 9 | 8 | 1 | 0 | 89 | 74 | +15 |
 | other m68 | weekday | 9 | 6 | 3 | 0 | 67 | 64 | +3 |
 | other m1195 | all | 8 | 6 | 2 | 0 | 75 | 51 | +24 |
 | other m1195 | weekend | 8 | 6 | 2 | 0 | 75 | 51 | +24 |
 | AH give -0.5 | all | 7 | 6 | 1 | 0 | 86 | 59 | +26 |
 | bball AH give -10.5 | all | 7 | 6 | 1 | 0 | 86 | 67 | +19 |
+| bball AH give -6.5 | all | 7 | 6 | 1 | 1 | 86 | 69 | +17 |
 | other m186 | weekday | 7 | 7 | 0 | 0 | 100 | 88 | +12 |
 | other m2 | all | 7 | 3 | 4 | 0 | 43 | 63 | -21 |
 | other m2 | weekday | 7 | 3 | 4 | 0 | 43 | 63 | -21 |
@@ -147,7 +148,7 @@ From `papertrade/legs.jsonl` (6158 unique legs). Expected = house probability at
 | AH give 0 | weekend | 6 | 3 | 3 | 2 | 50 | 73 | -23 |
 | bball AH catch +1.5 | weekend | 6 | 4 | 2 | 0 | 67 | 65 | +2 |
 | bball AH give -2.5 | weekday | 6 | 4 | 2 | 0 | 67 | 63 | +4 |
-| bball AH give -6.5 | all | 6 | 6 | 0 | 1 | 100 | 71 | +29 |
+| bball AH give -3.5 | all | 6 | 3 | 3 | 0 | 50 | 47 | +3 |
 | bball AH give -7.5 | all | 6 | 4 | 2 | 0 | 67 | 64 | +3 |
 | other m37 | all | 6 | 4 | 2 | 0 | 67 | 62 | +4 |
 | other m37 | weekday | 6 | 4 | 2 | 0 | 67 | 62 | +4 |
@@ -156,7 +157,6 @@ From `papertrade/legs.jsonl` (6158 unique legs). Expected = house probability at
 | AH give -1.5 | weekday | 5 | 4 | 1 | 0 | 80 | 46 | +34 |
 | AH give -2 | weekday | 5 | 4 | 1 | 1 | 80 | 61 | +19 |
 | bball AH give -1.5 | all | 5 | 3 | 2 | 0 | 60 | 59 | +1 |
-| bball AH give -3.5 | all | 5 | 2 | 3 | 0 | 40 | 48 | -8 |
 | bball AH give -3.5 | weekday | 5 | 2 | 3 | 0 | 40 | 48 | -8 |
 | bball AH give -4.5 | weekday | 5 | 3 | 2 | 0 | 60 | 56 | +4 |
 | bball AH give -7.5 | weekday | 5 | 3 | 2 | 0 | 60 | 65 | -5 |
@@ -175,6 +175,7 @@ From `papertrade/legs.jsonl` (6158 unique legs). Expected = house probability at
 | bball AH give -10.5 | weekday | 4 | 3 | 1 | 0 | 75 | 73 | +2 |
 | bball AH give -4.5 | weekend | 4 | 3 | 1 | 0 | 75 | 75 | +0 |
 | bball AH give -5.5 | weekend | 4 | 2 | 2 | 0 | 50 | 60 | -10 |
+| bball AH give -6.5 | weekend | 4 | 3 | 1 | 0 | 75 | 69 | +6 |
 | bball AH give -8.5 | weekday | 4 | 2 | 2 | 0 | 50 | 59 | -9 |
 | other m60 | weekday | 4 | 3 | 1 | 0 | 75 | 65 | +10 |
 | other m60301 | all | 4 | 3 | 1 | 0 | 75 | 23 | +52 |
@@ -188,7 +189,6 @@ From `papertrade/legs.jsonl` (6158 unique legs). Expected = house probability at
 | bball AH give -10.5 | weekend | 3 | 3 | 0 | 0 | 100 | 60 | +40 |
 | bball AH give -2.5 | weekend | 3 | 3 | 0 | 0 | 100 | 53 | +47 |
 | bball AH give -6.5 | weekday | 3 | 3 | 0 | 1 | 100 | 68 | +32 |
-| bball AH give -6.5 | weekend | 3 | 3 | 0 | 0 | 100 | 75 | +25 |
 | bball AH give -9.5 | all | 3 | 1 | 2 | 0 | 33 | 46 | -13 |
 | bball AH give -9.5 | weekday | 3 | 1 | 2 | 0 | 33 | 46 | -13 |
 | cards | all | 3 | 3 | 0 | 0 | 100 | 82 | +18 |
