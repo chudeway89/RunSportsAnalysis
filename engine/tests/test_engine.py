@@ -52,12 +52,28 @@ class ResultParser(unittest.TestCase):
 class Gates(unittest.TestCase):
     def leg(self,**k): return dict(dict(mid='18',spec='total=2.5',desc='Over 2.5',odds=1.4,p=0.7,sport='football'),**k)
     def test_ok(self): self.assertIsNone(build_tickets.gate(self.leg(),0.5,'England / Premier League'))
-    def test_under_needs_082(self): self.assertIn('Under',build_tickets.gate(self.leg(desc='Under 3.5',spec='total=3.5',p=0.78,odds=1.25),0.5,'x'))
-    def test_integer_over(self): self.assertIn('integer',build_tickets.gate(self.leg(desc='Over 3',spec='total=3'),0.5,'x'))
+    def test_cost_rules(self):
+        g=build_tickets.gate
+        self.assertIsNone(g(self.leg(desc='Under 3.5',spec='total=3.5',p=0.70,odds=1.35),0.5,'x'))          # no value gate on Unders
+        self.assertIsNone(g(self.leg(desc='Over 3',spec='total=3',p=0.68,odds=1.42),0.5,'x'))              # push lines are the cheapest
+        self.assertIn('double chance',g(self.leg(mid='10',spec='',desc='Home or Draw',p=0.70,odds=1.35),0.5,'x'))
+        self.assertIn('margin',g(self.leg(mid='1',spec='',desc='Home',p=0.55,odds=1.60),0.5,'x'))          # 12% margin: dear
+        self.assertIsNone(g(self.leg(mid='1',spec='',desc='Home',p=0.36,odds=2.60),0.5,'x'))               # up to 3.00 allowed
+        self.assertIn('odds',g(self.leg(odds=1.25,p=0.77),0.5,'x')); self.assertIn('odds',g(self.leg(odds=3.2,p=0.30),0.5,'x'))
+    def test_cheaper_instrument_for_the_same_bet(self):
+        mk=lambda i,spec,outs,st=0: dict(id=i,specifier=spec,status=st,desc='m',outcomes=[dict(id=str(n),desc=d,odds=str(o),probability=str(p),isActive=a) for n,(d,o,p,a) in enumerate(outs)])
+        M=[mk(10,None,[('Home or Draw',1.46,0.63,1),('Draw or Away',1.41,0.66,1)]),mk(16,'hcp=0.5',[('Home (+0.5)',1.50,0.63,1),('Away (-0.5)',2.40,0.37,1)]),
+           mk(16,'hcp=-0.5',[('Home (-0.5)',2.55,0.36,1),('Away (+0.5)',1.45,0.66,0)]),mk(1,None,[('Home',2.60,0.36,1),('Away',2.35,0.37,1)]),mk(11,None,[('Home',1.80,0.5,1)],st=2)]
+        c=build_tickets.cheaper
+        self.assertEqual(c('10','','Home or Draw',M)[:4],('16','hcp=0.5','Home (+0.5)',1.50))         # Asian +0.5 pays more
+        self.assertEqual(c('16','hcp=-0.5','Home (-0.5)',M)[:4],('1','','Home',2.60))                  # 1X2 pays more than Asian -0.5
+        self.assertEqual(c('1','','Away',M)[:4],('16','hcp=0.5','Away (-0.5)',2.40))
+        self.assertEqual(c('10','','Draw or Away',M)[:4],('10','','Draw or Away',1.41))                # its Asian twin is inactive
+        self.assertIsNone(c('11','','Home',M)); self.assertIsNone(c('18','total=2.5','Over 2.5',M))    # suspended / not offered
     def test_odds_band(self): self.assertIn('odds',build_tickets.gate(self.leg(odds=1.10),0.5,'x'))
     def test_catch_vs_strong_favourite(self):
-        self.assertIn('+2.5',build_tickets.gate(self.leg(mid='16',spec='hcp=2.5',desc='Home (+2.5)',odds=1.3),0.65,'x'))
-        self.assertIsNone(build_tickets.gate(self.leg(mid='16',spec='hcp=2',desc='Home (+2.0)',odds=1.3),0.65,'x'))
+        self.assertIn('+2.5',build_tickets.gate(self.leg(mid='16',spec='hcp=2.5',desc='Home (+2.5)',odds=1.3,p=0.73),0.65,'x'))
+        self.assertIsNone(build_tickets.gate(self.leg(mid='16',spec='hcp=2',desc='Home (+2.0)',odds=1.3,p=0.73),0.65,'x'))
     def test_away_gate(self): self.assertIn('away',build_tickets.gate(self.leg(mid='1',spec='',desc='Away',odds=1.5,p=0.62),0.62,'x'))
     def test_basketball(self):
         self.assertIn('ML',build_tickets.gate(self.leg(mid='219',spec='',desc='Home',odds=1.3,p=0.72,sport='basketball'),0,'x'))

@@ -116,7 +116,7 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
   - `settle_tickets.py` → `ticket_ledger.jsonl` (permanent), `TICKETS.md`, `CLASSES.md`, `legs.jsonl`; `journal.py` → `JOURNAL.md`.
   - `tape_fresh.py`: fails the run when no new prices were stored for 36 hours.
   - `scorecard.py` → `SCORECARD.md`, `scorecard.json`: Brier and log loss, calibration bins, and edge against the margin per odds band (shrunk by sample size, error clustered by day). Read it at every status check.
-- **Ticket builder:** `build_tickets.py --board <board.json> --research '<glob>' --targets 50,500 [--nest] [--sport basketball] [--exclude file] [--post]`. It applies the §5 gates, re-prices live, drops legs that drifted, ranks by house probability plus the learned correction, posts, verifies every leg's identity and appends the code to `tickets.txt`. Do not write a new dated build script.
+- **Ticket builder:** `build_tickets.py --board <board.json> --research '<glob>' --targets 50,500 [--nest] [--sport basketball] [--exclude file] [--post]`. It applies the §5 cost rules and gates, re-prices live, moves each pick to the cheapest instrument for the same bet, drops legs that drifted, ranks by cost per unit of payout, prints each ticket's expected return, posts, verifies every leg's identity and appends the code to `tickets.txt`. Do not write a new dated build script.
 - **Checks:** `cd engine && python3 -m unittest discover -s tests` (also run by `ci.yml` on every push).
 
 ## 4. What the evidence says (the numbers every decision rests on)
@@ -162,11 +162,10 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
 ## 5. Binding rules (each has repeated ledger evidence; history in docs/HISTORY.md)
 **Shape and money**
 - **S1 One book per day:**
-  - 1 CORE: 4–6 legs, 2.5–6x, ~70% of stake.
-  - ≤1 VALUE: 6–10 legs, 8–15x, ~25%.
-  - ≤1 declared LOTTERY, only when asked, ~5%.
+  - 1 SHORT ticket: 2–4 legs at 1.30–3.00 (C1–C7), most of the day's stake.
+  - ≤1 declared LOTTERY, only when asked, ~5%: the fewest legs that reach the target.
   - Ladders (500x/5000x/…) only on request, always labelled with a true 1-in-X.
-- **S2 Singles sheet (new, under test):** the same researched legs at 1.20–2.2, each staked as a single (1% flat). This is where the measured edge actually shows (§4.2). Doubles of two at most as the "bigger odds" product.
+- **S2 Singles and doubles lose least** (singles about −3%, 1–3 leg tickets −14%, 13+ legs −96%). There is no measured edge in any format (§4.2).
 - **S3 Concentration:**
   - A fixture on ≤2 of the day's slips, rebooks of user codes included. Build-time check; never "warn and keep".
   - ≤2–3 legs per country.
@@ -195,12 +194,19 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
 - **R4 A research-flagged fragile favourite is SKIPPED**, never "fixed" with DNB. DNB only removes the draw (Germany 0-1 Greece, Pachuca, Cruz Azul).
 - **R5 Divergence rule:** if research beats house p by >15pp, skip the leg, not "value" (L57, Shelbourne). Drift against a researched leg between research and posting means drop it.
 
-**Leg gates (pick.py v9.4 implements most of them)**
-- Odds 1.18–2.2 per leg. No sub-1.15 padding (cost per log-odds; L77). Nothing ≥2.2 except declared value.
-- **Unders need p ≥ 0.82.**
-  - −11pp vs house over 134 legs; collapses on Oct 12, 19, 27, 29, 30, 31.
-  - None in amateur/regional competitions, high_scoring fixtures, or when the favourite's p ≥ 0.65 (rout tail).
-- **No integer O/U Overs** (Over 2/3 is the worst user-code class: 46% on weekdays). Convert to .5 lines; on low-scoring or thin legs, convert down to O1.5.
+**Cost rules (Dec 25, from the panel; `build_tickets.py` enforces them; they come before every other leg rule)**
+- **C1 Price range 1.30–3.00 per leg.** Nothing under 1.30: short legs roughly double the cost of reaching a payout. For a big target use the fewest legs that reach it.
+- **C2 Stated margin (1 − odds × house p) at most 9%.** Dear instruments and dear leagues (women's, youth, amateur) drop out on this test alone.
+- **C3 Cheapest instrument for the same bet** (`cheaper()`): Asian +0.5 in place of double chance (better in 450 of 469 fixtures on the Dec 26–27 board, +4.0% on the odds); 1X2 in place of Asian −0.5 (better in 404 of 469, +3.0%); DNB or Asian 0, whichever pays more. **Double chance is never used.**
+- **C4 Push lines are allowed and preferred for a cautious view** (Asian 0/±1, O/U 2/3/4, DNB): lowest margin on the board. A push shrinks the payout; say so.
+- **C5 Never:** correct score, HT/FT, multigoals, 1X2 & O/U combos, outsiders at 4.00+, NCAA when an NBA or top European line will do.
+- **C6 Every ticket states its expected return** (odds × joint house p; the builder prints it). It is always below 1.
+- **C7 Shape:** one short ticket a day at most (2–4 legs); a long shot only on request, 3–5 legs at 2.2–3.0 or fewer and longer, never a ladder of short legs.
+
+**Leg gates (pick.py v9.4 implements most of them; where one conflicts with C1–C7, the cost rule wins)**
+- Odds per leg: see C1 (was 1.18–2.2).
+- Unders: the "p ≥ 0.82" gate is withdrawn (the tape does not support it); concentration caps on Unders stay (S3).
+- Integer O/U lines: allowed (C4); the old ban is withdrawn.
 - **Over 1.5 only in leagues averaging ≥2.7–2.8 goals, with both sides' last 5 checked.**
   - Thin or low-scoring contexts fail on 0-0/1-0: English non-league, Egypt, Gulf, Israel L2, Romania L2, Belarus, Superettan, Ecuador B, Argentina lower tiers, USL.
   - ≤3 O1.5 per ticket (correlated scoring-day risk).

@@ -17,15 +17,45 @@ from post_lib import curl_get,curl_post
 
 JUNK=re.compile(r'women|female|femenina|feminin|wnbl|\bu1\d\b|\bu2\d\b|youth|junior|academy|reserve|espoirs|primavera',re.I)
 
+# COST RULES (panel on the full tape, 24 Dec 2026: docs/PANEL_2026-12-24.md).  No selection edge was found anywhere, so a
+# ticket is built to COST as little as possible:
+#   - leg price 1.30-3.00: legs under 1.30 roughly double the cost of reaching a given payout;
+#   - stated margin (1 - odds x house p) at most MAX_MARGIN: dear instruments and dear leagues drop out by themselves;
+#   - the same bet in its cheapest instrument (cheaper()): Asian +0.5 for double chance, 1X2 v Asian -0.5, DNB v Asian 0;
+#   - double chance itself is never used; whole-number (push) lines are allowed, they carry the lowest margin;
+#   - legs are ranked by cost per unit of ln(payout) = -ln p / ln odds, and every ticket prints its expected return.
+# The old "Under needs p >= 0.82" and "no integer-line Over" gates were value rules the tape does not support.
+MIN_ODDS,MAX_ODDS,MAX_MARGIN=1.30,3.00,0.09
+EQUIV=[{('1','','Home'),('16','hcp=-0.5','Home (-0.5)')},{('1','','Away'),('16','hcp=0.5','Away (-0.5)')},
+       {('10','','Home or Draw'),('16','hcp=0.5','Home (+0.5)')},{('10','','Draw or Away'),('16','hcp=-0.5','Away (+0.5)')},
+       {('11','','Home'),('16','hcp=0','Home (0)')},{('11','','Away'),('16','hcp=0','Away (0)')}]
+def set_cost(lo,hi,margin):
+    global MIN_ODDS,MAX_ODDS,MAX_MARGIN
+    MIN_ODDS,MAX_ODDS,MAX_MARGIN=lo,hi,margin
+def cheaper(mid,spec,desc,markets):
+    """The best-priced open instrument for the same football bet.  markets = the live event's market list.
+    Returns (mid, spec, desc, odds, house p, outcome id, market name) or None when the bet is not on the board."""
+    want={(str(mid),spec or '',desc)}
+    for g in EQUIV:
+        if (str(mid),spec or '',desc) in g: want=g
+    best=None
+    for m in markets or []:
+        if m.get('status',0)!=0: continue
+        for o in m.get('outcomes') or []:
+            k=(str(m['id']),m.get('specifier') or '',o.get('desc'))
+            if k in want and o.get('isActive',1)==1:
+                try: c=(k[0],k[1],k[2],float(o['odds']),float(o.get('probability') or 0),o['id'],m.get('desc',''))
+                except (TypeError,ValueError): continue
+                if best is None or c[3]>best[3] or (c[3]==best[3] and c[0]!='10' and best[0]=='10'): best=c
+    return best
 def gate(leg,fav_p,lg):
     """Return a reason string if the leg breaks a binding rule, else None. `leg`: mid, spec, desc, odds, p, sport."""
     mid,spec,desc,odds,hp,sport=leg['mid'],leg.get('spec') or '',leg['desc'],leg['odds'],leg['p'],leg['sport']
-    un=desc.startswith('Under'); ov=desc.startswith('Over')
-    if not (1.18<=odds<=2.2): return f'odds {odds} outside 1.18-2.2'
-    if un and hp<0.82: return f'Under p {hp:.2f} < 0.82'
-    if mid=='10' and 'Home or Away' in desc: return 'Home-or-Away double chance (excluded class)'
+    ov=desc.startswith('Over')
+    if not (MIN_ODDS<=odds<=MAX_ODDS): return f'odds {odds} outside {MIN_ODDS}-{MAX_ODDS}'
+    if hp>0 and 1-odds*hp>MAX_MARGIN: return f'margin {100*(1-odds*hp):.1f}% above {100*MAX_MARGIN:.0f}% (dear instrument or league)'
+    if mid=='10': return 'double chance (the Asian +0.5 line is the same bet at a better price)'
     if sport=='football':
-        if ov and mid=='18' and re.search(r'total=\d+$',spec): return 'integer-line Over'
         if mid=='16' and 'hcp=' in spec:
             try: h=float(re.search(r'hcp=([-\d.]+)',spec)[1])
             except Exception: h=0.0
@@ -103,8 +133,10 @@ def main():
     ap.add_argument('--min-p',type=float,default=0.0,help='skip legs whose house probability is below this (tight tickets)')
     ap.add_argument('--dump-cands',help='write every leg that passes the gates, with its research notes, to this file and stop (input for the expert panel)')
     ap.add_argument('--panel',help='JSON list of approved leg keys (eid|mid|spec|desc) from the expert panel; only these legs may be used')
+    ap.add_argument('--min-odds',type=float,default=MIN_ODDS); ap.add_argument('--max-odds',type=float,default=MAX_ODDS); ap.add_argument('--max-margin',type=float,default=MAX_MARGIN)
     ap.add_argument('--lead-min',type=float,default=45); ap.add_argument('--drift',type=float,default=0.06)
     a=ap.parse_args()
+    set_cost(a.min_odds,a.max_odds,a.max_margin)
     BE={}
     for b in a.board:
         B=json.load(open(b)); B=B if isinstance(B,list) else B.get('events',[])
@@ -117,7 +149,7 @@ def main():
     excl=set(json.load(open(a.exclude))) if a.exclude else set()
     komin=time.time()*1000+a.lead_min*60e3
     LRN=learned(); from learn_keys import side as _side
-    legs=[];drop=collections.Counter()
+    legs=[];drop=collections.Counter();swaps=[]
     for r in RES:
         e=BE.get(r.get('eid'))
         if not e or r.get('veto') or e['start']<komin or r['eid'] in excl: continue
@@ -127,13 +159,16 @@ def main():
         fp=max([o['p'] for o in e['mk'] if o['mid']=='1' and o['desc'] in ('Home','Away')] or [0])
         d=curl_get(f"https://www.sportybet.com/api/ng/factsCenter/event?eventId={r['eid']}&productId=3").get('data') or {}
         for p in r.get('picks') or []:
-            mid=str(p.get('mid')); spec=p.get('spec') or ''; desc=p.get('desc'); hit=None
-            for m in d.get('markets',[]):
-                if str(m['id'])==mid and (m.get('specifier') or '')==spec and m.get('status',0)==0:
-                    for o in m['outcomes']:
-                        if o['desc']==desc and o.get('isActive',1)==1: hit=(float(o['odds']),float(o.get('probability') or 0),o['id'],m.get('desc',''))
+            mid=str(p.get('mid')); spec=p.get('spec') or ''; desc=p.get('desc')
+            hit=cheaper(mid,spec,desc,d.get('markets')) if e['sport']=='football' else None
+            if hit is None:
+                for m in d.get('markets',[]):
+                    if str(m['id'])==mid and (m.get('specifier') or '')==spec and m.get('status',0)==0:
+                        for o in m['outcomes']:
+                            if o['desc']==desc and o.get('isActive',1)==1: hit=(mid,spec,desc,float(o['odds']),float(o.get('probability') or 0),o['id'],m.get('desc',''))
             if not hit: drop['not on the live board']+=1; continue
-            odds,hp,oid,mdesc=hit
+            if (hit[0],hit[1],hit[2])!=(mid,spec,desc): swaps.append((desc,hit[2]))
+            mid,spec,desc,odds,hp,oid,mdesc=hit
             if p.get('odds') and odds<float(p['odds'])/(1+a.drift): drop['price drifted against the pick']+=1; continue
             l=dict(eid=r['eid'],sid=e['sid'],sport=e['sport'],fx=e.get('fx') or r.get('fx'),lg=e['lg'],start=e['start'],mid=mid,spec=spec or None,desc=desc,
                    oid=oid,mdesc=mdesc,odds=odds,p=hp,ctry=e['lg'].split(' / ')[0],why=(p.get('why') or '')[:160])
@@ -147,6 +182,7 @@ def main():
         json.dump(legs,open(a.dump_cands,'w'),indent=0); print(len(legs),'candidate legs written to',a.dump_cands); return
     if a.panel:
         ok=set(json.load(open(a.panel))); n=len(legs); legs=[l for l in legs if l['key'] in ok]; print(f'expert panel: {len(legs)} of {n} gate-passing legs approved')
+    if swaps: print(f"{len(swaps)} picks moved to a cheaper instrument for the same bet, e.g. {swaps[0][0]} -> {swaps[0][1]}")
     print(f"{len(legs)} legs pass the gates ({sum(1 for l in legs if l['adj'])} with a learned correction, learned as of {LRN.get('as_of','never')}); dropped: {dict(drop)}")
     best={}
     for l in sorted(legs,key=lambda l:l['cost']): best.setdefault(l['eid'],l)
@@ -179,7 +215,7 @@ def main():
     for t,T in tickets:
         if not T: print(f'\ntarget {t:g}x: no legs available'); continue
         O=math.prod(l['odds'] for l in T); P=math.prod(l['p'] for l in T)
-        print(f"\ntarget {t:g}x: {len(T)} legs, odds {O:,.1f}, house joint {100*P:.4f}% = 1 in {1/P:,.0f}"+('' if O>=t*0.8 else '  (SHORT of target: pool exhausted)'))
+        print(f"\ntarget {t:g}x: {len(T)} legs, odds {O:,.1f}, house joint {100*P:.4f}% = 1 in {1/P:,.0f}, expected return {O*P:.2f} per 1 staked (cost {100*(1-O*P):.0f}%)"+('' if O>=t*0.8 else '  (SHORT of target: pool exhausted)'))
         for l in sorted(T,key=lambda l:l['start']):
             print(f"  {dt.datetime.fromtimestamp(l['start']/1000,dt.timezone.utc):%m-%d %H:%M} | {l['fx'][:40]:40} | {l['mdesc'][:22]:22} {(l['spec'] or ''):11} {l['desc'][:18]:18} | {l['odds']:.2f} | p{l['p']:.3f}")
         rec=dict(target=t,legs=T,odds=O,p=P)
