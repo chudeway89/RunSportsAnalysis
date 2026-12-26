@@ -1,6 +1,6 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-26 17:11 UTC. Totals: 43 won · 488 dead · 1 alive · 0 expired before settling · 21 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-26 22:21 UTC. Totals: 43 won · 488 dead · 1 alive · 0 expired before settling · 21 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
@@ -546,16 +546,16 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-24 | LXAS3S | R9DCKW trim rm-5 (user code) | 13 | 7W/4L/2V/0P | DEAD | Bouri v AL Bahrain — Double Chance Home or Away (1:1); Kiryat Gat SC v Hapoel Katamon Jerusalem — Double Chance Home or Away (1:1); Dunbeholden FC v Arnett Gardens FC — Over/Under Over 1.5 (1:0); Raja Casablanca Athletic v Wydad AC — Away Team or Any Clean Sheet Yes (3:2) |
 | 2026-12-24 | JG3HAV | R9DCKW trim rm-10 (user code) | 8 | 5W/2L/1V/0P | DEAD | Dunbeholden FC v Arnett Gardens FC — Over/Under Over 1.5 (1:0); Raja Casablanca Athletic v Wydad AC — Away Team or Any Clean Sheet Yes (3:2) |
 | 2026-12-24 | HABBMQ | R9DCKW trim rm-15 (user code) | 3 | 2W/1L/0V/0P | DEAD | Dunbeholden FC v Arnett Gardens FC — Over/Under Over 1.5 (1:0) |
-| 2026-12-25 | MM66C1 | WEEKEND 50x 8 legs | 8 | 0W/0L/0V/8P | ALIVE |  |
-| 2026-12-25 | V663F9 | WEEKEND LOTTERY 500x 13 legs | 13 | 2W/2L/0V/9P | DEAD | Denver Broncos v Buffalo Bills — Handicap (incl. overtime) 3.5 Home (+3.5) (20:24); Aston Villa v Leeds United — Asian Handicap -0.5 Away (+0.5) (2:0) |
-| 2026-12-25 | MWC8KA | WEEKEND LOTTERY 5000x 16 legs | 16 | 2W/2L/0V/12P | DEAD | Aston Villa v Leeds United — Asian Handicap -0.5 Away (+0.5) (2:0); Bradford City FC v Stockport County FC — Over/Under Over 2.5 (0:2) |
+| 2026-12-25 | MM66C1 | WEEKEND 50x 8 legs | 8 | 2W/0L/0V/6P | ALIVE |  |
+| 2026-12-25 | V663F9 | WEEKEND LOTTERY 500x 13 legs | 13 | 3W/3L/0V/7P | DEAD | Denver Broncos v Buffalo Bills — Handicap (incl. overtime) 3.5 Home (+3.5) (20:24); Aston Villa v Leeds United — Asian Handicap -0.5 Away (+0.5) (2:0); SIG Strasbourg v Sluc Nancy Basket — Handicap (incl. overtime) -6.5 Away (+6.5) (80:72) |
+| 2026-12-25 | MWC8KA | WEEKEND LOTTERY 5000x 16 legs | 16 | 6W/2L/0V/8P | DEAD | Aston Villa v Leeds United — Asian Handicap -0.5 Away (+0.5) (2:0); Bradford City FC v Stockport County FC — Over/Under Over 2.5 (0:2) |
 | 2026-12-26 | KQY435 | SHORT 3 legs 5.66x cost rules (1 in 6, expected return 0.94) | 3 | 0W/3L/0V/0P | DEAD | West Ham v Norwich — 1X2 Home (1:1); Wolves v Swansea City — 1X2 Home (2:2); Everton v Sunderland AFC — 1X2 Home (0:2) |
 | 2026-12-26 | H3064J | GBAJB4 core 4 legs (user code) | 4 | 2W/1L/1V/0P | DEAD | Celtic v Motherwell FC — Over/Under Over 3 (1:1) |
-| 2026-12-26 | PWGTQJ | GBAJB4 trim rm-5 (user code, 28 legs) | 28 | 15W/3L/3V/7P | DEAD | West Ham v Norwich — Over/Under Over 2.5 (1:1); Celtic v Motherwell FC — Over/Under Over 3 (1:1); Macclesfield FC v Buxton FC — Double Chance Home or Away (2:2) |
-| 2026-12-26 | VRS8H6 | GBAJB4 trim rm-10 (user code, 26 legs) | 26 | 15W/2L/2V/7P | DEAD | Celtic v Motherwell FC — Over/Under Over 3 (1:1); Macclesfield FC v Buxton FC — Double Chance Home or Away (2:2) |
-| 2026-12-26 | L8PH0E | GBAJB4 trim rm-15 (user code, 22 legs) | 22 | 12W/2L/2V/6P | DEAD | Celtic v Motherwell FC — Over/Under Over 3 (1:1); Macclesfield FC v Buxton FC — Double Chance Home or Away (2:2) |
-| 2026-12-26 | JXE2JE | LOTTERY 50x target 6 legs (48.17x, 1 in 57) | 6 | 0W/3L/0V/3P | DEAD | Queens Park Rangers v Bristol City — 1X2 Home (1:1); Cardiff City v Millwall FC — 1X2 Home (0:1); Dundee FC v St Mirren FC — 1X2 Away (3:2) |
-| 2026-12-26 | LHVKPX | LOTTERY 500x target 9 legs (466.18x, 1 in 608) | 9 | 2W/2L/0V/5P | DEAD | Lincoln City v West Bromwich Albion — 1X2 Away (0:0); St. Johnstone FC v Aberdeen — 1X2 Home (2:3) |
+| 2026-12-26 | PWGTQJ | GBAJB4 trim rm-5 (user code, 28 legs) | 28 | 20W/5L/3V/0P | DEAD | West Ham v Norwich — Over/Under Over 2.5 (1:1); Celtic v Motherwell FC — Over/Under Over 3 (1:1); Sohar v Al Nahda — 1X2 Away (1:1); Sol FC v Stella Club D'Adjame — Goal Bounds - Away 1-3+ (2:0); Macclesfield FC v Buxton FC — Double Chance Home or Away (2:2) |
+| 2026-12-26 | VRS8H6 | GBAJB4 trim rm-10 (user code, 26 legs) | 26 | 20W/4L/2V/0P | DEAD | Celtic v Motherwell FC — Over/Under Over 3 (1:1); Sohar v Al Nahda — 1X2 Away (1:1); Sol FC v Stella Club D'Adjame — Goal Bounds - Away 1-3+ (2:0); Macclesfield FC v Buxton FC — Double Chance Home or Away (2:2) |
+| 2026-12-26 | L8PH0E | GBAJB4 trim rm-15 (user code, 22 legs) | 22 | 16W/4L/2V/0P | DEAD | Celtic v Motherwell FC — Over/Under Over 3 (1:1); Sohar v Al Nahda — 1X2 Away (1:1); Sol FC v Stella Club D'Adjame — Goal Bounds - Away 1-3+ (2:0); Macclesfield FC v Buxton FC — Double Chance Home or Away (2:2) |
+| 2026-12-26 | JXE2JE | LOTTERY 50x target 6 legs (48.17x, 1 in 57) | 6 | 0W/4L/0V/2P | DEAD | Queens Park Rangers v Bristol City — 1X2 Home (1:1); Cardiff City v Millwall FC — 1X2 Home (0:1); Dundee FC v St Mirren FC — 1X2 Away (3:2); Ratiopharm Ulm v Gladiators Trier — Winner (incl. overtime) Away (90:85) |
+| 2026-12-26 | LHVKPX | LOTTERY 500x target 9 legs (466.18x, 1 in 608) | 9 | 2W/4L/0V/3P | DEAD | Lincoln City v West Bromwich Albion — 1X2 Away (0:0); St. Johnstone FC v Aberdeen — 1X2 Home (2:3); Oud-Heverlee Leuven v KVC Westerlo — 1X2 Home (0:0); Scaligera Basket Verona v Reyer Venezia — Winner (incl. overtime) Away (90:79) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
