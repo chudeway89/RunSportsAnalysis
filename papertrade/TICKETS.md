@@ -1,6 +1,6 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-25 17:58 UTC. Totals: 43 won · 479 dead · 3 alive · 0 expired before settling · 21 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-26 02:14 UTC. Totals: 43 won · 480 dead · 2 alive · 0 expired before settling · 21 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
@@ -8,7 +8,7 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 |---|---|---|---|---|---|
 | 1-7 legs | 110 | 29 | 110 | 60.7 | -45% |
 | 8-12 legs | 81 | 6 | 81 | 46.9 | -42% |
-| 13+ legs | 324 | 1 | 324 | 12.1 | -96% |
+| 13+ legs | 325 | 1 | 325 | 12.1 | -96% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -547,7 +547,7 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-24 | JG3HAV | R9DCKW trim rm-10 (user code) | 8 | 5W/2L/1V/0P | DEAD | Dunbeholden FC v Arnett Gardens FC — Over/Under Over 1.5 (1:0); Raja Casablanca Athletic v Wydad AC — Away Team or Any Clean Sheet Yes (3:2) |
 | 2026-12-24 | HABBMQ | R9DCKW trim rm-15 (user code) | 3 | 2W/1L/0V/0P | DEAD | Dunbeholden FC v Arnett Gardens FC — Over/Under Over 1.5 (1:0) |
 | 2026-12-25 | MM66C1 | WEEKEND 50x 8 legs | 8 | 0W/0L/0V/8P | ALIVE |  |
-| 2026-12-25 | V663F9 | WEEKEND LOTTERY 500x 13 legs | 13 | 1W/0L/0V/12P | ALIVE |  |
+| 2026-12-25 | V663F9 | WEEKEND LOTTERY 500x 13 legs | 13 | 1W/1L/0V/11P | DEAD | Denver Broncos v Buffalo Bills — Handicap (incl. overtime) 3.5 Home (+3.5) (20:24) |
 | 2026-12-25 | MWC8KA | WEEKEND LOTTERY 5000x 16 legs | 16 | 0W/0L/0V/16P | ALIVE |  |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
