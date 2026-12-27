@@ -1,6 +1,6 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-27 08:55 UTC. Totals: 44 won · 490 dead · 0 alive · 0 expired before settling · 21 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-27 12:50 UTC. Totals: 44 won · 490 dead · 4 alive · 0 expired before settling · 21 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
@@ -557,7 +557,11 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-26 | JXE2JE | LOTTERY 50x target 6 legs (48.17x, 1 in 57) | 6 | 1W/5L/0V/0P | DEAD | Queens Park Rangers v Bristol City — 1X2 Home (1:1); Cardiff City v Millwall FC — 1X2 Home (0:1); Dundee FC v St Mirren FC — 1X2 Away (3:2); Ratiopharm Ulm v Gladiators Trier — Winner (incl. overtime) Away (90:85); Buffalo Sabres v New Jersey Devils — Winner (incl. overtime and penalties) Away (5:1) |
 | 2026-12-26 | LHVKPX | LOTTERY 500x target 9 legs (466.18x, 1 in 608) | 9 | 4W/5L/0V/0P | DEAD | Lincoln City v West Bromwich Albion — 1X2 Away (0:0); St. Johnstone FC v Aberdeen — 1X2 Home (2:3); Oud-Heverlee Leuven v KVC Westerlo — 1X2 Home (0:0); Scaligera Basket Verona v Reyer Venezia — Winner (incl. overtime) Away (90:79); Chicago Bulls v Detroit Pistons — Handicap (incl. overtime) 4.5 Home (+4.5) (106:115) |
 | 2026-12-26 | VHE6CA | SHORT overnight NBA 3 legs 2.70x | 3 | 3W/0L/0V/0P | **WON** |  |
-| 2026-12-27 | J39CSM | YM2FY0 trim rm-4 (user code, 27 legs) | 27 | 9W/2L/0V/16P | DEAD | Seahorses Mikawa v San-En Neophoenix — Over/Under (incl. overtime) 153.5 Over 153.5 (77:64); Kashima Antlers v Yokohama FC — Over/Under Over 1.5 (1:0) |
+| 2026-12-27 | J39CSM | YM2FY0 trim rm-4 (user code, 27 legs) | 27 | 13W/3L/0V/11P | DEAD | LG Sakers v Goyang Skygunners — Over/Under (incl. overtime) 154.5 Over 154.5 (66:80); Seahorses Mikawa v San-En Neophoenix — Over/Under (incl. overtime) 153.5 Over 153.5 (77:64); Kashima Antlers v Yokohama FC — Over/Under Over 1.5 (1:0) |
+| 2026-12-27 | WG8S4P | SHORT 3 legs (2.63x, 1 in 3) | 3 | 0W/0L/0V/3P | ALIVE |  |
+| 2026-12-27 | WWB9LE | LOTTERY 50x target 6 legs (55.16x, 1 in 65) | 6 | 0W/0L/0V/6P | ALIVE |  |
+| 2026-12-27 | WQU1AH | LOTTERY 500x target 9 legs (550.42x, 1 in 744) | 9 | 0W/0L/0V/9P | ALIVE |  |
+| 2026-12-27 | KPQX6U | LOTTERY 5000x target 12 legs (4780.14x, 1 in 7669) | 12 | 0W/0L/0V/12P | ALIVE |  |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
