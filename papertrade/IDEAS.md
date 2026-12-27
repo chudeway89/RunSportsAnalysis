@@ -26,6 +26,7 @@ the outcome later. Never delete a failed idea.
 | 18 | Referee average and team fouls for total cards, against our team-average cards model | 24 Dec 2026 | Referee z 7.0 and fouls z 4.0 improve our cards model out of sample (log loss −0.0069 ± 0.0056); not yet tested against card prices | – |
 | 19 | Whole-tape panel: 2,596 calibration slices out of sample; 44 derivative-market families against a model of the main prices; 32 slices of our own legs | 24 Dec 2026 | 0 profitable slices; 0 mispriced families; our legs +0.4pp (t 0.65). The +6pp edge of idea 8 was a filter artefact and is withdrawn | – |
 | 20 | Short tickets: 3 legs at 1.30–1.50 v 1.60–2.10; football match-winner legs v refund-on-draw legs (win rate and cost, not a claim of profit) | 27 Dec 2026 | 1.30–1.50: pays 2.71x, wins 35.5% ± 2.2, return 0.92 ± 0.05. 1.60–2.10: 6.09x, 14.8% ± 0.7, 0.83 ± 0.04. Match winners v refund lines: too noisy to call (30 days) | Shape adopted as C8/C9; no edge claimed |
+| 21 | Trim order by our rules and research v by the bookmaker's lowest probability: compare the legs each order cuts and keeps, first case MXTFTU (needs many codes before it means anything) | 27 Dec 2026 | open |  |
 
 Pass rule for 14–18, fixed before looking: the signal needs |z| ≥ 3 on the two past seasons (standard errors clustered by day), the same
 sign this season, and a better out-of-sample log loss. For 14–16 it must also return a profit on bets chosen by the model at the average
