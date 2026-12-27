@@ -52,6 +52,13 @@ class ResultParser(unittest.TestCase):
 class Gates(unittest.TestCase):
     def leg(self,**k): return dict(dict(mid='18',spec='total=2.5',desc='Over 2.5',odds=1.4,p=0.7,sport='football'),**k)
     def test_ok(self): self.assertIsNone(build_tickets.gate(self.leg(),0.5,'England / Premier League'))
+    def test_short_ticket_shape_and_match_winner_cap(self):
+        mk=lambda i,mid,odds,cost: dict(eid=f'e{i}',mid=mid,sport='football',ctry=f'c{i}',lg=f'l{i}',kind='S',odds=odds,p=.6,cost=cost,spec='',desc='Home')
+        win=[mk(i,'1',1.45,.1+i/1000) for i in range(6)]; dnb=[mk(i,'11',1.45,.5+i/1000) for i in range(10,20)]; long=[mk(i,'11',1.9,.01) for i in range(30,40)]
+        T=build_tickets.build(win+dnb+long,2.9,set())
+        self.assertEqual(sum(l['mid']=='1' for l in T),1); self.assertTrue(all(1.30<=l['odds']<=1.50 for l in T)); self.assertEqual(len(T),3)
+        T=build_tickets.build([mk(i,'1',1.9,.1) for i in range(12)]+[mk(i,'11',1.9,.5) for i in range(20,32)],50,set())
+        self.assertEqual(sum(l['mid']=='1' for l in T),2); self.assertGreater(len(T),4)
     def test_cost_rules(self):
         g=build_tickets.gate
         self.assertIsNone(g(self.leg(desc='Under 3.5',spec='total=3.5',p=0.70,odds=1.35),0.5,'x'))          # no value gate on Unders
@@ -117,7 +124,7 @@ class Learning(unittest.TestCase):
 
 class Builder(unittest.TestCase):
     def test_at_most_half_the_legs_are_under_1_30(self):     # P6: short prices are padding with a rare large loss
-        mk=lambda i,o:dict(eid=f'e{i}',ctry=f'c{i}',sport='football',kind='R',lg=f'l{i}',odds=o,cost=i,mid='1',desc='Home',spec='')
+        mk=lambda i,o:dict(eid=f'e{i}',ctry=f'c{i}',sport='football',kind='R',lg=f'l{i}',odds=o,cost=i,mid='11',desc='Home',spec='')
         cands=[mk(i,1.2) for i in range(12)]+[mk(20+i,1.5) for i in range(12)]
         T=build_tickets.build(cands,50,set())
         self.assertLessEqual(sum(l['odds']<1.3 for l in T),len(T)/2+1e-9); self.assertGreater(len(T),6)

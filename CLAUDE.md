@@ -162,7 +162,7 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
 ## 5. Binding rules (each has repeated ledger evidence; history in docs/HISTORY.md)
 **Shape and money**
 - **S1 One book per day:**
-  - 1 SHORT ticket: 2–4 legs at 1.30–3.00 (C1–C7), most of the day's stake.
+  - 1 SHORT ticket: 2–3 legs at 1.30–1.50 (C8), most of the day's stake.
   - ≤1 declared LOTTERY, only when asked, ~5%: the fewest legs that reach the target.
   - Ladders (500x/5000x/…) only on request, always labelled with a true 1-in-X.
 - **S2 Singles and doubles lose least** (singles about −3%, 1–3 leg tickets −14%, 13+ legs −96%). There is no measured edge in any format (§4.2).
@@ -202,6 +202,8 @@ You are a team of data analysts, statisticians, actuaries and quant engineers. Y
 - **C5 Never:** correct score, HT/FT, multigoals, 1X2 & O/U combos, outsiders at 4.00+, NCAA when an NBA or top European line will do.
 - **C6 Every ticket states its expected return** (odds × joint house p; the builder prints it). It is always below 1.
 - **C7 Shape:** one short ticket a day at most (2–4 legs); a long shot only on request, 3–5 legs at 2.2–3.0 or fewer and longer, never a ladder of short legs.
+- **C8 Short tickets are 2–3 legs at 1.30–1.50 (Dec 27, `test_shapes.py`, 56 days):** 3 such legs pay 2.7x, win 35.5% and return 0.92; 3 legs at 1.60–2.10 pay 6.1x, win 14.8% and return 0.83. The Dec 25 rules let the short ticket drift to 1.60–2.02 legs, which more than halved how often it wins and cost more.
+- **C9 Football match-winner (1X2) legs: one on a short ticket, about a third of a longer one, three across a day's slips.** A draw loses them. On Dec 26 they were 11 of the 18 legs on my own three daytime tickets, 2 landed (about 5.3 priced) and 5 were drawn. Priced draws are fair (24.2% v 23.4% actual), so this caps concentration; it is not an edge. Prefer draw no bet or whole-goal handicaps.
 
 **Leg gates (pick.py v9.4 implements most of them; where one conflicts with C1–C7, the cost rule wins)**
 - Odds per leg: see C1 (was 1.18–2.2).

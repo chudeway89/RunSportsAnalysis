@@ -87,15 +87,23 @@ def kind(leg):
     return 'R'
 
 def is_o15(l): return l.get('mid')=='18' and l.get('desc','').startswith('Over') and (l.get('spec') or '').endswith('total=1.5')
+SHORT_ODDS=(1.30,1.50)      # C8: a short ticket (target up to SHORT_TARGET) uses these legs only (test_shapes.py)
+SHORT_TARGET=6
+def is_1x2(l): return str(l.get('mid'))=='1' and l.get('sport')=='football'
+def max_1x2(target):
+    """C9: football match-winner legs allowed on a ticket: one on a short ticket, otherwise a third of the legs it is likely to need."""
+    return 1 if target<=SHORT_TARGET else max(2,round(math.log(target)/math.log(1.9)/3))
 def build(cands,target,used,ctry_cap=4,max_unders=1,over_frac=0.4,sport_cap=None,base=(),max_o15=3):
     """Greedy cheapest-cost fill to `target` odds with the concentration rules (S3).
     `base` = legs already on the ticket (nested slips): they count towards every cap, so B+X obeys the rules as one ticket."""
     T=[];o=1.0;B=list(base)
     cc=collections.Counter(x['ctry'] for x in B);sc=collections.Counter(x['sport'] for x in B)
-    u=sum(x['kind']=='U' for x in B);o15=sum(is_o15(x) for x in B)
+    w=sum(is_1x2(x) for x in B); u=sum(x['kind']=='U' for x in B);o15=sum(is_o15(x) for x in B)
     lt=collections.Counter((x['lg'],x['kind']) for x in B if x['kind'] in 'OU')   # <=2 same-direction totals per league
     for l in sorted((c for c in cands if c['eid'] not in used),key=lambda l:l['cost']):
         if o>=target: break
+        if target<=SHORT_TARGET and not B and not SHORT_ODDS[0]<=l['odds']<=SHORT_ODDS[1]: continue
+        if is_1x2(l) and w>=max_1x2(target): continue
         if cc[l['ctry']]>=ctry_cap: continue
         if sport_cap and sc[l['sport']]>=sport_cap.get(l['sport'],99): continue
         if l['kind']=='U' and u>=max_unders: continue
@@ -104,7 +112,7 @@ def build(cands,target,used,ctry_cap=4,max_unders=1,over_frac=0.4,sport_cap=None
         n=len(T)+len(B)
         if l['kind']=='O' and n>=5 and sum(x['kind']=='O' for x in T+B)+1>over_frac*(n+1): continue
         if l['odds']<1.3 and n>=3 and sum(x['odds']<1.3 for x in T+B)+1>0.5*(n+1): continue      # P6: at most half the legs under 1.30
-        T.append(l);o*=l['odds'];cc[l['ctry']]+=1;sc[l['sport']]+=1;u+=l['kind']=='U';o15+=is_o15(l)
+        T.append(l);w+=is_1x2(l);o*=l['odds'];cc[l['ctry']]+=1;sc[l['sport']]+=1;u+=l['kind']=='U';o15+=is_o15(l)
         if l['kind'] in 'OU': lt[(l['lg'],l['kind'])]+=1
     return T
 
