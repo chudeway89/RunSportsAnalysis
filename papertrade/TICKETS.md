@@ -1,6 +1,6 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-26 22:21 UTC. Totals: 43 won · 488 dead · 1 alive · 0 expired before settling · 21 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-27 01:27 UTC. Totals: 43 won · 488 dead · 3 alive · 0 expired before settling · 21 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
@@ -555,7 +555,9 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-26 | VRS8H6 | GBAJB4 trim rm-10 (user code, 26 legs) | 26 | 20W/4L/2V/0P | DEAD | Celtic v Motherwell FC — Over/Under Over 3 (1:1); Sohar v Al Nahda — 1X2 Away (1:1); Sol FC v Stella Club D'Adjame — Goal Bounds - Away 1-3+ (2:0); Macclesfield FC v Buxton FC — Double Chance Home or Away (2:2) |
 | 2026-12-26 | L8PH0E | GBAJB4 trim rm-15 (user code, 22 legs) | 22 | 16W/4L/2V/0P | DEAD | Celtic v Motherwell FC — Over/Under Over 3 (1:1); Sohar v Al Nahda — 1X2 Away (1:1); Sol FC v Stella Club D'Adjame — Goal Bounds - Away 1-3+ (2:0); Macclesfield FC v Buxton FC — Double Chance Home or Away (2:2) |
 | 2026-12-26 | JXE2JE | LOTTERY 50x target 6 legs (48.17x, 1 in 57) | 6 | 0W/4L/0V/2P | DEAD | Queens Park Rangers v Bristol City — 1X2 Home (1:1); Cardiff City v Millwall FC — 1X2 Home (0:1); Dundee FC v St Mirren FC — 1X2 Away (3:2); Ratiopharm Ulm v Gladiators Trier — Winner (incl. overtime) Away (90:85) |
-| 2026-12-26 | LHVKPX | LOTTERY 500x target 9 legs (466.18x, 1 in 608) | 9 | 2W/4L/0V/3P | DEAD | Lincoln City v West Bromwich Albion — 1X2 Away (0:0); St. Johnstone FC v Aberdeen — 1X2 Home (2:3); Oud-Heverlee Leuven v KVC Westerlo — 1X2 Home (0:0); Scaligera Basket Verona v Reyer Venezia — Winner (incl. overtime) Away (90:79) |
+| 2026-12-26 | LHVKPX | LOTTERY 500x target 9 legs (466.18x, 1 in 608) | 9 | 3W/4L/0V/2P | DEAD | Lincoln City v West Bromwich Albion — 1X2 Away (0:0); St. Johnstone FC v Aberdeen — 1X2 Home (2:3); Oud-Heverlee Leuven v KVC Westerlo — 1X2 Home (0:0); Scaligera Basket Verona v Reyer Venezia — Winner (incl. overtime) Away (90:79) |
+| 2026-12-26 | VHE6CA | SHORT overnight NBA 3 legs 2.70x | 3 | 0W/0L/0V/3P | ALIVE |  |
+| 2026-12-27 | J39CSM | YM2FY0 trim rm-4 (user code, 27 legs) | 27 | 0W/0L/0V/27P | ALIVE |  |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |

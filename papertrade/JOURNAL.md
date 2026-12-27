@@ -3002,3 +3002,23 @@ Graded outcomes to date: 299069
 | baseball | 256 | 117 | 0.6382 | 0.6177 | +0.0205 | 1 | -1.000 | collecting |
 | baseball | 251 | 82 | 0.6658 | 0.6643 | +0.0015 | 0 | +0.000 | collecting |
 
+## Day 155 — 2026-12-27 01:27 UTC
+Run: OK | snapshot 12642 outcomes / 189 events | failed steps: none
+Pipeline steps: harvest, daily, form_research, tape_grade, results_store, tape_report, learn, tape_fresh, settle_tickets, scorecard
+Graded outcomes to date: 302937
+
+| Sport | Market | n | Model LL | House LL | Δ (neg = model better) | EV picks | Picks ROI | Verdict |
+|---|---|---|---|---|---|---|---|---|
+| basketball | 225 | 136994 | 0.6512 | 0.6513 | -0.0000 | 1 | +1.950 | **PASS** |
+| basketball | 223 | 65951 | 0.6481 | 0.6476 | +0.0005 | 573 | +0.072 | FAIL (house better) |
+| basketball | 227 | 32626 | 0.6876 | 0.6878 | -0.0001 | 0 | +0.000 | FAIL (picks lose) |
+| basketball | 228 | 25416 | 0.6858 | 0.6858 | -0.0000 | 0 | +0.000 | FAIL (picks lose) |
+| football | 900300 | 15496 | 0.6361 | 0.6254 | +0.0107 | 2469 | -0.022 | FAIL (house better) |
+| football | 166 | 11635 | 0.6522 | 0.6495 | +0.0028 | 541 | -0.098 | FAIL (house better) |
+| basketball | 219 | 5646 | 0.6465 | 0.6470 | -0.0005 | 10 | -0.716 | FAIL (picks lose) |
+| football | 900301 | 5033 | 0.6530 | 0.6285 | +0.0245 | 792 | -0.057 | FAIL (house better) |
+| football | 139 | 3817 | 0.6230 | 0.6048 | +0.0182 | 692 | -0.060 | FAIL (house better) |
+| baseball | 258 | 124 | 0.6633 | 0.6607 | +0.0026 | 6 | +0.157 | collecting |
+| baseball | 256 | 117 | 0.6382 | 0.6177 | +0.0205 | 1 | -1.000 | collecting |
+| baseball | 251 | 82 | 0.6658 | 0.6643 | +0.0015 | 0 | +0.000 | collecting |
+
