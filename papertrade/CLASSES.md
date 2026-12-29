@@ -1,6 +1,6 @@
 # Leg-class scorecard (auto)
 
-From `papertrade/legs.jsonl` (6325 unique legs). Expected = house probability at first sighting. A class whose actual win rate sits well below expected over 30+ decided legs is a candidate pick.py gate.
+From `papertrade/legs.jsonl` (6365 unique legs). Expected = house probability at first sighting. A class whose actual win rate sits well below expected over 30+ decided legs is a candidate pick.py gate.
 
 | Class | Split | Decided | W | L | V | Win % | Expected % | Gap (pp) |
 |---|---|---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ From `papertrade/legs.jsonl` (6325 unique legs). Expected = house probability at
 | Double Chance | all | 316 | 242 | 74 | 3 | 77 | 75 | +2 |
 | 1X2 Home | all | 272 | 194 | 78 | 0 | 71 | 71 | +0 |
 | team Over | all | 266 | 193 | 73 | 1 | 73 | 53 | +19 |
-| DNB | all | 233 | 174 | 59 | 82 | 75 | 74 | +1 |
+| DNB | all | 234 | 174 | 60 | 82 | 74 | 74 | +1 |
 | Over integer | all | 221 | 146 | 75 | 87 | 66 | 59 | +7 |
 | AH catch +0.5-1 | all | 202 | 147 | 55 | 32 | 73 | 68 | +5 |
 | Under | all | 198 | 133 | 65 | 0 | 67 | 78 | -11 |
@@ -36,7 +36,7 @@ From `papertrade/legs.jsonl` (6325 unique legs). Expected = house probability at
 | corners | all | 101 | 74 | 27 | 1 | 73 | 63 | +10 |
 | GG/BTTS | all | 100 | 64 | 36 | 0 | 64 | 70 | -6 |
 | other m858 | all | 98 | 68 | 30 | 1 | 69 | 73 | -3 |
-| DNB | weekday | 96 | 73 | 23 | 34 | 76 | 71 | +5 |
+| DNB | weekday | 97 | 73 | 24 | 34 | 75 | 71 | +5 |
 | AH catch +1.5 | weekend | 94 | 70 | 24 | 0 | 74 | 64 | +11 |
 | AH catch +0.5-1 | weekday | 93 | 75 | 18 | 18 | 81 | 70 | +10 |
 | Under | weekday | 93 | 64 | 29 | 0 | 69 | 79 | -10 |
@@ -201,4 +201,6 @@ From `papertrade/legs.jsonl` (6325 unique legs). Expected = house probability at
 | other m60303 | weekend | 3 | 2 | 1 | 0 | 67 | 37 | +30 |
 | other m856 | weekend | 3 | 3 | 0 | 0 | 100 | 80 | +20 |
 | other m861 | all | 3 | 3 | 0 | 0 | 100 | 65 | +35 |
+| other m865 | all | 3 | 0 | 3 | 0 | 0 | 72 | -72 |
+| other m865 | weekday | 3 | 0 | 3 | 0 | 0 | 72 | -72 |
 | other m900300 | weekend | 3 | 3 | 0 | 0 | 100 | 76 | +24 |
