@@ -1,12 +1,12 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-29 04:23 UTC. Totals: 45 won · 503 dead · 2 alive · 0 expired before settling · 21 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-29 12:14 UTC. Totals: 45 won · 505 dead · 0 alive · 0 expired before settling · 21 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 118 | 31 | 118 | 66.1 | -44% |
+| 1-7 legs | 120 | 31 | 120 | 66.1 | -45% |
 | 8-12 legs | 87 | 6 | 87 | 46.9 | -46% |
 | 13+ legs | 336 | 1 | 336 | 12.1 | -96% |
 
@@ -568,12 +568,12 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-27 | TSG4LT | MXTFTU trim rm-5 by rules and research (user code, 21 legs) | 21 | 8W/12L/1V/0P | DEAD | Yellow-Red KV Mechelen v SV Zulte Waregem — Away Team to Win Either Half Yes (2:1); FC Sudtirol Bolzano v Carrarese Calcio — Corners - Over/Under Over 8.5 (0:3); Dynamo de Douala v Canon Sportif Yaounde — 1X2 Home (0:4); Genk v Lommel SK — Over/Under Over 3 (0:1); Santa Clara Azores v Estrela Amadora — Asian Handicap -1 Away (+1.0) (4:0); Caerphilly Athletic FC v Trethomas Bluebirds — Over/Under Over 2.5 (1:0); Central FC v La Horquetta Rangers FC — Draw No Bet Home (0:1); US Catanzaro v Empoli — Over/Under Over 2 (0:0); Gent v Royal Antwerp FC — Corners - Over/Under Over 7.5 (3:0); Mantova 1911 v Calcio Padova — Over/Under Over 2 (1:0); Al-Muharraq SC v Al Hidd — Home Team to Win Either Half Yes (1:1); Aigle Royal v Unisport Du Haut Nkam — Over/Under Over 1.5 (1:0) |
 | 2026-12-27 | LSF7AH | MXTFTU trim rm-10 by rules and research (user code, 16 legs) | 16 | 7W/8L/1V/0P | DEAD | Santa Clara Azores v Estrela Amadora — Asian Handicap -1 Away (+1.0) (4:0); Caerphilly Athletic FC v Trethomas Bluebirds — Over/Under Over 2.5 (1:0); Central FC v La Horquetta Rangers FC — Draw No Bet Home (0:1); US Catanzaro v Empoli — Over/Under Over 2 (0:0); Gent v Royal Antwerp FC — Corners - Over/Under Over 7.5 (3:0); Mantova 1911 v Calcio Padova — Over/Under Over 2 (1:0); Al-Muharraq SC v Al Hidd — Home Team to Win Either Half Yes (1:1); Aigle Royal v Unisport Du Haut Nkam — Over/Under Over 1.5 (1:0) |
 | 2026-12-27 | U5XUHQ | MXTFTU trim rm-15 by rules and research (user code, 11 legs) | 11 | 5W/5L/1V/0P | DEAD | Santa Clara Azores v Estrela Amadora — Asian Handicap -1 Away (+1.0) (4:0); Caerphilly Athletic FC v Trethomas Bluebirds — Over/Under Over 2.5 (1:0); US Catanzaro v Empoli — Over/Under Over 2 (0:0); Mantova 1911 v Calcio Padova — Over/Under Over 2 (1:0); Aigle Royal v Unisport Du Haut Nkam — Over/Under Over 1.5 (1:0) |
-| 2026-12-28 | XLTT0D | SHORT 3 legs (2.68x, 1 in 2.9) | 3 | 1W/0L/0V/2P | ALIVE |  |
+| 2026-12-28 | XLTT0D | SHORT 3 legs (2.68x, 1 in 2.9) | 3 | 2W/1L/0V/0P | DEAD | Phoenix Suns v Golden State Warriors — Handicap (incl. overtime) -3.5 Home (-3.5) (110:107) |
 | 2026-12-28 | VXA5ET | G0XKYZ core 3 legs 2.66x (user code) | 3 | 3W/0L/0V/0P | **WON** |  |
 | 2026-12-28 | RHD04M | G0XKYZ trim rm-5 by rules and research (user code, 29 legs) | 29 | 18W/7L/4V/0P | DEAD | Farnham Town v Dorking Wanderers — Double Chance & Over/Under 2.5 Home/Away & Over 2.5 (0:2); Djoliba AC v AS Bakaridjan — 1X2 Home (1:1); Stade Malien de Bamako v AS Kayes — 1X2 Home (0:1); Altrincham FC v Barrow AFC — Away or Over 2.5 Yes (1:1); AFC Fylde v Gateshead FC — 2nd Half - Double Chance Home or Away (2:1); Billericay Town v Chelmsford City — Asian Handicap -1 Away (+1.0) (3:0); Al Shahaniya v Al Mesaimeer — 1X2 Home (2:2) |
 | 2026-12-28 | QSA0JK | G0XKYZ trim rm-10 by rules and research (user code, 24 legs) | 24 | 17W/6L/1V/0P | DEAD | Djoliba AC v AS Bakaridjan — 1X2 Home (1:1); Stade Malien de Bamako v AS Kayes — 1X2 Home (0:1); Altrincham FC v Barrow AFC — Away or Over 2.5 Yes (1:1); AFC Fylde v Gateshead FC — 2nd Half - Double Chance Home or Away (2:1); Billericay Town v Chelmsford City — Asian Handicap -1 Away (+1.0) (3:0); Al Shahaniya v Al Mesaimeer — 1X2 Home (2:2) |
 | 2026-12-28 | QJYC9N | G0XKYZ trim rm-15 by rules and research (user code, 19 legs) | 19 | 14W/4L/1V/0P | DEAD | Stade Malien de Bamako v AS Kayes — 1X2 Home (0:1); Altrincham FC v Barrow AFC — Away or Over 2.5 Yes (1:1); Billericay Town v Chelmsford City — Asian Handicap -1 Away (+1.0) (3:0); Al Shahaniya v Al Mesaimeer — 1X2 Home (2:2) |
-| 2026-12-28 | R08KWN | TONIGHT 10 odds 5 legs 10.34x (NHL/NFL/NBA) | 5 | 4W/0L/0V/1P | ALIVE |  |
+| 2026-12-28 | R08KWN | TONIGHT 10 odds 5 legs 10.34x (NHL/NFL/NBA) | 5 | 4W/1L/0V/0P | DEAD | Denver Nuggets v Minnesota Timberwolves — Handicap (incl. overtime) -3.5 Home (-3.5) (101:113) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
