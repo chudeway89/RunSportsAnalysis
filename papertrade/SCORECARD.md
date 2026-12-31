@@ -1,16 +1,16 @@
-# Forecast scorecard (auto, 2026-12-30 18:41 UTC)
+# Forecast scorecard (auto, 2026-12-31 02:19 UTC)
 
-Grades the **3,197 decided legs** we put on tickets (`legs.jsonl`). 2,103 more have no independent pre-kick-off price (no tape that day, or a market the tape does not hold) and are left out; they won 69% on the ledger. Prices come from the forecast log or the market tape, never from the ledger (see the note in `scorecard.py`: the old filter removed losers and showed a +6pp edge that was not there). Errors are clustered by day: legs of one day win and lose together.
+Grades the **3,199 decided legs** we put on tickets (`legs.jsonl`). 2,103 more have no independent pre-kick-off price (no tape that day, or a market the tape does not hold) and are left out; they won 69% on the ledger. Prices come from the forecast log or the market tape, never from the ledger (see the note in `scorecard.py`: the old filter removed losers and showed a +6pp edge that was not there). Errors are clustered by day: legs of one day win and lose together.
 
 ## 1. Forecast quality (lower is better)
 
 | Forecast | Brier | Log loss |
 |---|---|---|
-| House probability | 0.1977 | 0.5825 |
-| Raw price (1/odds, margin left in) | 0.1985 | 0.5846 |
-| Always the average win rate (71.2%) | 0.2051 | |
+| House probability | 0.1976 | 0.5823 |
+| Raw price (1/odds, margin left in) | 0.1984 | 0.5844 |
+| Always the average win rate (71.2%) | 0.2050 | |
 
-**Our own logged forecasts** (474 decided): Brier 0.2041 against the house's 0.2042 on the same legs; skill score +0.000 (above 0 means we beat the house probability).
+**Our own logged forecasts** (476 decided): Brier 0.2036 against the house's 0.2036 on the same legs; skill score +0.000 (above 0 means we beat the house probability).
 
 ## 2. Edge against cost, by odds band
 
@@ -19,7 +19,7 @@ A single pays only when the edge (win rate − house probability) is larger than
 | Odds | Legs | Days | Win | House said | Edge ± 2SE | Needed | Shrunk edge | Early / late | Singles ROI ± 2SE | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|
 | <1.30 | 1,342 | 58 | 79.0% | 77.9% | +1.1pp ± 2.1 | +3.2pp | +1.0pp | +0.9pp / +1.2pp | -2.7% ± 2.7 | LOSING |
-| 1.30-1.59 | 1,511 | 61 | 68.2% | 68.4% | -0.2pp ± 2.1 | +3.2pp | -0.2pp | -1.9pp / +2.2pp | -4.6% ± 3.0 | LOSING |
+| 1.30-1.59 | 1,513 | 62 | 68.2% | 68.4% | -0.2pp ± 2.1 | +3.2pp | -0.2pp | -1.9pp / +2.3pp | -4.6% ± 3.0 | LOSING |
 | 1.60-2.19 | 321 | 41 | 55.8% | 53.3% | +2.4pp ± 5.5 | +3.2pp | +2.2pp | +10.5pp / -2.9pp | -1.5% ± 9.6 | NOT SHOWN |
 | 2.20-3.99 | 20 | 7 | 25.0% | 39.0% | -14.0pp ± 12.7 | +2.2pp | -4.7pp | -31.9pp / -10.9pp | -41.6% ± 30.1 | LOSING |
 
@@ -32,7 +32,7 @@ The test is the average of (result − price paid), never the win rate. The bar 
 | Odds | Result − price | t | Legs needed / have | Closing line value | Evidence level (1–4) | Full Kelly | Stake per single |
 |---|---|---|---|---|---|---|---|
 | <1.30 | -2.2pp | -2.0 | never at this edge / 1,342 | +0.13pp (t +0.6, 50 legs) | 1 | 0.0% | none |
-| 1.30-1.59 | -3.4pp | -3.2 | never at this edge / 1,511 | +0.87pp (t +2.0, 96 legs) | 1 | 0.0% | none |
+| 1.30-1.59 | -3.4pp | -3.2 | never at this edge / 1,513 | +0.87pp (t +2.0, 96 legs) | 1 | 0.0% | none |
 | 1.60-2.19 | -0.7pp | -0.3 | never at this edge / 321 | +0.04pp (t +0.1, 34 legs) | 1 | 0.0% | none |
 | 2.20-3.99 | -16.2pp | -2.5 | never at this edge / 20 | collecting (4 legs) | 1 | 0.0% | none |
 
@@ -42,7 +42,7 @@ Evidence levels, weakest first: 1 win rate only · 2 profit · 3 result − pric
 
 | Staking | Days | Median bankroll | Worst 1 in 20 | Best 1 in 20 | Typical worst drawdown | Drawdown 1 in 20 | Runs ending down |
 |---|---|---|---|---|---|---|---|
-| singles, flat 1% on every leg under 2.20 | 62 | 0.79× | 0.63× | 0.96× | 23.7% | 37.7% | 97.5% |
+| singles, flat 1% on every leg under 2.20 | 63 | 0.80× | 0.64× | 0.97× | 23.2% | 37.1% | 97.4% |
 | the tickets as played, 1% each | 72 | 0.01× | 0.01× | 0.03× | 98.8% | 99.4% | 100.0% |
 
 The last row is what really happened: 550 settled tickets, 38 won, return -77% per unit staked. The first two rows are the same legs, had each been staked alone.
@@ -56,7 +56,7 @@ This assumes the future looks like the record. It does not warn of a change of r
 | 40-50% | 85 | 46.4% | 44.7% | 44.9% | -1.7pp ± 9.9 |
 | 50-60% | 273 | 55.4% | 60.4% | 60.3% | +5.0pp ± 6.3 |
 | 60-70% | 885 | 66.0% | 66.6% | 66.5% | +0.5pp ± 3.1 |
-| 70-80% | 1,625 | 75.0% | 74.2% | 74.2% | -0.8pp ± 2.1 |
+| 70-80% | 1,627 | 75.0% | 74.2% | 74.2% | -0.8pp ± 2.1 |
 | 80-90% | 309 | 81.8% | 86.4% | 85.9% | +4.6pp ± 3.8 |
 
 A positive gap means the legs we chose won more often than the house probability said: that is selection, not a house error (on the whole board the house is calibrated, see LEARNED.md).

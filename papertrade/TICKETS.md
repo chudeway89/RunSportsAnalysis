@@ -1,6 +1,6 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-30 18:41 UTC. Totals: 45 won · 512 dead · 1 alive · 0 expired before settling · 21 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-31 02:19 UTC. Totals: 45 won · 512 dead · 1 alive · 0 expired before settling · 21 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
@@ -581,7 +581,7 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-29 | ZH2L6F | JKTPMF trim rm-5 by rules and research (user code, 28 legs) | 27 | 14W/11L/2V/0P | DEAD | Crewe Alexandra v Tranmere Rovers FC — Over/Under Over 3 (1:0); Linfield FC v Coleraine FC — Over/Under Over 2 (0:0); CR Temouchent v USM Alger — Draw No Bet Away (2:0); Leyton Orient London v Leicester — Away Team to Win Either Half Yes (1:1); Tottenham v Brighton — Away or Over 2.5 Yes (1:1); Modern Sport FC v Al-Masry — Al-Masry Over/Under Over 0.5 (0:0); Wrexham AFC v Blackburn Rovers — Draw No Bet Home (0:1); Talaea El Gaish v Ceramica Cleopatra — Away Team or Any Clean Sheet Yes (1:1); Accrington Stanley v Rotherham United — Double Chance Home or Away (3:3); Birmingham City v Cardiff City — Corners - Over/Under Over 8.5 (3:4); Watford v Wolves — Over/Under Over 2 (0:0) |
 | 2026-12-29 | PQTM0N | JKTPMF trim rm-10 by rules and research (user code, 23 legs) | 22 | 11W/9L/2V/0P | DEAD | Linfield FC v Coleraine FC — Over/Under Over 2 (0:0); CR Temouchent v USM Alger — Draw No Bet Away (2:0); Tottenham v Brighton — Away or Over 2.5 Yes (1:1); Modern Sport FC v Al-Masry — Al-Masry Over/Under Over 0.5 (0:0); Wrexham AFC v Blackburn Rovers — Draw No Bet Home (0:1); Talaea El Gaish v Ceramica Cleopatra — Away Team or Any Clean Sheet Yes (1:1); Accrington Stanley v Rotherham United — Double Chance Home or Away (3:3); Birmingham City v Cardiff City — Corners - Over/Under Over 8.5 (3:4); Watford v Wolves — Over/Under Over 2 (0:0) |
 | 2026-12-29 | W8AWSD | JKTPMF trim rm-15 by rules and research (user code, 18 legs) | 17 | 8W/7L/2V/0P | DEAD | Linfield FC v Coleraine FC — Over/Under Over 2 (0:0); CR Temouchent v USM Alger — Draw No Bet Away (2:0); Tottenham v Brighton — Away or Over 2.5 Yes (1:1); Modern Sport FC v Al-Masry — Al-Masry Over/Under Over 0.5 (0:0); Wrexham AFC v Blackburn Rovers — Draw No Bet Home (0:1); Talaea El Gaish v Ceramica Cleopatra — Away Team or Any Clean Sheet Yes (1:1); Watford v Wolves — Over/Under Over 2 (0:0) |
-| 2026-12-30 | VXARET | SHORT 3 legs (2.42x, 1 in 2.6) | 3 | 0W/0L/0V/3P | ALIVE |  |
+| 2026-12-30 | VXARET | SHORT 3 legs (2.42x, 1 in 2.6) | 3 | 2W/0L/0V/1P | ALIVE |  |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
