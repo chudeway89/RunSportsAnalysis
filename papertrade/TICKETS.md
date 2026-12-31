@@ -1,14 +1,14 @@
 # Ticket ledger (auto-settled)
 
-Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-31 02:19 UTC. Totals: 45 won · 512 dead · 1 alive · 0 expired before settling · 21 never seen live.
+Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-12-31 18:55 UTC. Totals: 46 won · 515 dead · 1 alive · 0 expired before settling · 21 never seen live.
 
 ## Return per 1-unit stake (all settled tickets, from papertrade/ticket_ledger.jsonl; odds as first seen; 7 early wins with unrecorded odds left out)
 
 | Ticket size | Tickets | Won | Staked | Returned | ROI |
 |---|---|---|---|---|---|
-| 1-7 legs | 124 | 31 | 124 | 66.1 | -47% |
+| 1-7 legs | 125 | 32 | 125 | 68.5 | -45% |
 | 8-12 legs | 87 | 6 | 87 | 46.9 | -46% |
-| 13+ legs | 339 | 1 | 339 | 12.1 | -96% |
+| 13+ legs | 342 | 1 | 342 | 12.1 | -96% |
 
 | Date | Code | Ticket | Legs | Result | Status | Losing legs |
 |---|---|---|---|---|---|---|
@@ -581,7 +581,11 @@ Written by `engine/settle_tickets.py` on every scheduled run. Last update 2026-1
 | 2026-12-29 | ZH2L6F | JKTPMF trim rm-5 by rules and research (user code, 28 legs) | 27 | 14W/11L/2V/0P | DEAD | Crewe Alexandra v Tranmere Rovers FC — Over/Under Over 3 (1:0); Linfield FC v Coleraine FC — Over/Under Over 2 (0:0); CR Temouchent v USM Alger — Draw No Bet Away (2:0); Leyton Orient London v Leicester — Away Team to Win Either Half Yes (1:1); Tottenham v Brighton — Away or Over 2.5 Yes (1:1); Modern Sport FC v Al-Masry — Al-Masry Over/Under Over 0.5 (0:0); Wrexham AFC v Blackburn Rovers — Draw No Bet Home (0:1); Talaea El Gaish v Ceramica Cleopatra — Away Team or Any Clean Sheet Yes (1:1); Accrington Stanley v Rotherham United — Double Chance Home or Away (3:3); Birmingham City v Cardiff City — Corners - Over/Under Over 8.5 (3:4); Watford v Wolves — Over/Under Over 2 (0:0) |
 | 2026-12-29 | PQTM0N | JKTPMF trim rm-10 by rules and research (user code, 23 legs) | 22 | 11W/9L/2V/0P | DEAD | Linfield FC v Coleraine FC — Over/Under Over 2 (0:0); CR Temouchent v USM Alger — Draw No Bet Away (2:0); Tottenham v Brighton — Away or Over 2.5 Yes (1:1); Modern Sport FC v Al-Masry — Al-Masry Over/Under Over 0.5 (0:0); Wrexham AFC v Blackburn Rovers — Draw No Bet Home (0:1); Talaea El Gaish v Ceramica Cleopatra — Away Team or Any Clean Sheet Yes (1:1); Accrington Stanley v Rotherham United — Double Chance Home or Away (3:3); Birmingham City v Cardiff City — Corners - Over/Under Over 8.5 (3:4); Watford v Wolves — Over/Under Over 2 (0:0) |
 | 2026-12-29 | W8AWSD | JKTPMF trim rm-15 by rules and research (user code, 18 legs) | 17 | 8W/7L/2V/0P | DEAD | Linfield FC v Coleraine FC — Over/Under Over 2 (0:0); CR Temouchent v USM Alger — Draw No Bet Away (2:0); Tottenham v Brighton — Away or Over 2.5 Yes (1:1); Modern Sport FC v Al-Masry — Al-Masry Over/Under Over 0.5 (0:0); Wrexham AFC v Blackburn Rovers — Draw No Bet Home (0:1); Talaea El Gaish v Ceramica Cleopatra — Away Team or Any Clean Sheet Yes (1:1); Watford v Wolves — Over/Under Over 2 (0:0) |
-| 2026-12-30 | VXARET | SHORT 3 legs (2.42x, 1 in 2.6) | 3 | 2W/0L/0V/1P | ALIVE |  |
+| 2026-12-30 | VXARET | SHORT 3 legs (2.42x, 1 in 2.6) | 3 | 3W/0L/0V/0P | **WON** |  |
+| 2026-12-31 | K3SEK7 | NW2DLZ core 2 legs 1.77x (user code) | 2 | 1W/0L/0V/1P | ALIVE |  |
+| 2026-12-31 | L05SUS | NW2DLZ trim rm-5 by rules and price (user code, 28 legs) | 28 | 11W/5L/0V/12P | DEAD | Hapoel Tel Aviv v Hapoel Katamon Jerusalem — Goal Bounds 3-5+ (0:0); Iraq v Iran — Iran Over/Under Over 0.5 (0:0); Hefei v Shanxi Flame — Winner (incl. overtime) Away (96:84); Guangdong Southern Tigers v Liaoning Flying Leopards — Over/Under (incl. overtime) 178.5 Over 178.5 (98:69); Pyramids FC v National Bank of Egypt SC — Over/Under Over 1.5 (1:0) |
+| 2026-12-31 | L1DDGH | NW2DLZ trim rm-10 by rules and price (user code, 23 legs) | 23 | 10W/4L/0V/9P | DEAD | Iraq v Iran — Iran Over/Under Over 0.5 (0:0); Hefei v Shanxi Flame — Winner (incl. overtime) Away (96:84); Guangdong Southern Tigers v Liaoning Flying Leopards — Over/Under (incl. overtime) 178.5 Over 178.5 (98:69); Pyramids FC v National Bank of Egypt SC — Over/Under Over 1.5 (1:0) |
+| 2026-12-31 | ZMKU4Q | NW2DLZ trim rm-15 by rules and price (user code, 18 legs) | 18 | 10W/3L/0V/5P | DEAD | Hefei v Shanxi Flame — Winner (incl. overtime) Away (96:84); Guangdong Southern Tigers v Liaoning Flying Leopards — Over/Under (incl. overtime) 178.5 Over 178.5 (98:69); Pyramids FC v National Bank of Egypt SC — Over/Under Over 1.5 (1:0) |
 | 2026-11-09 | MH0RLX | single Jena +8.5 v Hamburg (1.21) | 1 | 1W/0L/0V/0P | **WON** |  |
 | 2026-11-09 | NLYKCQ | single Kristiansund-Valerenga O2.5 (1.41) | 1 | 0W/1L/0V/0P | DEAD | Kristiansund BK v Vaalerenga IF — Over/Under Over 2.5 (1:0) |
 | 2026-11-09 | LT5D2C | single Botosani +0.5 v Otelul (1.35) | 1 | 1W/0L/0V/0P | **WON** |  |
