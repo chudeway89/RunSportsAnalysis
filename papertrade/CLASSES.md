@@ -1,19 +1,19 @@
 # Leg-class scorecard (auto)
 
-From `papertrade/legs.jsonl` (6397 unique legs). Expected = house probability at first sighting. A class whose actual win rate sits well below expected over 30+ decided legs is a candidate pick.py gate.
+From `papertrade/legs.jsonl` (6434 unique legs). Expected = house probability at first sighting. A class whose actual win rate sits well below expected over 30+ decided legs is a candidate pick.py gate.
 
 | Class | Split | Decided | W | L | V | Win % | Expected % | Gap (pp) |
 |---|---|---|---|---|---|---|---|---|
-| Over | all | 1078 | 775 | 303 | 11 | 72 | 60 | +12 |
-| Over | weekend | 608 | 442 | 166 | 4 | 73 | 61 | +12 |
+| Over | all | 1081 | 777 | 304 | 11 | 72 | 60 | +12 |
+| Over | weekend | 611 | 444 | 167 | 4 | 73 | 61 | +12 |
 | Over | weekday | 470 | 333 | 137 | 7 | 71 | 58 | +13 |
 | bball AH catch +2+ | all | 328 | 222 | 106 | 0 | 68 | 63 | +4 |
-| Double Chance | all | 320 | 244 | 76 | 3 | 76 | 75 | +1 |
+| Double Chance | all | 326 | 249 | 77 | 4 | 76 | 75 | +2 |
 | 1X2 Home | all | 274 | 194 | 80 | 0 | 71 | 71 | -0 |
-| team Over | all | 270 | 195 | 75 | 1 | 72 | 53 | +19 |
-| DNB | all | 236 | 175 | 61 | 82 | 74 | 74 | +1 |
-| Over integer | all | 231 | 152 | 79 | 87 | 66 | 59 | +6 |
-| AH catch +0.5-1 | all | 203 | 148 | 55 | 34 | 73 | 68 | +5 |
+| team Over | all | 271 | 196 | 75 | 1 | 72 | 53 | +19 |
+| DNB | all | 236 | 175 | 61 | 83 | 74 | 74 | +1 |
+| Over integer | all | 235 | 154 | 81 | 88 | 66 | 59 | +6 |
+| AH catch +0.5-1 | all | 208 | 153 | 55 | 36 | 74 | 68 | +5 |
 | Under | all | 199 | 134 | 65 | 0 | 67 | 78 | -10 |
 | bball AH catch +2+ | weekday | 179 | 122 | 57 | 0 | 68 | 62 | +7 |
 | Double Chance | weekday | 170 | 130 | 40 | 1 | 76 | 77 | -0 |
@@ -21,16 +21,16 @@ From `papertrade/legs.jsonl` (6397 unique legs). Expected = house probability at
 | Under (bball) | all | 163 | 115 | 48 | 1 | 71 | 63 | +7 |
 | bball ML | all | 161 | 104 | 57 | 0 | 65 | 69 | -5 |
 | 1X2 Home | weekend | 159 | 113 | 46 | 0 | 71 | 70 | +1 |
-| Double Chance | weekend | 150 | 114 | 36 | 2 | 76 | 73 | +3 |
+| Double Chance | weekend | 156 | 119 | 37 | 3 | 76 | 73 | +4 |
 | bball AH catch +2+ | weekend | 149 | 100 | 49 | 0 | 67 | 65 | +2 |
 | Over (bball) | all | 146 | 102 | 44 | 0 | 70 | 71 | -1 |
-| DNB | weekend | 137 | 101 | 36 | 48 | 74 | 76 | -2 |
+| DNB | weekend | 137 | 101 | 36 | 49 | 74 | 76 | -2 |
 | team Over | weekday | 136 | 103 | 33 | 1 | 76 | 55 | +20 |
-| team Over | weekend | 134 | 92 | 42 | 0 | 69 | 51 | +17 |
+| team Over | weekend | 135 | 93 | 42 | 0 | 69 | 52 | +17 |
+| Over integer | weekend | 118 | 81 | 37 | 46 | 69 | 62 | +7 |
 | Over integer | weekday | 117 | 73 | 44 | 42 | 62 | 57 | +5 |
 | 1X2 Home | weekday | 115 | 81 | 34 | 0 | 70 | 72 | -1 |
-| Over integer | weekend | 114 | 79 | 35 | 45 | 69 | 62 | +8 |
-| AH catch +0.5-1 | weekend | 109 | 72 | 37 | 14 | 66 | 66 | -0 |
+| AH catch +0.5-1 | weekend | 114 | 77 | 37 | 16 | 68 | 67 | +1 |
 | Under | weekend | 105 | 69 | 36 | 0 | 66 | 77 | -11 |
 | GG/BTTS | all | 104 | 67 | 37 | 0 | 64 | 70 | -6 |
 | corners | all | 104 | 76 | 28 | 1 | 73 | 64 | +9 |
@@ -48,13 +48,13 @@ From `papertrade/legs.jsonl` (6397 unique legs). Expected = house probability at
 | AH catch +1.5 | weekday | 72 | 50 | 22 | 0 | 69 | 65 | +4 |
 | other m29 | all | 70 | 42 | 28 | 1 | 60 | 44 | +16 |
 | corners | weekend | 66 | 49 | 17 | 1 | 74 | 63 | +11 |
-| other m854 | all | 65 | 48 | 17 | 0 | 74 | 73 | +1 |
+| other m854 | all | 66 | 49 | 17 | 0 | 74 | 73 | +1 |
 | AH catch +2+ | all | 58 | 48 | 10 | 7 | 83 | 70 | +13 |
 | GG/BTTS | weekday | 58 | 36 | 22 | 0 | 62 | 70 | -8 |
 | other m59 | all | 58 | 40 | 18 | 2 | 69 | 72 | -3 |
+| AH give -1 | all | 54 | 46 | 8 | 22 | 85 | 69 | +16 |
 | Goal Bounds | all | 54 | 37 | 17 | 0 | 69 | 64 | +4 |
 | 1X2 Away | weekday | 53 | 39 | 14 | 0 | 74 | 68 | +6 |
-| AH give -1 | all | 52 | 45 | 7 | 21 | 87 | 69 | +17 |
 | other m858 | weekend | 51 | 33 | 18 | 0 | 65 | 72 | -8 |
 | other m858 | weekday | 50 | 36 | 14 | 1 | 72 | 73 | -1 |
 | other m406 | all | 47 | 32 | 15 | 0 | 68 | 67 | +1 |
@@ -72,16 +72,16 @@ From `papertrade/legs.jsonl` (6397 unique legs). Expected = house probability at
 | other m60200 | all | 34 | 25 | 9 | 0 | 74 | 44 | +29 |
 | other m59 | weekday | 33 | 21 | 12 | 1 | 64 | 72 | -8 |
 | other m854 | weekday | 33 | 21 | 12 | 0 | 64 | 72 | -8 |
-| other m854 | weekend | 32 | 27 | 5 | 0 | 84 | 75 | +10 |
+| other m854 | weekend | 33 | 28 | 5 | 0 | 85 | 75 | +10 |
 | Under integer | all | 31 | 28 | 3 | 2 | 90 | 81 | +9 |
 | AH catch +2+ | weekday | 30 | 24 | 6 | 3 | 80 | 76 | +4 |
 | Goal Bounds | weekday | 30 | 19 | 11 | 0 | 63 | 61 | +2 |
 | 1X2 Draw | all | 28 | 8 | 20 | 0 | 29 | 30 | -1 |
 | AH catch +2+ | weekend | 28 | 24 | 4 | 4 | 86 | 63 | +23 |
+| AH give -1 | weekend | 28 | 24 | 4 | 12 | 86 | 71 | +15 |
 | other m29 | weekend | 28 | 16 | 12 | 0 | 57 | 43 | +15 |
 | other m60100 | all | 27 | 22 | 5 | 0 | 81 | 59 | +22 |
 | AH give -1 | weekday | 26 | 22 | 4 | 10 | 85 | 67 | +18 |
-| AH give -1 | weekend | 26 | 23 | 3 | 11 | 88 | 72 | +17 |
 | other m227 | weekend | 26 | 19 | 7 | 0 | 73 | 55 | +19 |
 | other m228 | all | 25 | 11 | 14 | 0 | 44 | 55 | -11 |
 | other m406 | weekday | 25 | 20 | 5 | 0 | 80 | 69 | +11 |
@@ -129,6 +129,7 @@ From `papertrade/legs.jsonl` (6397 unique legs). Expected = house probability at
 | other m60 | weekend | 10 | 5 | 5 | 0 | 50 | 47 | +3 |
 | other m800825 | all | 10 | 7 | 3 | 0 | 70 | 67 | +3 |
 | other m800825 | weekend | 10 | 7 | 3 | 0 | 70 | 67 | +3 |
+| other m900301 | all | 10 | 7 | 3 | 0 | 70 | 71 | -1 |
 | team Under | weekend | 10 | 6 | 4 | 0 | 60 | 81 | -21 |
 | bball AH give -3.5 | weekday | 9 | 4 | 5 | 0 | 44 | 57 | -12 |
 | bball AH give -6.5 | all | 9 | 6 | 3 | 1 | 67 | 66 | +1 |
@@ -140,6 +141,8 @@ From `papertrade/legs.jsonl` (6397 unique legs). Expected = house probability at
 | other m1195 | all | 8 | 6 | 2 | 0 | 75 | 51 | +24 |
 | other m1195 | weekend | 8 | 6 | 2 | 0 | 75 | 51 | +24 |
 | other m227 | weekday | 8 | 5 | 3 | 0 | 62 | 64 | -2 |
+| other m900300 | all | 8 | 7 | 1 | 0 | 88 | 69 | +18 |
+| other m900301 | weekend | 8 | 5 | 3 | 0 | 62 | 72 | -10 |
 | AH give -0.5 | all | 7 | 6 | 1 | 0 | 86 | 59 | +26 |
 | bball AH give -1.5 | all | 7 | 4 | 3 | 0 | 57 | 54 | +3 |
 | bball AH give -10.5 | all | 7 | 6 | 1 | 0 | 86 | 67 | +19 |
@@ -147,7 +150,6 @@ From `papertrade/legs.jsonl` (6397 unique legs). Expected = house probability at
 | other m2 | all | 7 | 3 | 4 | 0 | 43 | 63 | -21 |
 | other m2 | weekday | 7 | 3 | 4 | 0 | 43 | 63 | -21 |
 | other m547 | weekend | 7 | 2 | 5 | 1 | 29 | 48 | -19 |
-| other m900300 | all | 7 | 6 | 1 | 0 | 86 | 70 | +16 |
 | AH give -1.5 | weekend | 6 | 2 | 4 | 0 | 33 | 49 | -16 |
 | AH give -2 | all | 6 | 4 | 2 | 1 | 67 | 59 | +7 |
 | AH give 0 | weekday | 6 | 4 | 2 | 0 | 67 | 62 | +5 |
@@ -158,7 +160,6 @@ From `papertrade/legs.jsonl` (6397 unique legs). Expected = house probability at
 | other m37 | all | 6 | 4 | 2 | 0 | 67 | 62 | +4 |
 | other m37 | weekday | 6 | 4 | 2 | 0 | 67 | 62 | +4 |
 | other m64 | all | 6 | 5 | 1 | 0 | 83 | 70 | +13 |
-| other m900301 | all | 6 | 5 | 1 | 0 | 83 | 69 | +14 |
 | AH give -1.5 | weekday | 5 | 4 | 1 | 0 | 80 | 46 | +34 |
 | AH give -2 | weekday | 5 | 4 | 1 | 1 | 80 | 61 | +19 |
 | Goal Bounds team | weekend | 5 | 2 | 3 | 0 | 40 | 68 | -28 |
@@ -187,7 +188,7 @@ From `papertrade/legs.jsonl` (6397 unique legs). Expected = house probability at
 | other m60306 | all | 4 | 3 | 1 | 0 | 75 | 32 | +43 |
 | other m60306 | weekend | 4 | 3 | 1 | 0 | 75 | 32 | +43 |
 | other m900300 | weekday | 4 | 3 | 1 | 0 | 75 | 65 | +10 |
-| other m900301 | weekend | 4 | 3 | 1 | 0 | 75 | 71 | +4 |
+| other m900300 | weekend | 4 | 4 | 0 | 0 | 100 | 74 | +26 |
 | AH give -0.5 | weekday | 3 | 2 | 1 | 0 | 67 | 73 | -6 |
 | bball AH give -1.5 | weekend | 3 | 2 | 1 | 0 | 67 | 81 | -14 |
 | bball AH give -10.5 | weekend | 3 | 3 | 0 | 0 | 100 | 60 | +40 |
@@ -203,4 +204,3 @@ From `papertrade/legs.jsonl` (6397 unique legs). Expected = house probability at
 | other m861 | all | 3 | 3 | 0 | 0 | 100 | 65 | +35 |
 | other m865 | all | 3 | 0 | 3 | 0 | 0 | 72 | -72 |
 | other m865 | weekday | 3 | 0 | 3 | 0 | 0 | 72 | -72 |
-| other m900300 | weekend | 3 | 3 | 0 | 0 | 100 | 76 | +24 |
