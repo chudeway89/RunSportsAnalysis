@@ -11,12 +11,15 @@
 #   5. Closing line value: did the price move towards our side between posting and kick-off?  (settle_tickets.py stores it.)
 #   6. Stake: quarter Kelly at the shrunk edge, capped per single; nothing where the edge is not at least a LEAD.
 #   7. What to expect: singles resampled by day 2,000 times (median, worst 1 in 20, drawdowns).
+#   8. Monitoring: rolling skill of our last forecasts, and CUSUM alarms on result - house p and on closing line value.
+#   9. Forward test: legs posted from FORWARD_FROM under the frozen rules, kept sealed until FORWARD_MIN are decided.
 #   Each band also gets an evidence level 1-4: win rate < profit < edge with t above the bar < closing line value + later half.
 # Rows whose house p and odds disagree (hp x odds outside 0.88-1.00) are post-settlement or phantom prices and are left
 # out of every number; their count is reported.
 # Output: papertrade/SCORECARD.md, papertrade/scorecard.json (read by build_tickets.py for the edge gate).
 import json,math,os,random,collections,datetime as dt
 from statistics import NormalDist
+from quant import core as Q
 HERE=os.path.dirname(os.path.abspath(__file__)); PT=os.path.join(HERE,'..','papertrade')
 PRIOR=40          # prior strength in legs: an observed edge counts for half once the effective sample reaches 40
 STAKE_CAP=0.02    # most of the bankroll on one single, whatever Kelly says
@@ -24,6 +27,11 @@ DAY_CAP=0.15      # most of the bankroll at risk on one day's slate (one theme: 
 KELLY_FRAC=0.25
 LEAD_STAKE=0.005  # a lead is not proof: size small until the sample is there
 T_MIN=3.0         # six months of rules and re-tests: far more ideas were tried than the bands shown, so ask for t of 3
+ROLL=200          # rolling window of our own forecasts for the skill score
+CUSUM_K,CUSUM_H=0.25,8.0   # day-level CUSUM: catches a shift of half a standard deviation a day; by simulation a false alarm
+                           # about once in 520 days when nothing has changed (h=6 would be once in 180)
+FORWARD_FROM='2027-01-03'  # legs posted from this day are the forward test of the rules as they stood on 2 Jan 2027.
+FORWARD_MIN=300            # Sealed until this many are decided: no peeking, no stopping early. A rule change moves the date.
 BANDS=((1.0,1.3,'<1.30'),(1.3,1.6,'1.30-1.59'),(1.6,2.2,'1.60-2.19'),(2.2,4.0,'2.20-3.99'),(4.0,1e9,'4.00+'))
 def band(o):
     for lo,hi,n in BANDS:
@@ -166,6 +174,37 @@ def score(rows,F=None):
         e,se,_=clustered(S,lambda l:l['y']-l['hp'])
         out['calibration'].append(dict(bin=f'{i*10}-{i*10+10}%',n=n,said=sum(l['hp'] for l in S)/n,happened=w/n,shrunk=pm,gap=e,se=se))
     return out
+def monitor(rows,F):
+    """Early warnings. Skill: our last ROLL forecasts against the house on the same legs. CUSUM by posting day on the
+    standardised sum of (result - house p): 'up' alarms if our selection starts to beat the house, 'down' if it starts to
+    trail it. CUSUM on closing line value per leg, where a closing price was stored."""
+    M={}
+    mine=sorted((l for l in rows if l['key'] in F),key=lambda l:(l['posted'],l['key']))[-ROLL:]
+    if len(mine)>=50:
+        f=[float(F[l['key']]['p']) for l in mine]; h=[l['hp'] for l in mine]; y=[l['y'] for l in mine]
+        sk=Q.skill(f,h,y); M['skill']=dict(n=len(mine),skill=sk,state='STOP AND REVIEW' if sk<=0 else 'WARNING' if sk<0.02 else 'OK')
+    num=collections.defaultdict(float); var=collections.defaultdict(float)
+    for l in rows: num[l['posted']]+=l['y']-l['hp']; var[l['posted']]+=l['hp']*(1-l['hp'])
+    z=[num[d]/math.sqrt(var[d]) for d in sorted(num) if var[d]>0]
+    if len(z)>=20:
+        days=sorted(d for d in num if var[d]>0)
+        for name,dirn in (('selection beating the house','up'),('selection trailing the house','down')):
+            c=Q.cusum(z,0.0,1.0,CUSUM_K,CUSUM_H,dirn)
+            M[name]=dict(days=len(z),last=c['last'],peak=c['peak'],alarm=days[c['alarm']] if c['alarm'] is not None else None)
+    C=sorted((l for l in rows if l.get('close_odds')),key=lambda l:(l['posted'],l['key']))
+    if len(C)>=50:
+        x=[1/l['close_odds']-1/l['odds'] for l in C]; m=sum(x)/len(x); sd=math.sqrt(sum((v-m)**2 for v in x)/len(x)) or 1e-9
+        c=Q.cusum(x,0.0,sd,0.17,10.0,'up')
+        M['prices moving our way (closing line value)']=dict(days=len(C),last=c['last'],peak=c['peak'],alarm=C[c['alarm']]['posted'] if c['alarm'] is not None else None)
+    return M
+def forward(rows):
+    """The out-of-sample test of the frozen rules. Nothing about the result is shown until FORWARD_MIN legs are decided."""
+    S=[l for l in rows if l['posted']>=FORWARD_FROM]
+    out=dict(since=FORWARD_FROM,n=len(S),need=FORWARD_MIN,open=len(S)>=FORWARD_MIN)
+    if out['open']:
+        net,se,k=clustered(S,lambda l:l['y']-1/l['odds'])
+        out.update(net=net,t=net/se if 0<se<9 else 0.0,days=k,roi=sum((l['odds'] if l['y'] else 0)-1 for l in S)/len(S))
+    return out
 def tickets():
     """The tickets as they were actually played, as rows the simulator understands (one 'leg' per ticket)."""
     T=[]
@@ -183,6 +222,7 @@ def main():
     if R.get('sim') is not None and T:
         R['sim']['the tickets as played, 1% each']=simulate(T,lambda l:0.01)
         R['tickets']=dict(n=len(T),won=sum(t['y'] for t in T),roi=sum((t['odds'] if t['y'] else 0)-1 for t in T)/len(T))
+    R['monitor']=monitor(rows,F); R['forward']=forward(rows)
     R['as_of']=f'{dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M} UTC'; R['forecasts_logged']=len(F)
     json.dump(json.loads(json.dumps(R).replace('Infinity','null')),open(os.path.join(PT,'scorecard.json'),'w'),indent=1)
     pc=lambda x:f'{100*x:.1f}%'; pp=lambda x:f'{100*x:+.1f}pp'
@@ -233,6 +273,19 @@ def main():
             md.append(f"| {c['bin']} | {c['n']:,} | {pc(c['said'])} | {pc(c['happened'])} | {pc(c['shrunk'])} | {pp(c['gap'])} ± {100*2*c['se']:.1f} |")
         md+=['','A positive gap means the legs we chose won more often than the house probability said: that is selection, not a house error '
              '(on the whole board the house is calibrated, see LEARNED.md).','']
+    if R['n']:
+        md+=['## 6. Early warnings','',f'Skill is measured on our last {ROLL} logged forecasts. A CUSUM adds up small daily drifts that the eye misses and alarms when they pass a level; '
+             f'set so that it rings about once in 520 days when nothing has changed.','','| Signal | Sample | Now / alarm level | State |','|---|---|---|---|']
+        for nm,m in R['monitor'].items():
+            if nm=='skill': md.append(f"| Our forecasts against the house (skill score) | {m['n']} legs | {m['skill']:+.3f} / warning below +0.020, stop at 0 | {m['state']} |")
+            else:
+                lvl=10.0 if 'closing' in nm else CUSUM_H; unit='legs' if 'closing' in nm else 'days'
+                md.append(f"| CUSUM: {nm} | {m['days']} {unit} | {m['last']:.1f} (peak {m['peak']:.1f}) / {lvl:g} | {'ALARM first on '+m['alarm'] if m['alarm'] else 'watch' if m['last']>0.7*lvl else 'quiet'} |")
+        md+=['','An alarm is a reason to look, not a result: "beating the house" or "prices moving our way" must still pass section 3 before any stake changes.','']
+        fw=R['forward']
+        md+=['## 7. Forward test of the frozen rules (out of sample)','',
+             f"Legs posted from {fw['since']} were chosen under rules fixed before any of them was played. The result stays sealed until {fw['need']} are decided, so it cannot be peeked at or stopped early; a rule change restarts it.",'',
+             (f"**Open:** {fw['n']:,} legs over {fw['days']} days, result − price {pp(fw['net'])}, t {fw['t']:+.1f}, singles return {100*fw['roi']:+.1f}%." if fw['open'] else f"**Sealed:** {fw['n']} of {fw['need']} legs decided."),'']
     open(os.path.join(PT,'SCORECARD.md'),'w').write('\n'.join(md)+'\n')
     print('\n'.join(md))
 if __name__=='__main__': main()
